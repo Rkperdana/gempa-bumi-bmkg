@@ -3296,7 +3296,24 @@
       "marker_key": "74b643dd889fe212"
     }
   },
-  "pending": {},
+  "pending": {
+    "d5408edd919b7645": {
+      "key": "d5408edd919b7645",
+      "identifier": "2.49.0.1.360.0.2026.11.28.23.35.011",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261128011_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 06:00 WIB di sebagian wilayah Jawa Timur, khususnya di PURWOHARJO, TEGALDLIMO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 08:30 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-11-29T05:50:00+07:00",
+      "effective": "2026-11-29T06:00:00+07:00",
+      "expires": "2026-11-29T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3620,7 +3637,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-28T23:14:08.762398+00:00",
+  "last_checked_at": "2026-11-28T23:24:14.288086+00:00",
   "last_served": {
     "Bali": "2026-11-28T23:05:56.498813+00:00",
     "Sumatera Utara": "2026-11-28T23:05:29.009719+00:00",
