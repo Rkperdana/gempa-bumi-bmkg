@@ -3070,26 +3070,22 @@
       "status": "publish",
       "last_payload_digest": "1859f5037547074c8dd31d2fe584b11b221351b465b34473e2266fe1fe2d307e",
       "marker_key": "e2cf8e8df29b698e"
-    }
-  },
-  "pending": {
+    },
     "54f58aae2099c34b": {
-      "key": "54f58aae2099c34b",
-      "identifier": "2.49.0.1.360.0.2026.11.28.21.51.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261128005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bali",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:44 WITA di sebagian wilayah Bali, khususnya di BANJARANGKAN, DAWAN, GIANYAR, KARANGASEM, KLUNGKUNG, MANGGIS, SIDEMEN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
-      "region": "Bali",
-      "issued": "2026-11-29T04:32:00+08:00",
-      "effective": "2026-11-29T04:44:00+08:00",
+      "fingerprint": "5a6959224d949e87adda66cb08a1001cbdb6f0341e412fd14d8d85fe38d06c25",
+      "editorial_version": 5,
+      "province_period_key": "58eeaa6adcde59f94138",
       "expires": "2026-11-29T07:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9930,
+      "media_id": 9929,
+      "last_wp_digest": "f0aaf5cf7e14930ecbd7f912e2a09b5b25c17af3b8f01eb965d6bb8f0c533f0d",
+      "yoast_meta_digest": "51815ca054849617aed20eba24fc2d1122e01c98e84fd981d303b4a1dabd0560",
+      "status": "publish",
+      "last_payload_digest": "717c9a6af7a9b8dffcd78d7faebac1877a02e353c45d99c543b1d9166847cc18",
+      "marker_key": "878de38b345315af"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3410,7 +3406,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-11-28T21:14:12.361893+00:00",
   "last_served": {
-    "Bali": "2026-11-28T20:55:43.158978+00:00",
+    "Bali": "2026-11-28T21:14:31.156468+00:00",
     "Sumatera Utara": "2026-11-28T18:09:42.178536+00:00",
     "Kep. Riau": "2026-11-28T20:14:56.389800+00:00",
     "Kep. Bangka Belitung": "2026-11-28T21:04:56.963303+00:00",
@@ -6510,16 +6506,32 @@
     "58eeaa6adcde59f94138": {
       "post_id": 9930,
       "media_id": 9929,
-      "last_wp_digest": "718b6d7d9648dcc6ff76111fadbf0c84358ddeedd27a9f59fe8e1b850f32c627",
+      "last_wp_digest": "f0aaf5cf7e14930ecbd7f912e2a09b5b25c17af3b8f01eb965d6bb8f0c533f0d",
       "yoast_meta_digest": "51815ca054849617aed20eba24fc2d1122e01c98e84fd981d303b4a1dabd0560",
       "status": "publish",
-      "last_payload_digest": "c46a81b2e8fac5a7c53782fd757f8a8259c96068eb0ca8a09ccace4e10f5dd22",
+      "last_payload_digest": "717c9a6af7a9b8dffcd78d7faebac1877a02e353c45d99c543b1d9166847cc18",
       "marker_key": "878de38b345315af",
       "region": "Bali",
       "day": "2026-11-28",
       "period": "Malam",
-      "latest_key": "878de38b345315af",
+      "latest_key": "54f58aae2099c34b",
       "entries": [
+        {
+          "key": "54f58aae2099c34b",
+          "identifier": "2.49.0.1.360.0.2026.11.28.21.51.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261128005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bali",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:44 WITA di sebagian wilayah Bali, khususnya di BANJARANGKAN, DAWAN, GIANYAR, KARANGASEM, KLUNGKUNG, MANGGIS, SIDEMEN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
+          "region": "Bali",
+          "issued": "2026-11-29T04:32:00+08:00",
+          "effective": "2026-11-29T04:44:00+08:00",
+          "expires": "2026-11-29T07:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "878de38b345315af",
           "identifier": "2.49.0.1.360.0.2026.11.28.20.51.005",
