@@ -3085,7 +3085,24 @@
       "marker_key": "878de38b345315af"
     }
   },
-  "pending": {},
+  "pending": {
+    "bc474955d1ce4a86": {
+      "key": "bc474955d1ce4a86",
+      "identifier": "2.49.0.1.360.0.2026.11.28.21.12.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261128005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:50 WIB di sebagian wilayah Sumatera Utara, khususnya di AFULU, ALASA, AMANDRAYA, ANDAM DEWI, BARUS, BARUS UTARA, BAWOLATO, FANAYAMA, HILIMEGAI, LAHEWA, LAHEWA TIMUR, LOLOMATUA, LOLOWAU, LUAHAGUNDRE MANIAMOLO, MANDUAMAS, MANIAMOLO, MAZINO, O'O'U, ONAN GANJANG, ONOHAZUMBA, ONOLALU, PAKKAT, PASARIBU TOBING, SAWO, SIRANDORUNG, SITELU TALI URANG JEHE, SORKAM, SORKAM BARAT, SOSOR GADONG, TAPIAN NAULI, TELUK DALAM, TOMA, TUGALA OYO, ULUNOYO, ULUSUSUA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:50 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-11-29T04:20:00+07:00",
+      "effective": "2026-11-29T04:50:00+07:00",
+      "expires": "2026-11-29T07:50:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3401,10 +3418,15 @@
       "region": "Kalimantan Timur",
       "expires": "2026-11-29T04:50:00+08:00",
       "reason": "expired"
+    },
+    "b91507de6df38aa6": {
+      "region": "Aceh",
+      "expires": "2026-11-29T04:31:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-28T21:24:11.959517+00:00",
+  "last_checked_at": "2026-11-28T21:34:13.988118+00:00",
   "last_served": {
     "Bali": "2026-11-28T21:14:31.156468+00:00",
     "Sumatera Utara": "2026-11-28T18:09:42.178536+00:00",
