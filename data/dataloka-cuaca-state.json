@@ -2977,42 +2977,36 @@
       "status": "publish",
       "last_payload_digest": "e4ff6f608da6b4e1d65105cc08a0d4eda7c94742d87838d0cd913d345382224b",
       "marker_key": "33e6ad92320e8d93"
-    }
-  },
-  "pending": {
-    "878de38b345315af": {
-      "key": "878de38b345315af",
-      "identifier": "2.49.0.1.360.0.2026.11.28.20.51.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261128005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bali",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:44 WITA di sebagian wilayah Bali, khususnya di BANJARANGKAN, DAWAN, GIANYAR, KARANGASEM, KLUNGKUNG, MANGGIS, SIDEMEN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
-      "region": "Bali",
-      "issued": "2026-11-29T04:32:00+08:00",
-      "effective": "2026-11-29T04:44:00+08:00",
-      "expires": "2026-11-29T07:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
     "e2cf8e8df29b698e": {
-      "key": "e2cf8e8df29b698e",
-      "identifier": "2.49.0.1.360.0.2026.11.28.20.53.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261128005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:45 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di BOKING, NUNKOLO, SOLOR BARAT, SOLOR SELATAN, SOLOR TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-11-29T04:30:00+08:00",
-      "effective": "2026-11-29T04:45:00+08:00",
+      "fingerprint": "94bfdcf62fde97a1d6ffc2592be739a9c94826aa816cd61c2eb7e61562163fa4",
+      "editorial_version": 5,
+      "province_period_key": "248165bf4093e2298afb",
       "expires": "2026-11-29T07:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9927,
+      "media_id": 9926,
+      "last_wp_digest": "95696145584a6de4c047c675eb6c4d7e036c5202779c2a14d98523bb0b23334d",
+      "yoast_meta_digest": "09195b49c5a101a6b5c35ec045347699c852c66fb43cc3e3de611c60bc828961",
+      "status": "publish",
+      "last_payload_digest": "7d53fdb6b760cbeac4f8b31eac639a4a82f2aa8b7d52811d6ec42b49e95245d0",
+      "marker_key": "e2cf8e8df29b698e",
+      "featured_tag_removed": true
+    },
+    "878de38b345315af": {
+      "fingerprint": "bfa98523c57ccbdcb690e4be56bb6f9a8f7989eb39fd3848c75f5273ab13b568",
+      "editorial_version": 5,
+      "province_period_key": "58eeaa6adcde59f94138",
+      "expires": "2026-11-29T07:30:00+08:00",
+      "post_id": 9930,
+      "media_id": 9929,
+      "last_wp_digest": "718b6d7d9648dcc6ff76111fadbf0c84358ddeedd27a9f59fe8e1b850f32c627",
+      "yoast_meta_digest": "51815ca054849617aed20eba24fc2d1122e01c98e84fd981d303b4a1dabd0560",
+      "status": "publish",
+      "last_payload_digest": "c46a81b2e8fac5a7c53782fd757f8a8259c96068eb0ca8a09ccace4e10f5dd22",
+      "marker_key": "878de38b345315af"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3333,7 +3327,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-11-28T20:54:13.317686+00:00",
   "last_served": {
-    "Bali": "2026-11-28T06:11:07.653059+00:00",
+    "Bali": "2026-11-28T20:55:43.158978+00:00",
     "Sumatera Utara": "2026-11-28T18:09:42.178536+00:00",
     "Kep. Riau": "2026-11-28T20:14:56.389800+00:00",
     "Kep. Bangka Belitung": "2026-11-28T20:05:23.113323+00:00",
@@ -3366,7 +3360,8 @@
     "Maluku Utara": "2026-11-28T06:20:03.635030+00:00",
     "Maluku": "2026-11-28T06:39:34.602903+00:00",
     "Jambi": "2026-11-28T17:29:13.499653+00:00",
-    "Papua Tengah": "2026-11-28T18:19:30.817789+00:00"
+    "Papua Tengah": "2026-11-28T18:19:30.817789+00:00",
+    "Nusa Tenggara Timur": "2026-11-28T20:55:09.484473+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -6309,6 +6304,70 @@
           "issued": "2026-11-29T02:20:00+07:00",
           "effective": "2026-11-29T02:30:00+07:00",
           "expires": "2026-11-29T04:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "248165bf4093e2298afb": {
+      "post_id": 9927,
+      "media_id": 9926,
+      "last_wp_digest": "95696145584a6de4c047c675eb6c4d7e036c5202779c2a14d98523bb0b23334d",
+      "yoast_meta_digest": "09195b49c5a101a6b5c35ec045347699c852c66fb43cc3e3de611c60bc828961",
+      "status": "publish",
+      "last_payload_digest": "7d53fdb6b760cbeac4f8b31eac639a4a82f2aa8b7d52811d6ec42b49e95245d0",
+      "marker_key": "e2cf8e8df29b698e",
+      "region": "Nusa Tenggara Timur",
+      "day": "2026-11-28",
+      "period": "Malam",
+      "latest_key": "e2cf8e8df29b698e",
+      "entries": [
+        {
+          "key": "e2cf8e8df29b698e",
+          "identifier": "2.49.0.1.360.0.2026.11.28.20.53.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261128005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:45 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di BOKING, NUNKOLO, SOLOR BARAT, SOLOR SELATAN, SOLOR TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-11-29T04:30:00+08:00",
+          "effective": "2026-11-29T04:45:00+08:00",
+          "expires": "2026-11-29T07:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "58eeaa6adcde59f94138": {
+      "post_id": 9930,
+      "media_id": 9929,
+      "last_wp_digest": "718b6d7d9648dcc6ff76111fadbf0c84358ddeedd27a9f59fe8e1b850f32c627",
+      "yoast_meta_digest": "51815ca054849617aed20eba24fc2d1122e01c98e84fd981d303b4a1dabd0560",
+      "status": "publish",
+      "last_payload_digest": "c46a81b2e8fac5a7c53782fd757f8a8259c96068eb0ca8a09ccace4e10f5dd22",
+      "marker_key": "878de38b345315af",
+      "region": "Bali",
+      "day": "2026-11-28",
+      "period": "Malam",
+      "latest_key": "878de38b345315af",
+      "entries": [
+        {
+          "key": "878de38b345315af",
+          "identifier": "2.49.0.1.360.0.2026.11.28.20.51.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261128005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bali",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 04:44 WITA di sebagian wilayah Bali, khususnya di BANJARANGKAN, DAWAN, GIANYAR, KARANGASEM, KLUNGKUNG, MANGGIS, SIDEMEN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 07:30 WITA.",
+          "region": "Bali",
+          "issued": "2026-11-29T04:32:00+08:00",
+          "effective": "2026-11-29T04:44:00+08:00",
+          "expires": "2026-11-29T07:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
