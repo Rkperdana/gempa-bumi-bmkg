@@ -3098,7 +3098,40 @@
       "marker_key": "0aba7d44c06489e2"
     }
   },
-  "pending": {},
+  "pending": {
+    "552de0f05e00b574": {
+      "key": "552de0f05e00b574",
+      "identifier": "2.49.0.1.360.0.2026.11.28.21.51.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261128006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bali",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 05:40 WITA di sebagian wilayah Bali, khususnya di BANJARANGKAN, DAWAN, DENPASAR UTARA, GIANYAR, KLUNGKUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 08:00 WITA.",
+      "region": "Bali",
+      "issued": "2026-11-29T05:33:00+08:00",
+      "effective": "2026-11-29T05:40:00+08:00",
+      "expires": "2026-11-29T08:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a66e64b0eb059101": {
+      "key": "a66e64b0eb059101",
+      "identifier": "2.49.0.1.360.0.2026.11.28.21.91.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261128003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 07:01 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, WONAWA, YAPEN SELATAN, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 10:01 WIT.",
+      "region": "Papua",
+      "issued": "2026-11-29T06:31:00+09:00",
+      "effective": "2026-11-29T07:01:00+09:00",
+      "expires": "2026-11-29T10:01:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3422,7 +3455,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-28T21:44:13.727326+00:00",
+  "last_checked_at": "2026-11-28T21:54:17.414453+00:00",
   "last_served": {
     "Bali": "2026-11-28T21:14:31.156468+00:00",
     "Sumatera Utara": "2026-11-28T21:34:33.078413+00:00",
