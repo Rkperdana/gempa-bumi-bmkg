@@ -1,0 +1,60 @@
+name: Dataloka | Pulihkan gambar ringkasan gempa 29 November
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recover-dataloka-gempa-cover-20261129.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    if: github.event.head_commit.message == 'Restore featured image on published Dataloka earthquake digest 29 November 2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow==12.0.0"
+      - name: Restore missing cover only
+        run: |
+          python - <<'PY'
+          import sys, os, datetime as dt, html
+          sys.path.insert(0, 'scripts')
+          import dataloka_wp_gempa as p
+          day=dt.date(2026,11,29)
+          slug=f'daftar-gempa-m50-m54-{day.isoformat()}'
+          state=p.read_state()
+          wp=p.WordPress(os.environ['WP_USERNAME'],os.environ['WP_APP_PASSWORD'])
+          post=wp.by_slug(slug)
+          if not post or post.get('slug')!=slug or post.get('status')!='publish':
+              raise RuntimeError('Expected published digest not found; no changes')
+          raw=post.get('content',{}).get('raw','')
+          if f'<!-- dataloka-bmkg-daily:{day.isoformat()} -->' not in raw:
+              raise RuntimeError('Digest ownership not verified; no changes')
+          if post.get('featured_media'):
+              print('VERIFIED EXISTING COVER',post['id'],post.get('link'),post['featured_media'])
+              sys.exit(0)
+          candidates=[r['data'] for r in state['events']
+                      if 5.0<=r['data']['magnitude']<5.5
+                      and p.timestamp(r['data']['datetime']).astimezone(p.WIB).date()==day
+                      and r['data']['region'] in html.unescape(raw)
+                      and p.magnitude(r['data']['magnitude']) in raw]
+          if not candidates:
+              raise RuntimeError('No verified matching earthquake in published digest')
+          event=max(candidates,key=lambda e:(e['magnitude'],e['datetime']))
+          media=wp.cover_image(event)
+          current=wp.by_id(post['id'])
+          if current.get('featured_media') or current.get('modified_gmt')!=post.get('modified_gmt') or current.get('content')!=post.get('content') or current.get('status')!='publish':
+              raise RuntimeError('Article changed during preparation; refusing overwrite')
+          wp.call('POST',f"posts/{post['id']}",payload={'featured_media':media})
+          final=wp.by_id(post['id'])
+          if final.get('status')!='publish' or int(final.get('featured_media') or 0)!=media or any(final.get(k)!=post.get(k) for k in ('content','title','excerpt','meta','slug','tags','categories')):
+              raise RuntimeError('Could not verify featured-image-only repair')
+          print('VERIFIED COVER RESTORED',final['id'],final.get('link'),media,event['magnitude'],event['region'],flush=True)
+          PY
