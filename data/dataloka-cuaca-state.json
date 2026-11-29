@@ -4641,6 +4641,54 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "4cabacf92f2cd308": {
+      "key": "4cabacf92f2cd308",
+      "identifier": "2.49.0.1.360.0.2026.11.29.06.51.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261129002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bali",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 14:50 WITA di sebagian wilayah Bali, khususnya di PEKUTATAN, PUPUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 17:00 WITA.",
+      "region": "Bali",
+      "issued": "2026-11-29T14:30:00+08:00",
+      "effective": "2026-11-29T14:50:00+08:00",
+      "expires": "2026-11-29T17:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "df8f28b73a10b979": {
+      "key": "df8f28b73a10b979",
+      "identifier": "2.49.0.1.360.0.2026.11.29.06.74.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261129002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 15:00 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AMONGGEDO, ANGATA, ANGGOTOA, BARANGKA, BENUA, BUKE, DANGIA, GU, KOLAKA, KOLONO, KONAWE, LADONGI, LAINEA, LAMBANDIA, LAMBUYA, LAWA, LOEA, MALIGANO, MOWILA, ONEMBUTE, PONDIDAHA, PURIALA, ROUTA, SAWERIGADI, TINONDO, TIRAWUTA, TIWORO KEPULAUAN, TIWORO SELATAN, TIWORO TENGAH, UEPAI, WADAGA, WAKORUMBA UTARA, WAWOTOBI, WONGGEDUKU, WONGGEDUKU BARAT, WUNDULAKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 17:00 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-11-29T14:30:00+08:00",
+      "effective": "2026-11-29T15:00:00+08:00",
+      "expires": "2026-11-29T17:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "eb7fc3b3a891aade": {
+      "key": "eb7fc3b3a891aade",
+      "identifier": "2.49.0.1.360.0.2026.11.29.06.16.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261129001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 13:50 WIB di sebagian wilayah Sumatera Selatan, khususnya di DEMPO UTARA, KARANG JAYA, KIKIM SELATAN, KIKIM TENGAH, LINTANG KANAN, MUARA PINANG, MUARAPAYANG, PAGAR ALAM SELATAN, SELANGIT, STL ULU TERAWAS, TALANG PADANG, TANJUNG SAKTI PUMI, TANJUNGSAKTI PUMU, TEBING TINGGI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 15:50 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-11-29T13:20:00+07:00",
+      "effective": "2026-11-29T13:50:00+07:00",
+      "expires": "2026-11-29T15:50:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -5142,10 +5190,15 @@
       "region": "Bali",
       "expires": "2026-11-29T14:30:00+08:00",
       "reason": "expired"
+    },
+    "3ded97d17efc4b3f": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-11-29T14:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T06:38:51.818974+00:00",
+  "last_checked_at": "2026-11-29T06:52:28.952821+00:00",
   "last_served": {
     "Bali": "2026-11-29T05:51:35.735774+00:00",
     "Sumatera Utara": "2026-11-29T06:27:33.015585+00:00",
