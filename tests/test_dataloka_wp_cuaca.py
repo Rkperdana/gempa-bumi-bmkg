@@ -424,7 +424,7 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(process(entries, "live", now, wp, state), 1)
         self.assertEqual(process(entries, "live", now, wp, state), 0)
         self.assertEqual(len(wp.calls), 6)
-        bali = [call for call in wp.calls if "Cuaca Bali" in call[0]["title"]]
+        bali = [call for call in wp.calls if " di Bali, " in call[0]["title"]]
         self.assertEqual(len(bali), 1)
         self.assertEqual(bali[0][0]["content"].count("<li>"), 2)
 
