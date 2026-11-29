@@ -3520,7 +3520,24 @@
       "marker_key": "b7d8150e5a58e629"
     }
   },
-  "pending": {},
+  "pending": {
+    "d63e46fee8e71944": {
+      "key": "d63e46fee8e71944",
+      "identifier": "2.49.0.1.360.0.2026.11.29.01.62.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261129001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 08:50 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANAMA TINGANG, BARITO TUHUP RAYA, DAMANG BATU, JEKAN RAYA, KAHAYAN HULU UTARA, KAMIPANG, KAPUAS HULU, KAPUAS TENGAH, KUMAI, KURUN, LAHEI BARAT, LAUNG TUHUP, MAHUNING RAYA, MANDAU TALAWANG, MIHING RAYA, MIRI MANASA, MURUNG, PASAK TALAWANG, PERMATA INTAN, PETAK MALAI, RUNGAN, RUNGAN BARAT, RUNGAN HULU, SERIBU RIAM, SERUYAN HILIR, SERUYAN HILIR TIMUR, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TANAH SIANG SELATAN, TASIK PAYAWAN, TEWAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 11:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-11-29T08:40:00+07:00",
+      "effective": "2026-11-29T08:50:00+07:00",
+      "expires": "2026-11-29T11:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3856,10 +3873,15 @@
       "region": "Jawa Timur",
       "expires": "2026-11-29T08:30:00+07:00",
       "reason": "expired"
+    },
+    "10e231114be95e1b": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-11-29T08:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T01:43:44.494716+00:00",
+  "last_checked_at": "2026-11-29T01:53:45.354839+00:00",
   "last_served": {
     "Bali": "2026-11-28T23:05:56.498813+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
