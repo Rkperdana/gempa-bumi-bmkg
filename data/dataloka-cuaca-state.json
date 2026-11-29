@@ -4230,22 +4230,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "210b16f90704752d": {
-      "key": "210b16f90704752d",
-      "identifier": "2.49.0.1.360.0.2026.11.29.04.94.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPT20261129001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 13:45 WIT di sebagian wilayah Papua Tengah, khususnya di IWAKA, KUALA KENCANA, TEMBAGAPURA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 16:15 WIT.",
-      "region": "Papua Tengah",
-      "issued": "2026-11-29T13:38:00+09:00",
-      "effective": "2026-11-29T13:45:00+09:00",
-      "expires": "2026-11-29T16:15:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "276ad8c3bbb423fc": {
       "key": "276ad8c3bbb423fc",
       "identifier": "2.49.0.1.360.0.2026.11.29.05.35.002",
@@ -4257,6 +4241,38 @@
       "issued": "2026-11-29T11:00:00+07:00",
       "effective": "2026-11-29T11:30:00+07:00",
       "expires": "2026-11-29T14:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "724717d4fb319643": {
+      "key": "724717d4fb319643",
+      "identifier": "2.49.0.1.360.0.2026.11.29.05.91.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261129002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 14:21 WIT di sebagian wilayah Papua, khususnya di SWANDIWE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 15:21 WIT.",
+      "region": "Papua",
+      "issued": "2026-11-29T14:20:00+09:00",
+      "effective": "2026-11-29T14:21:00+09:00",
+      "expires": "2026-11-29T15:21:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "57f12dddf0773223": {
+      "key": "57f12dddf0773223",
+      "identifier": "2.49.0.1.360.0.2026.11.29.05.75.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261129002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 13:31 WITA di sebagian wilayah Gorontalo, khususnya di ASPARAGA, TOLANGOHULA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 15:31 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-11-29T13:19:00+08:00",
+      "effective": "2026-11-29T13:31:00+08:00",
+      "expires": "2026-11-29T15:31:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -4668,10 +4684,20 @@
       "region": "Gorontalo",
       "expires": "2026-11-29T13:13:00+08:00",
       "reason": "expired"
+    },
+    "210b16f90704752d": {
+      "region": "Papua Tengah",
+      "expires": "2026-11-29T16:15:00+09:00",
+      "reason": "withdrawn"
+    },
+    "18ac71a547a796fe": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-11-29T13:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T05:24:52.640801+00:00",
+  "last_checked_at": "2026-11-29T05:38:04.057950+00:00",
   "last_served": {
     "Bali": "2026-11-29T04:52:22.833070+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
