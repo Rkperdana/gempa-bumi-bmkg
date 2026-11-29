@@ -3970,22 +3970,6 @@
     }
   },
   "pending": {
-    "5389e2f7955d562e": {
-      "key": "5389e2f7955d562e",
-      "identifier": "2.49.0.1.360.0.2026.11.29.04.75.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261129001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 11:13 WITA di sebagian wilayah Gorontalo, khususnya di BONE, BONE RAYA, BULAWA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 13:13 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-11-29T11:01:00+08:00",
-      "effective": "2026-11-29T11:13:00+08:00",
-      "expires": "2026-11-29T13:13:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "297eb7b7a42a1421": {
       "key": "297eb7b7a42a1421",
       "identifier": "2.49.0.1.360.0.2026.11.29.04.35.002",
@@ -4569,10 +4553,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-11-29T13:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "5389e2f7955d562e": {
+      "region": "Gorontalo",
+      "expires": "2026-11-29T13:13:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T05:02:02.534233+00:00",
+  "last_checked_at": "2026-11-29T05:14:32.247832+00:00",
   "last_served": {
     "Bali": "2026-11-29T04:52:22.833070+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
