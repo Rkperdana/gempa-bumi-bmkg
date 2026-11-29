@@ -3518,26 +3518,22 @@
       "status": "publish",
       "last_payload_digest": "6b0056290eb57d9db8b2aa8caaac826879178e3d91062fdbb0616f222472c81b",
       "marker_key": "b7d8150e5a58e629"
-    }
-  },
-  "pending": {
+    },
     "d63e46fee8e71944": {
-      "key": "d63e46fee8e71944",
-      "identifier": "2.49.0.1.360.0.2026.11.29.01.62.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261129001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 08:50 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANAMA TINGANG, BARITO TUHUP RAYA, DAMANG BATU, JEKAN RAYA, KAHAYAN HULU UTARA, KAMIPANG, KAPUAS HULU, KAPUAS TENGAH, KUMAI, KURUN, LAHEI BARAT, LAUNG TUHUP, MAHUNING RAYA, MANDAU TALAWANG, MIHING RAYA, MIRI MANASA, MURUNG, PASAK TALAWANG, PERMATA INTAN, PETAK MALAI, RUNGAN, RUNGAN BARAT, RUNGAN HULU, SERIBU RIAM, SERUYAN HILIR, SERUYAN HILIR TIMUR, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TANAH SIANG SELATAN, TASIK PAYAWAN, TEWAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 11:00 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-11-29T08:40:00+07:00",
-      "effective": "2026-11-29T08:50:00+07:00",
+      "fingerprint": "2415fb782c75b6b49da7a8dfcc07551dcab7014e37fad9a1738d26eea46b6b3c",
+      "editorial_version": 5,
+      "province_period_key": "c9042c61e5af7a5b7e26",
       "expires": "2026-11-29T11:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9970,
+      "media_id": 9969,
+      "last_wp_digest": "c3c032f9e11e6f4c485a591a4433dacabf2cb53442e5eb5a2cf4711d82eae3c8",
+      "yoast_meta_digest": "a5ab3e23e9a82217041a3768398d4a1fe6ce700b6fb087daec448a736a702b83",
+      "status": "publish",
+      "last_payload_digest": "b70ca54d364487b1680ebc5b00dffcbae0f7dd9ef1480abcd1a323c5a67efc1d",
+      "marker_key": "715a3f0ae356aaa5"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3898,7 +3894,7 @@
     "Sulawesi Tengah": "2026-11-28T16:18:56.656112+00:00",
     "Kalimantan Barat": "2026-11-28T16:29:10.330605+00:00",
     "Nusa Tenggara Barat": "2026-11-28T20:04:43.444834+00:00",
-    "Kalimantan Tengah": "2026-11-29T01:06:02.433713+00:00",
+    "Kalimantan Tengah": "2026-11-29T01:54:02.750740+00:00",
     "Sulawesi Utara": "2026-11-28T06:29:26.187264+00:00",
     "Jawa Tengah": "2026-11-28T15:21:32.399509+00:00",
     "Kalimantan Selatan": "2026-11-29T01:05:49.414133+00:00",
@@ -7559,15 +7555,15 @@
     "c9042c61e5af7a5b7e26": {
       "post_id": 9970,
       "media_id": 9969,
-      "last_wp_digest": "306a93ccbbce4e362705d4728814fab8d221c2c10d5eac7357ee9c79e9a4a197",
-      "yoast_meta_digest": "bf03eeeb0e55a5a4f1832bd4ceaa44908991da50fbb5f741931b5f338573fa80",
+      "last_wp_digest": "c3c032f9e11e6f4c485a591a4433dacabf2cb53442e5eb5a2cf4711d82eae3c8",
+      "yoast_meta_digest": "a5ab3e23e9a82217041a3768398d4a1fe6ce700b6fb087daec448a736a702b83",
       "status": "publish",
-      "last_payload_digest": "7473aaf85334aa449293743d0e89857f5e32ba21820a350336396469a42272ef",
+      "last_payload_digest": "b70ca54d364487b1680ebc5b00dffcbae0f7dd9ef1480abcd1a323c5a67efc1d",
       "marker_key": "715a3f0ae356aaa5",
       "region": "Kalimantan Tengah",
       "day": "2026-11-29",
       "period": "Pagi",
-      "latest_key": "10e231114be95e1b",
+      "latest_key": "d63e46fee8e71944",
       "entries": [
         {
           "key": "10e231114be95e1b",
@@ -7612,6 +7608,22 @@
           "issued": "2026-11-29T06:35:00+07:00",
           "effective": "2026-11-29T06:45:00+07:00",
           "expires": "2026-11-29T08:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "d63e46fee8e71944",
+          "identifier": "2.49.0.1.360.0.2026.11.29.01.62.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261129001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 08:50 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANAMA TINGANG, BARITO TUHUP RAYA, DAMANG BATU, JEKAN RAYA, KAHAYAN HULU UTARA, KAMIPANG, KAPUAS HULU, KAPUAS TENGAH, KUMAI, KURUN, LAHEI BARAT, LAUNG TUHUP, MAHUNING RAYA, MANDAU TALAWANG, MIHING RAYA, MIRI MANASA, MURUNG, PASAK TALAWANG, PERMATA INTAN, PETAK MALAI, RUNGAN, RUNGAN BARAT, RUNGAN HULU, SERIBU RIAM, SERUYAN HILIR, SERUYAN HILIR TIMUR, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TANAH SIANG SELATAN, TASIK PAYAWAN, TEWAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 11:00 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-11-29T08:40:00+07:00",
+          "effective": "2026-11-29T08:50:00+07:00",
+          "expires": "2026-11-29T11:00:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
