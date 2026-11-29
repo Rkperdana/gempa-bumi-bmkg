@@ -3494,7 +3494,24 @@
       "marker_key": "715a3f0ae356aaa5"
     }
   },
-  "pending": {},
+  "pending": {
+    "2bf841665f5d7038": {
+      "key": "2bf841665f5d7038",
+      "identifier": "2.49.0.1.360.0.2026.11.29.01.53.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261128007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 07:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di LIO TIMUR, NDORI, PAGA, TANA WAWO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 10:35 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-11-29T07:22:00+08:00",
+      "effective": "2026-11-29T07:35:00+08:00",
+      "expires": "2026-11-29T10:35:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3828,7 +3845,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T01:04:34.932670+00:00",
+  "last_checked_at": "2026-11-29T01:14:36.206566+00:00",
   "last_served": {
     "Bali": "2026-11-28T23:05:56.498813+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
