@@ -3596,26 +3596,22 @@
       "status": "publish",
       "last_payload_digest": "d0a120144afe479fdfa99a08124fadfd1b176d217b109710e5cb00e2775fa459",
       "marker_key": "715a3f0ae356aaa5"
-    }
-  },
-  "pending": {
+    },
     "bdd86699bf4b86a7": {
-      "key": "bdd86699bf4b86a7",
-      "identifier": "2.49.0.1.360.0.2026.11.29.02.63.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261129002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 10:12 WITA di sebagian wilayah Kalimantan Selatan, khususnya di AWAYAN, BABIRIK, BANJARMASIN TIMUR, BATANG ALAI TIMUR, CANDI LARAS UTARA, DAHA BARAT, DAHA SELATAN, DAHA UTARA, HALONG, HAMPANG, HARUAI, JARO, JUAI, KELUMPANG BARAT, KELUMPANG HULU, KELUMPANG TENGAH, KELUMPANG UTARA, KERTAK HANYAR, KUSAN HULU, LABUAN AMAS UTARA, MANTEWE, MUARA UYA, MURUNG PUDAK, PAMUKAN BARAT, PAMUKAN SELATAN, PAMUKAN UTARA, PARINGIN, PARINGIN SELATAN, PULAULAUT BARAT, PULAULAUT TENGAH, PULAULAUT UTARA, SAMPANAHAN, SUNGAI PANDAN, SUNGAI TABUK, SUNGAIDURIAN, TANTA, TEBING TINGGI, UPAU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 12:30 WITA.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-11-29T10:00:00+08:00",
-      "effective": "2026-11-29T10:12:00+08:00",
+      "fingerprint": "1e55ece820f4e5e62d7e20a43910993cfc5d400fe9a3e3c845845c7da56b2750",
+      "editorial_version": 5,
+      "province_period_key": "b419e6f0eacbe52ec716",
       "expires": "2026-11-29T12:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9967,
+      "media_id": 9966,
+      "last_wp_digest": "76d14bed299e8b4a706c742e91be449f7f12102d743656a5a2d6535305acafde",
+      "yoast_meta_digest": "b3daecffc459c1fce8f953666a51566bbc1de3bb129be5ddfa8ac70f25b80443",
+      "status": "publish",
+      "last_payload_digest": "2b52712fb129943c73532352a543bab6aa6c2b00f6b84a8e1ccc36fac87e4763",
+      "marker_key": "33108b577476e1c5"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3979,7 +3975,7 @@
     "Kalimantan Tengah": "2026-11-29T02:04:49.412495+00:00",
     "Sulawesi Utara": "2026-11-28T06:29:26.187264+00:00",
     "Jawa Tengah": "2026-11-28T15:21:32.399509+00:00",
-    "Kalimantan Selatan": "2026-11-29T02:04:10.439006+00:00",
+    "Kalimantan Selatan": "2026-11-29T02:24:01.309475+00:00",
     "DI Yogyakarta": "2026-11-28T20:04:32.011768+00:00",
     "Sumatera Selatan": "2026-11-28T18:19:03.285081+00:00",
     "Gorontalo": "2026-11-28T15:29:16.706609+00:00",
@@ -7605,15 +7601,15 @@
     "b419e6f0eacbe52ec716": {
       "post_id": 9967,
       "media_id": 9966,
-      "last_wp_digest": "5a230fbcf5aaf55fc6b89ba960dcb703897535b22981b26a0ed183848296ae62",
-      "yoast_meta_digest": "d53bae8c6f238475e150b824cf808e8fa4fc51c6c24d73f6314a594029289d4a",
+      "last_wp_digest": "76d14bed299e8b4a706c742e91be449f7f12102d743656a5a2d6535305acafde",
+      "yoast_meta_digest": "b3daecffc459c1fce8f953666a51566bbc1de3bb129be5ddfa8ac70f25b80443",
       "status": "publish",
-      "last_payload_digest": "d7becd6ed1ad8463daab94bbe0bd32b8a5b2b4c8c6d746d0613cf3c8f732c476",
+      "last_payload_digest": "2b52712fb129943c73532352a543bab6aa6c2b00f6b84a8e1ccc36fac87e4763",
       "marker_key": "33108b577476e1c5",
       "region": "Kalimantan Selatan",
       "day": "2026-11-29",
       "period": "Pagi",
-      "latest_key": "ec4a541e56bd1cf0",
+      "latest_key": "bdd86699bf4b86a7",
       "entries": [
         {
           "key": "33108b577476e1c5",
@@ -7674,6 +7670,22 @@
           "issued": "2026-11-29T08:55:00+08:00",
           "effective": "2026-11-29T09:07:00+08:00",
           "expires": "2026-11-29T11:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "bdd86699bf4b86a7",
+          "identifier": "2.49.0.1.360.0.2026.11.29.02.63.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261129002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 10:12 WITA di sebagian wilayah Kalimantan Selatan, khususnya di AWAYAN, BABIRIK, BANJARMASIN TIMUR, BATANG ALAI TIMUR, CANDI LARAS UTARA, DAHA BARAT, DAHA SELATAN, DAHA UTARA, HALONG, HAMPANG, HARUAI, JARO, JUAI, KELUMPANG BARAT, KELUMPANG HULU, KELUMPANG TENGAH, KELUMPANG UTARA, KERTAK HANYAR, KUSAN HULU, LABUAN AMAS UTARA, MANTEWE, MUARA UYA, MURUNG PUDAK, PAMUKAN BARAT, PAMUKAN SELATAN, PAMUKAN UTARA, PARINGIN, PARINGIN SELATAN, PULAULAUT BARAT, PULAULAUT TENGAH, PULAULAUT UTARA, SAMPANAHAN, SUNGAI PANDAN, SUNGAI TABUK, SUNGAIDURIAN, TANTA, TEBING TINGGI, UPAU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 12:30 WITA.",
+          "region": "Kalimantan Selatan",
+          "issued": "2026-11-29T10:00:00+08:00",
+          "effective": "2026-11-29T10:12:00+08:00",
+          "expires": "2026-11-29T12:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
