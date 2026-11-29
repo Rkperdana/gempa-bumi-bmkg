@@ -3413,42 +3413,35 @@
       "status": "publish",
       "last_payload_digest": "a97655a793800f71532088db87982c20403e2177345867aea433a72ea574dd74",
       "marker_key": "33108b577476e1c5"
-    }
-  },
-  "pending": {
+    },
     "596edee520ca7b4f": {
-      "key": "596edee520ca7b4f",
-      "identifier": "2.49.0.1.360.0.2026.11.29.00.62.012",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261128012_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 06:45 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ANTANG KALANG, BATU AMPAR, DAMANG BATU, DANAU SELULUK, DANAU SEMBULUH, HANAU, KAHAYAN HULU UTARA, KAPUAS HULU, KAPUAS TENGAH, KATINGAN TENGAH, KUMAI, KURUN, LAHEI BARAT, LAUNG TUHUP, MAHUNING RAYA, MANDAU TALAWANG, MIRI MANASA, MURUNG, PAHANDUT, PANGKALAN BANTENG, PASAK TALAWANG, PERMATA INTAN, SABANGAU, SANAMAN MANTIKEI, SERUYAN HILIR, SERUYAN HILIR TIMUR, SERUYAN RAYA, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TANAH SIANG SELATAN, TELUK SAMPIT, TEWEH SELATAN, TEWEH TENGAH, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 08:45 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-11-29T06:35:00+07:00",
-      "effective": "2026-11-29T06:45:00+07:00",
+      "fingerprint": "10739d5414af23c25e9f15f17af0c8ed9671d7521732a0d047f66c135777f730",
+      "editorial_version": 5,
+      "province_period_key": "c9042c61e5af7a5b7e26",
       "expires": "2026-11-29T08:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9970,
+      "media_id": 9969,
+      "last_wp_digest": "4ab10c168f4808c7190cca227a7c30ba444a18a71c9df9c11c93047af1fbda97",
+      "yoast_meta_digest": "bf03eeeb0e55a5a4f1832bd4ceaa44908991da50fbb5f741931b5f338573fa80",
+      "status": "publish",
+      "last_payload_digest": "56d622a5085c2cade29413579321b55392bb3ac20375996590bed9c212c135e7",
+      "marker_key": "715a3f0ae356aaa5"
     },
     "2778b10b9eece402": {
-      "key": "2778b10b9eece402",
-      "identifier": "2.49.0.1.360.0.2026.11.29.00.53.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261128007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 07:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di LIO TIMUR, NDORI, PAGA, TANA WAWO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 10:35 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-11-29T07:22:00+08:00",
-      "effective": "2026-11-29T07:35:00+08:00",
+      "fingerprint": "a6b751dcab2abb1e72d41bc3dfe21143f4b3f39b57b51072e0f1a3ad855ed121",
+      "editorial_version": 5,
+      "province_period_key": "65c4b551d5a564dc6aeb",
       "expires": "2026-11-29T10:35:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9950,
+      "media_id": 9949,
+      "last_wp_digest": "3f0c834e5a4a85eef1960223752324560d14b04933811e1e8377df26ab022233",
+      "yoast_meta_digest": "7d8f5c9cd4713a8671f667ed0476ab8c0a2f5185dd3cd97e63ca729411b77431",
+      "status": "publish",
+      "last_payload_digest": "fa5ccd4c3efa09fd49bf33d910967683da1727211fbb845761f99983c90f7ee5",
+      "marker_key": "74b643dd889fe212"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3789,7 +3782,7 @@
     "Sulawesi Tengah": "2026-11-28T16:18:56.656112+00:00",
     "Kalimantan Barat": "2026-11-28T16:29:10.330605+00:00",
     "Nusa Tenggara Barat": "2026-11-28T20:04:43.444834+00:00",
-    "Kalimantan Tengah": "2026-11-28T23:55:58.397055+00:00",
+    "Kalimantan Tengah": "2026-11-29T00:14:55.585338+00:00",
     "Sulawesi Utara": "2026-11-28T06:29:26.187264+00:00",
     "Jawa Tengah": "2026-11-28T15:21:32.399509+00:00",
     "Kalimantan Selatan": "2026-11-29T00:05:49.849543+00:00",
@@ -3808,7 +3801,7 @@
     "Maluku": "2026-11-28T06:39:34.602903+00:00",
     "Jambi": "2026-11-28T17:29:13.499653+00:00",
     "Papua Tengah": "2026-11-28T18:19:30.817789+00:00",
-    "Nusa Tenggara Timur": "2026-11-28T23:56:12.269567+00:00"
+    "Nusa Tenggara Timur": "2026-11-29T00:15:07.982310+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -7210,15 +7203,15 @@
     "65c4b551d5a564dc6aeb": {
       "post_id": 9950,
       "media_id": 9949,
-      "last_wp_digest": "70774f556bce3fddc361143c5ba878d4ec2c8cffb8933a0a3c566fa45db847b8",
+      "last_wp_digest": "3f0c834e5a4a85eef1960223752324560d14b04933811e1e8377df26ab022233",
       "yoast_meta_digest": "7d8f5c9cd4713a8671f667ed0476ab8c0a2f5185dd3cd97e63ca729411b77431",
       "status": "publish",
-      "last_payload_digest": "89b21f7c4a04d1e76da0ec4c5b2c98f3336aa5b0f11d7cce79aa7bb7320eef97",
+      "last_payload_digest": "fa5ccd4c3efa09fd49bf33d910967683da1727211fbb845761f99983c90f7ee5",
       "marker_key": "74b643dd889fe212",
       "region": "Nusa Tenggara Timur",
       "day": "2026-11-29",
       "period": "Pagi",
-      "latest_key": "a664dffc5bf1ea95",
+      "latest_key": "2778b10b9eece402",
       "entries": [
         {
           "key": "74b643dd889fe212",
@@ -7247,6 +7240,22 @@
           "issued": "2026-11-29T06:30:00+08:00",
           "effective": "2026-11-29T06:42:00+08:00",
           "expires": "2026-11-29T08:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "2778b10b9eece402",
+          "identifier": "2.49.0.1.360.0.2026.11.29.00.53.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261128007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 07:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di LIO TIMUR, NDORI, PAGA, TANA WAWO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 10:35 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-11-29T07:22:00+08:00",
+          "effective": "2026-11-29T07:35:00+08:00",
+          "expires": "2026-11-29T10:35:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -7370,16 +7379,32 @@
     "c9042c61e5af7a5b7e26": {
       "post_id": 9970,
       "media_id": 9969,
-      "last_wp_digest": "3796f76212328414d39a0396b3ccd4a04ecef090bb73ed2170ccdec769b0a826",
+      "last_wp_digest": "4ab10c168f4808c7190cca227a7c30ba444a18a71c9df9c11c93047af1fbda97",
       "yoast_meta_digest": "bf03eeeb0e55a5a4f1832bd4ceaa44908991da50fbb5f741931b5f338573fa80",
       "status": "publish",
-      "last_payload_digest": "66bea034deae7786452035d6d501b54d893b06b9a8c9a972dd21e668068126e1",
+      "last_payload_digest": "56d622a5085c2cade29413579321b55392bb3ac20375996590bed9c212c135e7",
       "marker_key": "715a3f0ae356aaa5",
       "region": "Kalimantan Tengah",
       "day": "2026-11-29",
       "period": "Pagi",
-      "latest_key": "715a3f0ae356aaa5",
+      "latest_key": "596edee520ca7b4f",
       "entries": [
+        {
+          "key": "596edee520ca7b4f",
+          "identifier": "2.49.0.1.360.0.2026.11.29.00.62.012",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261128012_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 06:45 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ANTANG KALANG, BATU AMPAR, DAMANG BATU, DANAU SELULUK, DANAU SEMBULUH, HANAU, KAHAYAN HULU UTARA, KAPUAS HULU, KAPUAS TENGAH, KATINGAN TENGAH, KUMAI, KURUN, LAHEI BARAT, LAUNG TUHUP, MAHUNING RAYA, MANDAU TALAWANG, MIRI MANASA, MURUNG, PAHANDUT, PANGKALAN BANTENG, PASAK TALAWANG, PERMATA INTAN, SABANGAU, SANAMAN MANTIKEI, SERUYAN HILIR, SERUYAN HILIR TIMUR, SERUYAN RAYA, SUMBER BARITO, SUNGAI BABUAT, TANAH SIANG, TANAH SIANG SELATAN, TELUK SAMPIT, TEWEH SELATAN, TEWEH TENGAH, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 08:45 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-11-29T06:35:00+07:00",
+          "effective": "2026-11-29T06:45:00+07:00",
+          "expires": "2026-11-29T08:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "715a3f0ae356aaa5",
           "identifier": "2.49.0.1.360.0.2026.11.28.23.62.012",
