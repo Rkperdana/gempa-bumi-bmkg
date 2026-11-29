@@ -439,6 +439,38 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(state["skipped"][first["key"]]["reason"], "cancelled")
         self.assertEqual(state["skipped"]["second"]["reason"], "withdrawn")
 
+    def test_editorial_conflict_retries_and_clears_only_on_success(self):
+        entry = example()
+        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        state = {"version": 1, "alerts": {}}
+        wp = DummyWP()
+        with mock.patch.object(wp, "save", side_effect=pub.EditorialConflict("editor changed title")):
+            self.assertEqual(process([entry], "live", now, wp, state), 0)
+            self.assertIn(entry["key"], state["pending"])
+            self.assertEqual(state["skipped"][entry["key"]]["attempts"], 1)
+            self.assertEqual(process([entry], "live", now, wp, state), 0)
+            self.assertEqual(state["skipped"][entry["key"]]["attempts"], 2)
+            self.assertEqual(state["skipped"][entry["key"]]["detail"], "editor changed title")
+        self.assertEqual(process([entry], "live", now, wp, state), 1)
+        self.assertNotIn(entry["key"], state["pending"])
+        self.assertNotIn(entry["key"], state["skipped"])
+        self.assertEqual(process([entry], "live", now, wp, state), 0)
+        self.assertEqual(len(wp.calls), 1)
+
+    def test_legacy_editorial_conflict_is_requeued_while_active(self):
+        entry = example()
+        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        key = entry["key"]
+        state = {"version": 1, "alerts": {}, "skipped": {key: {
+            "region": entry["region"], "expires": entry["expires"],
+            "reason": "editorial conflict", "fingerprint": fingerprint(entry)}}}
+        pub.collect([entry], state, now)
+        self.assertIn(key, state["pending"])
+        self.assertIn(key, state["skipped"])
+        pub.collect([entry], state, pub.instant(entry["expires"]) + dt.timedelta(seconds=1))
+        self.assertNotIn(key, state["pending"])
+        self.assertEqual(state["skipped"][key]["reason"], "expired")
+
     def test_wordpress_timeout_stops_following_alerts(self):
         first = example()
         second = dict(first, key="1234567890abcdef", identifier="ANOTHER")

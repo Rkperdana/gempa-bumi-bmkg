@@ -597,8 +597,6 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
         if key in cancelled_keys or entry["identifier"] in cancelled:
             history[key] = {"region": entry["region"], "expires": entry["expires"], "reason": "cancelled"}
             pending.pop(key, None)
-        elif history.get(key, {}).get("fingerprint") == fingerprint(entry):
-            pending.pop(key, None)
         elif not active(entry, now):
             history[key] = {"region": entry["region"], "expires": entry["expires"],
                             "reason": "expired" if instant(entry["expires"]) <= now else "inactive"}
@@ -607,9 +605,16 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
               and (old.get("post_id") or old.get("editorial_version") in (2, 3, 4, 5))):
             # A format rollout must not republish already-covered CAP messages.
             pending.pop(key, None)
+        elif (history.get(key, {}).get("fingerprint") == fingerprint(entry)
+              and history[key].get("reason") != "editorial conflict"):
+            pending.pop(key, None)
         else:
             pending[key] = entry
-            history.pop(key, None)
+            # A conflict is retryable while the CAP is active. Keep its diagnostic
+            # visible to monitoring until a verified successful WordPress save.
+            if (history.get(key, {}).get("reason") != "editorial conflict"
+                    or history[key].get("fingerprint") != fingerprint(entry)):
+                history.pop(key, None)
     state["unread_urls"] = sorted(failed_urls)
     if not failed_urls:
         state["last_checked_at"] = now.isoformat()
@@ -743,6 +748,7 @@ def process(entries, mode, now=None, wp=None, state=None):
                 record.update(mapping)
                 record["marker_key"] = marker_key
                 state["alerts"][item["key"]] = record
+                state.setdefault("skipped", {}).pop(item["key"], None)
             last_served[region] = clock().isoformat()
             if persistent:
                 write_state(state)
@@ -755,13 +761,26 @@ def process(entries, mode, now=None, wp=None, state=None):
             }
         except EditorialConflict as exc:
             # Never replace an editor's changes to a period's canonical post.
+            # Retry active messages on the next cycle, not within this cycle.
             for item in group_entries:
-                pending.pop(item["key"], None)
-                state.setdefault("skipped", {})[item["key"]] = {
+                key = item["key"]
+                history = state.setdefault("skipped", {})
+                if not active(item, clock()):
+                    pending.pop(key, None)
+                    history[key] = {"region": region, "expires": item["expires"],
+                                    "reason": "expired"}
+                    continue
+                previous = history.get(key, {})
+                attempts = (previous.get("attempts", 0)
+                            if previous.get("fingerprint") == fingerprint(item) else 0)
+                history[key] = {
                     "region": region, "expires": item["expires"],
                     "reason": "editorial conflict", "fingerprint": fingerprint(item),
+                    "detail": str(exc), "attempts": attempts + 1,
+                    "last_attempt_at": clock().isoformat(),
                 }
-            print(f"SKIP: editorial revision protected: {exc}", file=sys.stderr)
+                pending[key] = item
+            print(f"RETRY NEXT CYCLE: editorial revision protected: {exc}", file=sys.stderr)
         except (RuntimeError, OSError, ValueError, KeyError) as exc:
             print(f"ERROR: failed to publish weather alert {entry['key']}: {exc}",
                   file=sys.stderr)
