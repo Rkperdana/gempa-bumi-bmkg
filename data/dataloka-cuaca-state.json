@@ -3505,26 +3505,22 @@
       "status": "publish",
       "last_payload_digest": "29f8280e7871e9219ed7f6e20172dbbb4dec957e637fcb87154921fc0f1965de",
       "marker_key": "74b643dd889fe212"
-    }
-  },
-  "pending": {
+    },
     "e8a686cc99cf4d78": {
-      "key": "e8a686cc99cf4d78",
-      "identifier": "2.49.0.1.360.0.2026.11.29.01.64.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261129001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 09:12 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU ENGAU, KUARO, MUARA SAMU, TANJUNG HARAPAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 11:20 WITA.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-11-29T09:00:00+08:00",
-      "effective": "2026-11-29T09:12:00+08:00",
+      "fingerprint": "7b058a942aadacfac0d57ea49927ac7d610a365430bad44d6f99054a8c42736e",
+      "editorial_version": 5,
+      "province_period_key": "599fed0a3750700602e5",
       "expires": "2026-11-29T11:20:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 9954,
+      "media_id": 9953,
+      "last_wp_digest": "163eb1ab5575bbc79717ec14be14fe6af2437ee65167d20ad7d51e6434a298be",
+      "yoast_meta_digest": "77b2f76e901b35582b948c6ba43a95244840b178025adb7f8de07a97d5ec23ed",
+      "status": "publish",
+      "last_payload_digest": "6b0056290eb57d9db8b2aa8caaac826879178e3d91062fdbb0616f222472c81b",
+      "marker_key": "b7d8150e5a58e629"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -3883,7 +3879,7 @@
     "Sumatera Selatan": "2026-11-28T18:19:03.285081+00:00",
     "Gorontalo": "2026-11-28T15:29:16.706609+00:00",
     "Sulawesi Tenggara": "2026-11-28T17:09:14.423766+00:00",
-    "Kalimantan Timur": "2026-11-29T00:04:52.676099+00:00",
+    "Kalimantan Timur": "2026-11-29T01:24:54.516424+00:00",
     "Sulawesi Barat": "2026-11-28T17:09:02.448701+00:00",
     "Lampung": "2026-11-28T16:29:48.267200+00:00",
     "Sulawesi Selatan": "2026-11-28T06:41:56.939175+00:00",
@@ -7408,15 +7404,15 @@
     "599fed0a3750700602e5": {
       "post_id": 9954,
       "media_id": 9953,
-      "last_wp_digest": "ee691dce163b1bf977f081fe2ae3988afc2c0a15bceaf33bedac174f1e280994",
-      "yoast_meta_digest": "46628e6daa078ea2ce1b8ee8996badc39f75da547dcbf27dc58d6532e637025e",
+      "last_wp_digest": "163eb1ab5575bbc79717ec14be14fe6af2437ee65167d20ad7d51e6434a298be",
+      "yoast_meta_digest": "77b2f76e901b35582b948c6ba43a95244840b178025adb7f8de07a97d5ec23ed",
       "status": "publish",
-      "last_payload_digest": "4b147b3ee432b45307ef2b9041d1d51aa43ba950124ff82d612ffd43f93b105a",
+      "last_payload_digest": "6b0056290eb57d9db8b2aa8caaac826879178e3d91062fdbb0616f222472c81b",
       "marker_key": "b7d8150e5a58e629",
       "region": "Kalimantan Timur",
       "day": "2026-11-29",
       "period": "Pagi",
-      "latest_key": "429cbcec51e69ec4",
+      "latest_key": "e8a686cc99cf4d78",
       "entries": [
         {
           "key": "429cbcec51e69ec4",
@@ -7445,6 +7441,22 @@
           "issued": "2026-11-29T06:56:00+08:00",
           "effective": "2026-11-29T07:08:00+08:00",
           "expires": "2026-11-29T09:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "e8a686cc99cf4d78",
+          "identifier": "2.49.0.1.360.0.2026.11.29.01.64.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261129001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 09:12 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU ENGAU, KUARO, MUARA SAMU, TANJUNG HARAPAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 11:20 WITA.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-11-29T09:00:00+08:00",
+          "effective": "2026-11-29T09:12:00+08:00",
+          "expires": "2026-11-29T11:20:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
