@@ -997,8 +997,15 @@ def daily_task(mode, wp, now):
         print(f"SKIP daily draft {day}: already created, no WordPress request")
         return
     try:
+        # Use the strongest monitored event as the digest cover. The media
+        # caption identifies that event, not a map of all earthquakes.
+        selected = [r["data"] for r in state["events"]
+                    if 5.0 <= r["data"]["magnitude"] < 5.5 and
+                    timestamp(r["data"]["datetime"]).astimezone(WIB).date() == day]
+        cover_event = max(selected, key=lambda e: (e["magnitude"], e["datetime"]))
         result = wp.save(payload, old, "draft",
-                         f"<!-- dataloka-bmkg-daily:{day.isoformat()} -->")
+                         f"<!-- dataloka-bmkg-daily:{day.isoformat()} -->",
+                         event=cover_event)
     except EditorialConflict as exc:
         print(f"SKIP daily editorial conflict {day}: {exc}", file=sys.stderr)
         return
