@@ -3757,7 +3757,24 @@
       "marker_key": "dc7c48542b779732"
     }
   },
-  "pending": {},
+  "pending": {
+    "c27345563e1a6a4f": {
+      "key": "c27345563e1a6a4f",
+      "identifier": "2.49.0.1.360.0.2026.11.29.03.71.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261129001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 11:25 WITA di sebagian wilayah Sulawesi Utara, khususnya di POSIGADAN, TABUKAN UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 13:30 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-11-29T11:23:00+08:00",
+      "effective": "2026-11-29T11:25:00+08:00",
+      "expires": "2026-11-29T13:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -4111,7 +4128,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T03:24:45.122038+00:00",
+  "last_checked_at": "2026-11-29T03:44:24.530668+00:00",
   "last_served": {
     "Bali": "2026-11-28T23:05:56.498813+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
