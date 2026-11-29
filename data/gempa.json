@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "live",
   "data_origin": "api_feeds",
-  "checked_at": "2026-11-29T13:15:01.066497Z",
+  "checked_at": "2026-11-29T18:02:12.722282Z",
   "source": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)",
   "coverage_note": "Daftar kejadian dari tiga feed JSON resmi BMKG: gempa terbaru, gempa M5,0+, dan gempa dirasakan. Bukan daftar 200 gempa real-time, bukan seluruh gempa di dunia, serta bukan jumlah seluruh kejadian dalam suatu periode.",
   "sources": {
@@ -12,6 +12,77 @@
   },
   "errors": [],
   "events": [
+    {
+      "id": "5ecffa07a324a5",
+      "datetime": "2026-11-29T15:18:57Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "lat": 0.1,
+      "lon": 124.09,
+      "region": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT",
+      "felt": true,
+      "felt_info": "-",
+      "tsunami": false,
+      "potential_text": "Tidak berpotensi tsunami",
+      "significant": false,
+      "source_types": [
+        "latest",
+        "m5"
+      ],
+      "source_urls": [
+        "https://data.bmkg.go.id/DataMKG/TEWS/autogempa.json",
+        "https://data.bmkg.go.id/DataMKG/TEWS/gempaterkini.json"
+      ],
+      "shakemap": "20261129222145.mmi.jpg",
+      "first_seen_at": "2026-11-29T18:02:12.722282Z",
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
+    },
+    {
+      "id": "e176a28c5820ea",
+      "datetime": "2026-11-29T14:33:41Z",
+      "magnitude": 3.0,
+      "depth_km": 12.0,
+      "lat": -8.55,
+      "lon": 116.04,
+      "region": "Pusat gempa berada di darat 18 km barat laut Lombok Barat",
+      "felt": true,
+      "felt_info": "III Kota Mataram",
+      "tsunami": false,
+      "potential_text": "",
+      "significant": false,
+      "source_types": [
+        "felt"
+      ],
+      "source_urls": [
+        "https://data.bmkg.go.id/DataMKG/TEWS/gempadirasakan.json"
+      ],
+      "shakemap": "",
+      "first_seen_at": "2026-11-29T18:02:12.722282Z",
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
+    },
+    {
+      "id": "59a02cdc200f67",
+      "datetime": "2026-11-29T14:14:12Z",
+      "magnitude": 3.6,
+      "depth_km": 3.0,
+      "lat": -8.31,
+      "lon": 120.54,
+      "region": "Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai",
+      "felt": true,
+      "felt_info": "II - III Kab. Manggarai",
+      "tsunami": false,
+      "potential_text": "",
+      "significant": false,
+      "source_types": [
+        "felt"
+      ],
+      "source_urls": [
+        "https://data.bmkg.go.id/DataMKG/TEWS/gempadirasakan.json"
+      ],
+      "shakemap": "",
+      "first_seen_at": "2026-11-29T18:02:12.722282Z",
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
+    },
     {
       "id": "d80ee6f6b29e97",
       "datetime": "2026-11-29T01:30:49Z",
@@ -83,7 +154,7 @@
       ],
       "shakemap": "20261128153040.mmi.jpg",
       "first_seen_at": "2026-11-28T14:18:13.809782Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "068d097b386bf3",
@@ -108,7 +179,7 @@
       ],
       "shakemap": "20261128022805.mmi.jpg",
       "first_seen_at": "2026-11-27T22:11:38.358323Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "9ebfdfef153d37",
@@ -133,7 +204,7 @@
       ],
       "shakemap": "20261127105944.mmi.jpg",
       "first_seen_at": "2026-11-27T13:22:05.973719Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "1f8c220b933c63",
@@ -227,7 +298,7 @@
       ],
       "shakemap": "20261126224036.mmi.jpg",
       "first_seen_at": "2026-11-26T21:51:44.202777Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "251b9eff620b0b",
@@ -277,7 +348,7 @@
       ],
       "shakemap": "20261125202830.mmi.jpg",
       "first_seen_at": "2026-11-25T20:40:06.417751Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "deed7c74cd2ec1",
@@ -304,7 +375,7 @@
       ],
       "shakemap": "20261125190811.mmi.jpg",
       "first_seen_at": "2026-11-25T12:30:40.656926Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "da975dd99e9e18",
@@ -329,7 +400,7 @@
       ],
       "shakemap": "20261125123327.mmi.jpg",
       "first_seen_at": "2026-11-25T11:39:17.789394Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "f1d95b30cd8356",
@@ -406,7 +477,7 @@
       ],
       "shakemap": "20261122145730.mmi.jpg",
       "first_seen_at": "2026-11-22T08:14:14.070396Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "0839128f05e273",
@@ -431,7 +502,7 @@
       ],
       "shakemap": "20261122061601.mmi.jpg",
       "first_seen_at": "2026-11-22T01:17:16.963738Z",
-      "last_updated_at": "2026-11-29T13:15:01.066497Z"
+      "last_updated_at": "2026-11-29T18:02:12.722282Z"
     },
     {
       "id": "e4e9290e25a556",
