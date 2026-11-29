@@ -5441,22 +5441,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "398f4959d2352403": {
-      "key": "398f4959d2352403",
-      "identifier": "2.49.0.1.360.0.2026.11.29.10.62.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261129004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 15:40 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KATINGAN KUALA, SEMATU JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 17:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-11-29T15:30:00+07:00",
-      "effective": "2026-11-29T15:40:00+07:00",
-      "expires": "2026-11-29T17:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "2bcff2e5c39e6016": {
       "key": "2bcff2e5c39e6016",
       "identifier": "2.49.0.1.360.0.2026.11.29.10.21.004",
@@ -5564,6 +5548,22 @@
       "issued": "2026-11-29T16:40:00+07:00",
       "effective": "2026-11-29T17:10:00+07:00",
       "expires": "2026-11-29T19:10:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "54c9684e62f421b3": {
+      "key": "54c9684e62f421b3",
+      "identifier": "2.49.0.1.360.0.2026.11.29.10.34.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261129004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 17:35 WIB di sebagian wilayah DI Yogyakarta, khususnya di CANGKRINGAN, GEDANGSARI, NGAWEN, NGLIPAR, SEMIN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 19:30 WIB.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-11-29T17:25:00+07:00",
+      "effective": "2026-11-29T17:35:00+07:00",
+      "expires": "2026-11-29T19:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -6486,10 +6486,20 @@
       "region": "Sumatera Selatan",
       "expires": "2026-11-29T17:10:00+07:00",
       "reason": "expired"
+    },
+    "398f4959d2352403": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-11-29T17:30:00+07:00",
+      "reason": "expired"
+    },
+    "d90c501031e16983": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-11-29T17:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T10:21:31.544700+00:00",
+  "last_checked_at": "2026-11-29T10:36:49.281745+00:00",
   "last_served": {
     "Bali": "2026-11-29T09:23:41.518606+00:00",
     "Sumatera Utara": "2026-11-29T08:41:26.377206+00:00",
