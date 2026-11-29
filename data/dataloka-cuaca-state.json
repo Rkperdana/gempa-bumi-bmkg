@@ -3730,7 +3730,40 @@
       "marker_key": "a66e64b0eb059101"
     }
   },
-  "pending": {},
+  "pending": {
+    "a9d2c83f34eff894": {
+      "key": "a9d2c83f34eff894",
+      "identifier": "2.49.0.1.360.0.2026.11.29.03.75.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261129001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 11:13 WITA di sebagian wilayah Gorontalo, khususnya di BONE, BONE RAYA, BULAWA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 13:13 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-11-29T11:01:00+08:00",
+      "effective": "2026-11-29T11:13:00+08:00",
+      "expires": "2026-11-29T13:13:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "dc7c48542b779732": {
+      "key": "dc7c48542b779732",
+      "identifier": "2.49.0.1.360.0.2026.11.29.03.52.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261129001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 11:10 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di BATU LAYAR, GUNUNGSARI, MARONGE, PEKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 13:10 WITA.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-11-29T11:00:00+08:00",
+      "effective": "2026-11-29T11:10:00+08:00",
+      "expires": "2026-11-29T13:10:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -4076,10 +4109,15 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-11-29T10:35:00+08:00",
       "reason": "expired"
+    },
+    "7163401584b8ce7c": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-11-29T11:20:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-29T03:13:44.630279+00:00",
+  "last_checked_at": "2026-11-29T03:24:45.122038+00:00",
   "last_served": {
     "Bali": "2026-11-28T23:05:56.498813+00:00",
     "Sumatera Utara": "2026-11-29T00:05:07.629769+00:00",
