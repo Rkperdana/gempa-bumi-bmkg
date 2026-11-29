@@ -1,0 +1,81 @@
+name: Dataloka | Pemulihan Pagi 30 November
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recover-dataloka-pagi-20261130.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  recover:
+    if: github.event.head_commit.message == 'Recover active Dataloka morning warnings on 30 November 2026' && vars.BMKG_NOWCAST_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: dataloka-nowcast-only
+      cancel-in-progress: true
+    permissions:
+      contents: write
+      actions: write
+    env:
+      BMKG_NOWCAST_AUTHORIZED: 'true'
+      WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow==12.0.0"
+      - name: Verify existing publisher
+        run: python -m unittest discover -s tests -p 'test_dataloka_wp_cuaca.py' -v
+      - name: Collect fresh official alerts
+        run: |
+          test "$(TZ=Asia/Jakarta date +%F)" = "2026-11-30"
+          python scripts/dataloka_wp_cuaca.py --mode collect
+          bash scripts/save-cuaca-state.sh
+      - name: Recover only still-active morning warnings
+        run: |
+          test "$(TZ=Asia/Jakarta date +%F)" = "2026-11-30"
+          test -n "$WP_USERNAME" && test -n "$WP_APP_PASSWORD"
+          python - <<'PY'
+          import sys, os, datetime as dt
+          sys.path.insert(0, 'scripts')
+          import dataloka_wp_cuaca as p
+          state = p.load_state()
+          now = dt.datetime.now(p.UTC)
+          day = dt.date(2026, 11, 30)
+          pending = state['pending']
+          selected = {k:e for k,e in pending.items()
+                      if p.period_details(e) == (day, 'Pagi')
+                      and p.active(e, now)
+                      and e['url'] not in state.get('unread_urls', [])}
+          print('Eligible morning alerts:', len(selected), flush=True)
+          print('Eligible regions:', sorted({e['region'] for e in selected.values()}), flush=True)
+          others = {k:e for k,e in pending.items() if k not in selected}
+          state['pending'] = selected
+          wp = p.WeatherWordPress(os.environ['WP_USERNAME'], os.environ['WP_APP_PASSWORD'])
+          p.MAX_ALERTS_PER_RUN = 38
+          try:
+              p.process(None, 'live', wp=wp, state=state)
+          finally:
+              state['pending'].update(others)
+              p.write_state(state)
+          for row in state['province_periods'].values():
+              if row.get('day') == day.isoformat() and row.get('period') == 'Pagi':
+                  post = wp.by_id(row['post_id'])
+                  print('MORNING VERIFIED:', row['region'], post.get('status'), post.get('id'), post.get('link'), 'featured_media=', post.get('featured_media'), flush=True)
+          PY
+      - name: Persist recovery ledger
+        if: always()
+        run: bash scripts/save-cuaca-state.sh
+      - name: Resume regular ten-minute keeper
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dataloka-wp-cuaca-keeper.yml --ref main --repo "$GITHUB_REPOSITORY"
