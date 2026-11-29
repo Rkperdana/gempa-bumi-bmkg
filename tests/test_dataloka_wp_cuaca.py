@@ -124,10 +124,10 @@ class WeatherTests(unittest.TestCase):
                            .read_text(encoding="utf-8"))
         payload = article(entry)
         self.assertEqual(payload["title"],
-            "BMKG: Peringatan Dini Cuaca Sumatera Selatan 28 November 2026 "
-            "Malam, Waspada Hujan Lebat dan Petir")
+            "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, "
+            "Malam (28 November 2026)")
         self.assertEqual(payload["yoast_meta"]["_yoast_wpseo_title"],
-            "BMKG: Peringatan Dini Cuaca Sumatera Selatan 28 November 2026 Malam")
+            "Peringatan Dini Cuaca Sumatera Selatan 28 November 2026 Malam - BMKG")
         self.assertIn("Sebanyak 58 kecamatan", payload["yoast_meta"]["_yoast_wpseo_metadesc"])
         self.assertIn("58 kecamatan di Sumatera Selatan", payload["content"])
         self.assertIn("Banyuasin II", payload["content"])
@@ -147,7 +147,7 @@ class WeatherTests(unittest.TestCase):
                      url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261122001_alert.xml",
                      description="Hujan di sebagian wilayah Jakarta, khususnya di BOGOR SELATAN.")
         payload = article(entry)
-        self.assertIn("Cuaca Jabodetabek", payload["title"])
+        self.assertIn("di Jabodetabek,", payload["title"])
         self.assertIn("di luar DKI Jakarta", payload["content"])
         self.assertIn("BOGOR SELATAN", payload["content"])
         self.assertEqual(payload["slug"], "peringatan-dini-cuaca-jakarta-2026-11-22-pagi")
@@ -180,7 +180,7 @@ class WeatherTests(unittest.TestCase):
                 self.assertTrue(article(warning)["slug"].endswith(
                     f"{date_slug}-{period.lower()}"))
         night = dict(entry, issued="2026-11-30T00:15:00+07:00")
-        self.assertIn("29 November 2026 Malam", article(night)["title"])
+        self.assertIn("Malam (29 November 2026)", article(night)["title"])
         self.assertEqual(pub.province_period_key(night), pub.province_period_key(
             dict(entry, issued="2026-11-29T20:00:00+07:00")))
 

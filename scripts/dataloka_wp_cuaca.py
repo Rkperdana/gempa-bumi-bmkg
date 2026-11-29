@@ -321,8 +321,8 @@ def article(entries, marker_key=None):
     clean_region = html.escape(region, quote=True)
     clean_event = html.escape(event, quote=True)
     clean_phenomenon = html.escape(phenomenon, quote=True)
-    headline_base = f"BMKG: Peringatan Dini Cuaca {region} {date} {period}"
-    headline = f"{headline_base}, Waspada {event}"
+    headline_base = f"BMKG: Peringatan Dini Cuaca {region}, {period} ({date})"
+    headline = f"BMKG: Peringatan {event} di {region}, {period} ({date})"
     if len(headline) > 150:
         headline = headline_base
 
@@ -404,7 +404,7 @@ def article(entries, marker_key=None):
     if len(summary) > 280:
         summary = (f"Peringatan dini cuaca BMKG {region} {date} {period.lower()}, "
                    f"berlaku hingga pukul {end}.")[:280]
-    title_seo = headline_base
+    title_seo = f"Peringatan Dini Cuaca {region} {date} {period} - BMKG"
     focus = f"peringatan dini cuaca {region}"
     # Preserve already-published 28 Nov ISO slugs; later periods use readable dates.
     date_slug = (period_day.isoformat() if period_day <= dt.date(2026, 11, 28)
@@ -683,6 +683,9 @@ def process(entries, mode, now=None, wp=None, state=None):
                 f"Peringatan Dini Cuaca {prior['region']} "
                 f"{date_label(prior['issued'])} - BMKG",
                 f"Peringatan Dini Cuaca {prior_region} {prior_date} {prior_period} - BMKG",
+                f"BMKG: Peringatan Dini Cuaca {prior_region} {prior_date} {prior_period}",
+                f"BMKG: Peringatan Dini Cuaca {prior_region} {prior_date} {prior_period}, "
+                f"Waspada {prior['event']}",
                 html.unescape(article(prior)["title"]),
             ])
 
