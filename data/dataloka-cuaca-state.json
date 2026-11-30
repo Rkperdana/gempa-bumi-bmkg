@@ -7401,17 +7401,17 @@
     }
   },
   "pending": {
-    "53edb1331534878f": {
-      "key": "53edb1331534878f",
-      "identifier": "2.49.0.1.360.0.2026.11.30.02.21.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261130001_alert.xml",
+    "848823fef7faf7e4": {
+      "key": "848823fef7faf7e4",
+      "identifier": "2.49.0.1.360.0.2026.11.30.02.14.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261130001_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 08:30 WIB di sebagian wilayah Kep. Riau, khususnya di BATAM KOTA, BATU AMPAR, BENGKONG, BINTAN PESISIR, GALANG, NONGSA, SEKUPANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 09:10 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-11-30T08:20:00+07:00",
-      "effective": "2026-11-30T08:30:00+07:00",
-      "expires": "2026-11-30T09:10:00+07:00",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 09:10 WIB di sebagian wilayah Riau, khususnya di CONCONG, GAUNG ANAK SERKA, KATEMAN, KUALA INDRAGIRI, MANDAH, PELANGIRAN, PULAU BURUNG, RETEH, SUNGAI BATANG, TANAH MERAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 11:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-11-30T09:00:00+07:00",
+      "effective": "2026-11-30T09:10:00+07:00",
+      "expires": "2026-11-30T11:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -8960,10 +8960,15 @@
       "region": "Kep. Riau",
       "expires": "2026-11-30T08:30:00+07:00",
       "reason": "expired"
+    },
+    "53edb1331534878f": {
+      "region": "Kep. Riau",
+      "expires": "2026-11-30T09:10:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-30T02:03:00.721837+00:00",
+  "last_checked_at": "2026-11-30T02:29:13.890929+00:00",
   "last_served": {
     "Bali": "2026-11-29T13:28:36.524889+00:00",
     "Sumatera Utara": "2026-11-29T08:41:26.377206+00:00",
