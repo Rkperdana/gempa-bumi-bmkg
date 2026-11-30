@@ -9306,22 +9306,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "a878681a63ce8ab8": {
-      "key": "a878681a63ce8ab8",
-      "identifier": "2.49.0.1.360.0.2026.11.30.16.11.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261130006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 20:37 WIB di sebagian wilayah Aceh, khususnya di BANDAR PUSAKA, BATEE, BIREM BAYEUN, BLANG BINTANG, DARUL FALAH, DARUL HIKMAH, DARUL KAMAL, GEUMPANG, INDRA JAYA, INDRA MAKMU, INDRAPURI, JANGKA, JAYA, JEUMPA, JULI, JULOK, KARANG BARU, KEJURUAN MUDA, KEUMALA, KOTA COT GLIE, KOTA JANTHO, KOTA JUANG, KRUENG SABEE, KUALA, KUTA BLANG, KUTA MALAKA, LANGKAHAN, LANGSA BARAT, LANGSA BARO, LANGSA KOTA, LANGSA LAMA, LANGSA TIMUR, LEMBAH SEULAWAH, LEUPUNG, LHOKNGA, MANE, MANYAK PAYED, MONTASIK, MUARA TIGA, NURUSSALAM, PADANG TIJI, PANTE BIDARI, PANTE CEUREUMEN, PANTON REU, PASIE RAYA, PENANGGALAN, PEUKAN BADA, PEUNARON, PEUSANGAN, PEUSANGAN SELATAN, PINING, RANTAU PEUREULAK, RANTAU SELAMAT, RUSIP ANTARA, SAMPOINIET, SEKERAK, SERBAJADI, SETIA BHAKTI, SEULIMEUM, SIMPANG JERNIH, SIMPANG KIRI, SIMPANG TIGA, SUKAMAKMUR, SULTAN DAULAT, SUNGAI MAS, SUNGAI RAYA, TAMIANG HULU, TANGSE, TENGGULUN, TEUNOM, TIRO/TRUSEB, TITEUE, WOYLA, WOYLA BARAT, WOYLA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 23:55 WIB.",
-      "region": "Aceh",
-      "issued": "2026-11-30T20:30:00+07:00",
-      "effective": "2026-11-30T20:37:00+07:00",
-      "expires": "2026-11-30T23:55:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "251b7146e4b2859c": {
       "key": "251b7146e4b2859c",
       "identifier": "2.49.0.1.360.0.2026.11.30.16.71.008",
@@ -11935,10 +11919,15 @@
       "region": "Sumatera Utara",
       "expires": "2026-11-30T23:50:00+07:00",
       "reason": "expired"
+    },
+    "a878681a63ce8ab8": {
+      "region": "Aceh",
+      "expires": "2026-11-30T23:55:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-30T16:52:58.623796+00:00",
+  "last_checked_at": "2026-11-30T16:59:19.607595+00:00",
   "last_served": {
     "Bali": "2026-11-30T16:00:33.168966+00:00",
     "Sumatera Utara": "2026-11-30T15:33:44.783631+00:00",
