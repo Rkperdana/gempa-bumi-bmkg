@@ -8820,7 +8820,8 @@
       "yoast_meta_digest": "1769401f59acf18a7906554a2dfefc2d7465f11e9de720d02ce23d88295fdbe3",
       "status": "publish",
       "last_payload_digest": "19cfcb6bb5fc6067b678e1cbe35267dc9819335ccfc6ab1f03122eff56e7910b",
-      "marker_key": "7f0ddfa0e379ec2c"
+      "marker_key": "7f0ddfa0e379ec2c",
+      "featured_tag_removed": true
     },
     "731c24e5f7e5d01c": {
       "fingerprint": "33c2ec4f35daf929986685645bfce86a8173e37bdae7c506cf43e847d0fb44a4",
@@ -9406,25 +9407,22 @@
       "status": "publish",
       "last_payload_digest": "53d3e3f7b472044e0ba5075d3cca4ce2b35badcbd0e70f70ccb79d9722983142",
       "marker_key": "6141ca02bea06cdb"
+    },
+    "dd0b3a01de481a45": {
+      "fingerprint": "c0d1584314b1b8e55e3c83783d7e0535a8444cbf7b03129055a54bca5ab8f3ff",
+      "editorial_version": 5,
+      "province_period_key": "347cee92cccdd4097c53",
+      "expires": "2026-12-01T05:00:00+08:00",
+      "post_id": 10871,
+      "media_id": 10870,
+      "last_wp_digest": "6f4adfb6a36ce0bdefdda8d6fb74ed31496af8f4c161d6e46cdd902e0cd2c45f",
+      "yoast_meta_digest": "9a1be47054fe01cc0615bf53daa73bae607b207a1622768111c3aff26b4b1fd3",
+      "status": "publish",
+      "last_payload_digest": "29ed1e15c3b0126fa13e50662475e41bfbd01d0b79714f2f2a33fbc1df143a70",
+      "marker_key": "c056f8720ccea942"
     }
   },
   "pending": {
-    "dd0b3a01de481a45": {
-      "key": "dd0b3a01de481a45",
-      "identifier": "2.49.0.1.360.0.2026.11.30.18.71.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261130009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 02:05 WITA di sebagian wilayah Sulawesi Utara, khususnya di LIKUPANG TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 05:00 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-01T01:55:00+08:00",
-      "effective": "2026-12-01T02:05:00+08:00",
-      "expires": "2026-12-01T05:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "de8aeebc088bf047": {
       "key": "de8aeebc088bf047",
       "identifier": "2.49.0.1.360.0.2026.11.30.18.65.003",
@@ -12182,8 +12180,8 @@
       "reason": "editorial conflict",
       "fingerprint": "7681572e50c9007ac7267f2dd85828259bcafc7d697058a22800b78db83f57a5",
       "detail": "Post 10972 has no Dataloka ownership marker",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:16:58.634369+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:18.810293+00:00"
     },
     "eac4fe10af9a332b": {
       "region": "Sumatera Barat",
@@ -12191,8 +12189,8 @@
       "reason": "editorial conflict",
       "fingerprint": "ea85961d8ca5568f05b3c17b8be18c235874e73d2f761fefadad6f1e4dad41a5",
       "detail": "Post 10923 has no Dataloka ownership marker",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:17:01.643261+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:21.757998+00:00"
     },
     "89c8be5aea980b53": {
       "region": "Aceh",
@@ -12200,8 +12198,8 @@
       "reason": "editorial conflict",
       "fingerprint": "8f736e98bc98144b53be02b7edb4416297a2b3418fed2381ec5f58ebde7de44a",
       "detail": "Post 10908 edited manually; refusing overwrite",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:17:04.751282+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:25.348429+00:00"
     },
     "2852f3ed01891beb": {
       "region": "Riau",
@@ -12209,8 +12207,8 @@
       "reason": "editorial conflict",
       "fingerprint": "bcb59fb663f7385b3604bd156200a932c2e6af9157d751af19b593adf18c6e97",
       "detail": "Post 10883 edited manually; refusing overwrite",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:17:07.713308+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:29.558760+00:00"
     },
     "9c277365b3c7105b": {
       "region": "Jawa Barat",
@@ -12218,8 +12216,8 @@
       "reason": "editorial conflict",
       "fingerprint": "212a5cccef3e3344b03a75f186d483cab3f30ea2044baf2b80aad26dee427a2f",
       "detail": "Post 10967 edited manually; refusing overwrite",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:17:11.857560+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:32.764018+00:00"
     },
     "de8aeebc088bf047": {
       "region": "Kalimantan Utara",
@@ -12227,8 +12225,8 @@
       "reason": "editorial conflict",
       "fingerprint": "a32af4687453f65acbcd4a1fc1c6d691713318a2c4522565545f372cd08891a5",
       "detail": "Post 10957 edited manually; refusing overwrite",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T18:17:15.317867+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-11-30T18:43:35.734111+00:00"
     },
     "1785e1ae40e27936": {
       "region": "Sulawesi Tengah",
@@ -12244,6 +12242,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-01T01:30:00+07:00",
       "reason": "expired"
+    },
+    "635f302d1bea910e": {
+      "region": "Riau",
+      "expires": "2026-12-01T04:00:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "24951b3d004e40e484cc64fa945ada94bf1cb7a105900f0bcfdbd5e7dbbf9e86",
+      "detail": "Post 10883 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T18:43:29.558811+00:00"
     }
   },
   "unread_urls": [],
@@ -12265,7 +12272,7 @@
     "Kalimantan Barat": "2026-11-30T10:33:34.425732+00:00",
     "Nusa Tenggara Barat": "2026-11-30T15:05:17.947023+00:00",
     "Kalimantan Tengah": "2026-11-30T18:18:07.410642+00:00",
-    "Sulawesi Utara": "2026-11-30T17:51:40.833483+00:00",
+    "Sulawesi Utara": "2026-11-30T18:43:48.822751+00:00",
     "Jawa Tengah": "2026-11-30T15:04:48.886932+00:00",
     "Kalimantan Selatan": "2026-11-30T10:33:23.579160+00:00",
     "DI Yogyakarta": "2026-11-30T12:04:40.271605+00:00",
@@ -24519,15 +24526,15 @@
     "347cee92cccdd4097c53": {
       "post_id": 10871,
       "media_id": 10870,
-      "last_wp_digest": "6c45425533c2437f953f3f5e934a7d6ccd03e182f27c1d68fc3447e161c8a3db",
-      "yoast_meta_digest": "3891d7d7c1591ad7bb75a477e5448da9e02611b6a2b914f6be3b3b4dcf89fd77",
+      "last_wp_digest": "6f4adfb6a36ce0bdefdda8d6fb74ed31496af8f4c161d6e46cdd902e0cd2c45f",
+      "yoast_meta_digest": "9a1be47054fe01cc0615bf53daa73bae607b207a1622768111c3aff26b4b1fd3",
       "status": "publish",
-      "last_payload_digest": "3aef79055f02abfb55666d6c8876efca47d82f5494df6bdfa07a1f279aa7d6a4",
+      "last_payload_digest": "29ed1e15c3b0126fa13e50662475e41bfbd01d0b79714f2f2a33fbc1df143a70",
       "marker_key": "c056f8720ccea942",
       "region": "Sulawesi Utara",
       "day": "2026-11-30",
       "period": "Malam",
-      "latest_key": "5bc0f5cc2382f3b3",
+      "latest_key": "dd0b3a01de481a45",
       "entries": [
         {
           "key": "c056f8720ccea942",
@@ -24620,6 +24627,22 @@
           "issued": "2026-12-01T00:30:00+08:00",
           "effective": "2026-12-01T00:35:00+08:00",
           "expires": "2026-12-01T03:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "dd0b3a01de481a45",
+          "identifier": "2.49.0.1.360.0.2026.11.30.18.71.009",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261130009_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 02:05 WITA di sebagian wilayah Sulawesi Utara, khususnya di LIKUPANG TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 05:00 WITA.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-01T01:55:00+08:00",
+          "effective": "2026-12-01T02:05:00+08:00",
+          "expires": "2026-12-01T05:00:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
