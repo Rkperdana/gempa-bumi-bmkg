@@ -9520,6 +9520,22 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "635f302d1bea910e": {
+      "key": "635f302d1bea910e",
+      "identifier": "2.49.0.1.360.0.2026.11.30.18.14.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261130006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 01:10 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANDAR PETALANGAN, BANDAR SEI KIJANG, BANGKINANG, BANGKINANG KOTA, BANGKO PUSAKO, BONAI DARUSSALAM, BUKIT BATU, BUKIT KAPUR, BUNUT, DUMAI SELATAN, GUNUNG SAHILAN, HULU KUANTAN, KABUN, KAMPAR, KAMPAR KIRI, KAMPAR KIRI HILIR, KAMPAR KIRI HULU, KAMPAR KIRI TENGAH, KAMPAR TIMUR, KAMPAR UTARA, KANDIS, KEPENUHAN, KEPENUHAN HULU, KERINCI KANAN, KERUMUTAN, KOTO GASIB, KOTO KAMPAR HULU, KUBU, KUBU BABUSSALAM, KUNTO DARUSSALAM, KUOK, LANGGAM, LUBUK DALAM, MANDAU, MANDAU, MINAS, PAGARAN TAPAH DARUSSALAM, PANGKALAN KERINCI, PANGKALAN KURAS, PANGKALAN LESUNG, PASIR LIMAU KAPAS, PAYUNG SEKAKI, PEKAITAN, PELALAWAN, PENDALIAN IV KOTO, PERANAP, PINGGIR, PINGGIR, PUJUD, RAKIT KULIM, RAMBAH, RAMBAH HILIR, RAMBAH SAMO, RANTAU KOPAR, RIMBA MELINTANG, ROKAN IV KOTO, RUMBAI, RUMBAI PESISIR, RUMBIO JAYA, SALO, SIAK HULU, SIAK KECIL, SIMPANG KANAN, SINGINGI, SUNGAI MANDAU, SUNGAI SEMBILAN, TAMBANG, TAMBUSAI UTARA, TAMPAN, TANAH PUTIH, TANAH PUTIH TANJUNG MELAWAN, TANDUN, TAPUNG, TAPUNG HILIR, TAPUNG HULU, TUALANG, UJUNG BATU, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 04:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-01T01:00:00+07:00",
+      "effective": "2026-12-01T01:10:00+07:00",
+      "expires": "2026-12-01T04:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -12213,10 +12229,25 @@
       "detail": "Post 10957 edited manually; refusing overwrite",
       "attempts": 1,
       "last_attempt_at": "2026-11-30T18:17:15.317867+00:00"
+    },
+    "1785e1ae40e27936": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-01T02:30:00+08:00",
+      "reason": "expired"
+    },
+    "0db94e50d6ad2f11": {
+      "region": "Papua Tengah",
+      "expires": "2026-12-01T03:30:00+09:00",
+      "reason": "expired"
+    },
+    "8af95563731b5a23": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-01T01:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-30T18:16:53.153880+00:00",
+  "last_checked_at": "2026-11-30T18:43:12.202831+00:00",
   "last_served": {
     "Bali": "2026-11-30T16:00:33.168966+00:00",
     "Sumatera Utara": "2026-11-30T18:17:42.110104+00:00",
