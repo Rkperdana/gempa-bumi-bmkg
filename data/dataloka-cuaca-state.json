@@ -7398,26 +7398,23 @@
       "status": "publish",
       "last_payload_digest": "3678230fe458c8a2e4b249f5452ec61460438f034bed2ee7fa44dcd94595ddf1",
       "marker_key": "18d86af4c2727ced"
-    }
-  },
-  "pending": {
+    },
     "848823fef7faf7e4": {
-      "key": "848823fef7faf7e4",
-      "identifier": "2.49.0.1.360.0.2026.11.30.02.14.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261130001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 09:10 WIB di sebagian wilayah Riau, khususnya di CONCONG, GAUNG ANAK SERKA, KATEMAN, KUALA INDRAGIRI, MANDAH, PELANGIRAN, PULAU BURUNG, RETEH, SUNGAI BATANG, TANAH MERAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 11:00 WIB.",
-      "region": "Riau",
-      "issued": "2026-11-30T09:00:00+07:00",
-      "effective": "2026-11-30T09:10:00+07:00",
+      "fingerprint": "551e1e7955438adb63badf5ce45a64f344cc44def495078292190e78f38a1c99",
+      "editorial_version": 5,
+      "province_period_key": "8ad3d6ee169860d57265",
       "expires": "2026-11-30T11:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 10618,
+      "media_id": 10617,
+      "last_wp_digest": "dcb0aaf1655b1278993355a0ca0044685f6b323e308d6e4f1554ea74e92674f9",
+      "yoast_meta_digest": "0cbea179af05172b45f2b42089b564cdfcd42876a6b44488945645e45aa34dda",
+      "status": "publish",
+      "last_payload_digest": "49d1022e62beb78067b49676da4f733fc96f0a76c4889736a54557fb81843312",
+      "marker_key": "848823fef7faf7e4",
+      "featured_tag_removed": true
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -8981,7 +8978,7 @@
     "Aceh": "2026-11-29T22:20:07.099270+00:00",
     "Papua": "2026-11-29T05:38:56.362852+00:00",
     "Papua Barat": "2026-11-29T11:24:29.363045+00:00",
-    "Riau": "2026-11-29T13:11:53.883933+00:00",
+    "Riau": "2026-11-30T02:30:06.973096+00:00",
     "Sulawesi Tengah": "2026-11-29T10:23:35.389199+00:00",
     "Kalimantan Barat": "2026-11-29T17:02:24.455639+00:00",
     "Nusa Tenggara Barat": "2026-11-29T15:05:28.214206+00:00",
@@ -19005,6 +19002,38 @@
           "issued": "2026-11-30T08:30:00+07:00",
           "effective": "2026-11-30T08:40:00+07:00",
           "expires": "2026-11-30T10:40:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "8ad3d6ee169860d57265": {
+      "post_id": 10618,
+      "media_id": 10617,
+      "last_wp_digest": "dcb0aaf1655b1278993355a0ca0044685f6b323e308d6e4f1554ea74e92674f9",
+      "yoast_meta_digest": "0cbea179af05172b45f2b42089b564cdfcd42876a6b44488945645e45aa34dda",
+      "status": "publish",
+      "last_payload_digest": "49d1022e62beb78067b49676da4f733fc96f0a76c4889736a54557fb81843312",
+      "marker_key": "848823fef7faf7e4",
+      "region": "Riau",
+      "day": "2026-11-30",
+      "period": "Pagi",
+      "latest_key": "848823fef7faf7e4",
+      "entries": [
+        {
+          "key": "848823fef7faf7e4",
+          "identifier": "2.49.0.1.360.0.2026.11.30.02.14.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261130001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 09:10 WIB di sebagian wilayah Riau, khususnya di CONCONG, GAUNG ANAK SERKA, KATEMAN, KUALA INDRAGIRI, MANDAH, PELANGIRAN, PULAU BURUNG, RETEH, SUNGAI BATANG, TANAH MERAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 11:00 WIB.",
+          "region": "Riau",
+          "issued": "2026-11-30T09:00:00+07:00",
+          "effective": "2026-11-30T09:10:00+07:00",
+          "expires": "2026-11-30T11:00:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
