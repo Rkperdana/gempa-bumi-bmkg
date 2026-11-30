@@ -9677,6 +9677,54 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "165af6ec67d90496": {
+      "key": "165af6ec67d90496",
+      "identifier": "2.49.0.1.360.0.2026.11.30.21.62.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261130007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 04:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANAMA TINGANG, BUKIT SANTUAI, DAMANG BATU, DELANG, KAHAYAN HULU UTARA, KATINGAN HILIR, KATINGAN TENGAH, KURUN, MAHUNING RAYA, MANDAU TALAWANG, MANUHING, MARIKIT, MENTAYA HULU, MIHING RAYA, MIRI MANASA, PETAK MALAI, PULAU MALAN, RUNGAN, RUNGAN BARAT, RUNGAN HULU, SANAMAN MANTIKEI, SEPANG SIMIN, SERUYAN TENGAH, SUNGAI BABUAT, TANAH SIANG SELATAN, TELAGA ANTANG, TEWAH, TUALAN HULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 07:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-01T04:15:00+07:00",
+      "effective": "2026-12-01T04:25:00+07:00",
+      "expires": "2026-12-01T07:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "4a6ceb9a709a7d87": {
+      "key": "4a6ceb9a709a7d87",
+      "identifier": "2.49.0.1.360.0.2026.11.30.21.19.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261130006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 04:20 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di PARITTIGA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 06:20 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-01T04:15:00+07:00",
+      "effective": "2026-12-01T04:20:00+07:00",
+      "expires": "2026-12-01T06:20:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a8990e53cb736be4": {
+      "key": "a8990e53cb736be4",
+      "identifier": "2.49.0.1.360.0.2026.11.30.21.32.010",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261130010_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 04:16 WIB di sebagian wilayah Jawa Barat, khususnya di PASEKAN, SINDANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 06:00 WIB.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-01T04:06:00+07:00",
+      "effective": "2026-12-01T04:16:00+07:00",
+      "expires": "2026-12-01T06:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -12429,10 +12477,20 @@
       "detail": "Post 10883 edited manually; refusing overwrite",
       "attempts": 1,
       "last_attempt_at": "2026-11-30T21:13:01.225257+00:00"
+    },
+    "5d9a1450f0e676d4": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-12-01T04:30:00+07:00",
+      "reason": "expired"
+    },
+    "9e3f809594445f1d": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-01T04:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-30T21:12:52.964807+00:00",
+  "last_checked_at": "2026-11-30T21:45:49.879861+00:00",
   "last_served": {
     "Bali": "2026-11-30T16:00:33.168966+00:00",
     "Sumatera Utara": "2026-11-30T20:11:47.086942+00:00",
