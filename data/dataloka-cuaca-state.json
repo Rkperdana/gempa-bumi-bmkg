@@ -9444,17 +9444,17 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "a6e4f300dcd6e6b0": {
-      "key": "a6e4f300dcd6e6b0",
-      "identifier": "2.49.0.1.360.0.2026.11.30.17.95.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261130001_alert.xml",
+    "187904722ce0a1f7": {
+      "key": "187904722ce0a1f7",
+      "identifier": "2.49.0.1.360.0.2026.11.30.17.65.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261130003_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 23:25 WIT di sebagian wilayah Papua Pegunungan, khususnya di BEWANI, BOKONDINI, BOKONERI, DOW, GUNDAGI, KAI, LI ANOGOMMA, NUMBA, TAGIME, WUNIM, YUKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 02:30 WIT.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-11-30T23:05:00+09:00",
-      "effective": "2026-11-30T23:25:00+09:00",
-      "expires": "2026-12-01T02:30:00+09:00",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 01 December 2026, 01:20 WITA di sebagian wilayah Kalimantan Utara, khususnya di BETAYAU, LUMBIS, MALINAU UTARA, MURUK RIAN, SEMBAKUNG ATULAI, SESAYAP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 04:00 WITA.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-01T01:15:00+08:00",
+      "effective": "2026-12-01T01:20:00+08:00",
+      "expires": "2026-12-01T04:00:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -12112,10 +12112,15 @@
       "detail": "Post 10957 edited manually; refusing overwrite",
       "attempts": 1,
       "last_attempt_at": "2026-11-30T17:25:37.241396+00:00"
+    },
+    "a6e4f300dcd6e6b0": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-01T02:30:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-11-30T17:24:15.497047+00:00",
+  "last_checked_at": "2026-11-30T17:50:52.935991+00:00",
   "last_served": {
     "Bali": "2026-11-30T16:00:33.168966+00:00",
     "Sumatera Utara": "2026-11-30T17:25:34.214709+00:00",
