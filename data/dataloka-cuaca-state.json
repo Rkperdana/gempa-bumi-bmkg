@@ -7212,25 +7212,23 @@
       "status": "publish",
       "last_payload_digest": "c124cb691c831404562ed4908d111b40acea9b59e629687f3df3a0b8efdd69cd",
       "marker_key": "73a6d2b7a8b9bf04"
+    },
+    "4bfe428b17d93132": {
+      "fingerprint": "61a53fd28d02283fb615aefbec76d77d13e4e741ada936ffa6a1fd2ae5f4ca8b",
+      "editorial_version": 5,
+      "province_period_key": "3024c788ad4239f9466a",
+      "expires": "2026-11-30T08:30:00+07:00",
+      "post_id": 10584,
+      "media_id": 10583,
+      "last_wp_digest": "2ba161a2091cd14973d36182629b7f2b8483e1e75f3e05d41341b93569f88192",
+      "yoast_meta_digest": "75c90e6e1604c58a84f18d16c92999fd83b88ad134ba8142d7c723bbcee875d3",
+      "status": "publish",
+      "last_payload_digest": "bebd21c53c1def56ad18dd49453bcc60505eb991dfe4e8c1254043f0058dd9b8",
+      "marker_key": "4bfe428b17d93132",
+      "featured_tag_removed": true
     }
   },
   "pending": {
-    "4bfe428b17d93132": {
-      "key": "4bfe428b17d93132",
-      "identifier": "2.49.0.1.360.0.2026.11.30.00.21.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261129007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 07:00 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BATU AMPAR, BELAKANG PADANG, BULANG, GALANG, LUBUK BAJA, SAGULUNG, SEI BEDUK, SEKUPANG, SELAYAR, SINGKEP, SINGKEP SELATAN, TELUK BINTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 08:30 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-11-30T06:50:00+07:00",
-      "effective": "2026-11-30T07:00:00+07:00",
-      "expires": "2026-11-30T08:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "b7ee8bbf3bc1643b": {
       "key": "b7ee8bbf3bc1643b",
       "identifier": "2.49.0.1.360.0.2026.11.30.00.16.009",
@@ -8813,6 +8811,42 @@
       "region": "Aceh",
       "expires": "2026-11-30T07:45:00+07:00",
       "reason": "withdrawn"
+    },
+    "81cd094d149ce13b": {
+      "region": "Sumatera Utara",
+      "expires": "2026-11-30T07:30:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "ddfc4ac59775eed5fac0680be05e16c07b33d502c4d5f95b46fe45567f0eddd7",
+      "detail": "Post 10364 has no Dataloka ownership marker",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T00:20:30.986268+00:00"
+    },
+    "6492c468f7875b55": {
+      "region": "Riau",
+      "expires": "2026-11-30T08:00:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "630754cdf626a61247303e1077c7fc9d5cd878d98973dfa869fff6c4afa8a62d",
+      "detail": "Post 10366 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T00:20:36.420176+00:00"
+    },
+    "b7ee8bbf3bc1643b": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-11-30T07:40:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "de59dbc31dd62c33cc9b0f001f38df9ac8bfd671c9214d01f23a03fa3e50e3dc",
+      "detail": "Post 10385 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T00:20:39.929308+00:00"
+    },
+    "0c6ab061adbdef2f": {
+      "region": "Aceh",
+      "expires": "2026-11-30T07:45:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "db334f61060230405853973f9d7d92dcfe28aa8a54ccbb6ca6e3625d8c781a4f",
+      "detail": "Post 10426 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T00:21:38.709514+00:00"
     }
   },
   "unread_urls": [],
@@ -8820,7 +8854,7 @@
   "last_served": {
     "Bali": "2026-11-29T13:28:36.524889+00:00",
     "Sumatera Utara": "2026-11-29T08:41:26.377206+00:00",
-    "Kep. Riau": "2026-11-29T22:19:15.567189+00:00",
+    "Kep. Riau": "2026-11-30T00:21:34.671614+00:00",
     "Kep. Bangka Belitung": "2026-11-29T22:19:52.394104+00:00",
     "Kalimantan Utara": "2026-11-28T03:09:34.404315+00:00",
     "Bengkulu": "2026-11-29T19:05:19.634656+00:00",
@@ -18533,6 +18567,38 @@
           "issued": "2026-11-30T04:50:00+07:00",
           "effective": "2026-11-30T05:00:00+07:00",
           "expires": "2026-11-30T07:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "3024c788ad4239f9466a": {
+      "post_id": 10584,
+      "media_id": 10583,
+      "last_wp_digest": "2ba161a2091cd14973d36182629b7f2b8483e1e75f3e05d41341b93569f88192",
+      "yoast_meta_digest": "75c90e6e1604c58a84f18d16c92999fd83b88ad134ba8142d7c723bbcee875d3",
+      "status": "publish",
+      "last_payload_digest": "bebd21c53c1def56ad18dd49453bcc60505eb991dfe4e8c1254043f0058dd9b8",
+      "marker_key": "4bfe428b17d93132",
+      "region": "Kep. Riau",
+      "day": "2026-11-30",
+      "period": "Pagi",
+      "latest_key": "4bfe428b17d93132",
+      "entries": [
+        {
+          "key": "4bfe428b17d93132",
+          "identifier": "2.49.0.1.360.0.2026.11.30.00.21.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261129007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 07:00 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BATU AMPAR, BELAKANG PADANG, BULANG, GALANG, LUBUK BAJA, SAGULUNG, SEI BEDUK, SEKUPANG, SELAYAR, SINGKEP, SINGKEP SELATAN, TELUK BINTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 30 November 2026, 08:30 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-11-30T06:50:00+07:00",
+          "effective": "2026-11-30T07:00:00+07:00",
+          "expires": "2026-11-30T08:30:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
