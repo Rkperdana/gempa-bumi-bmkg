@@ -8359,7 +8359,8 @@
       "yoast_meta_digest": "e97e670aaef856f2f6e11f8d5685c2579a4a7d11b92f286718788b78541f3e76",
       "status": "publish",
       "last_payload_digest": "6a21d7efc04c858d0d0ad928bab1c536c2d1d3467edf422672eebc64e8faacb7",
-      "marker_key": "98b63f1d8ec1e06c"
+      "marker_key": "98b63f1d8ec1e06c",
+      "featured_tag_removed": true
     },
     "78e2a793bf9e39ad": {
       "fingerprint": "4d0d3febbbc32370fa2057c29197d9b756c537173c8a249e91090cd5427786c3",
@@ -9114,25 +9115,35 @@
       "status": "publish",
       "last_payload_digest": "99a1d489da9b2c5b21e2d6f0e0a49d07ae4fe131dc29e2e12692cb5bdd53625f",
       "marker_key": "40717ff01666beff"
+    },
+    "21c5e355acd5349c": {
+      "fingerprint": "f5b4b997f59711d3da4b5213190777f80e034a6220bddfa0a36a998ac43b1867",
+      "editorial_version": 5,
+      "province_period_key": "6fbea2349f773f7472d5",
+      "expires": "2026-12-01T02:30:00+09:00",
+      "post_id": 10981,
+      "media_id": 10980,
+      "last_wp_digest": "2c4952fa40dd2368ddf15cb3e44b0b3d7597674a0d5b0608a5583d01fb0eb2f9",
+      "yoast_meta_digest": "263e1008013c41e93669a15cfd787ef413b0795464c7be5dbaafa58547eb14d8",
+      "status": "publish",
+      "last_payload_digest": "0103a10e6e9ea14051e09ec5df5912f62793e12f2ae9cb2b402fbdabf7253b86",
+      "marker_key": "f4d40996721daa55"
+    },
+    "5c0b86b6dfe78fab": {
+      "fingerprint": "5ec88759c15dc6c49ed037b567bef4f5242a403c7d4ee649e2973c0edf3ec9a6",
+      "editorial_version": 5,
+      "province_period_key": "e033a3ab36d95a2515ab",
+      "expires": "2026-12-01T00:30:00+08:00",
+      "post_id": 10897,
+      "media_id": 10896,
+      "last_wp_digest": "fff5cda50d6f2bfa8d768154e6d84b34c50aa6e5eb8dce3672025d1c75e6227f",
+      "yoast_meta_digest": "34e5de47a75faa7e0bd21e1822113ba41b17e909df5c100376aea272c7bbc969",
+      "status": "publish",
+      "last_payload_digest": "fee87fd29278ba2c79d4feaaa4b4afe4d4b3fde9cb453bf5c533afea074604fe",
+      "marker_key": "97e24c917a9435ad"
     }
   },
   "pending": {
-    "73b745383ed307e0": {
-      "key": "73b745383ed307e0",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.71.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261130007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 23:02 WITA di sebagian wilayah Sulawesi Utara, khususnya di SIAU BARAT UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 01:00 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-11-30T22:54:00+08:00",
-      "effective": "2026-11-30T23:02:00+08:00",
-      "expires": "2026-12-01T01:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "d76f1da3d84de8b8": {
       "key": "d76f1da3d84de8b8",
       "identifier": "2.49.0.1.360.0.2026.11.30.15.13.006",
@@ -9149,38 +9160,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "5c0b86b6dfe78fab": {
-      "key": "5c0b86b6dfe78fab",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.51.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261130006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bali",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 22:30 WITA di sebagian wilayah Bali, khususnya di PUPUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 00:30 WITA.",
-      "region": "Bali",
-      "issued": "2026-11-30T22:15:00+08:00",
-      "effective": "2026-11-30T22:30:00+08:00",
-      "expires": "2026-12-01T00:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "21c5e355acd5349c": {
-      "key": "21c5e355acd5349c",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.95.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261130001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 23:25 WIT di sebagian wilayah Papua Pegunungan, khususnya di BEWANI, BOKONDINI, BOKONERI, DOW, GUNDAGI, KAI, LI ANOGOMMA, NUMBA, TAGIME, WUNIM, YUKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 02:30 WIT.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-11-30T23:05:00+09:00",
-      "effective": "2026-11-30T23:25:00+09:00",
-      "expires": "2026-12-01T02:30:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "fade52d5a587989a": {
       "key": "fade52d5a587989a",
       "identifier": "2.49.0.1.360.0.2026.11.30.15.15.003",
@@ -9192,70 +9171,6 @@
       "issued": "2026-11-30T20:30:00+07:00",
       "effective": "2026-11-30T21:00:00+07:00",
       "expires": "2026-12-01T00:15:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "d42cf01107e3b3f2": {
-      "key": "d42cf01107e3b3f2",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.92.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261130002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 21:54 WIT di sebagian wilayah Papua Barat, khususnya di ARANDAY, BISCOOP, CATUBOUW, DATARAN BEIMES, KAMUNDAN, MANIMERI, MANOKWARI BARAT, MANOKWARI SELATAN, MASNI, MASYETA, MERDEY, MEYADO, MOSKONA BARAT, MOSKONA SELATAN, MOSKONA TIMUR, MOSKONA UTARA, NAIKERE, PRAFI, RASIEI, SIDEY, TEMBUNI, TESTEGA, TOMU, TUHIBA, WARMARE, WERIAGAR, WONDIBOY. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 02:12 WIT.",
-      "region": "Papua Barat",
-      "issued": "2026-11-30T21:41:00+09:00",
-      "effective": "2026-11-30T21:54:00+09:00",
-      "expires": "2026-12-01T02:12:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "5fad0a4b152dbccb": {
-      "key": "5fad0a4b152dbccb",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.62.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261130005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 22:30 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ARUT SELATAN, ARUT UTARA, BALAI RIAM, BUKIT RAYA, BULIK, JELAI, KOTAWARINGIN LAMA, KUMAI, PANTAI LUNCI, PERMATA KECUBUNG, SEMATU JAYA, SERUYAN HULU, TUALAN HULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 01:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-11-30T22:20:00+07:00",
-      "effective": "2026-11-30T22:30:00+07:00",
-      "expires": "2026-12-01T01:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "3e0fa504cdf5bc7a": {
-      "key": "3e0fa504cdf5bc7a",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.14.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261130004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 22:10 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANGKINANG, BANGKINANG KOTA, BONAI DARUSSALAM, GUNUNG SAHILAN, HULU KUANTAN, KABUN, KAMPAR, KAMPAR KIRI, KAMPAR KIRI HILIR, KAMPAR KIRI HULU, KAMPAR KIRI TENGAH, KAMPAR TIMUR, KAMPAR UTARA, KANDIS, KEPENUHAN, KEPENUHAN HULU, KOTO KAMPAR HULU, KUNTO DARUSSALAM, KUOK, LANGGAM, LOGAS TANAH DARAT, MARPOYAN DAMAI, PERHENTIAN RAJA, PUJUD, RUMBIO JAYA, SALO, SIAK HULU, SIMPANG KANAN, SINGINGI, SINGINGI HILIR, SUNGAI MANDAU, TAMBANG, TAMBUSAI, TAMBUSAI UTARA, TAMPAN, TANAH PUTIH, TAPUNG, TAPUNG HILIR, TAPUNG HULU, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 00:00 WIB.",
-      "region": "Riau",
-      "issued": "2026-11-30T22:00:00+07:00",
-      "effective": "2026-11-30T22:10:00+07:00",
-      "expires": "2026-12-01T00:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "e22938a2b325a4c2": {
-      "key": "e22938a2b325a4c2",
-      "identifier": "2.49.0.1.360.0.2026.11.30.15.32.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261130009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 22:51 WIB di sebagian wilayah Jawa Barat, khususnya di BANJAR, BANJARSARI, BANJARSARI, BANTARKALONG, BOJONGASIH, BOJONGGAMBIR, CAMPAKA, CIBALONG, CIBALONG, CIBEBER, CIDOLOG, CIGUGUR, CIJEUNGJING, CIJULANG, CIKALONG, CIKATOMAS, CIMARAGAS, CIMERAK, CINEAM, CIPATUJAH, CIREUNGHAS, CISAGA, CISOMPET, CULAMEGA, GEGERBITUNG, GUNUNG TANJUNG, JATIWARAS, KABANDUNGAN, KALAPANUNGGAL, KALIPUCANG, KARANG JAYA, KARANGNUNGGAL, LAKBOK, LANGENSARI, LANGKAPLANCAR, MANGUNJAYA, MANONJAYA, NYALINDUNG, PADAHERANG, PAMARICAN, PANCATENGAH, PANGANDARAN, PARIGI, PATARUMAN, PEUNDEUY, PURWADADI, PURWAHARJA, SALOPA, SIDAMULIH, SUKATANI, TAKOKAK, TANJUNGSIANG, TEGALWARU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 02:00 WIB.",
-      "region": "Jawa Barat",
-      "issued": "2026-11-30T22:41:00+07:00",
-      "effective": "2026-11-30T22:51:00+07:00",
-      "expires": "2026-12-01T02:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -11771,8 +11686,8 @@
       "reason": "editorial conflict",
       "fingerprint": "43e9698603124eaa32763aa025a1d6d26bb7ca84f1c9017464beea3bbb0fb93c",
       "detail": "Post 10972 has no Dataloka ownership marker",
-      "attempts": 2,
-      "last_attempt_at": "2026-11-30T15:33:12.709446+00:00"
+      "attempts": 3,
+      "last_attempt_at": "2026-11-30T16:00:02.410694+00:00"
     },
     "d76f1da3d84de8b8": {
       "region": "Sumatera Barat",
@@ -11780,8 +11695,8 @@
       "reason": "editorial conflict",
       "fingerprint": "1cc49382cfadc161a6c960fc246d24d7e4ea0eaf4abdb5c62b82d10bfc8d698d",
       "detail": "Post 10923 has no Dataloka ownership marker",
-      "attempts": 2,
-      "last_attempt_at": "2026-11-30T15:33:16.096213+00:00"
+      "attempts": 3,
+      "last_attempt_at": "2026-11-30T16:00:05.765259+00:00"
     },
     "de972018a3d8969c": {
       "region": "Nusa Tenggara Barat",
@@ -11792,12 +11707,37 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-11-30T22:30:00+07:00",
       "reason": "expired"
+    },
+    "73b745383ed307e0": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-01T01:00:00+08:00",
+      "reason": "BMKG revised or expired this alert"
+    },
+    "d42cf01107e3b3f2": {
+      "region": "Papua Barat",
+      "expires": "2026-12-01T02:12:00+09:00",
+      "reason": "BMKG revised or expired this alert"
+    },
+    "5fad0a4b152dbccb": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-01T01:30:00+07:00",
+      "reason": "BMKG revised or expired this alert"
+    },
+    "3e0fa504cdf5bc7a": {
+      "region": "Riau",
+      "expires": "2026-12-01T00:00:00+07:00",
+      "reason": "BMKG revised or expired this alert"
+    },
+    "e22938a2b325a4c2": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-01T02:00:00+07:00",
+      "reason": "BMKG revised or expired this alert"
     }
   },
   "unread_urls": [],
   "last_checked_at": "2026-11-30T15:59:56.981021+00:00",
   "last_served": {
-    "Bali": "2026-11-30T14:35:00.111388+00:00",
+    "Bali": "2026-11-30T16:00:33.168966+00:00",
     "Sumatera Utara": "2026-11-30T15:33:44.783631+00:00",
     "Kep. Riau": "2026-11-30T13:33:47.817197+00:00",
     "Kep. Bangka Belitung": "2026-11-30T08:40:19.460205+00:00",
@@ -11833,7 +11773,7 @@
     "Papua Tengah": "2026-11-30T11:09:01.982502+00:00",
     "Nusa Tenggara Timur": "2026-11-30T12:36:11.035662+00:00",
     "Papua Selatan": "2026-11-30T07:18:47.325259+00:00",
-    "Papua Pegunungan": "2026-11-30T14:34:33.792181+00:00"
+    "Papua Pegunungan": "2026-11-30T16:00:21.394643+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -24467,15 +24407,15 @@
     "e033a3ab36d95a2515ab": {
       "post_id": 10897,
       "media_id": 10896,
-      "last_wp_digest": "9d1a25a2e91bfbe4fbef936d32ab599f68cb502a0c36705ae47c7cfa156e98ba",
+      "last_wp_digest": "fff5cda50d6f2bfa8d768154e6d84b34c50aa6e5eb8dce3672025d1c75e6227f",
       "yoast_meta_digest": "34e5de47a75faa7e0bd21e1822113ba41b17e909df5c100376aea272c7bbc969",
       "status": "publish",
-      "last_payload_digest": "df5eddc3a2ae9ecb7c760dc0e496e068f3401a487a9a1308dba12556e53d8aaf",
+      "last_payload_digest": "fee87fd29278ba2c79d4feaaa4b4afe4d4b3fde9cb453bf5c533afea074604fe",
       "marker_key": "97e24c917a9435ad",
       "region": "Bali",
       "day": "2026-11-30",
       "period": "Malam",
-      "latest_key": "8c144ff9c5c948f7",
+      "latest_key": "5c0b86b6dfe78fab",
       "entries": [
         {
           "key": "97e24c917a9435ad",
@@ -24488,6 +24428,22 @@
           "issued": "2026-11-30T19:50:00+08:00",
           "effective": "2026-11-30T20:00:00+08:00",
           "expires": "2026-11-30T22:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "5c0b86b6dfe78fab",
+          "identifier": "2.49.0.1.360.0.2026.11.30.15.51.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261130006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bali",
+          "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 22:30 WITA di sebagian wilayah Bali, khususnya di PUPUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 00:30 WITA.",
+          "region": "Bali",
+          "issued": "2026-11-30T22:15:00+08:00",
+          "effective": "2026-11-30T22:30:00+08:00",
+          "expires": "2026-12-01T00:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -25027,16 +24983,32 @@
     "6fbea2349f773f7472d5": {
       "post_id": 10981,
       "media_id": 10980,
-      "last_wp_digest": "04ce5aeb470c9e3a4cc42a513583579cc5534e5169c7887ebff63585807ad549",
+      "last_wp_digest": "2c4952fa40dd2368ddf15cb3e44b0b3d7597674a0d5b0608a5583d01fb0eb2f9",
       "yoast_meta_digest": "263e1008013c41e93669a15cfd787ef413b0795464c7be5dbaafa58547eb14d8",
       "status": "publish",
-      "last_payload_digest": "f9e33a9ef9a283679a72e71fd0ece875a6f93bf1811cb3ec9b9eaf53371cf138",
+      "last_payload_digest": "0103a10e6e9ea14051e09ec5df5912f62793e12f2ae9cb2b402fbdabf7253b86",
       "marker_key": "f4d40996721daa55",
       "region": "Papua Pegunungan",
       "day": "2026-11-30",
       "period": "Malam",
-      "latest_key": "f4d40996721daa55",
+      "latest_key": "21c5e355acd5349c",
       "entries": [
+        {
+          "key": "21c5e355acd5349c",
+          "identifier": "2.49.0.1.360.0.2026.11.30.15.95.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261130001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 30 November 2026, 23:25 WIT di sebagian wilayah Papua Pegunungan, khususnya di BEWANI, BOKONDINI, BOKONERI, DOW, GUNDAGI, KAI, LI ANOGOMMA, NUMBA, TAGIME, WUNIM, YUKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 01 December 2026, 02:30 WIT.",
+          "region": "Papua Pegunungan",
+          "issued": "2026-11-30T23:05:00+09:00",
+          "effective": "2026-11-30T23:25:00+09:00",
+          "expires": "2026-12-01T02:30:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "f4d40996721daa55",
           "identifier": "2.49.0.1.360.0.2026.11.30.14.95.001",
