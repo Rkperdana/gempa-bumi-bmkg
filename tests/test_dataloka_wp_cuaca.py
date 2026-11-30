@@ -486,6 +486,48 @@ class WeatherTests(unittest.TestCase):
             process([first, second], "live", now, wp, state)
         self.assertEqual(wp.calls, 1)
 
+    def test_uploaded_weather_photo_bank(self):
+        from dataloka_cuaca_image import PHOTO_DIR, PHOTO_NAMES
+        self.assertEqual(len(PHOTO_NAMES), 6)
+        for name in PHOTO_NAMES:
+            with self.subTest(name=name):
+                raw = (PHOTO_DIR / name).read_bytes()
+                self.assertLess(len(raw), 500_000)
+                with Image.open(BytesIO(raw)) as image:
+                    self.assertEqual(image.format, "JPEG")
+                    self.assertEqual(image.size, (1600, 900))
+                    image.verify()
+
+    def test_weather_photo_selection_stable_and_region_safe(self):
+        from dataloka_cuaca_image import select_photo, photo_candidates, PHOTO_NAMES
+        entry = dict(example(), event="Hujan Lebat dan Petir", region="Jawa Barat",
+                     province_period_key="stable-period")
+        self.assertEqual(len(photo_candidates(entry)), 4)
+        self.assertNotIn(PHOTO_NAMES[1], photo_candidates(entry))
+        self.assertNotIn(PHOTO_NAMES[4], photo_candidates(entry))
+        photo = select_photo(entry)
+        self.assertIsNotNone(photo)
+        self.assertEqual(photo, select_photo(dict(entry, key="updated-alert")))
+        self.assertEqual(len(photo_candidates(dict(entry, region="Jakarta"))), 6)
+        self.assertIsNone(select_photo(dict(entry, event="Angin Kencang")))
+
+    def test_weather_photo_missing_falls_back_to_original(self):
+        from dataloka_cuaca_image import select_photo
+        entry = dict(example(), event="Hujan Lebat dan Petir")
+        with mock.patch("dataloka_cuaca_image.Path.read_bytes", side_effect=OSError):
+            self.assertIsNone(select_photo(entry))
+        with Image.open(BytesIO(render(entry))) as image:
+            self.assertEqual(image.size, (1200, 675))
+
+    def test_cover_reuses_existing_media_without_new_upload(self):
+        entry = dict(example(), event="Hujan Lebat dan Petir")
+        wp = pub.WeatherWordPress("example", "not-a-secret")
+        with (mock.patch.object(wp, "call", return_value=[{"id": 789}]) as call,
+              mock.patch("dataloka_cuaca_image.select_photo") as select):
+            self.assertEqual(wp.cover_image(entry), 789)
+            select.assert_not_called()
+            call.assert_called_once()
+
     def test_original_featured_image(self):
         data = render(example())
         self.assertLess(len(data), 500_000)

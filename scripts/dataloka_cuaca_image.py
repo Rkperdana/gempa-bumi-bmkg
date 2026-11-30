@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from io import BytesIO
+import hashlib
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 WIDTH, HEIGHT = 1200, 675
@@ -41,6 +43,49 @@ def fit_lines(draw, text, face, width, maximum):
         lines[-1] += "…"
     return lines
 
+
+
+# Generic AI editorial photographs; never present as actual local observations.
+PHOTO_DIR = Path(__file__).resolve().parent.parent / "assets"
+PHOTO_NAMES = (
+    "cuaca-01-hujan-perkotaan.jpg",
+    "cuaca-02-petir-perkotaan.jpg",
+    "cuaca-03-hujan-perdesaan.jpg",
+    "cuaca-04-awan-cumulonimbus.jpg",
+    "cuaca-05-hujan-jalan-raya.jpg",
+    "cuaca-06-petir-perbukitan.jpg",
+)
+
+def photo_candidates(alert):
+    from dataloka_wp_cuaca import display_region
+    if str(alert.get("event", "")).strip().casefold() != "hujan lebat dan petir":
+        return ()
+    # Two photographs show Monas: do not associate them with other provinces.
+    region = display_region(alert).strip().casefold()
+    if region in ("jakarta", "dki jakarta", "jabodetabek"):
+        return PHOTO_NAMES
+    return tuple(name for i, name in enumerate(PHOTO_NAMES) if i not in (1, 4))
+
+def select_photo(alert):
+    from dataloka_wp_cuaca import province_period_key
+    candidates = photo_candidates(alert)
+    if not candidates:
+        return None
+    key = alert.get("province_period_key") or province_period_key(alert)
+    # Stable random choice across retries of the same province/date/period.
+    index = int(hashlib.sha256(key.encode("utf-8")).hexdigest(), 16) % len(candidates)
+    name = candidates[index]
+    try:
+        raw = (PHOTO_DIR / name).read_bytes()
+        if not 0 < len(raw) < 500_000:
+            return None
+        with Image.open(BytesIO(raw)) as image:
+            if image.format != "JPEG" or image.size != (1600, 900):
+                return None
+            image.verify()
+        return raw
+    except (OSError, ValueError, SyntaxError):
+        return None
 
 def render(alert):
     from dataloka_wp_cuaca import date_label, time_label, display_region

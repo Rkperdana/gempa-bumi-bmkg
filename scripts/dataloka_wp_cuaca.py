@@ -501,7 +501,7 @@ class WeatherWordPress(WordPress):
         return True
 
     def cover_image(self, entry):
-        from dataloka_cuaca_image import render
+        from dataloka_cuaca_image import render, select_photo
         name = "dataloka-cuaca-" + entry.get("province_period_key", entry["key"])
         if display_region(entry) != entry["region"]:
             name += "-jabodetabek"
@@ -509,7 +509,8 @@ class WeatherWordPress(WordPress):
             "slug": name, "context": "edit", "per_page": 2})
         if found:
             return int(found[0]["id"])
-        jpg = render(entry)
+        photo = select_photo(entry)
+        jpg = photo if photo is not None else render(entry)
         req = urllib.request.Request(
             "https://dataloka.id/wp-json/wp/v2/media",
             data=jpg, method="POST",
@@ -523,7 +524,12 @@ class WeatherWordPress(WordPress):
         with urllib.request.urlopen(req, timeout=40) as response:
             item = json.loads(response.read(1_000_000))
         media_id = int(item["id"])
-        self.call("POST", f"media/{media_id}", payload=media_copy(entry))
+        copy = media_copy(entry)
+        if photo is not None:
+            copy["caption"] = "Ilustrasi hujan lebat dan petir. Gambar: Dataloka.id/AI."
+            copy["title"] = copy["caption"]
+            copy["alt_text"] = f"Ilustrasi cuaca ekstrem untuk peringatan dini BMKG {display_region(entry)}"
+        self.call("POST", f"media/{media_id}", payload=copy)
         return media_id
 
 
