@@ -14072,24 +14072,7 @@
       "marker_key": "ca3e1d99d68e0c43ce22"
     }
   },
-  "pending": {
-    "f6c1f2731dee62d4": {
-      "key": "f6c1f2731dee62d4",
-      "identifier": "2.49.0.1.360.0.2026.12.02.19.62.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 00:17 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BUKIT RAYA, KAPUAS HULU, KAPUAS TENGAH, MIHING RAYA, TANAH SIANG SELATAN, TIMPAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-03T00:07:00+07:00",
-      "effective": "2026-12-03T00:17:00+07:00",
-      "expires": "2026-12-03T03:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -18471,20 +18454,31 @@
     "f6c1f2731dee62d4": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T03:00:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "0078e6e1c7281ef2e1e1bf01ab4d416e51ec389955463db8a6fef9edf51d2510",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 5,
-      "last_attempt_at": "2026-12-02T19:54:45.328012+00:00"
+      "reason": "expired"
     },
     "60de596bb4795a8b": {
       "region": "Lampung",
       "expires": "2026-12-03T02:30:00+07:00",
       "reason": "expired"
+    },
+    "edb54aa703fcb882": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-03T04:00:00+08:00",
+      "reason": "expired"
+    },
+    "5065ec8314892919": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-03T03:00:00+07:00",
+      "reason": "expired"
+    },
+    "e507822097a3058c": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-03T03:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-02T19:54:38.820218+00:00",
+  "last_checked_at": "2026-12-02T20:04:39.451882+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T19:25:15.550320+00:00",
