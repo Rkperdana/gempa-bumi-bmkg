@@ -13251,26 +13251,22 @@
       "status": "publish",
       "last_payload_digest": "77d6172ced669b7e337f2ea441d4073ee149a53fa1a0995d0fe7ba0487e879b0",
       "marker_key": "c6891912fb8b7cdc"
-    }
-  },
-  "pending": {
+    },
     "99c1a25f6b70102a": {
-      "key": "99c1a25f6b70102a",
-      "identifier": "2.49.0.1.360.0.2026.12.02.15.61.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261202002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 21:55 WIB di sebagian wilayah Kalimantan Barat, khususnya di HULU GURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:55 WIB.",
-      "region": "Kalimantan Barat",
-      "issued": "2026-12-02T21:38:00+07:00",
-      "effective": "2026-12-02T21:55:00+07:00",
+      "fingerprint": "2af975ee3f6fecce0dc0c29a03e63500625c5af38db2ada1ddf6247acc0dbe5d",
+      "editorial_version": 5,
+      "province_period_key": "e3aadd9ffca6365ac8f7",
       "expires": "2026-12-03T01:55:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11854,
+      "media_id": 11609,
+      "last_wp_digest": "11fb525ac44931ef28b7950c08efcd156e2f3ab7e11eff507a3ebc40c668579f",
+      "yoast_meta_digest": "29222ea71e1d33d5b96638f1d39aa93e9c6a5c5bff82956c725b0fb0bacb09cc",
+      "status": "publish",
+      "last_payload_digest": "46f1428ab2606f1b3d15bb33195deaec65bf5f10a01498287f5c39323db92fed",
+      "marker_key": "e3aadd9ffca6365ac8f7"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -17543,7 +17539,7 @@
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
     "Riau": "2026-12-02T15:02:50.013376+00:00",
     "Sulawesi Tengah": "2026-12-02T11:36:47.645626+00:00",
-    "Kalimantan Barat": "2026-12-02T07:27:11.786180+00:00",
+    "Kalimantan Barat": "2026-12-02T15:33:41.728149+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-02T10:46:51.376934+00:00",
     "Sulawesi Utara": "2026-12-02T12:07:22.240568+00:00",
@@ -38403,20 +38399,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "e3aadd9ffca6365ac8f7": {
+      "post_id": 11854,
+      "media_id": 11609,
+      "last_wp_digest": "11fb525ac44931ef28b7950c08efcd156e2f3ab7e11eff507a3ebc40c668579f",
+      "yoast_meta_digest": "29222ea71e1d33d5b96638f1d39aa93e9c6a5c5bff82956c725b0fb0bacb09cc",
+      "status": "publish",
+      "last_payload_digest": "46f1428ab2606f1b3d15bb33195deaec65bf5f10a01498287f5c39323db92fed",
+      "marker_key": "e3aadd9ffca6365ac8f7",
+      "region": "Kalimantan Barat",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "99c1a25f6b70102a",
+      "entries": [
+        {
+          "key": "99c1a25f6b70102a",
+          "identifier": "2.49.0.1.360.0.2026.12.02.15.61.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261202002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 21:55 WIB di sebagian wilayah Kalimantan Barat, khususnya di HULU GURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:55 WIB.",
+          "region": "Kalimantan Barat",
+          "issued": "2026-12-02T21:38:00+07:00",
+          "effective": "2026-12-02T21:55:00+07:00",
+          "expires": "2026-12-03T01:55:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "e3aadd9ffca6365ac8f7": [
-      {
-        "digest": "11fb525ac44931ef28b7950c08efcd156e2f3ab7e11eff507a3ebc40c668579f",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Barat, Malam (2 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Barat 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Barat 2 Desember 2026 malam. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 01.55 WIB."
-        },
-        "media_id": 11609
-      }
-    ]
-  }
+  "draft_intents": {}
 }
