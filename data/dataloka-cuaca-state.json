@@ -14135,6 +14135,19 @@
       "status": "publish",
       "last_payload_digest": "48eeccef8703f78a2e147391beb551409cc758bfea2ad23d8c77ce122688c279",
       "marker_key": "edcd8a21b25e8d51"
+    },
+    "94aeea14a59a019a": {
+      "fingerprint": "0baae77b061201e57d61a96028a62c7a4a2153769e493f3407ac8819ca14ae0c",
+      "editorial_version": 5,
+      "province_period_key": "cd4945adea39ac78cfe0",
+      "expires": "2026-12-03T07:00:00+08:00",
+      "post_id": 11732,
+      "media_id": 11587,
+      "last_wp_digest": "cd6c77dfb537a6fed1696bb19beb7de99d016492be85476d4fd61569176030e9",
+      "yoast_meta_digest": "53117a300f788c2166006c2a9fd32937d7f80febfe0aa96a24cf8740fc229982",
+      "status": "publish",
+      "last_payload_digest": "825b006875f434a9b9a898e77bad94e8772b482b694ece87a11920a050068fdf",
+      "marker_key": "9f86a696e9ff46d5"
     }
   },
   "pending": {
@@ -14149,22 +14162,6 @@
       "issued": "2026-12-03T02:58:00+07:00",
       "effective": "2026-12-03T03:05:00+07:00",
       "expires": "2026-12-03T06:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "94aeea14a59a019a": {
-      "key": "94aeea14a59a019a",
-      "identifier": "2.49.0.1.360.0.2026.12.02.20.71.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:00 WITA di sebagian wilayah Sulawesi Utara, khususnya di GEMEH, WORI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:00 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-03T03:55:00+08:00",
-      "effective": "2026-12-03T04:00:00+08:00",
-      "expires": "2026-12-03T07:00:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -18580,8 +18577,8 @@
       "reason": "editorial conflict",
       "fingerprint": "5525678d61f7cf5460a5a876197c7b1727c3d0affb4eb1ab53c733794c2fb16f",
       "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T20:24:41.703833+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-02T20:34:42.465147+00:00"
     }
   },
   "unread_urls": [],
@@ -18603,7 +18600,7 @@
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-02T10:46:51.376934+00:00",
-    "Sulawesi Utara": "2026-12-02T12:07:22.240568+00:00",
+    "Sulawesi Utara": "2026-12-02T20:34:59.706485+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
@@ -38224,15 +38221,15 @@
     "cd4945adea39ac78cfe0": {
       "post_id": 11732,
       "media_id": 11587,
-      "last_wp_digest": "ac3d4afb790ca0bf95fd8d0b8cf63b805fc6cae38e9aa24eb68d90bf06feba1b",
-      "yoast_meta_digest": "be0f36a496e9043dd96ecd316718dcd1aee343c2b5ce25f596bf5f61a966f53d",
+      "last_wp_digest": "cd6c77dfb537a6fed1696bb19beb7de99d016492be85476d4fd61569176030e9",
+      "yoast_meta_digest": "53117a300f788c2166006c2a9fd32937d7f80febfe0aa96a24cf8740fc229982",
       "status": "publish",
-      "last_payload_digest": "45751c8e8175e891126782d8a146db4a04a0217c38f847477a2f29d14941d822",
+      "last_payload_digest": "825b006875f434a9b9a898e77bad94e8772b482b694ece87a11920a050068fdf",
       "marker_key": "9f86a696e9ff46d5",
       "region": "Sulawesi Utara",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "5c8d75811c86e745",
+      "latest_key": "94aeea14a59a019a",
       "entries": [
         {
           "key": "5c8d75811c86e745",
@@ -38282,6 +38279,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "94aeea14a59a019a",
+          "identifier": "2.49.0.1.360.0.2026.12.02.20.71.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:00 WITA di sebagian wilayah Sulawesi Utara, khususnya di GEMEH, WORI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:00 WITA.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-03T03:55:00+08:00",
+          "effective": "2026-12-03T04:00:00+08:00",
+          "expires": "2026-12-03T07:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
