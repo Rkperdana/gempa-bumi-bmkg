@@ -13186,26 +13186,22 @@
       "status": "publish",
       "last_payload_digest": "c4d2fa63c738fed0d1493b6cec834714a8f5441530ed6d53338523f0180653ee",
       "marker_key": "91809b398aba4424"
-    }
-  },
-  "pending": {
+    },
     "e01b8492fe3ed97b": {
-      "key": "e01b8492fe3ed97b",
-      "identifier": "2.49.0.1.360.0.2026.12.02.14.11.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261202006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 21:15 WIB di sebagian wilayah Aceh, khususnya di BABUL MAKMUR, BABUL RAHMAH, BAKONGAN, BUKIT TUSAM, DARUL HASANAH, KLUET TENGAH, LAWE ALAS, LEUSER, LINGE, PANTAN CUACA, PENANGGALAN, PINING, SIMPANG KIRI, SURO MAKMUR, TANOH ALAS, TRUMON, TRUMON TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:35 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-02T21:05:00+07:00",
-      "effective": "2026-12-02T21:15:00+07:00",
+      "fingerprint": "8f634a628c8dcfcec83fc648d70fbb9d64cc06d7475eaff5f5971432d416e326",
+      "editorial_version": 5,
+      "province_period_key": "c6311d1d04d28db6604e",
       "expires": "2026-12-03T01:35:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11830,
+      "media_id": 11584,
+      "last_wp_digest": "5b5e6e49a669f456e9a8baf05dce41991d71a5aba7a81fcc647d7ad70adcfd51",
+      "yoast_meta_digest": "53af5c0e2112e05b72a4e9c454db7b0542bdd889ed96888e04934c5958396cc0",
+      "status": "publish",
+      "last_payload_digest": "d3d4890f98a647e0521122ecd1c89ef1dd1259ca9f564019e68f211a4894e28a",
+      "marker_key": "c6311d1d04d28db6604e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -17468,7 +17464,7 @@
     "Bengkulu": "2026-12-02T14:43:11.607490+00:00",
     "Sumatera Barat": "2026-12-02T15:03:52.723659+00:00",
     "Jawa Timur": "2026-12-02T15:02:38.206096+00:00",
-    "Aceh": "2026-12-02T14:24:26.010828+00:00",
+    "Aceh": "2026-12-02T15:12:35.218749+00:00",
     "Papua": "2026-12-02T14:32:59.809465+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
     "Riau": "2026-12-02T15:02:50.013376+00:00",
@@ -38192,15 +38188,15 @@
     "c6311d1d04d28db6604e": {
       "post_id": 11830,
       "media_id": 11584,
-      "last_wp_digest": "17c55093961fd4a032c0e10a5cd58094f2d8c54202f006f63a6a7713053a8caa",
-      "yoast_meta_digest": "8673ed33a7c0ff0ef79e6815cc739edd0fc7955631e5bc6749f7c8cfdfdf9f71",
+      "last_wp_digest": "5b5e6e49a669f456e9a8baf05dce41991d71a5aba7a81fcc647d7ad70adcfd51",
+      "yoast_meta_digest": "53af5c0e2112e05b72a4e9c454db7b0542bdd889ed96888e04934c5958396cc0",
       "status": "publish",
-      "last_payload_digest": "8a61fe3b374918ffcff9f6178c5dafb068e6b6ecf0ddc44897de97e024fcfa01",
+      "last_payload_digest": "d3d4890f98a647e0521122ecd1c89ef1dd1259ca9f564019e68f211a4894e28a",
       "marker_key": "c6311d1d04d28db6604e",
       "region": "Aceh",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "0c8856c38026c39d",
+      "latest_key": "e01b8492fe3ed97b",
       "entries": [
         {
           "key": "0c8856c38026c39d",
@@ -38218,6 +38214,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "e01b8492fe3ed97b",
+          "identifier": "2.49.0.1.360.0.2026.12.02.14.11.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261202006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 21:15 WIB di sebagian wilayah Aceh, khususnya di BABUL MAKMUR, BABUL RAHMAH, BAKONGAN, BUKIT TUSAM, DARUL HASANAH, KLUET TENGAH, LAWE ALAS, LEUSER, LINGE, PANTAN CUACA, PENANGGALAN, PINING, SIMPANG KIRI, SURO MAKMUR, TANOH ALAS, TRUMON, TRUMON TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:35 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-02T21:05:00+07:00",
+          "effective": "2026-12-02T21:15:00+07:00",
+          "expires": "2026-12-03T01:35:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
