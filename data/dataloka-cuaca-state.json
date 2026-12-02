@@ -13683,17 +13683,17 @@
     }
   },
   "pending": {
-    "3a3f53a4887225f6": {
-      "key": "3a3f53a4887225f6",
-      "identifier": "2.49.0.1.360.0.2026.12.02.16.62.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202006_alert.xml",
+    "a4c0b7c2e8afe19c": {
+      "key": "a4c0b7c2e8afe19c",
+      "identifier": "2.49.0.1.360.0.2026.12.02.17.16.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202006_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 22:10 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANAMA TINGANG, KAPUAS TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-02T22:00:00+07:00",
-      "effective": "2026-12-02T22:10:00+07:00",
-      "expires": "2026-12-03T00:30:00+07:00",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 00:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BELITANG, BELITANG III, BELITANG JAYA, BETUNG, BUAY MADANG, BUAY MADANG TIMUR, BUAY PEMUKA BANGSA RAJA, BUAY PEMUKA PELIUNG, CENGAL, KELUANG, MESUJI MAKMUR, PULAU RIMAU, SUAK TAPEH, TANJUNG LAGO, TUNGKAL ILIR, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-02T23:30:00+07:00",
+      "effective": "2026-12-03T00:00:00+07:00",
+      "expires": "2026-12-03T03:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -17986,11 +17986,7 @@
     "3a3f53a4887225f6": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T00:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "5eb6890690e13c77fdaac247b8df039e5250a940ffb5ea7819c66cdd70e9fe58",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 6,
-      "last_attempt_at": "2026-12-02T17:22:14.042764+00:00"
+      "reason": "expired"
     },
     "86f765aad0123fed": {
       "region": "Sumatera Barat",
@@ -18021,10 +18017,16 @@
       "region": "Jawa Tengah",
       "expires": "2026-12-03T00:00:00+07:00",
       "reason": "expired"
+    },
+    "fc0424351cf1b845": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-03T01:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261202007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202007_alert.xml"
   ],
   "last_checked_at": "2026-12-02T17:02:13.111428+00:00",
   "last_served": {
