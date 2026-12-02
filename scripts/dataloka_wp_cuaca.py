@@ -778,7 +778,11 @@ def verify_current(entry):
         listing = web_listing(fetch_web(NOWCAST_WEB))
         if entry["url"] not in listing:
             raise AlertChanged("Website bulletin no longer active")
-        current = parse_web_alert(fetch_web(entry["url"]), entry["url"], listing[entry["url"]], dt.datetime.now(UTC))
+        raw = fetch_web(entry["url"])
+        try:
+            current = parse_web_alert(raw, entry["url"], listing[entry["url"]], dt.datetime.now(UTC))
+        except ValueError as exc:
+            raise AlertChanged(str(exc)) from exc
         if fingerprint(current) != fingerprint(entry):
             raise AlertChanged("BMKG website bulletin changed")
         return
@@ -865,8 +869,8 @@ def process(entries, mode, now=None, wp=None, state=None):
             groups,
             key=lambda item: (
                 served.get(item[1][0]["region"], 0),
-                last_served.get(item[1][0]["region"], ""),
                 min(instant(e["expires"]) for e in item[1]),
+                last_served.get(item[1][0]["region"], ""),
                 item[0],
             ),
         )

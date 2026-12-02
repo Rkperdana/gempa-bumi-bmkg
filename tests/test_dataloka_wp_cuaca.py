@@ -95,6 +95,27 @@ class WeatherTests(unittest.TestCase):
                 now - dt.timedelta(minutes=30), [])]):
             self.assertEqual(pub.fetch_rss(), old)
 
+    def test_changed_web_alert_does_not_block_remaining_queue(self):
+        entry = dict(example(), source="bmkg-website")
+        entry["url"] = pub.NOWCAST_WEB + "/35"
+        with (mock.patch.object(pub, "fetch_web", return_value="bulletin"),
+              mock.patch.object(pub, "web_listing", return_value={entry["url"]: ("Jawa Timur", None, None)}),
+              mock.patch.object(pub, "parse_web_alert", side_effect=ValueError("BMKG website bulletin is not currently active"))):
+            with self.assertRaises(pub.AlertChanged):
+                pub.verify_current(entry)
+        other = dict(example(), key="other-alert", region="Jawa Tengah")
+        state = {"version": 1, "alerts": {}}
+        wp = DummyWP()
+        original_save = wp.save
+        def save(payload, ledger, status, marker, event=None):
+            if event.get("source") == "bmkg-website":
+                raise pub.AlertChanged("Website bulletin changed")
+            return original_save(payload, ledger, status, marker, event)
+        wp.save = save
+        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        self.assertEqual(process([entry, other], "live", now, wp, state), 1)
+        self.assertEqual(len(wp.calls), 1)
+
     def test_web_fallback_matches_list_and_detail(self):
         now = dt.datetime(2026, 12, 2, 4, 30, tzinfo=UTC)
         url = pub.NOWCAST_WEB + "/35"
