@@ -472,6 +472,53 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(checkpoint.call_count, 2)
         write.assert_called_once()
 
+    def test_cap_transport_id_change_does_not_change_verified_warning(self):
+        original = example()
+        changed_id = dict(original, identifier="new transport identifier")
+        self.assertNotEqual(fingerprint(original), fingerprint(changed_id))
+        self.assertEqual(pub.verification_fingerprint(original),
+                         pub.verification_fingerprint(changed_id))
+        self.assertNotEqual(pub.verification_fingerprint(original),
+                            pub.verification_fingerprint(dict(changed_id, description="changed facts")))
+
+    def test_existing_period_recovers_committed_update_after_http_500(self):
+        wp = pub.WeatherWordPress("example", "not-a-secret")
+        entry = example()
+        key = pub.province_period_key(entry)
+        payload = article(entry, key)
+        published = {"id": 321, "status": "publish", "slug": payload["slug"],
+                     "content": {"raw": payload["content"]},
+                     "title": {"raw": payload["title"]}, "meta": payload["yoast_meta"],
+                     "featured_media": 456}
+        previous = dict(published, content={"raw": "old content"})
+        state = {}
+        checkpoint = mock.Mock()
+        with (mock.patch.object(wp, "by_id", side_effect=[previous, published]),
+              mock.patch.object(wp, "save", side_effect=RuntimeError("HTTP 500")) as save):
+            mapping = pub.save_existing_weather_period(
+                wp, payload, {"post_id": 321, "media_id": 456}, state,
+                key, key, entry, checkpoint)
+        self.assertEqual(mapping["status"], "publish")
+        self.assertEqual(state["draft_intents"][key], [pub.draft_snapshot(payload, 456)])
+        checkpoint.assert_called_once()
+        save.assert_called_once()
+
+    def test_existing_period_preserves_unverified_editor_change(self):
+        wp = pub.WeatherWordPress("example", "not-a-secret")
+        entry = example()
+        key = pub.province_period_key(entry)
+        payload = article(entry, key)
+        edited = {"id": 321, "status": "publish", "slug": payload["slug"],
+                  "content": {"raw": payload["content"] + "human edit"},
+                  "title": {"raw": payload["title"]}, "meta": payload["yoast_meta"],
+                  "featured_media": 456}
+        with (mock.patch.object(wp, "by_id", return_value=edited),
+              mock.patch.object(wp, "save", side_effect=pub.EditorialConflict("human edit"))):
+            with self.assertRaises(pub.EditorialConflict):
+                pub.save_existing_weather_period(
+                    wp, payload, {"post_id": 321, "media_id": 456}, {},
+                    key, key, entry, mock.Mock())
+
     def test_timeout_draft_post_recovers_only_identical_slug_and_content(self):
         wp = pub.WeatherWordPress("example", "not-a-secret")
         entry = example()
