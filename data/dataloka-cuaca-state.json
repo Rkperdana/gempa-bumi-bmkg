@@ -12835,6 +12835,19 @@
       "status": "publish",
       "last_payload_digest": "1c84a6c78491bf4579933cbf086a22fe2af6894ce6fc43019e2082f9ef346ea9",
       "marker_key": "eeba28eea7214526e4e6"
+    },
+    "bf9865f75265e82b": {
+      "fingerprint": "16bb639f96f84d2ddb4404063fe4609d1b89171ccd36ea7bb1aeb51c43150ee6",
+      "editorial_version": 5,
+      "province_period_key": "083b7e51c7b61a08721f",
+      "expires": "2026-12-03T00:00:00+09:00",
+      "post_id": 11815,
+      "media_id": 11578,
+      "last_wp_digest": "d90c451b1686b02d532dca5c1db7fbd5dfbd5edbbc547759aa8d2404127c297e",
+      "yoast_meta_digest": "e2afe9483670cb1d46815531a6667c3cbb8d35bf3b6d3d586767636bedd25a8b",
+      "status": "publish",
+      "last_payload_digest": "dc811839de499ef8341d5e398cdc7240228cc4e4a89df335d6a3e4fb90fcc75b",
+      "marker_key": "083b7e51c7b61a08721f"
     }
   },
   "pending": {
@@ -12895,22 +12908,6 @@
       "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 22:30 WIT di sebagian wilayah Papua, khususnya di KAISENAR, SENGGI, WEB. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:00 WIT.",
       "region": "Papua",
       "issued": "2026-12-02T22:20:00+09:00",
-      "effective": "2026-12-02T22:30:00+09:00",
-      "expires": "2026-12-03T00:00:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "bf9865f75265e82b": {
-      "key": "bf9865f75265e82b",
-      "identifier": "2.49.0.1.360.0.2026.12.02.13.82.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261202004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 22:30 WIT di sebagian wilayah Maluku Utara, khususnya di IBU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:00 WIT.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-02T22:00:00+09:00",
       "effective": "2026-12-02T22:30:00+09:00",
       "expires": "2026-12-03T00:00:00+09:00",
       "severity": "Moderate",
@@ -17191,7 +17188,7 @@
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
     "Banten": "2026-12-02T08:56:02.815760+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
-    "Maluku Utara": "2026-12-02T07:26:44.631092+00:00",
+    "Maluku Utara": "2026-12-02T14:03:17.163796+00:00",
     "Maluku": "2026-12-02T11:46:39.179527+00:00",
     "Jambi": "2026-12-02T12:07:09.074205+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
@@ -37425,19 +37422,51 @@
         }
       ],
       "editorial_version": 5
+    },
+    "083b7e51c7b61a08721f": {
+      "post_id": 11815,
+      "media_id": 11578,
+      "last_wp_digest": "d90c451b1686b02d532dca5c1db7fbd5dfbd5edbbc547759aa8d2404127c297e",
+      "yoast_meta_digest": "e2afe9483670cb1d46815531a6667c3cbb8d35bf3b6d3d586767636bedd25a8b",
+      "status": "publish",
+      "last_payload_digest": "dc811839de499ef8341d5e398cdc7240228cc4e4a89df335d6a3e4fb90fcc75b",
+      "marker_key": "083b7e51c7b61a08721f",
+      "region": "Maluku Utara",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "bf9865f75265e82b",
+      "entries": [
+        {
+          "key": "bf9865f75265e82b",
+          "identifier": "2.49.0.1.360.0.2026.12.02.13.82.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261202004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 22:30 WIT di sebagian wilayah Maluku Utara, khususnya di IBU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:00 WIT.",
+          "region": "Maluku Utara",
+          "issued": "2026-12-02T22:00:00+09:00",
+          "effective": "2026-12-02T22:30:00+09:00",
+          "expires": "2026-12-03T00:00:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "083b7e51c7b61a08721f": [
+    "24c052be7c167f18c4ce": [
       {
-        "digest": "d90c451b1686b02d532dca5c1db7fbd5dfbd5edbbc547759aa8d2404127c297e",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Maluku Utara, Malam (2 Desember 2026)",
+        "digest": "5284a8c15337b7a364c8d6575e1bd67328ba15f334deb9982010c202598942a9",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Malam (2 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 2 Desember 2026 malam. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 2 Desember 2026 malam. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.00 WIT."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   }
