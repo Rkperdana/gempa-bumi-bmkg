@@ -1,4 +1,4 @@
-name: Dataloka | Audit konflik cuaca 11762
+name: Dataloka | Rekonsiliasi draf cuaca 11762
 on:
   push:
     branches: [main]
@@ -6,31 +6,76 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: dataloka-nowcast-only
+  cancel-in-progress: true
 jobs:
-  inspect:
+  recover:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      actions: write
     env:
+      BMKG_NOWCAST_AUTHORIZED: 'true'
       WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
       WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Inspect existing post without writes
+      - name: Reconcile only the confirmed bot-owned draft
         run: |
           PYTHONPATH=scripts python - <<'PY'
-          import os, json
-          from dataloka_wp_gempa import WordPress
-          from dataloka_wp_cuaca import load_state, article, province_period_key
-          wp = WordPress(os.environ["WP_USERNAME"], os.environ["WP_APP_PASSWORD"])
+          import os, re, datetime as dt, html
+          from dataloka_wp_cuaca import (WeatherWordPress, load_state, write_state, article,
+              province_period_key, period_details, active, verify_current, fingerprint, EDITORIAL_VERSION, UTC, MARKER)
+          wp = WeatherWordPress(os.environ["WP_USERNAME"], os.environ["WP_APP_PASSWORD"])
+          state = load_state()
+          entry = state.get("pending", {}).get("f4745d9df61d2773")
+          if not entry:
+              print("No matching pending alert; nothing to do")
+              raise SystemExit(0)
+          if not active(entry, dt.datetime.now(UTC)):
+              print("Alert expired; not publishing")
+              raise SystemExit(0)
+          verify_current(entry)
           post = wp.by_id(11762)
           raw = post.get("content", {}).get("raw", "")
-          state = load_state()
-          pending = [x for x in state.get("pending", {}).values() if x["region"] == "Kalimantan Tengah"]
-          print(json.dumps({"id": post.get("id"), "status": post.get("status"), "slug": post.get("slug"), "title": post.get("title", {}).get("raw"), "media": post.get("featured_media"), "marker": "dataloka-nowcast:" in raw, "pending": len(pending)}, ensure_ascii=False))
-          if pending:
-              payload = article(pending)
-              print(json.dumps({"expected_slug": payload["slug"], "expected_title": payload["title"], "matching_content_without_marker": raw.split("<!-- dataloka-nowcast:")[0].strip() == payload["content"].split("<!-- dataloka-nowcast:")[0].strip()}, ensure_ascii=False))
+          title = html.unescape(post.get("title", {}).get("raw", ""))
+          markers = re.findall(r"<!--\s*dataloka-nowcast:([a-f0-9]{16})\s*-->", raw)
+          expected = article(entry)
+          assert post.get("status") == "draft", "Not a draft"
+          assert post.get("slug") == expected["slug"], "Slug mismatch"
+          assert title == "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Malam (2 Desember 2026)", "Title mismatch"
+          assert len(markers) == 1, "Invalid bot marker"
+          marker_key = markers[0]
+          old = state.get("skipped", {}).get(marker_key, {})
+          assert old.get("region") == "Kalimantan Tengah" and old.get("reason") in ("withdrawn", "BMKG revised or expired this alert"), "Prior marker not reconciled with ledger"
+          assert int(post.get("featured_media") or 0) > 0, "Missing image"
+          payload = article(entry, marker_key)
+          ledger = wp._mapping(post, payload)
+          ledger["bot_previous_titles"] = [title]
+          group = province_period_key(entry)
+          assert not state.get("province_periods", {}).get(group), "Canonical record already exists"
+          wp.current_alert = entry
+          mapping = wp.save(payload, ledger, "publish", MARKER + marker_key, event=dict(entry, province_period_key=group))
+          day, period = period_details(entry)
+          state.setdefault("province_periods", {})[group] = dict(mapping, marker_key=marker_key, region=entry["region"], day=day.isoformat(), period=period, latest_key=entry["key"], entries=[entry], editorial_version=EDITORIAL_VERSION)
+          state["alerts"][entry["key"]] = dict(mapping, marker_key=marker_key, fingerprint=fingerprint(entry), editorial_version=EDITORIAL_VERSION, province_period_key=group, expires=entry["expires"])
+          state["pending"].pop(entry["key"], None)
+          state["skipped"].pop(entry["key"], None)
+          state.setdefault("last_served", {})[entry["region"]] = dt.datetime.now(UTC).isoformat()
+          write_state(state)
+          print("VERIFIED PUBLISHED", mapping["post_id"], mapping["status"])
           PY
+      - name: Persist verified ledger
+        run: bash scripts/save-cuaca-state.sh
+      - name: Resume normal keeper
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dataloka-wp-cuaca-keeper.yml --ref main --repo "$GITHUB_REPOSITORY"
