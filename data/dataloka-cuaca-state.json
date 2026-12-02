@@ -12679,6 +12679,19 @@
       "status": "publish",
       "last_payload_digest": "f1ef031dc56c3fec24fe79c96cc6558cbb526dbb19ddee879e9c7e02faf10534",
       "marker_key": "4bcedb344390840a4d73"
+    },
+    "dc55501308d902c4": {
+      "fingerprint": "738b95f9afc0ac85623ec2f1428ae99408f88eaf2673ee832525bf2a811bf94b",
+      "editorial_version": 5,
+      "province_period_key": "2a99024f909ab4243281",
+      "expires": "2026-12-02T21:30:00+07:00",
+      "post_id": 11784,
+      "media_id": 11578,
+      "last_wp_digest": "99036694f8ae7698d0871157d7e6ccb63f3c986a35dfad3071858b7b0dc66325",
+      "yoast_meta_digest": "66e0e53f419a4bbf5ebae4325a56082fc539da7bc49842734d698034ac0922c5",
+      "status": "publish",
+      "last_payload_digest": "083029032e4aae0367cabe2adb136579f23a9393efb47b5589eee5ce25c221fc",
+      "marker_key": "11f9d32600de9f0a"
     }
   },
   "pending": {
@@ -12693,22 +12706,6 @@
       "issued": "2026-12-02T19:22:00+07:00",
       "effective": "2026-12-02T19:32:00+07:00",
       "expires": "2026-12-03T00:53:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "dc55501308d902c4": {
-      "key": "dc55501308d902c4",
-      "identifier": "2.49.0.1.360.0.2026.12.02.12.13.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:30 WIB di sebagian wilayah Sumatera Barat, khususnya di AMPEK NAGARI, BATANG ANAI, BATANG KAPAS, BUNGUS TELUK KABUNG, ENAM LINGKUNG, KINALI, KURANJI, LUBUK ALUNG, LUBUK BEGALUNG, LUBUK KILANGAN, LUHAK NAN DUO, NANGGALO, PADANG BARAT, PADANG SELATAN, PADANG TIMUR, PADANG UTARA, PAUH, SINTUAK TOBOH GADANG, SUTERA, TANJUNG MUTIARA, ULAKAN TAPAKIH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 21:30 WIB.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-02T19:20:00+07:00",
-      "effective": "2026-12-02T19:30:00+07:00",
-      "expires": "2026-12-02T21:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -16878,6 +16875,15 @@
       "region": "Kep. Riau",
       "expires": "2026-12-02T20:12:00+07:00",
       "reason": "expired"
+    },
+    "f4745d9df61d2773": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "2d01a660e1a0ef598635b963794562458a0bf714c96514dd95f3166332255021",
+      "detail": "Post 11762 has no matching verified weather draft intent",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T13:12:19.425816+00:00"
     }
   },
   "unread_urls": [
@@ -16894,7 +16900,7 @@
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
     "Kalimantan Utara": "2026-12-01T08:42:34.067667+00:00",
     "Bengkulu": "2026-12-02T10:56:45.946578+00:00",
-    "Sumatera Barat": "2026-12-02T13:00:08.412205+00:00",
+    "Sumatera Barat": "2026-12-02T13:12:37.060313+00:00",
     "Jawa Timur": "2026-12-02T13:02:53.164621+00:00",
     "Aceh": "2026-12-02T12:16:40.299420+00:00",
     "Papua": "2026-12-02T08:46:20.749474+00:00",
@@ -36750,15 +36756,15 @@
     "2a99024f909ab4243281": {
       "post_id": 11784,
       "media_id": 11578,
-      "last_wp_digest": "8fc8e981b777861084985fb48433a07418cf34be016138b85a90b7c4ee2320dd",
-      "yoast_meta_digest": "81a121c44eb9fc76a40c00be28bee01fd3bb0ad4993a1b3d0844e2ef21df0928",
+      "last_wp_digest": "99036694f8ae7698d0871157d7e6ccb63f3c986a35dfad3071858b7b0dc66325",
+      "yoast_meta_digest": "66e0e53f419a4bbf5ebae4325a56082fc539da7bc49842734d698034ac0922c5",
       "status": "publish",
-      "last_payload_digest": "e3713b2fbfdb224deecfa0186d577417d0662eb9b89169e9966d9e79c6ae8094",
+      "last_payload_digest": "083029032e4aae0367cabe2adb136579f23a9393efb47b5589eee5ce25c221fc",
       "marker_key": "11f9d32600de9f0a",
       "region": "Sumatera Barat",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "11f9d32600de9f0a",
+      "latest_key": "dc55501308d902c4",
       "entries": [
         {
           "key": "11f9d32600de9f0a",
@@ -36776,6 +36782,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "dc55501308d902c4",
+          "identifier": "2.49.0.1.360.0.2026.12.02.12.13.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:30 WIB di sebagian wilayah Sumatera Barat, khususnya di AMPEK NAGARI, BATANG ANAI, BATANG KAPAS, BUNGUS TELUK KABUNG, ENAM LINGKUNG, KINALI, KURANJI, LUBUK ALUNG, LUBUK BEGALUNG, LUBUK KILANGAN, LUHAK NAN DUO, NANGGALO, PADANG BARAT, PADANG SELATAN, PADANG TIMUR, PADANG UTARA, PAUH, SINTUAK TOBOH GADANG, SUTERA, TANJUNG MUTIARA, ULAKAN TAPAKIH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 21:30 WIB.",
+          "region": "Sumatera Barat",
+          "issued": "2026-12-02T19:20:00+07:00",
+          "effective": "2026-12-02T19:30:00+07:00",
+          "expires": "2026-12-02T21:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -36928,5 +36950,18 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {}
+  "draft_intents": {
+    "60c97247240e01168809": [
+      {
+        "digest": "07ce9017eff4ef2fe2aa85dd95f7cb7c86bda2cef2e4b83f8a98b99f3298d6c2",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Bengkulu, Malam (2 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 2 Desember 2026 malam. Sebanyak 52 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.53 WIB."
+        },
+        "media_id": null
+      }
+    ]
+  }
 }
