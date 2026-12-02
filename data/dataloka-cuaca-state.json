@@ -14525,6 +14525,19 @@
       "status": "publish",
       "last_payload_digest": "92768023d6832a92b1f6e209af83ec7ce7c37fc8d161322b83fe495bf6fb1bf1",
       "marker_key": "f832e0096dc677142f4e"
+    },
+    "600f6b6df6e3a915": {
+      "fingerprint": "a16b584471b3a57dc9e14e1522acad49f555b71f3ac27d232ff6d65b0bd353cf",
+      "editorial_version": 5,
+      "province_period_key": "3202d5c324e13b602946",
+      "expires": "2026-12-03T07:00:00+07:00",
+      "post_id": 12044,
+      "media_id": 11609,
+      "last_wp_digest": "df579f6e30e385582d2417e499e645373546371d35db39a30d727a5d4f12a98b",
+      "yoast_meta_digest": "a429071c429142c92f7f6bb6e28945dc47f5cbdcf97e13a1c482912f16c78430",
+      "status": "publish",
+      "last_payload_digest": "1aed2ecf6c309a0527e2404c823d2567113267786e9781f63802c07924fa19c7",
+      "marker_key": "3202d5c324e13b602946"
     }
   },
   "pending": {
@@ -14571,23 +14584,6 @@
       "issued": "2026-12-03T05:05:00+07:00",
       "effective": "2026-12-03T05:15:00+07:00",
       "expires": "2026-12-03T07:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-03T06:00:00+07:00"
-    },
-    "600f6b6df6e3a915": {
-      "key": "600f6b6df6e3a915",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.16.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SUGIHAN, MESUJI MAKMUR, PANGKALAN LAMPAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:00 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-03T04:30:00+07:00",
-      "effective": "2026-12-03T05:00:00+07:00",
-      "expires": "2026-12-03T07:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19160,7 +19156,7 @@
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
-    "Sumatera Selatan": "2026-12-02T23:15:21.519019+00:00",
+    "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
     "Gorontalo": "2026-12-02T10:57:23.181655+00:00",
     "Sulawesi Tenggara": "2026-12-02T23:15:46.829331+00:00",
     "Kalimantan Timur": "2026-12-02T17:22:29.963252+00:00",
@@ -41678,19 +41674,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "3202d5c324e13b602946": {
+      "post_id": 12044,
+      "media_id": 11609,
+      "last_wp_digest": "df579f6e30e385582d2417e499e645373546371d35db39a30d727a5d4f12a98b",
+      "yoast_meta_digest": "a429071c429142c92f7f6bb6e28945dc47f5cbdcf97e13a1c482912f16c78430",
+      "status": "publish",
+      "last_payload_digest": "1aed2ecf6c309a0527e2404c823d2567113267786e9781f63802c07924fa19c7",
+      "marker_key": "3202d5c324e13b602946",
+      "region": "Sumatera Selatan",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "600f6b6df6e3a915",
+      "entries": [
+        {
+          "key": "600f6b6df6e3a915",
+          "identifier": "2.49.0.1.360.0.2026.12.02.23.16.008",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202008_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SUGIHAN, MESUJI MAKMUR, PANGKALAN LAMPAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:00 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-03T04:30:00+07:00",
+          "effective": "2026-12-03T05:00:00+07:00",
+          "expires": "2026-12-03T07:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-03T06:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "3202d5c324e13b602946": [
+    "a0808b039be7168da819": [
       {
-        "digest": "df579f6e30e385582d2417e499e645373546371d35db39a30d727a5d4f12a98b",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Pagi (3 Desember 2026)",
+        "digest": "6c9ac1e66c6690c352df5d42f5df7438fb69b68aa4db5716e65994e5330814eb",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Utara, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 3 Desember 2026 pagi. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 3 Desember 2026 pagi. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 08.00 WITA."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   }
