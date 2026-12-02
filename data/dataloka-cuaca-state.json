@@ -14296,6 +14296,22 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "f208a070bf989a6c": {
+      "key": "f208a070bf989a6c",
+      "identifier": "2.49.0.1.360.0.2026.12.02.21.12.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Utara, khususnya di AEK KUASAN, AEK KUO, AEK LEDONG, AEK NATAS, DOLOK MERAWAN, KUALUH HILIR, KUALUH HULU, KUALUH LEIDONG, KUALUH SELATAN, NA IX - X, PULAU RAKYAT, PULAU-PULAU BATU, SEI KEPAYANG, SEI KEPAYANG TIMUR, SIPISPIS, TEBING SYAHBANDAR, TEBING TINGGI, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-03T04:30:00+07:00",
+      "effective": "2026-12-03T05:00:00+07:00",
+      "expires": "2026-12-03T08:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -18734,12 +18750,20 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-03T05:30:00+08:00",
       "reason": "expired"
+    },
+    "9438ae6b3c9b8a98": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-03T05:00:00+07:00",
+      "reason": "expired"
+    },
+    "edba10f56772c7f1": {
+      "region": "Jambi",
+      "expires": "2026-12-03T05:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml"
-  ],
-  "last_checked_at": "2026-12-02T21:44:42.475637+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-02T22:04:42.048388+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T19:25:15.550320+00:00",
