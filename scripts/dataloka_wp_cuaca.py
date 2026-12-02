@@ -535,15 +535,22 @@ class WeatherWordPress(WordPress):
         return True
 
     def cover_image(self, entry):
-        from dataloka_cuaca_image import render, select_photo
-        name = "dataloka-cuaca-" + entry.get("province_period_key", entry["key"])
-        if display_region(entry) != entry["region"]:
-            name += "-jabodetabek"
+        from dataloka_cuaca_image import render, select_photo, select_photo_name
+        selected = select_photo_name(entry)
+        if selected:
+            # Six reusable photographs, independent of source and publication date.
+            name = "dataloka-cuaca-foto-v2-" + Path(selected).stem
+        else:
+            name = "dataloka-cuaca-" + entry.get("province_period_key", entry["key"])
+            if display_region(entry) != entry["region"]:
+                name += "-jabodetabek"
         found = self.call("GET", "media", {
             "slug": name, "context": "edit", "per_page": 2})
         if found:
             return int(found[0]["id"])
         photo = select_photo(entry)
+        if selected and photo is None:
+            raise ValueError("Latest weather photo asset missing or invalid; refusing legacy cover")
         jpg = photo if photo is not None else render(entry)
         req = urllib.request.Request(
             "https://dataloka.id/wp-json/wp/v2/media",
@@ -560,9 +567,11 @@ class WeatherWordPress(WordPress):
         media_id = int(item["id"])
         copy = media_copy(entry)
         if photo is not None:
-            copy["caption"] = "Ilustrasi hujan lebat dan petir. Gambar: Dataloka.id/AI."
-            copy["title"] = copy["caption"]
-            copy["alt_text"] = f"Ilustrasi cuaca ekstrem untuk peringatan dini BMKG {display_region(entry)}"
+            # Generic metadata is accurate when this media is reused by multiple cities.
+            label = selected.removesuffix(".jpg").split("-", 2)[-1].replace("-", " ")
+            copy["caption"] = f"Ilustrasi {label}. Gambar: Dataloka.id/AI."
+            copy["title"] = f"Ilustrasi {label}"
+            copy["alt_text"] = f"Ilustrasi {label}, bukan foto kejadian aktual."
         self.call("POST", f"media/{media_id}", payload=copy)
         return media_id
 
@@ -1032,6 +1041,71 @@ def cleanup_existing_featured(wp, state=None):
     return 0
 
 
+def repair_today_website_covers(wp, state=None, now=None, maximum=2):
+    """One-time, bounded repair of today's website-fallback covers.
+
+    Keep the current article template, content, SEO, tags and permalinks.
+    Never overwrite an editor's cover or touch historical CAP articles.
+    """
+    from dataloka_cuaca_image import select_photo_name
+    now = now or dt.datetime.now(UTC)
+    if now.astimezone(WIB).date() != dt.date(2026, 12, 2):
+        return 0
+    persistent = state is None
+    state = load_state() if persistent else state
+    if state.get("pending"):
+        return 0  # Active warnings take priority over image maintenance.
+    repaired = 0
+    for group_key, record in state.get("province_periods", {}).items():
+        if repaired >= maximum:
+            break
+        if record.get("day") != "2026-12-02" or record.get("cover_style") in ("photo-v2", "editorial-protected"):
+            continue
+        entries = record.get("entries") or []
+        if not entries or not record.get("post_id") or not record.get("media_id"):
+            continue
+        entry = max(entries, key=lambda e: instant(e["issued"]))
+        if entry.get("source") != "bmkg-website" or not select_photo_name(entry):
+            continue
+        post_id = record["post_id"]
+        post = wp.by_id(post_id)
+        raw = post.get("content", {}).get("raw", "")
+        marker = MARKER + record.get("marker_key", "")
+        if (post.get("status") != "publish" or not record.get("marker_key")
+                or marker not in raw or hash_value(raw) != record.get("last_wp_digest")
+                or int(post.get("featured_media") or 0) != int(record["media_id"])):
+            print(f"SKIP cover repair: editorial protection on post {post_id}", flush=True)
+            record["cover_style"] = "editorial-protected"
+            continue
+        new_id = wp.cover_image(dict(entry, province_period_key=group_key))
+        if new_id != int(record["media_id"]):
+            # Verify again after media lookup/upload to prevent a concurrent editor change.
+            current = wp.by_id(post_id)
+            if (current.get("modified_gmt") != post.get("modified_gmt")
+                    or current.get("content") != post.get("content")
+                    or current.get("featured_media") != post.get("featured_media")):
+                print(f"SKIP cover repair: concurrent edit on post {post_id}", flush=True)
+                continue
+            wp.call("POST", f"posts/{post_id}", payload={"featured_media": new_id})
+            confirmed = wp.by_id(post_id)
+            if (int(confirmed.get("featured_media") or 0) != int(new_id)
+                    or confirmed.get("status") != "publish"
+                    or hash_value(confirmed.get("content", {}).get("raw", "")) != record["last_wp_digest"]):
+                raise RuntimeError(f"Cover repair verification failed for post {post_id}")
+        record["media_id"] = new_id
+        record["cover_style"] = "photo-v2"
+        for alert in state.get("alerts", {}).values():
+            if alert.get("post_id") == post_id:
+                alert["media_id"] = new_id
+        if persistent:
+            write_state(state)
+        repaired += 1
+        print(f"VERIFIED cover repair: post {post_id}, media {new_id}", flush=True)
+    if persistent:
+        write_state(state)
+    return repaired
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--mode", choices=("fixture", "dry-run", "collect", "publish-queue", "live"),
@@ -1082,6 +1156,8 @@ def main():
     count = process(None, "live", wp=wp)
     # Historical maintenance is deliberately excluded from the real-time path.
     print(f"{count} weather alerts processed in {args.mode} mode")
+    if args.mode == "publish-queue" and count == 0:
+        repair_today_website_covers(wp)
 
 
 if __name__ == "__main__":

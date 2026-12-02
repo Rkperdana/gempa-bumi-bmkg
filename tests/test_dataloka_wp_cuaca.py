@@ -548,6 +548,17 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(len(photo_candidates(dict(entry, region="Jakarta"))), 6)
         self.assertIsNone(select_photo(dict(entry, event="Angin Kencang")))
 
+    def test_website_weather_uses_same_photo_collection(self):
+        from dataloka_cuaca_image import photo_candidates, select_photo, select_photo_name, PHOTO_NAMES
+        entry = dict(example(), source="bmkg-website", event="Hujan Sedang hingga Lebat",
+                     description="Hujan dapat disertai kilat/petir.", region="Jawa Barat",
+                     province_period_key="stable-period")
+        self.assertEqual(len(photo_candidates(entry)), 4)
+        self.assertIn(select_photo_name(entry), PHOTO_NAMES)
+        self.assertEqual(select_photo(entry), select_photo(dict(entry, source="cap", event="Hujan Lebat dan Petir")))
+        self.assertNotIn(PHOTO_NAMES[5], photo_candidates(dict(entry, description="Hujan sedang.")))
+        self.assertEqual(len(photo_candidates(dict(entry, region="Jabodetabek"))), 6)
+
     def test_weather_photo_missing_falls_back_to_original(self):
         from dataloka_cuaca_image import select_photo
         entry = dict(example(), event="Hujan Lebat dan Petir")

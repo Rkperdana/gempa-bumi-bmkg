@@ -58,23 +58,36 @@ PHOTO_NAMES = (
 
 def photo_candidates(alert):
     from dataloka_wp_cuaca import display_region
-    if str(alert.get("event", "")).strip().casefold() != "hujan lebat dan petir":
+    event = str(alert.get("event", "")).strip().casefold()
+    # The official website describes the phenomenon in the bulletin text,
+    # whereas CAP supplies a more specific event label.
+    website = alert.get("source") == "bmkg-website"
+    if event != "hujan lebat dan petir" and not (website and "hujan" in event):
         return ()
-    # Two photographs show Monas: do not associate them with other provinces.
     region = display_region(alert).strip().casefold()
-    if region in ("jakarta", "dki jakarta", "jabodetabek"):
-        return PHOTO_NAMES
-    return tuple(name for i, name in enumerate(PHOTO_NAMES) if i not in (1, 4))
+    thunder = event == "hujan lebat dan petir" or (
+        website and any(word in str(alert.get("description", "")).casefold()
+                        for word in ("petir", "kilat")))
+    # Two photographs show Monas; thunder photos require a thunder warning.
+    return tuple(name for idx, name in enumerate(PHOTO_NAMES)
+                 if (region in ("jakarta", "dki jakarta", "jabodetabek") or idx not in (1, 4))
+                 and (thunder or idx not in (1, 5)))
 
-def select_photo(alert):
+def select_photo_name(alert):
     from dataloka_wp_cuaca import province_period_key
     candidates = photo_candidates(alert)
     if not candidates:
         return None
     key = alert.get("province_period_key") or province_period_key(alert)
-    # Stable random choice across retries of the same province/date/period.
+    # Stable rotation across provinces and periods.
     index = int(hashlib.sha256(key.encode("utf-8")).hexdigest(), 16) % len(candidates)
-    name = candidates[index]
+    return candidates[index]
+
+
+def select_photo(alert):
+    name = select_photo_name(alert)
+    if not name:
+        return None
     try:
         raw = (PHOTO_DIR / name).read_bytes()
         if not 0 < len(raw) < 500_000:
