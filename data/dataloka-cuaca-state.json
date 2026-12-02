@@ -14551,6 +14551,19 @@
       "status": "publish",
       "last_payload_digest": "83cbb363065dceb36ebe1acd125fe278f83bb51eef0e45cc25b7c3683bafedaf",
       "marker_key": "a0808b039be7168da819"
+    },
+    "2649186606877dec": {
+      "fingerprint": "3e8498976f5be3f40e6ed7fe5a118599e2001df42902b80b7706aab91bb3a0c6",
+      "editorial_version": 5,
+      "province_period_key": "71bece599542b38901ec",
+      "expires": "2026-12-03T08:10:00+08:00",
+      "post_id": 12048,
+      "media_id": 11587,
+      "last_wp_digest": "4638fa61930db6e9b676498060de17ac7910462b83e3b0373ea6a74cb3173bdf",
+      "yoast_meta_digest": "a8cf8d452d9890dd0991eb2dd03902f0c0f1af10aa7fef05487a83793ec442a8",
+      "status": "publish",
+      "last_payload_digest": "ba02b6a778b267641f28a42166bd8c1021a3092cc1300aa0ed5275d3faa2f35d",
+      "marker_key": "71bece599542b38901ec"
     }
   },
   "pending": {
@@ -14636,23 +14649,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "edition_at": "2026-12-03T06:00:00+07:00"
-    },
-    "2649186606877dec": {
-      "key": "2649186606877dec",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.74.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261202007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:10 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di BATU PUTIH, BINONGKO, IWOIMENDAA, KATOI, KODEOHA, LAMBAI, LASUSUA, LATAMBAGA, NGAPA, PAKUE, PAKUE TENGAH, PAKUE UTARA, POREHU, RANTE ANGIN, SAMATURU, TIWU, TOGO BINONGKO, TOLALA, WATUNOHU, WAWO, WOLO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:10 WITA.",
-      "region": "Sulawesi Tenggara",
-      "issued": "2026-12-03T04:40:00+08:00",
-      "effective": "2026-12-03T05:10:00+08:00",
-      "expires": "2026-12-03T08:10:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-03T06:00:00+08:00"
     }
   },
   "skipped": {
@@ -19154,7 +19150,7 @@
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
     "Gorontalo": "2026-12-02T10:57:23.181655+00:00",
-    "Sulawesi Tenggara": "2026-12-02T23:15:46.829331+00:00",
+    "Sulawesi Tenggara": "2026-12-02T23:45:10.240674+00:00",
     "Kalimantan Timur": "2026-12-02T17:22:29.963252+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-02T23:32:43.623361+00:00",
@@ -41736,19 +41732,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "71bece599542b38901ec": {
+      "post_id": 12048,
+      "media_id": 11587,
+      "last_wp_digest": "4638fa61930db6e9b676498060de17ac7910462b83e3b0373ea6a74cb3173bdf",
+      "yoast_meta_digest": "a8cf8d452d9890dd0991eb2dd03902f0c0f1af10aa7fef05487a83793ec442a8",
+      "status": "publish",
+      "last_payload_digest": "ba02b6a778b267641f28a42166bd8c1021a3092cc1300aa0ed5275d3faa2f35d",
+      "marker_key": "71bece599542b38901ec",
+      "region": "Sulawesi Tenggara",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "2649186606877dec",
+      "entries": [
+        {
+          "key": "2649186606877dec",
+          "identifier": "2.49.0.1.360.0.2026.12.02.23.74.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261202007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:10 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di BATU PUTIH, BINONGKO, IWOIMENDAA, KATOI, KODEOHA, LAMBAI, LASUSUA, LATAMBAGA, NGAPA, PAKUE, PAKUE TENGAH, PAKUE UTARA, POREHU, RANTE ANGIN, SAMATURU, TIWU, TOGO BINONGKO, TOLALA, WATUNOHU, WAWO, WOLO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:10 WITA.",
+          "region": "Sulawesi Tenggara",
+          "issued": "2026-12-03T04:40:00+08:00",
+          "effective": "2026-12-03T05:10:00+08:00",
+          "expires": "2026-12-03T08:10:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-03T06:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "71bece599542b38901ec": [
+    "4f43d6d97449a7505411": [
       {
-        "digest": "4638fa61930db6e9b676498060de17ac7910462b83e3b0373ea6a74cb3173bdf",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tenggara, Pagi (3 Desember 2026)",
+        "digest": "55690ff145043ba02496a607f6dc89d1fc428fa82406530a14fb7f35c997a51e",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 3 Desember 2026 pagi. Sebanyak 21 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 08.10 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 3 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.30 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   }
