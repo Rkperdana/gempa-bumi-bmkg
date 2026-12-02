@@ -13797,6 +13797,19 @@
       "status": "publish",
       "last_payload_digest": "940def00295e207ccb3416e726982d8e6d9843a80432d427dcf47be07ef13ca3",
       "marker_key": "c6311d1d04d28db6604e"
+    },
+    "6f580e2957fa2663": {
+      "fingerprint": "d34483e888fa6dc590eab7b6d79fec0f22e576137652e101afe58de3f472f86a",
+      "editorial_version": 5,
+      "province_period_key": "f5597cc4048716463a90",
+      "expires": "2026-12-03T04:00:00+08:00",
+      "post_id": 11981,
+      "media_id": 11578,
+      "last_wp_digest": "d3f0dc1d038aa59226e1e646afdeffea21e85f84c08d8afe483ed28760a24f92",
+      "yoast_meta_digest": "8697c8cd1c624c24333b36f49beeddc33eb1f3f9fde88469bd8b48f66636b94c",
+      "status": "publish",
+      "last_payload_digest": "358e3f727d54da6d0d7fd46a31a22491a13bbb376eb0d3b68a2a57fed96c1ed6",
+      "marker_key": "f5597cc4048716463a90"
     }
   },
   "pending": {
@@ -13811,22 +13824,6 @@
       "issued": "2026-12-03T00:07:00+07:00",
       "effective": "2026-12-03T00:17:00+07:00",
       "expires": "2026-12-03T03:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "6f580e2957fa2663": {
-      "key": "6f580e2957fa2663",
-      "identifier": "2.49.0.1.360.0.2026.12.02.17.65.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261202001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 01:43 WITA di sebagian wilayah Kalimantan Utara, khususnya di LUMBIS OGONG, MALINAU BARAT, SEKATAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 04:00 WITA.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-03T01:31:00+08:00",
-      "effective": "2026-12-03T01:43:00+08:00",
-      "expires": "2026-12-03T04:00:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -18167,8 +18164,8 @@
       "reason": "editorial conflict",
       "fingerprint": "d82f0b51c1845c9e9f9820019578efca0d4d07ffe28fcfda70ecdd2873b72f6a",
       "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T18:02:33.674043+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-02T18:13:18.088962+00:00"
     }
   },
   "unread_urls": [],
@@ -18178,7 +18175,7 @@
     "Sumatera Utara": "2026-12-02T18:02:44.712218+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
-    "Kalimantan Utara": "2026-12-01T08:42:34.067667+00:00",
+    "Kalimantan Utara": "2026-12-02T18:13:14.910032+00:00",
     "Bengkulu": "2026-12-02T17:22:44.241074+00:00",
     "Sumatera Barat": "2026-12-02T17:52:57.251897+00:00",
     "Jawa Timur": "2026-12-02T17:53:28.252415+00:00",
@@ -39751,20 +39748,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "f5597cc4048716463a90": {
+      "post_id": 11981,
+      "media_id": 11578,
+      "last_wp_digest": "d3f0dc1d038aa59226e1e646afdeffea21e85f84c08d8afe483ed28760a24f92",
+      "yoast_meta_digest": "8697c8cd1c624c24333b36f49beeddc33eb1f3f9fde88469bd8b48f66636b94c",
+      "status": "publish",
+      "last_payload_digest": "358e3f727d54da6d0d7fd46a31a22491a13bbb376eb0d3b68a2a57fed96c1ed6",
+      "marker_key": "f5597cc4048716463a90",
+      "region": "Kalimantan Utara",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "6f580e2957fa2663",
+      "entries": [
+        {
+          "key": "6f580e2957fa2663",
+          "identifier": "2.49.0.1.360.0.2026.12.02.17.65.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261202001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 01:43 WITA di sebagian wilayah Kalimantan Utara, khususnya di LUMBIS OGONG, MALINAU BARAT, SEKATAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 04:00 WITA.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-03T01:31:00+08:00",
+          "effective": "2026-12-03T01:43:00+08:00",
+          "expires": "2026-12-03T04:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "f5597cc4048716463a90": [
-      {
-        "digest": "d3f0dc1d038aa59226e1e646afdeffea21e85f84c08d8afe483ed28760a24f92",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Utara, Malam (2 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 2 Desember 2026 malam. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 04.00 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  }
+  "draft_intents": {}
 }
