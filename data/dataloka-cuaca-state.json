@@ -14521,9 +14521,9 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "b5b2bcd0103b059a": {
-      "key": "b5b2bcd0103b059a",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.62.009",
+    "4606d96bf389ebf1": {
+      "key": "4606d96bf389ebf1",
+      "identifier": "2.49.0.1.360.0.2026.12.02.22.62.009",
       "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
       "event": "Hujan Lebat dan Petir",
       "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
@@ -18986,11 +18986,6 @@
       "expires": "2026-12-03T06:00:00+07:00",
       "reason": "expired"
     },
-    "4606d96bf389ebf1": {
-      "region": "Kalimantan Tengah",
-      "expires": "2026-12-03T07:30:00+07:00",
-      "reason": "withdrawn"
-    },
     "6ddd0d84ba007246": {
       "region": "Sumatera Barat",
       "expires": "2026-12-03T06:00:00+07:00",
@@ -19004,11 +18999,7 @@
     "b5b2bcd0103b059a": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T07:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "b2b5d3c23351f53a03c8608262d5fa0fd7cf7f27bde9972049c0c6fa2cbe96ad",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-02T23:28:06.378325+00:00"
+      "reason": "withdrawn"
     },
     "d26ff0d59ad88da4": {
       "region": "Lampung",
@@ -19030,7 +19021,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-02T23:28:00.729026+00:00",
+  "last_checked_at": "2026-12-02T23:29:22.639535+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T22:26:31.815809+00:00",
