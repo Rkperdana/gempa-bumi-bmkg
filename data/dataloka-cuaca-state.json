@@ -11875,7 +11875,42 @@
       "marker_key": "ee7dc767ca5682b6"
     }
   },
-  "pending": {},
+  "pending": {
+    "08e58cc4fb332b4b": {
+      "key": "08e58cc4fb332b4b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-02T17:50:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Teluk Elpaputih, Kabupaten Kepulauan Tanimbar: Tanimbar Selatan, Wer Tamrian, Kormomolin, Nirunmas, Kabupaten Seram Bagian Timur: Seram Timur, Kian Darat, Siritaun Wida Timur, Kabupaten Seram Bagian Barat: Elpaputih, Kabupaten Kepulauan Aru: Aru Selatan, Aru Tengah, Aru Tengah Selatan, Aru Selatan Timur. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Seram Utara, Saparua, Pulau Haruku, Seram Utara Barat, Telutih, Seram Utara Timur Seti, Seram Utara Timur Kobi, Saparua Timur, Kabupaten Kepulauan Tanimbar: Selaru, Wer Maktian, Wuar Labobar, Kabupaten Buru: Waeapo, Lolong Guba, Waelata, Fena Leisela, Kabupaten Seram Bagian Timur: Tutuk Tolu, Kilmury, Kabupaten Seram Bagian Barat: Taniwel, Amalatu, Inamosol, Taniwel Timur, Kabupaten Kepulauan Aru: Pulau-Pulau Aru, Aru Utara, Aru Utara Timur Batuley, Sir-Sir, Aru Tengah Timur, Aru Selatan Utara, Kabupaten Buru Selatan: Namrole, Waesama.",
+      "region": "Maluku",
+      "issued": "2026-12-02T17:50:00+09:00",
+      "effective": "2026-12-02T18:05:00+09:00",
+      "expires": "2026-12-02T21:05:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "4d22c47e37bf4cd9": {
+      "key": "4d22c47e37bf4cd9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-02T16:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Takari, Amfoang Selatan, Amfoang Utara, Amfoang Barat Daya, Amfoang Barat Laut, Kabupaten Timor Tengah Selatan: Amanatun Selatan, Kuanfatu, Polen, Boking, Nunkolo, Oenino, Kolbano, Kot Olin, Kualin, Noebana, Santian, Kabupaten Timor Tengah Utara: Miomafo Barat, Kabupaten Sumba Barat: Tana Righu, Kabupaten Sumba Tengah: Mamboro, Kabupaten Sumba Barat Daya: Loura. Potensi perluasan wilayah: Kabupaten Kupang: Kupang Timur, Sulamu, Fatuleu, Amarasi Timur, Amabi Oefeto Timur, Amabi Oefeto, Amfoang Timur, Fatuleu Barat, Fatuleu Tengah, Amfoang Tengah, Kabupaten Timor Tengah Selatan: Kota Soe, Mollo Selatan, Mollo Utara, Amanuban Timur, Amanuban Tengah, Amanuban Selatan, Amanuban Barat, Amanatun Utara, Ki'E, Fatumnasi, Batu Putih, Toianas, Mollo Barat, Noebeba, Kuatnana, Fautmolo, Fatukopa, Mollo Tengah, Tobu, Nunbena, Kabupaten Timor Tengah Utara: Mutis, Kabupaten Sumba Timur: Haharu, Lewa, Nggaha Ori Angu, Lewa Tidahu, Kabupaten Sumba Barat: Loli, Wanokaka, Kota Waikabubak, Kabupaten Sumba Tengah: Katiku Tana, Umbu Ratu Nggay Barat, Umbu Ratu Nggay, Katiku Tana Selatan, Kabupaten Sumba Barat Daya: Wewewa Utara, Wewewa Timur, Kabupaten Malaka: Malaka Barat, Wewiku.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-02T16:50:00+08:00",
+      "effective": "2026-12-02T17:00:00+08:00",
+      "expires": "2026-12-02T20:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -15797,6 +15832,11 @@
     "d7a4d88b3eeab018": {
       "region": "Papua Selatan",
       "expires": "2026-12-02T14:00:00+09:00",
+      "reason": "expired"
+    },
+    "f782cfc9e8db1937": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-02T18:15:00+09:00",
       "reason": "expired"
     }
   },
