@@ -472,6 +472,30 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(checkpoint.call_count, 2)
         write.assert_called_once()
 
+    def test_active_overnight_warning_creates_separate_morning_edition(self):
+        entry = dict(example(), issued="2026-11-29T04:30:00+07:00",
+                     effective="2026-11-29T04:45:00+07:00",
+                     expires="2026-11-29T08:00:00+07:00")
+        now = dt.datetime(2026, 11, 28, 23, 20, tzinfo=UTC)
+        morning = pub.morning_handoff(entry, now)
+        self.assertEqual(pub.period_details(entry), (dt.date(2026, 11, 28), "Malam"))
+        self.assertEqual(pub.period_details(morning), (dt.date(2026, 11, 29), "Pagi"))
+        self.assertNotEqual(pub.province_period_key(entry), pub.province_period_key(morning))
+        self.assertEqual(morning["issued"], entry["issued"])
+        self.assertEqual(morning["expires"], entry["expires"])
+        self.assertEqual(pub.verification_fingerprint(morning),
+                         pub.verification_fingerprint(entry))
+        self.assertIn("masih berlaku", article(morning)["content"])
+        self.assertEqual(pub.morning_handoff(entry, now + dt.timedelta(minutes=5))["key"],
+                         morning["key"])
+        self.assertEqual(pub.morning_handoff(entry, now + dt.timedelta(hours=2)), entry)
+        state = {"version": 1, "alerts": {entry["key"]: {
+            "fingerprint": fingerprint(entry), "post_id": 123}}}
+        wp = DummyWP()
+        self.assertEqual(process([entry], "live", now, wp, state), 1)
+        self.assertIn("Pagi (29 November 2026)", wp.calls[0][0]["title"])
+        self.assertEqual(process([entry], "live", now, wp, state), 0)
+
     def test_cap_transport_id_change_does_not_change_verified_warning(self):
         original = example()
         changed_id = dict(original, identifier="new transport identifier")
