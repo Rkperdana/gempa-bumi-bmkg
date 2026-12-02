@@ -13381,6 +13381,19 @@
       "status": "publish",
       "last_payload_digest": "b55c29784f30c1f087e326a9e7ba362f8f583f8f3bd960e13d31098c379d9c3e",
       "marker_key": "c6311d1d04d28db6604e"
+    },
+    "4e77bb830e771ab5": {
+      "fingerprint": "6249c0b1d8c6d9865b98f3f5286ce69623aef8e1726da67da49bee6715fb4549",
+      "editorial_version": 5,
+      "province_period_key": "4bcedb344390840a4d73",
+      "expires": "2026-12-03T03:00:00+07:00",
+      "post_id": 11794,
+      "media_id": 11584,
+      "last_wp_digest": "f3a4d3f720329d5dce3ed97aa205a5d2ae0ba05f3d248686572e2593b7db344e",
+      "yoast_meta_digest": "9e1291a100c4f7d354d90d77e77cafdc509b7989233ed3ac756dd04da8d60b1a",
+      "status": "publish",
+      "last_payload_digest": "2cf9211f620307376a972a6372b2f01d18e60a466ca5bf0a79a45f374bc05931",
+      "marker_key": "4bcedb344390840a4d73"
     }
   },
   "pending": {
@@ -13395,22 +13408,6 @@
       "issued": "2026-12-02T22:00:00+07:00",
       "effective": "2026-12-02T22:10:00+07:00",
       "expires": "2026-12-03T00:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "4e77bb830e771ab5": {
-      "key": "4e77bb830e771ab5",
-      "identifier": "2.49.0.1.360.0.2026.12.02.15.12.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WIB di sebagian wilayah Sumatera Utara, khususnya di JUHAR, KUTABULUH, TIGABINANGA, TIGANDERKET. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
-      "region": "Sumatera Utara",
-      "issued": "2026-12-02T22:30:00+07:00",
-      "effective": "2026-12-02T23:00:00+07:00",
-      "expires": "2026-12-03T03:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -17681,8 +17678,8 @@
       "reason": "editorial conflict",
       "fingerprint": "a3b45bee39f11166035bf5f0d0f661ede7da6d25c37addeb75ffd4993d9917fd",
       "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-02T16:02:19.454808+00:00"
+      "attempts": 3,
+      "last_attempt_at": "2026-12-02T16:12:15.841818+00:00"
     },
     "34f1c23745ec8f39": {
       "region": "Jawa Timur",
@@ -17699,7 +17696,7 @@
   "last_checked_at": "2026-12-02T16:12:09.574645+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
-    "Sumatera Utara": "2026-12-02T14:33:12.011945+00:00",
+    "Sumatera Utara": "2026-12-02T16:12:30.900119+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
     "Kalimantan Utara": "2026-12-01T08:42:34.067667+00:00",
@@ -38142,15 +38139,15 @@
     "4bcedb344390840a4d73": {
       "post_id": 11794,
       "media_id": 11584,
-      "last_wp_digest": "80b416961b1b4d731918e33202d6a85c64771eff07ab2cbfdfd9de50d590d940",
-      "yoast_meta_digest": "61079fa7dd4641b1b7593607fccd9d1684725ad8c7a3b3dd296efb2b0642c6df",
+      "last_wp_digest": "f3a4d3f720329d5dce3ed97aa205a5d2ae0ba05f3d248686572e2593b7db344e",
+      "yoast_meta_digest": "9e1291a100c4f7d354d90d77e77cafdc509b7989233ed3ac756dd04da8d60b1a",
       "status": "publish",
-      "last_payload_digest": "0e7c1cfcfffc5ee54486b0d7f68eac000ed96c7622c65664237b9e11c0c2f59d",
+      "last_payload_digest": "2cf9211f620307376a972a6372b2f01d18e60a466ca5bf0a79a45f374bc05931",
       "marker_key": "4bcedb344390840a4d73",
       "region": "Sumatera Utara",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "8ec68c275eb763e5",
+      "latest_key": "4e77bb830e771ab5",
       "entries": [
         {
           "key": "700f2e2fe0521c7f",
@@ -38195,6 +38192,22 @@
           "issued": "2026-12-02T19:00:00+07:00",
           "effective": "2026-12-02T19:30:00+07:00",
           "expires": "2026-12-02T22:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "4e77bb830e771ab5",
+          "identifier": "2.49.0.1.360.0.2026.12.02.15.12.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WIB di sebagian wilayah Sumatera Utara, khususnya di JUHAR, KUTABULUH, TIGABINANGA, TIGANDERKET. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
+          "region": "Sumatera Utara",
+          "issued": "2026-12-02T22:30:00+07:00",
+          "effective": "2026-12-02T23:00:00+07:00",
+          "expires": "2026-12-03T03:00:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
