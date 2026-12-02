@@ -12357,22 +12357,37 @@
     }
   },
   "pending": {
-    "c9da2bf97eb53d76": {
-      "key": "c9da2bf97eb53d76",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-02T18:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lamandau: Lamandau, Delang, Belantikan Raya, Batang Kawa. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Arut Utara, Kabupaten Kotawaringin Timur: Antang Kalang, Bukit Santuai, Telaga Antang, Kabupaten Kapuas: Kapuas Murung, Mantangai, Timpah, Kapuas Tengah, Kapuas Hulu, Pasak Talawang, Mandau Talawang, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Gn. Bintang Awai, Kabupaten Barito Utara: Gunung Timang, Gunung Purei, Teweh Timur, Kabupaten Katingan: Kamipang, Marikit, Katingan Hulu, Mendawai, Petak Malai, Bukit Raya, Kabupaten Seruyan: Seruyan Hilir, Seruyan Tengah, Seruyan Hulu, Suling Tambun, Kabupaten Sukamara: Sukamara, Kabupaten Lamandau: Bulik Timur, Menthobi Raya, Kabupaten Gunung Mas: Sepang Simin, Kurun, Mihing Raya, Kabupaten Pulang Pisau: Kahayan Tengah, Banama Tingang, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Murung, Permata Intan, Seribu Riam, Uut Murung, Kabupaten Barito Timur: Dusun Timur, Banua Lima, Awang, Dusun Tengah, Raren Batuah, Paku, Kota Palangkaraya: Sabangau.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-02T18:15:00+07:00",
-      "effective": "2026-12-02T18:25:00+07:00",
-      "expires": "2026-12-02T20:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+    "1eab0dc15f0fa6d7": {
+      "key": "1eab0dc15f0fa6d7",
+      "identifier": "2.49.0.1.360.0.2026.12.02.10.53.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261202002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 17:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMANATUN SELATAN, AMFOANG BARAT DAYA, AMFOANG BARAT LAUT, AMFOANG SELATAN, AMFOANG UTARA, BOKING, KOLBANO, KOT OLIN, KUALIN, KUANFATU, LOURA, MAMBORO, MIOMAFO BARAT, NOEBANA, NUNKOLO, OENINO, POLEN, SANTIAN, TAKARI, TANA RIGHU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-02T16:50:00+08:00",
+      "effective": "2026-12-02T17:00:00+08:00",
+      "expires": "2026-12-02T20:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "459e546726a512f0": {
+      "key": "459e546726a512f0",
+      "identifier": "2.49.0.1.360.0.2026.12.02.10.81.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CML20261202002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Maluku",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:05 WIT di sebagian wilayah Maluku, khususnya di ARU SELATAN, ARU SELATAN TIMUR, ARU TENGAH, ARU TENGAH SELATAN, ELPAPUTIH, KIAN DARAT, KORMOMOLIN, NIRUNMAS, SERAM TIMUR, SIRITAUN WIDA TIMUR, TANIMBAR SELATAN, TELUK ELPAPUTIH, WER TAMRIAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 21:05 WIT.",
+      "region": "Maluku",
+      "issued": "2026-12-02T17:50:00+09:00",
+      "effective": "2026-12-02T18:05:00+09:00",
+      "expires": "2026-12-02T21:05:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -16412,12 +16427,24 @@
       "region": "Jawa Timur",
       "expires": "2026-12-02T18:30:00+07:00",
       "reason": "expired"
+    },
+    "c9da2bf97eb53d76": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "reason": "withdrawn"
+    },
+    "94b144d806bf2f01": {
+      "region": "Lampung",
+      "expires": "2026-12-02T18:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261202004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261202004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261202004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261202005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202003_alert.xml"
   ],
