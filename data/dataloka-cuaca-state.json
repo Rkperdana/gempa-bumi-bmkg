@@ -14411,22 +14411,6 @@
     }
   },
   "pending": {
-    "9247a64c32318cf7": {
-      "key": "9247a64c32318cf7",
-      "identifier": "2.49.0.1.360.0.2026.12.02.22.62.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 03:05 WIB di sebagian wilayah Kalimantan Tengah, khususnya di DUSUN HILIR, JENAMAS, KAPUAS HULU, KAPUAS TENGAH, KURUN, MANDAU TALAWANG, PAJU EPAT, PASAK TALAWANG, SERIBU RIAM, TEWAH, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 06:00 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-03T02:58:00+07:00",
-      "effective": "2026-12-03T03:05:00+07:00",
-      "expires": "2026-12-03T06:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "4606d96bf389ebf1": {
       "key": "4606d96bf389ebf1",
       "identifier": "2.49.0.1.360.0.2026.12.02.22.62.009",
@@ -18890,11 +18874,7 @@
     "9247a64c32318cf7": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T06:00:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "c42393d8ed86b685377e97f43b4b2e90276478a92b3fe340d6b4ff905160f198",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 4,
-      "last_attempt_at": "2026-12-02T22:54:45.894401+00:00"
+      "reason": "expired"
     },
     "4606d96bf389ebf1": {
       "region": "Kalimantan Tengah",
@@ -18904,10 +18884,20 @@
       "detail": "Post 11762 has no matching verified weather draft intent",
       "attempts": 3,
       "last_attempt_at": "2026-12-02T22:54:45.894454+00:00"
+    },
+    "6ddd0d84ba007246": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-03T06:00:00+07:00",
+      "reason": "expired"
+    },
+    "835bf703e2d9984d": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-03T07:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-02T22:54:40.141729+00:00",
+  "last_checked_at": "2026-12-02T23:04:39.509302+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T22:26:31.815809+00:00",
