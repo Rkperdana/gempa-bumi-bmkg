@@ -12512,7 +12512,40 @@
       "marker_key": "c6891912fb8b7cdc"
     }
   },
-  "pending": {},
+  "pending": {
+    "4a8a73bf47878ab9": {
+      "key": "4a8a73bf47878ab9",
+      "identifier": "2.49.0.1.360.0.2026.12.02.10.35.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261202005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:00 WIB di sebagian wilayah Jawa Timur, khususnya di BUBULAN, GERIH, GONDANG, KALITIDU, KARANG PLOSO, KARANGREJO, KARAS, LOWOKWARU, LUMBANG, MAGETAN, MAOSPATI, NGAMBON, NGASEM, PANEKAN, PARENGAN, SEKAR, SIDOREJO, SINGOSARI, SUKOMORO, TEMAYANG, TRUCUK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 21:00 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-02T17:30:00+07:00",
+      "effective": "2026-12-02T18:00:00+07:00",
+      "expires": "2026-12-02T21:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "44287e30887d3eb2": {
+      "key": "44287e30887d3eb2",
+      "identifier": "2.49.0.1.360.0.2026.12.02.11.14.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 16:50 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANDAR PETALANGAN, BATANG GANGSAL, BATANG TUAKA, BATU HAMPAR, BONAI DARUSSALAM, BUKIT RAYA, BUNGA RAYA, BUNUT, ENOK, GAUNG, GAUNG ANAK SERKA, KANDIS, KEMUNING, KEPENUHAN, KERITANG, KERUMUTAN, KUALA CENAKU, KUALA INDRAGIRI, LANGGAM, LIMA PULUH, MANDAH, MANDAU, MANDAU, MARPOYAN DAMAI, MINAS, PANGKALAN KERINCI, PANGKALAN LESUNG, PAYUNG SEKAKI, PEKANBARU KOTA, PELALAWAN, PUJUD, PUSAKO, RENGAT, RENGAT BARAT, RETEH, RUMBAI, RUMBAI PESISIR, SAIL, SENAPELAN, SIAK HULU, SIAK KECIL, SIMPANG KANAN, SINGINGI, SUKAJADI, SUNGAI APIT, SUNGAI BATANG, SUNGAI SEMBILAN, TAMPAN, TANAH MERAH, TAPUNG, TAPUNG HILIR, TAPUNG HULU, TEMBILAHAN, TEMPULING, TENAYAN RAYA, UKUI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-02T16:42:00+07:00",
+      "effective": "2026-12-02T16:50:00+07:00",
+      "expires": "2026-12-02T20:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16574,6 +16607,21 @@
     "459e546726a512f0": {
       "region": "Maluku",
       "expires": "2026-12-02T21:05:00+09:00",
+      "reason": "expired"
+    },
+    "516b6fd39cf9f44e": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-02T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "71684d5bd753ffc6": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-02T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "2bf1e463dfba67fb": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-02T19:30:00+07:00",
       "reason": "expired"
     }
   },
