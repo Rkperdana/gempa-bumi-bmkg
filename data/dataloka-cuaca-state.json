@@ -19003,6 +19003,33 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-03T07:00:00+08:00",
       "reason": "expired"
+    },
+    "b5b2bcd0103b059a": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-03T07:30:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "b2b5d3c23351f53a03c8608262d5fa0fd7cf7f27bde9972049c0c6fa2cbe96ad",
+      "detail": "Post 11762 has no matching verified weather draft intent",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T23:25:50.538670+00:00"
+    },
+    "d26ff0d59ad88da4": {
+      "region": "Lampung",
+      "expires": "2026-12-03T07:35:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "13c6b4594902145f86ea1d6e91634f87766e741f904733581f4f615fd34592d0",
+      "detail": "Post 11823 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T23:26:00.408589+00:00"
+    },
+    "6de7c285117e69ce": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-03T08:00:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "0b1c4dda73c4383388be878ad2350cb00c57d3006b472efa60da7cc914bbbf77",
+      "detail": "Post 11794 edited manually; refusing overwrite",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T23:26:06.398075+00:00"
     }
   },
   "unread_urls": [],
@@ -41451,5 +41478,18 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {}
+  "draft_intents": {
+    "81f9e757bc37ab2d30d2": [
+      {
+        "digest": "239bbf92e4b3df615c75b189e375655a0524084130921f8c5d2c412be0c76ca8",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WITA."
+        },
+        "media_id": null
+      }
+    ]
+  }
 }
