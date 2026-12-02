@@ -1,0 +1,36 @@
+name: Dataloka | Audit konflik cuaca 11762
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nowcast-conflict-audit-20261202.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Inspect existing post without writes
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import os, json
+          from dataloka_wp_gempa import WordPress
+          from dataloka_wp_cuaca import load_state, article, province_period_key
+          wp = WordPress(os.environ["WP_USERNAME"], os.environ["WP_APP_PASSWORD"])
+          post = wp.by_id(11762)
+          raw = post.get("content", {}).get("raw", "")
+          state = load_state()
+          pending = [x for x in state.get("pending", {}).values() if x["region"] == "Kalimantan Tengah"]
+          print(json.dumps({"id": post.get("id"), "status": post.get("status"), "slug": post.get("slug"), "title": post.get("title", {}).get("raw"), "media": post.get("featured_media"), "marker": "dataloka-nowcast:" in raw, "pending": len(pending)}, ensure_ascii=False))
+          if pending:
+              payload = article(pending)
+              print(json.dumps({"expected_slug": payload["slug"], "expected_title": payload["title"], "matching_content_without_marker": raw.split("<!-- dataloka-nowcast:")[0].strip() == payload["content"].split("<!-- dataloka-nowcast:")[0].strip()}, ensure_ascii=False))
+          PY
