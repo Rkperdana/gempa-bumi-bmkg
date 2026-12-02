@@ -13594,6 +13594,38 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "bf4911f4b16ef582": {
+      "key": "bf4911f4b16ef582",
+      "identifier": "2.49.0.1.360.0.2026.12.02.16.12.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WIB di sebagian wilayah Sumatera Utara, khususnya di JUHAR, KUTABULUH, TIGABINANGA, TIGANDERKET. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-02T22:30:00+07:00",
+      "effective": "2026-12-02T23:00:00+07:00",
+      "expires": "2026-12-03T03:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "72bbd452701b7523": {
+      "key": "72bbd452701b7523",
+      "identifier": "2.49.0.1.360.0.2026.12.02.16.73.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BACUKIKI, BACUKIKI BARAT, BAJO, BAJO BARAT, BASSE SANGTEMPE, BELOPA, BELOPA UTARA, BUA PONRANG, KAMANRE, LANSIRANG, LAROMPONG, LATIMOJONG, MANDALLE, MATTIRO BULU, MENGKENDEK, PONRANG, PONRANG SELATAN, PUJANANTING, SEGERI, SOREANG, SULI, SULI BARAT, SUPPA, TANETE RILAU, UJUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-02T22:30:00+08:00",
+      "effective": "2026-12-02T23:00:00+08:00",
+      "expires": "2026-12-03T01:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -17869,11 +17901,6 @@
       "expires": "2026-12-02T23:00:00+07:00",
       "reason": "expired"
     },
-    "72bbd452701b7523": {
-      "region": "Sulawesi Selatan",
-      "expires": "2026-12-03T01:00:00+08:00",
-      "reason": "withdrawn"
-    },
     "00527a7f77c672b7": {
       "region": "Sumatera Barat",
       "expires": "2026-12-02T23:30:00+07:00",
@@ -17892,11 +17919,6 @@
       "detail": "Post 11762 has no matching verified weather draft intent",
       "attempts": 2,
       "last_attempt_at": "2026-12-02T16:42:22.722209+00:00"
-    },
-    "bf4911f4b16ef582": {
-      "region": "Sumatera Utara",
-      "expires": "2026-12-03T03:00:00+07:00",
-      "reason": "withdrawn"
     },
     "86f765aad0123fed": {
       "region": "Sumatera Barat",
