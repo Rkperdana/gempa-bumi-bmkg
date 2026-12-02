@@ -12822,6 +12822,19 @@
       "status": "publish",
       "last_payload_digest": "c55b7b791ac024d1ac79d597719f9f9ba412953a976cd295101dd6e7ad5e95d5",
       "marker_key": "8ea2011143e9ff48"
+    },
+    "d2427300167d87d3": {
+      "fingerprint": "150affecd8cc8f8b0954e13585fe714855daa7952db838fb42d65bce2bf136a0",
+      "editorial_version": 5,
+      "province_period_key": "eeba28eea7214526e4e6",
+      "expires": "2026-12-02T22:30:00+07:00",
+      "post_id": 11813,
+      "media_id": 11609,
+      "last_wp_digest": "ced62e87e0a1a4b0e198d24dcab290b9398b0060d99c7189b5a71e92995f5fde",
+      "yoast_meta_digest": "1a8f5d70ae912253fddcd876873df145502a3e00c30c5433a4fec2031a3abb52",
+      "status": "publish",
+      "last_payload_digest": "1c84a6c78491bf4579933cbf086a22fe2af6894ce6fc43019e2082f9ef346ea9",
+      "marker_key": "eeba28eea7214526e4e6"
     }
   },
   "pending": {
@@ -12836,22 +12849,6 @@
       "issued": "2026-12-02T20:08:00+07:00",
       "effective": "2026-12-02T20:18:00+07:00",
       "expires": "2026-12-02T23:38:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "d2427300167d87d3": {
-      "key": "d2427300167d87d3",
-      "identifier": "2.49.0.1.360.0.2026.12.02.13.14.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 20:00 WIB di sebagian wilayah Riau, khususnya di BANTAN, BATANG GANGSAL, BATU HAMPAR, CERENTI, GUNUNG SAHILAN, INUMAN, KAMPAR KIRI HILIR, KAMPAR KIRI TENGAH, KELAYANG, KUALA KAMPAR, KUANTAN HILIR, KUANTAN HILIR SEBERANG, LOGAS TANAH DARAT, LUBUK BATU JAYA, RANGSANG, RANGSANG BARAT, RANGSANG PESISIR, RUPAT, RUPAT UTARA, SIBERIDA, TASIK PUTRI PUYU, TEBING TINGGI, UKUI, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 22:30 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-02T19:50:00+07:00",
-      "effective": "2026-12-02T20:00:00+07:00",
-      "expires": "2026-12-02T22:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -17118,7 +17115,7 @@
     "Aceh": "2026-12-02T13:23:01.307509+00:00",
     "Papua": "2026-12-02T08:46:20.749474+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
-    "Riau": "2026-12-02T12:59:07.701621+00:00",
+    "Riau": "2026-12-02T13:54:22.036269+00:00",
     "Sulawesi Tengah": "2026-12-02T11:36:47.645626+00:00",
     "Kalimantan Barat": "2026-12-02T07:27:11.786180+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
@@ -37339,20 +37336,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "eeba28eea7214526e4e6": {
+      "post_id": 11813,
+      "media_id": 11609,
+      "last_wp_digest": "ced62e87e0a1a4b0e198d24dcab290b9398b0060d99c7189b5a71e92995f5fde",
+      "yoast_meta_digest": "1a8f5d70ae912253fddcd876873df145502a3e00c30c5433a4fec2031a3abb52",
+      "status": "publish",
+      "last_payload_digest": "1c84a6c78491bf4579933cbf086a22fe2af6894ce6fc43019e2082f9ef346ea9",
+      "marker_key": "eeba28eea7214526e4e6",
+      "region": "Riau",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "d2427300167d87d3",
+      "entries": [
+        {
+          "key": "d2427300167d87d3",
+          "identifier": "2.49.0.1.360.0.2026.12.02.13.14.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 20:00 WIB di sebagian wilayah Riau, khususnya di BANTAN, BATANG GANGSAL, BATU HAMPAR, CERENTI, GUNUNG SAHILAN, INUMAN, KAMPAR KIRI HILIR, KAMPAR KIRI TENGAH, KELAYANG, KUALA KAMPAR, KUANTAN HILIR, KUANTAN HILIR SEBERANG, LOGAS TANAH DARAT, LUBUK BATU JAYA, RANGSANG, RANGSANG BARAT, RANGSANG PESISIR, RUPAT, RUPAT UTARA, SIBERIDA, TASIK PUTRI PUYU, TEBING TINGGI, UKUI, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 22:30 WIB.",
+          "region": "Riau",
+          "issued": "2026-12-02T19:50:00+07:00",
+          "effective": "2026-12-02T20:00:00+07:00",
+          "expires": "2026-12-02T22:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "eeba28eea7214526e4e6": [
-      {
-        "digest": "ced62e87e0a1a4b0e198d24dcab290b9398b0060d99c7189b5a71e92995f5fde",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Riau, Malam (2 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 2 Desember 2026 malam. Sebanyak 24 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.30 WIB."
-        },
-        "media_id": 11609
-      }
-    ]
-  }
+  "draft_intents": {}
 }
