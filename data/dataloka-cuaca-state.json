@@ -12382,7 +12382,24 @@
       "marker_key": "08e58cc4fb332b4b"
     }
   },
-  "pending": {},
+  "pending": {
+    "71684d5bd753ffc6": {
+      "key": "71684d5bd753ffc6",
+      "identifier": "2.49.0.1.360.0.2026.12.02.10.33.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261202003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 16:30 WIB di sebagian wilayah Jawa Tengah, khususnya di BAKI, BANJARHARJO, BANJARMANGU, BANJARNEGARA, BANSARI, BANTARKAWUNG, BANYUBIRU, BAWANG, BULAKAMBA, BULU, BUMIAYU, BUMIJAWA, DORO, GEMBONG, GRABAG, GROGOL, JAKEN, JAPAH, JUWIRING, KAJORAN, KALIANGKRIK, KALIBAWANG, KALIBENING, KALIKAJAR, KALIWIRO, KARANGANYAR, KARANGDOWO, KARANGJAMBU, KARANGKOBAR, KARANGMONCOL, KEDU, KERTANEGARA, KERTEK, KETANGGUNGAN, KISMANTORO, KLEDUNG, LARANGAN, LEBAKBARANG, LEKSONO, MADUKARA, MARGASARI, NGADIREJO, PAGEDONGAN, PAGENTAN, PAKIS, PANDANARUM, PARAKAN, PENGADEGAN, PETUNGKRIYONO, POLANHARJO, PUCAKWANGI, PUNGGELAN, PURWANEGARA, PURWANTORO, RAKIT, REMBANG, SADANG, SALEM, SAPURAN, SAWIT, SECANG, SELOMERTO, SELOPAMPANG, SIGALUH, SIRAMPOG, SONGGOM, SUKOHARJO, SUKOHARJO, TAWANGSARI, TEGALREJO, TEMBARAK, TLOGOMULYO, TLOGOWUNGU, TODANAN, TONJONG, WADASLINTANG, WANADADI, WANASARI, WINDUSARI, WONOSARI, WONOSOBO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 19:30 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-02T16:21:00+07:00",
+      "effective": "2026-12-02T16:30:00+07:00",
+      "expires": "2026-12-02T19:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16427,6 +16444,11 @@
       "reason": "withdrawn"
     },
     "94b144d806bf2f01": {
+      "region": "Lampung",
+      "expires": "2026-12-02T18:45:00+07:00",
+      "reason": "expired"
+    },
+    "dc9430c9c0e4be7d": {
       "region": "Lampung",
       "expires": "2026-12-02T18:45:00+07:00",
       "reason": "expired"
