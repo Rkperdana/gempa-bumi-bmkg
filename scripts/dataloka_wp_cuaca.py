@@ -281,6 +281,14 @@ def fingerprint(entry):
                                  sort_keys=True, ensure_ascii=False))
 
 
+def verification_fingerprint(entry):
+    """Ignore CAP transport identifier churn, but never ignore changed warning facts."""
+    keep = ("event", "headline", "description", "region", "issued", "effective",
+            "expires", "severity", "urgency", "certainty")
+    return hash_value(json.dumps({x: entry[x] for x in keep},
+                                 sort_keys=True, ensure_ascii=False))
+
+
 def province_day_key(entry):
     """Legacy daily key retained for reading articles published before period mode."""
     province = canonical_province(entry)
@@ -794,7 +802,7 @@ def verify_current(entry):
         current = parse_cap(raw, entry["url"])
     except ValueError as exc:
         raise AlertChanged(str(exc)) from exc
-    if fingerprint(current) != fingerprint(entry) or not active(current, dt.datetime.now(UTC)):
+    if verification_fingerprint(current) != verification_fingerprint(entry) or not active(current, dt.datetime.now(UTC)):
         raise AlertChanged("BMKG revised or expired this alert")
 
 
@@ -883,7 +891,7 @@ def save_new_weather_period(wp, payload, state, group_key, marker_key, entry, ch
     old = {}
     if found:
         # Never adopt a manual article or a draft whose recorded content/SEO changed.
-        match = matching_draft_snapshot(wp, found, snapshots, payload["slug"], marker)
+        match = matching_draft_snapshot(wp, found, snapshots + [draft_snapshot(payload)], payload["slug"], marker)
         if not match:
             raise EditorialConflict(f"Post {found['id']} has no matching verified weather draft intent")
         old = wp._mapping(found, payload)
@@ -919,6 +927,35 @@ def save_new_weather_period(wp, payload, state, group_key, marker_key, entry, ch
             wp, confirmed, [snapshot], payload["slug"], marker)):
         raise RuntimeError("Weather publication not verified; draft intent retained")
     return wp._mapping(confirmed, payload)
+
+
+def save_existing_weather_period(wp, payload, old, state, group_key, marker_key, entry, checkpoint):
+    """Persist an update intent before POST; recover only an exact verified write."""
+    marker = MARKER + marker_key
+    intents = state.setdefault("draft_intents", {})
+    found = wp.by_id(old["post_id"])
+    snapshots = intents.get(group_key, [])
+    desired = draft_snapshot(payload, old.get("media_id"))
+    # A previous POST may have committed even if the runner or HTTP response failed.
+    # A matching prior intent is proof, not merely the presence of a bot marker.
+    match = matching_draft_snapshot(wp, found, snapshots + [desired],
+                                   payload["slug"], marker)
+    if match and found.get("status") == "publish":
+        if match == desired:
+            return wp._mapping(found, payload)
+        old = {**old, **wp._mapping(found, payload),
+               "bot_previous_titles": [match["title"]]}
+    intents[group_key] = (snapshots + [desired])[-3:]
+    checkpoint()
+    try:
+        return wp.save(payload, old, "publish", marker, event=entry)
+    except RuntimeError:
+        confirmed = wp.by_id(old["post_id"])
+        if (confirmed.get("status") == "publish" and
+                matching_draft_snapshot(wp, confirmed, [desired],
+                                        found.get("slug"), marker)):
+            return wp._mapping(confirmed, payload)
+        raise
 
 
 def process(entries, mode, now=None, wp=None, state=None):
@@ -1017,7 +1054,7 @@ def process(entries, mode, now=None, wp=None, state=None):
         article_entry = dict(entry, province_period_key=group_key)
         try:
             wp.current_alert = entry
-            if isinstance(wp, WeatherWordPress) and not old.get("post_id"):
+            if isinstance(wp, WeatherWordPress):
                 def checkpoint():
                     if persistent:
                         write_state(state)
@@ -1026,8 +1063,12 @@ def process(entries, mode, now=None, wp=None, state=None):
                             if subprocess.run(["bash", "scripts/save-cuaca-state.sh"],
                                               cwd=ROOT).returncode:
                                 raise RuntimeError("Cannot persist draft intent; no WordPress write attempted")
-                mapping = save_new_weather_period(
-                    wp, payload, state, group_key, marker_key, article_entry, checkpoint)
+                if old.get("post_id"):
+                    mapping = save_existing_weather_period(
+                        wp, payload, old, state, group_key, marker_key, article_entry, checkpoint)
+                else:
+                    mapping = save_new_weather_period(
+                        wp, payload, state, group_key, marker_key, article_entry, checkpoint)
             else:
                 mapping = wp.save(
                     payload, old, "publish", f"{MARKER}{marker_key}", event=article_entry
