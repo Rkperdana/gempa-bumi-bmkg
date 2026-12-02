@@ -95,6 +95,27 @@ class WeatherTests(unittest.TestCase):
                 now - dt.timedelta(minutes=30), [])]):
             self.assertEqual(pub.fetch_rss(), old)
 
+    def test_web_fallback_matches_list_and_detail(self):
+        now = dt.datetime(2026, 12, 2, 4, 30, tzinfo=UTC)
+        url = pub.NOWCAST_WEB + "/35"
+        rows = pub.web_listing('<table><tr><td>1</td><td>Jawa Timur</td>'
+            '<td>2 Dec 2026 • 10.30 WIB</td><td>2 Dec 2026 • 13.30 WIB</td>'
+            '<td><a href="' + url + '">Lihat Wilayah</a></td></tr></table>')
+        detail = ('Peringatan Dini Cuaca Wilayah Jawa Timur tgl 02 Desember 2026 pkl. 10:00 WIB '
+            'berpotensi terjadi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir '
+            'dan angin kencang pada pkl 10:30 WIB di Kabupaten Sumenep: Batang Batang, Batu Putih '
+            'Dan dapat meluas ke wilayah Kabupaten Gresik: Sangkapura '
+            'Kondisi ini diperkirakan masih dapat berlangsung hingga pkl 13:30 WIB')
+        entry = pub.parse_web_alert(detail, url, rows[url], now)
+        self.assertTrue(active(entry, now))
+        self.assertIsNone(entry["severity"])
+        self.assertIn("Sangkapura", article(entry)["content"])
+        self.assertIn(url, article(entry)["content"])
+        with self.assertRaises(ValueError):
+            pub.parse_web_alert(detail.replace("13:30", "13:31"), url, rows[url], now)
+        with self.assertRaises(ValueError):
+            pub.parse_web_alert(detail, url, rows[url], now + dt.timedelta(hours=3))
+
     def test_cap_details_and_region_exact(self):
         entry = example()
         self.assertEqual(entry["region"], "Jawa Barat")

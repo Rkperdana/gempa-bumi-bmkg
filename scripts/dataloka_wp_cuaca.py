@@ -203,6 +203,8 @@ def active(entry, now):
         start = instant(entry["effective"]).astimezone(UTC)
     except (ValueError, KeyError, TypeError):
         return False
+    if entry.get("source") == "bmkg-website":
+        return issued <= now + dt.timedelta(minutes=5) and start <= now < expiry
     return (issued <= now + dt.timedelta(minutes=5)
             and now < expiry
             and start <= now + dt.timedelta(hours=6)
@@ -599,7 +601,178 @@ def cancelled_ids(raw):
             if len(ref.split(",")) == 3}
 
 
+
+NOWCAST_WEB = "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting"
+WEB_MONTHS = {name.casefold(): i for i, name in enumerate(MONTHS, 1)}
+WEB_MONTHS.update({name: i for i, name in enumerate(
+    ("jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"), 1)})
+WEB_MONTHS.update({"mei":5,"agu":8,"okt":10,"des":12})
+WEB_TIME = r"(\d{1,2})[.:](\d{2})\s*(WIB|WITA|WIT)\b"
+WEB_DATE = r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})"
+
+def web_url(url):
+    if url == NOWCAST_WEB or re.fullmatch(re.escape(NOWCAST_WEB) + r"/\d{2,3}", url):
+        return url
+    raise ValueError("Unapproved BMKG website URL")
+
+def fetch_web(url):
+    global _last_request
+    web_url(url)
+    time.sleep(max(0, 1.1 - (time.monotonic() - _last_request)))
+    _last_request = time.monotonic()
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "DatalokaNowcastEditorial/0.1 (BMKG official nowcasting)",
+        "Accept": "text/html", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(request, timeout=15) as response:
+        web_url(response.geturl())
+        raw = response.read(2_000_001)
+    if len(raw) > 2_000_000:
+        raise ValueError("BMKG website response too large")
+    return raw.decode("utf-8")
+
+def web_parse(raw):
+    from html.parser import HTMLParser
+    class Reader(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.parts, self.rows, self.row = [], [], None
+            self.ignore = 0
+        def handle_starttag(self, tag, attrs):
+            if tag in ("script", "style"):
+                self.ignore += 1
+            if self.ignore:
+                return
+            if tag == "tr":
+                self.row = {"parts": [], "urls": []}
+            if tag == "a" and self.row is not None:
+                href = dict(attrs).get("href", "")
+                url = urllib.parse.urljoin(NOWCAST_WEB + "/", href)
+                if re.fullmatch(re.escape(NOWCAST_WEB) + r"/\d{2,3}", url):
+                    self.row["urls"].append(url)
+        def handle_endtag(self, tag):
+            if tag in ("script", "style") and self.ignore:
+                self.ignore -= 1
+            if tag == "tr" and self.row is not None:
+                self.rows.append(self.row)
+                self.row = None
+        def handle_data(self, data):
+            if not self.ignore:
+                self.parts.append(data)
+                if self.row is not None:
+                    self.row["parts"].append(data)
+    reader = Reader()
+    reader.feed(raw)
+    return reader
+
+def web_stamp(date_parts, time_parts):
+    day, month, year = date_parts
+    hour, minute, zone = time_parts
+    offset = {"WIB":7,"WITA":8,"WIT":9}[zone.upper()]
+    return dt.datetime(int(year), WEB_MONTHS[month.casefold()], int(day),
+                       int(hour), int(minute), tzinfo=dt.timezone(dt.timedelta(hours=offset)))
+
+def web_listing(raw):
+    reader = web_parse(raw)
+    result = {}
+    for row in reader.rows:
+        urls = set(row["urls"])
+        if len(urls) != 1:
+            continue
+        line = " ".join(" ".join(row["parts"]).split())
+        pattern = WEB_DATE + r"\s*[•·]?\s*" + WEB_TIME
+        times = list(re.finditer(pattern, line, re.I))
+        if len(times) != 2:
+            continue
+        try:
+            start, end = [web_stamp(m.groups()[:3], m.groups()[3:]) for m in times]
+        except (ValueError, KeyError):
+            continue
+        region = re.sub(r"^\d+\s+", "", line[:times[0].start()].strip())
+        if not region or end <= start or end-start > dt.timedelta(hours=12):
+            continue
+        result[urls.pop()] = (region, start, end)
+    if not result:
+        raise ValueError("No verified rows in BMKG active nowcast table")
+    return result
+
+def parse_web_alert(raw, url, row, now):
+    region, listed_start, listed_end = row
+    page = " ".join(" ".join(web_parse(raw).parts).split())
+    pattern = (r"Peringatan Dini Cuaca Wilayah\s+" + re.escape(region) +
+        r"\s+tgl\.?\s*" + WEB_DATE + r"\s+pkl\.?\s*" + WEB_TIME +
+        r"\s+berpotensi terjadi\s+(.+?)\s+pada\s+pkl\.?\s*" + WEB_TIME +
+        r"\s+di\s+(.+?)\s+Kondisi ini diperkirakan masih dapat berlangsung hingga\s+pkl\.?\s*" + WEB_TIME)
+    match = re.search(pattern, page, re.I)
+    if not match:
+        raise ValueError("BMKG detailed bulletin format or region mismatch")
+    g = match.groups()
+    issued = web_stamp(g[:3], g[3:6])
+    start = web_stamp(g[:3], g[7:10])
+    end = web_stamp(g[:3], g[11:14])
+    if start < issued:
+        start += dt.timedelta(days=1)
+    if end <= start:
+        end += dt.timedelta(days=1)
+    if start != listed_start or end != listed_end:
+        raise ValueError("BMKG list and detail validity periods disagree")
+    if not (issued <= now + dt.timedelta(minutes=5) and start <= now < end):
+        raise ValueError("BMKG website bulletin is not currently active")
+    weather, places = g[6].strip(), g[10].strip()
+    if not re.search(r"\bhujan\b", weather, re.I) or not re.search(r"(Kabupaten|Kota)\s+[^:]+:", places):
+        raise ValueError("BMKG bulletin lacks explicit weather or affected areas")
+    if len(places) > 16000:
+        raise ValueError("BMKG bulletin area details too long")
+    parts = re.split(r"\s+Dan dapat meluas ke wilayah\s*", places, maxsplit=1, flags=re.I)
+    desc = "BMKG memperingatkan potensi " + weather + ". Wilayah yang berpotensi terdampak: " + parts[0].rstrip(" ,.") + "."
+    if len(parts) == 2:
+        desc += " Potensi perluasan wilayah: " + parts[1].rstrip(" ,.") + "."
+    ident = "website:" + url + ":" + issued.isoformat()
+    return {"key": hashlib.sha256(ident.encode()).hexdigest()[:16],
+            "identifier": ident, "url": url, "source": "bmkg-website",
+            "event": "Hujan Sedang hingga Lebat" if re.search(r"sedang hingga lebat", weather, re.I) else "Hujan",
+            "headline": "Peringatan Dini Cuaca " + region, "description": desc,
+            "region": region, "issued": issued.isoformat(), "effective": start.isoformat(),
+            "expires": end.isoformat(), "severity": None, "urgency": None,
+            "certainty": None, "sender": "BMKG"}
+
+def collect_web_fallback(entries, state, now, failed):
+    # Only the official active table and matching detail pages; CAP wins where
+    # the same province/period is represented. Never fabricate CAP metadata.
+    try:
+        listing = web_listing(fetch_web(NOWCAST_WEB))
+    except (ValueError, KeyError, OSError, RuntimeError) as exc:
+        print(f"WARNING: BMKG website fallback unavailable: {exc}", file=sys.stderr)
+        failed.extend(e["url"] for e in state.get("pending", {}).values()
+                      if e.get("source") == "bmkg-website")
+        return
+    covered = {canonical_province(e) for e in entries if active(e, now)}
+    for url, row in listing.items():
+        region, start, end = row
+        if not start <= now < end or canonical_province({"region": region}) in covered:
+            continue
+        try:
+            entry = parse_web_alert(fetch_web(url), url, row, dt.datetime.now(UTC))
+            existing = state.get("province_periods", {}).get(province_period_key(entry), {})
+            # Do not republish an already-covered CAP period from a different source.
+            if existing.get("post_id") and any(x.get("source") != "bmkg-website"
+                                                for x in existing.get("entries", [])):
+                continue
+            entries.append(entry)
+            print(f"BMKG website fallback: {region} until {entry['expires']}", flush=True)
+        except (ValueError, KeyError, OSError, RuntimeError) as exc:
+            failed.append(url)
+            print(f"WARNING: website detail not validated {region}: {exc}", file=sys.stderr)
+
+
 def verify_current(entry):
+    if entry.get("source") == "bmkg-website":
+        listing = web_listing(fetch_web(NOWCAST_WEB))
+        if entry["url"] not in listing:
+            raise AlertChanged("Website bulletin no longer active")
+        current = parse_web_alert(fetch_web(entry["url"]), entry["url"], listing[entry["url"]], dt.datetime.now(UTC))
+        if fingerprint(current) != fingerprint(entry):
+            raise AlertChanged("BMKG website bulletin changed")
+        return
     urls = {item["url"] for item in parse_rss(fetch_rss())}
     if entry["url"] not in urls:
         raise AlertChanged("Alert has left the active BMKG feed")
@@ -875,7 +1048,8 @@ def main():
     if args.mode in ("live", "publish-queue") and os.environ.get("BMKG_NOWCAST_AUTHORIZED") != "true":
         raise RuntimeError("BMKG written authorization not confirmed for live WordPress publication")
     if args.mode != "publish-queue":
-        urls = dict.fromkeys(item["url"] for item in parse_rss(fetch_rss()))
+        raw_rss = fetch_rss()
+        urls = dict.fromkeys(item["url"] for item in parse_rss(raw_rss))
         entries, failed, cancelled = [], [], set()
         for url in urls:
             try:
@@ -889,6 +1063,10 @@ def main():
                 failed.append(url)
                 print(f"WARNING: could not validate {url}: {exc}", file=sys.stderr)
         state = load_state()
+        now = dt.datetime.now(UTC)
+        build_time = rss_build_time(raw_rss)
+        if len(urls) <= 1 or (build_time and now-build_time > dt.timedelta(minutes=30)):
+            collect_web_fallback(entries, state, now, failed)
         collect(entries, state, dt.datetime.now(UTC), failed, cancelled)
         print(f"BMKG: {len(urls)} URLs, {len(entries)} parsed, {len(failed)} unread, "
               f"{len(state['pending'])} queued")
