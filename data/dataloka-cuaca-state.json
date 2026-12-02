@@ -17902,8 +17902,8 @@
       "reason": "editorial conflict",
       "fingerprint": "5eb6890690e13c77fdaac247b8df039e5250a940ffb5ea7819c66cdd70e9fe58",
       "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T16:32:34.162624+00:00"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-02T16:42:22.722209+00:00"
     },
     "bf4911f4b16ef582": {
       "region": "Sumatera Utara",
@@ -39154,5 +39154,18 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {}
+  "draft_intents": {
+    "ebe2878fdd7ea15eb5bf": [
+      {
+        "digest": "effa967cdb5645f1aacc60337a1d4a2eb90c26126a7114a14afa9811d56cc51c",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jambi, Malam (2 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 2 Desember 2026 malam. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 01.30 WIB."
+        },
+        "media_id": null
+      }
+    ]
+  }
 }
