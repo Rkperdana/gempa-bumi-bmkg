@@ -12746,24 +12746,7 @@
       "marker_key": "4ddd05e0f9cf3731"
     }
   },
-  "pending": {
-    "79f5c251bac6c3f6": {
-      "key": "79f5c251bac6c3f6",
-      "identifier": "2.49.0.1.360.0.2026.12.02.12.62.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BATANG KAWA, BELANTIKAN RAYA, DELANG, LAMANDAU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-02T18:15:00+07:00",
-      "effective": "2026-12-02T18:25:00+07:00",
-      "expires": "2026-12-02T20:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16915,11 +16898,22 @@
     "79f5c251bac6c3f6": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-02T20:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "0c3bd31d24ccaccb05b7b5bf62f08158c67f86f023d2cabe125090934d750b49",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T13:22:22.451190+00:00"
+      "reason": "expired"
+    },
+    "edcd8a21b25e8d51": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "reason": "expired"
+    },
+    "d5b2e4acc3985852": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "reason": "expired"
+    },
+    "3ebe0be9ee76e6d9": {
+      "region": "Aceh",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
