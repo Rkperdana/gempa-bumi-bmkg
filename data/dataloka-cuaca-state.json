@@ -12666,25 +12666,22 @@
       "status": "publish",
       "last_payload_digest": "3c20e27753b1e2d01c2d017b96800e0a87d181ea075126ec8fb3a90ac06cc07e",
       "marker_key": "ed96ec2a9695cfb5"
+    },
+    "700f2e2fe0521c7f": {
+      "fingerprint": "c620383d5847dd19a64ff8ef700f7206fb70399dff20f7490fd5e392230fbdb6",
+      "editorial_version": 5,
+      "province_period_key": "4bcedb344390840a4d73",
+      "expires": "2026-12-02T22:30:00+07:00",
+      "post_id": 11794,
+      "media_id": 11584,
+      "last_wp_digest": "d56532c58f0205d39a14af12dae6ab8a005fc3bdeeec07a639d81ad63db245a1",
+      "yoast_meta_digest": "61079fa7dd4641b1b7593607fccd9d1684725ad8c7a3b3dd296efb2b0642c6df",
+      "status": "publish",
+      "last_payload_digest": "f1ef031dc56c3fec24fe79c96cc6558cbb526dbb19ddee879e9c7e02faf10534",
+      "marker_key": "4bcedb344390840a4d73"
     }
   },
   "pending": {
-    "700f2e2fe0521c7f": {
-      "key": "700f2e2fe0521c7f",
-      "identifier": "2.49.0.1.360.0.2026.12.02.12.12.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:30 WIB di sebagian wilayah Sumatera Utara, khususnya di ANGKOLA SANGKUNUR, BADIRI, BAHOROK, BATANG SERANGAN, BATANG TORU, BESITANG, KERAJAAN, KOLANG, KUTALIMBARU, KUTAMBARU, MUARA BATANG GADIS, MUARA BATANG TORU, PARMONANGAN, PINANGSORI, SALAK, SALAPIAN, SAYUR MATINGGI, SEI BINGEI, SIEMPAT NEMPU HILIR, SIEMPAT RUBE, SILIMA PUNGGA PUNGGA, SITELU TALI URANG JULU, SORKAM, SORKAM BARAT, TAPIAN NAULI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 22:30 WIB.",
-      "region": "Sumatera Utara",
-      "issued": "2026-12-02T19:00:00+07:00",
-      "effective": "2026-12-02T19:30:00+07:00",
-      "expires": "2026-12-02T22:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "79f5c251bac6c3f6": {
       "key": "79f5c251bac6c3f6",
       "identifier": "2.49.0.1.360.0.2026.12.02.12.62.005",
@@ -16865,7 +16862,7 @@
   "last_checked_at": "2026-12-02T10:36:08.163817+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
-    "Sumatera Utara": "2026-12-02T12:06:40.319903+00:00",
+    "Sumatera Utara": "2026-12-02T13:04:07.883405+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
     "Kalimantan Utara": "2026-12-01T08:42:34.067667+00:00",
@@ -36870,20 +36867,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4bcedb344390840a4d73": {
+      "post_id": 11794,
+      "media_id": 11584,
+      "last_wp_digest": "d56532c58f0205d39a14af12dae6ab8a005fc3bdeeec07a639d81ad63db245a1",
+      "yoast_meta_digest": "61079fa7dd4641b1b7593607fccd9d1684725ad8c7a3b3dd296efb2b0642c6df",
+      "status": "publish",
+      "last_payload_digest": "f1ef031dc56c3fec24fe79c96cc6558cbb526dbb19ddee879e9c7e02faf10534",
+      "marker_key": "4bcedb344390840a4d73",
+      "region": "Sumatera Utara",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "700f2e2fe0521c7f",
+      "entries": [
+        {
+          "key": "700f2e2fe0521c7f",
+          "identifier": "2.49.0.1.360.0.2026.12.02.12.12.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:30 WIB di sebagian wilayah Sumatera Utara, khususnya di ANGKOLA SANGKUNUR, BADIRI, BAHOROK, BATANG SERANGAN, BATANG TORU, BESITANG, KERAJAAN, KOLANG, KUTALIMBARU, KUTAMBARU, MUARA BATANG GADIS, MUARA BATANG TORU, PARMONANGAN, PINANGSORI, SALAK, SALAPIAN, SAYUR MATINGGI, SEI BINGEI, SIEMPAT NEMPU HILIR, SIEMPAT RUBE, SILIMA PUNGGA PUNGGA, SITELU TALI URANG JULU, SORKAM, SORKAM BARAT, TAPIAN NAULI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 22:30 WIB.",
+          "region": "Sumatera Utara",
+          "issued": "2026-12-02T19:00:00+07:00",
+          "effective": "2026-12-02T19:30:00+07:00",
+          "expires": "2026-12-02T22:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "4bcedb344390840a4d73": [
-      {
-        "digest": "d56532c58f0205d39a14af12dae6ab8a005fc3bdeeec07a639d81ad63db245a1",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Utara, Malam (2 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Utara 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Utara 2 Desember 2026 malam. Sebanyak 25 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.30 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
