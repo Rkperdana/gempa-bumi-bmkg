@@ -21,7 +21,8 @@ permissions:
 
 concurrency:
   group: dataloka-nowcast-only
-  cancel-in-progress: false
+  # Only an explicit recovery push replaces a stalled session; routine triggers queue.
+  cancel-in-progress: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Recover stalled Dataloka nowcast keeper' }}
 
 jobs:
   keeper:
