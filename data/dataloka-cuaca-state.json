@@ -10362,7 +10362,8 @@
       "yoast_meta_digest": "c327e0267662c60a6951c2ed688a1ac8981367f0d886186f36f1337759397c06",
       "status": "publish",
       "last_payload_digest": "8a868fc5b9de8a48ef4701efe3eccade1efe7c2ca8812cd3eb6be7b4fb51e400",
-      "marker_key": "3d9457a21b9e7e87"
+      "marker_key": "3d9457a21b9e7e87",
+      "featured_tag_removed": true
     },
     "a485f744f0a7a858": {
       "fingerprint": "b2de2e9c53a5e4c249c2cd21fc63156477bee846d1fc4b95a111c075bf11af1e",
@@ -11013,26 +11014,22 @@
       "status": "publish",
       "last_payload_digest": "eae2aed1b1d72993f81e16f9a69f6e27bb31a0d52d307d5eaa7b80f4cdf9f5ba",
       "marker_key": "4ba23ee7b3a2a4c2"
-    }
-  },
-  "pending": {
+    },
     "d7a4d88b3eeab018": {
-      "key": "d7a4d88b3eeab018",
-      "identifier": "2.49.0.1.360.0.2026.12.02.02.93.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261202007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 11:15 WIT di sebagian wilayah Papua Selatan, khususnya di MALIND, MERAUKE, NAUKENJERAI, OKABA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 14:00 WIT.",
-      "region": "Papua Selatan",
-      "issued": "2026-12-02T11:12:00+09:00",
-      "effective": "2026-12-02T11:15:00+09:00",
+      "fingerprint": "b73cc80355772e7a22a21dc7f3019e6c99394717d6c62c680d922e99550424e6",
+      "editorial_version": 5,
+      "province_period_key": "95da58240e9b05b7a78f",
       "expires": "2026-12-02T14:00:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11549,
+      "media_id": 11548,
+      "last_wp_digest": "14cdc905709fbf6269a2c6f4494dead72d01eec7488cc462260942136ed838fa",
+      "yoast_meta_digest": "58539413a39f36f759e3e331d6a3850ac1a55fdb16e1022c5ed6fc8b7d5eeabf",
+      "status": "publish",
+      "last_payload_digest": "74e69022cdc470f9b51e3b29e153f3994f4d561668185a1c9401cd44721efdc1",
+      "marker_key": "d7a4d88b3eeab018"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -14975,7 +14972,7 @@
     "Jambi": "2026-12-01T11:58:33.225545+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-11-30T12:36:11.035662+00:00",
-    "Papua Selatan": "2026-11-30T07:18:47.325259+00:00",
+    "Papua Selatan": "2026-12-02T02:16:55.696681+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00"
   },
   "province_days": {
@@ -31695,6 +31692,38 @@
           "issued": "2026-12-01T19:30:00+09:00",
           "effective": "2026-12-01T20:00:00+09:00",
           "expires": "2026-12-01T22:00:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "95da58240e9b05b7a78f": {
+      "post_id": 11549,
+      "media_id": 11548,
+      "last_wp_digest": "14cdc905709fbf6269a2c6f4494dead72d01eec7488cc462260942136ed838fa",
+      "yoast_meta_digest": "58539413a39f36f759e3e331d6a3850ac1a55fdb16e1022c5ed6fc8b7d5eeabf",
+      "status": "publish",
+      "last_payload_digest": "74e69022cdc470f9b51e3b29e153f3994f4d561668185a1c9401cd44721efdc1",
+      "marker_key": "d7a4d88b3eeab018",
+      "region": "Papua Selatan",
+      "day": "2026-12-02",
+      "period": "Pagi",
+      "latest_key": "d7a4d88b3eeab018",
+      "entries": [
+        {
+          "key": "d7a4d88b3eeab018",
+          "identifier": "2.49.0.1.360.0.2026.12.02.02.93.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261202007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 11:15 WIT di sebagian wilayah Papua Selatan, khususnya di MALIND, MERAUKE, NAUKENJERAI, OKABA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 14:00 WIT.",
+          "region": "Papua Selatan",
+          "issued": "2026-12-02T11:12:00+09:00",
+          "effective": "2026-12-02T11:15:00+09:00",
+          "expires": "2026-12-02T14:00:00+09:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
