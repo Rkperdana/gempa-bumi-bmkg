@@ -30,8 +30,8 @@ on:
         default: events
         options: [events, daily, keeper]
   schedule:
-    # Six scheduled successors per day. Each keeper spans ~4h20m.
-    - cron: '17 0,4,8,12,16,20 * * *'
+    # Hourly recovery trigger; the keeper also queues its own successor.
+    - cron: '17 * * * *'
 
 permissions:
   contents: read
@@ -62,9 +62,10 @@ jobs:
   send-to-dataloka:
     if: github.event_name != 'pull_request' && vars.BMKG_GEMPA_PAUSED != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 285
+    timeout-minutes: 350
     permissions:
       contents: write
+      actions: write
     env:
       MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'live' }}
       TASK: ${{ github.event_name == 'workflow_dispatch' && inputs.task || 'keeper' }}
@@ -91,9 +92,15 @@ jobs:
           test -n "$WP_USERNAME" || { echo "Missing DATALOKA_WP_USERNAME secret"; exit 1; }
           test -n "$WP_APP_PASSWORD" || { echo "Missing DATALOKA_WP_APP_PASSWORD secret"; exit 1; }
       - name: Process BMKG feeds and persist each cycle
+        id: earthquake
         run: |
           if [[ "$TASK" == keeper ]]; then
-            TASK=auto bash scripts/run-dataloka-gempa.sh 27 600
+            TASK=auto bash scripts/run-dataloka-gempa.sh 34 600
           else
             bash scripts/run-dataloka-gempa.sh 1 600
           fi
+      - name: Queue the next earthquake keeper run
+        if: ${{ !cancelled() && env.MODE == 'live' && env.TASK == 'keeper' && (steps.earthquake.outcome == 'success' || steps.earthquake.outcome == 'failure') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dataloka-wp-gempa.yml --ref main --repo "$GITHUB_REPOSITORY" -f mode=live -f task=keeper
