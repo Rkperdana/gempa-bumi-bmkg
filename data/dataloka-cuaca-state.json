@@ -13620,6 +13620,38 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "24f83a2dd771cd54": {
+      "key": "24f83a2dd771cd54",
+      "identifier": "2.49.0.1.360.0.2026.12.02.16.13.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:30 WIB di sebagian wilayah Sumatera Barat, khususnya di KOTO BESAR, KOTO TANGAH, KURANJI, PAUH, SIBERUT BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:30 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-02T23:15:00+07:00",
+      "effective": "2026-12-02T23:30:00+07:00",
+      "expires": "2026-12-03T01:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "cc700aabfa01903a": {
+      "key": "cc700aabfa01903a",
+      "identifier": "2.49.0.1.360.0.2026.12.02.16.35.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261202008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:20 WIB di sebagian wilayah Jawa Timur, khususnya di ASEM ROWO, BUBUTAN, DRIYOREJO, DUKUHPAKIS, KARANGPILANG, KENJERAN, KREMBANGAN, LAKARSANTRI, PABEAN CANTIKAN, SAMBIKEREP, SEMAMPIR, SIMOKERTO, SUKOMANUNGGAL, TAMAN, TANDES, WIYUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 02:00 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-02T23:10:00+07:00",
+      "effective": "2026-12-02T23:20:00+07:00",
+      "expires": "2026-12-03T02:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -17923,13 +17955,30 @@
       "region": "Lampung",
       "expires": "2026-12-02T23:38:00+07:00",
       "reason": "expired"
+    },
+    "72bbd452701b7523": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-03T01:00:00+08:00",
+      "reason": "expired"
+    },
+    "f4d9a5741c5e7b62": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-03T00:00:00+07:00",
+      "reason": "expired"
+    },
+    "003bea2abba0c8eb": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-03T01:00:00+08:00",
+      "reason": "expired"
+    },
+    "19e85f809026d98b": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-03T00:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261202008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202006_alert.xml"
-  ],
-  "last_checked_at": "2026-12-02T16:12:09.574645+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-02T17:02:13.111428+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T16:52:48.901510+00:00",
