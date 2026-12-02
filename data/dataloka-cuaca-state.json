@@ -14278,6 +14278,19 @@
       "status": "publish",
       "last_payload_digest": "7ff75dce0c4ccc31fbeb15376b1f90cd6e088282efc0d5d54d4712be46a1ec70",
       "marker_key": "12b0dfbc80ac41477141"
+    },
+    "f208a070bf989a6c": {
+      "fingerprint": "f95ad0e1bd78b9b71895d647b923a2f230d0d15236f588f772f270a2eb7cb410",
+      "editorial_version": 5,
+      "province_period_key": "4bcedb344390840a4d73",
+      "expires": "2026-12-03T08:00:00+07:00",
+      "post_id": 11794,
+      "media_id": 11584,
+      "last_wp_digest": "f75c1826d41bbdfee0f291d82d6a3771603998d9c8e85a084accfe1eb7e618dc",
+      "yoast_meta_digest": "f20732debe8b631b65610a9c9c98a46d67cc4b6539f296c06ee05e3f6dd036c7",
+      "status": "publish",
+      "last_payload_digest": "c2e7130059c88240e85f202c476f8afe970b41ce541b711001618b48e14b56b8",
+      "marker_key": "4bcedb344390840a4d73"
     }
   },
   "pending": {
@@ -14292,22 +14305,6 @@
       "issued": "2026-12-03T02:58:00+07:00",
       "effective": "2026-12-03T03:05:00+07:00",
       "expires": "2026-12-03T06:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "f208a070bf989a6c": {
-      "key": "f208a070bf989a6c",
-      "identifier": "2.49.0.1.360.0.2026.12.02.21.12.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Utara, khususnya di AEK KUASAN, AEK KUO, AEK LEDONG, AEK NATAS, DOLOK MERAWAN, KUALUH HILIR, KUALUH HULU, KUALUH LEIDONG, KUALUH SELATAN, NA IX - X, PULAU RAKYAT, PULAU-PULAU BATU, SEI KEPAYANG, SEI KEPAYANG TIMUR, SIPISPIS, TEBING SYAHBANDAR, TEBING TINGGI, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:00 WIB.",
-      "region": "Sumatera Utara",
-      "issued": "2026-12-03T04:30:00+07:00",
-      "effective": "2026-12-03T05:00:00+07:00",
-      "expires": "2026-12-03T08:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -18743,8 +18740,8 @@
       "reason": "editorial conflict",
       "fingerprint": "1749d600e3b3f10d1491fc75cd784ad1df9951b8336f8742d213b8dcb3211823",
       "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 4,
-      "last_attempt_at": "2026-12-02T21:54:49.606497+00:00"
+      "attempts": 5,
+      "last_attempt_at": "2026-12-02T22:04:50.020839+00:00"
     },
     "f224c7f6ed1bc601": {
       "region": "Sulawesi Tenggara",
@@ -18766,7 +18763,7 @@
   "last_checked_at": "2026-12-02T22:04:42.048388+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
-    "Sumatera Utara": "2026-12-02T19:25:15.550320+00:00",
+    "Sumatera Utara": "2026-12-02T22:05:08.054913+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
     "Kalimantan Utara": "2026-12-02T21:55:19.247100+00:00",
@@ -39497,15 +39494,15 @@
     "4bcedb344390840a4d73": {
       "post_id": 11794,
       "media_id": 11584,
-      "last_wp_digest": "cd2d91e2ec13df0f5847f9ddb5cd5b5bab1dd1e7e811adb630d3f2f660084074",
-      "yoast_meta_digest": "9e1291a100c4f7d354d90d77e77cafdc509b7989233ed3ac756dd04da8d60b1a",
+      "last_wp_digest": "f75c1826d41bbdfee0f291d82d6a3771603998d9c8e85a084accfe1eb7e618dc",
+      "yoast_meta_digest": "f20732debe8b631b65610a9c9c98a46d67cc4b6539f296c06ee05e3f6dd036c7",
       "status": "publish",
-      "last_payload_digest": "99f9bbaf31a0e61d672343b024ca5a0e3dc8003ba405b29dac493354f31e8db6",
+      "last_payload_digest": "c2e7130059c88240e85f202c476f8afe970b41ce541b711001618b48e14b56b8",
       "marker_key": "4bcedb344390840a4d73",
       "region": "Sumatera Utara",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "e507822097a3058c",
+      "latest_key": "f208a070bf989a6c",
       "entries": [
         {
           "key": "700f2e2fe0521c7f",
@@ -39630,6 +39627,22 @@
           "issued": "2026-12-02T22:30:00+07:00",
           "effective": "2026-12-02T23:00:00+07:00",
           "expires": "2026-12-03T03:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "f208a070bf989a6c",
+          "identifier": "2.49.0.1.360.0.2026.12.02.21.12.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Utara, khususnya di AEK KUASAN, AEK KUO, AEK LEDONG, AEK NATAS, DOLOK MERAWAN, KUALUH HILIR, KUALUH HULU, KUALUH LEIDONG, KUALUH SELATAN, NA IX - X, PULAU RAKYAT, PULAU-PULAU BATU, SEI KEPAYANG, SEI KEPAYANG TIMUR, SIPISPIS, TEBING SYAHBANDAR, TEBING TINGGI, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:00 WIB.",
+          "region": "Sumatera Utara",
+          "issued": "2026-12-03T04:30:00+07:00",
+          "effective": "2026-12-03T05:00:00+07:00",
+          "expires": "2026-12-03T08:00:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
