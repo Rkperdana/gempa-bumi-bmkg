@@ -14505,25 +14505,9 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "d26ff0d59ad88da4": {
-      "key": "d26ff0d59ad88da4",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.18.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261202006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Lampung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:14 WIB di sebagian wilayah Lampung, khususnya di ABUNG BARAT, ABUNG SEMULI, ABUNG SURAKARTA, ABUNG TIMUR, ABUNG TINGGI, BANDAR MATARAM, BANJIT, BARADATU, BATU PUTIH, BUKIT KEMUNING, BUNGA MAYANG, DENTE TELADAS, GEDUNG MENENG, GUNUNG AGUNG, GUNUNG LABUHAN, GUNUNG TERANG, KOTABUMI, KOTABUMI UTARA, MUARA SUNGKAI, NEGARA BATIN, NEGERI BESAR, PAKUAN RATU, RUMBIA, SUNGKAI BARAT, SUNGKAI JAYA, SUNGKAI SELATAN, SUNGKAI TENGAH, SUNGKAI UTARA, TANJUNG RAJA, TERUSAN NUNYAI, TULANG BAWANG UDIK, TUMIJAJAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:35 WIB.",
-      "region": "Lampung",
-      "issued": "2026-12-03T04:04:00+07:00",
-      "effective": "2026-12-03T04:14:00+07:00",
-      "expires": "2026-12-03T07:35:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "4606d96bf389ebf1": {
-      "key": "4606d96bf389ebf1",
-      "identifier": "2.49.0.1.360.0.2026.12.02.22.62.009",
+    "b5b2bcd0103b059a": {
+      "key": "b5b2bcd0103b059a",
+      "identifier": "2.49.0.1.360.0.2026.12.02.23.62.009",
       "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
       "event": "Hujan Lebat dan Petir",
       "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
@@ -18996,19 +18980,10 @@
       "expires": "2026-12-03T07:00:00+08:00",
       "reason": "expired"
     },
-    "b5b2bcd0103b059a": {
-      "region": "Kalimantan Tengah",
-      "expires": "2026-12-03T07:30:00+07:00",
-      "reason": "withdrawn"
-    },
     "d26ff0d59ad88da4": {
       "region": "Lampung",
       "expires": "2026-12-03T07:35:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "13c6b4594902145f86ea1d6e91634f87766e741f904733581f4f615fd34592d0",
-      "detail": "Post 11823 edited manually; refusing overwrite",
-      "attempts": 3,
-      "last_attempt_at": "2026-12-02T23:29:36.908932+00:00"
+      "reason": "withdrawn"
     },
     "6de7c285117e69ce": {
       "region": "Sumatera Utara",
@@ -19022,15 +18997,16 @@
     "4606d96bf389ebf1": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T07:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "779ddfe870e2f84bab9a1620016e3e1d1a5822efcb7a9166c38ceaf1d0ae9a73",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T23:29:30.810186+00:00"
+      "reason": "withdrawn"
+    },
+    "53a2d09b6d59637b": {
+      "region": "Riau",
+      "expires": "2026-12-03T06:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-02T23:29:22.639535+00:00",
+  "last_checked_at": "2026-12-02T23:30:10.735801+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T22:26:31.815809+00:00",
