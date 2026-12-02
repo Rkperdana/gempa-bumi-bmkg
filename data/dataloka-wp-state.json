@@ -686,8 +686,8 @@
         "depth_km": 55.0,
         "lat": -0.76,
         "lon": 99.71,
-        "region": "Pusat gempa berada di laut 50 km barat Pariaman",
-        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "region": "49 km BaratDaya PARIAMAN-SUMBAR",
+        "potential": "Tidak berpotensi tsunami",
         "felt_info": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
         "felt": true,
         "sources": [
@@ -706,6 +706,11 @@
           "post_id": 11807,
           "status": "publish",
           "media_id": 11802
+        },
+        "636a394f7e94157e:publish": {
+          "post_id": 12003,
+          "status": "publish",
+          "media_id": 11802
         }
       },
       "post_id": 11803,
@@ -714,7 +719,26 @@
       "yoast_meta_digest": "8e96bab234e2f38bfc10f6687da79bf75d75a75eef49bd3807ee3c39b1462189",
       "status": "publish",
       "last_payload_digest": "20806961fea2a200b2db5f56df52b2a841f551ff9c8cb5fe0d7b514d854f1a6e"
+    },
+    {
+      "key": "bfcc2dc513d632",
+      "data": {
+        "key": "bfcc2dc513d632",
+        "datetime": "2026-12-02T20:07:16Z",
+        "magnitude": 5.2,
+        "depth_km": 80.0,
+        "lat": 3.05,
+        "lon": 126.91,
+        "region": "108 km Tenggara MELONGUANE-SULUT",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "-",
+        "felt": true,
+        "sources": [
+          "autogempa.json",
+          "gempaterkini.json"
+        ]
+      }
     }
   ],
-  "last_checked_at": "2026-12-02T20:01:23.248341Z"
+  "last_checked_at": "2026-12-02T20:11:23.603333Z"
 }
