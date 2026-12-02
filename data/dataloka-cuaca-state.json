@@ -12497,26 +12497,22 @@
       "status": "publish",
       "last_payload_digest": "ea68156857ea37956f959e050a2618f87b649dc48779020022561430c2080306",
       "marker_key": "7a2992b5532c3654"
-    }
-  },
-  "pending": {
+    },
     "04d43abb39566b4c": {
-      "key": "04d43abb39566b4c",
-      "identifier": "2.49.0.1.360.0.2026.12.02.10.64.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU SOPANG, BIATAN, KARANGAN, KUARO, MUARA KOMAM, TABALAR, TALISAYAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:40 WITA.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-02T18:30:00+08:00",
-      "effective": "2026-12-02T18:40:00+08:00",
+      "fingerprint": "7917c2c150701afca3312a8f29c595756e75820e1df99bdbc327c9a13068fa99",
+      "editorial_version": 5,
+      "province_period_key": "6b8d3d4da9d5422b7beb",
       "expires": "2026-12-02T20:40:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11755,
+      "media_id": 11587,
+      "last_wp_digest": "4fb8fe4ef61f3f576fd92a62d2eb2072da145abca154ecf52c5179c0b9a51575",
+      "yoast_meta_digest": "b1b76750bc48557ab48f54dacc86d9e5c5ae450c9689e107bcb232c79933fe2c",
+      "status": "publish",
+      "last_payload_digest": "dda950706cfa9660ee622634a56187c451b81fc4a8c6d54f38bc4be8e6cf564e",
+      "marker_key": "c6891912fb8b7cdc"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16614,7 +16610,7 @@
     "Sumatera Selatan": "2026-12-02T11:16:52.853206+00:00",
     "Gorontalo": "2026-12-02T10:57:23.181655+00:00",
     "Sulawesi Tenggara": "2026-12-02T08:35:56.071338+00:00",
-    "Kalimantan Timur": "2026-12-02T12:06:54.525164+00:00",
+    "Kalimantan Timur": "2026-12-02T12:26:31.179804+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-02T10:47:16.800040+00:00",
     "Sulawesi Selatan": "2026-12-02T08:36:19.752642+00:00",
@@ -36228,16 +36224,32 @@
     "6b8d3d4da9d5422b7beb": {
       "post_id": 11755,
       "media_id": 11587,
-      "last_wp_digest": "3cd37f78b370ca60e9c9d7af1e21dd69207df68105b86f3ae93039d1c2c7cfcb",
+      "last_wp_digest": "4fb8fe4ef61f3f576fd92a62d2eb2072da145abca154ecf52c5179c0b9a51575",
       "yoast_meta_digest": "b1b76750bc48557ab48f54dacc86d9e5c5ae450c9689e107bcb232c79933fe2c",
       "status": "publish",
-      "last_payload_digest": "453699b078e434a84b8d383636c84d225def36332aff4237a0002d003d2cc5ee",
+      "last_payload_digest": "dda950706cfa9660ee622634a56187c451b81fc4a8c6d54f38bc4be8e6cf564e",
       "marker_key": "c6891912fb8b7cdc",
       "region": "Kalimantan Timur",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "ada4a5ab049e82ad",
+      "latest_key": "04d43abb39566b4c",
       "entries": [
+        {
+          "key": "04d43abb39566b4c",
+          "identifier": "2.49.0.1.360.0.2026.12.02.10.64.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU SOPANG, BIATAN, KARANGAN, KUARO, MUARA KOMAM, TABALAR, TALISAYAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:40 WITA.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-02T18:30:00+08:00",
+          "effective": "2026-12-02T18:40:00+08:00",
+          "expires": "2026-12-02T20:40:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "ada4a5ab049e82ad",
           "identifier": "2.49.0.1.360.0.2026.12.02.11.64.003",
