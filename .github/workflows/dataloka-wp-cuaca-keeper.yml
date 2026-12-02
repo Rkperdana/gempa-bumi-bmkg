@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # Hourly recovery trigger; concurrency prevents simultaneous publishers.
+    # Recovery requested for the evening BMKG bulletin on 2026-12-02.
     - cron: '37 * * * *'
   push:
     branches: [main]
