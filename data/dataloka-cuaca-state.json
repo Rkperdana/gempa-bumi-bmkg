@@ -13199,26 +13199,22 @@
       "status": "publish",
       "last_payload_digest": "d3d4890f98a647e0521122ecd1c89ef1dd1259ca9f564019e68f211a4894e28a",
       "marker_key": "c6311d1d04d28db6604e"
-    }
-  },
-  "pending": {
+    },
     "940f18299c1162bd": {
-      "key": "940f18299c1162bd",
-      "identifier": "2.49.0.1.360.0.2026.12.02.14.73.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BACUKIKI, BACUKIKI BARAT, BAJO, BAJO BARAT, BASSE SANGTEMPE, BELOPA, BELOPA UTARA, BUA PONRANG, KAMANRE, LANSIRANG, LAROMPONG, LATIMOJONG, MANDALLE, MATTIRO BULU, MENGKENDEK, PONRANG, PONRANG SELATAN, PUJANANTING, SEGERI, SOREANG, SULI, SULI BARAT, SUPPA, TANETE RILAU, UJUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:00 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-02T22:30:00+08:00",
-      "effective": "2026-12-02T23:00:00+08:00",
+      "fingerprint": "be79eb4dd39f47c01f3dedde1e68ba9aa680227bf99b29d594d166b7cbf66084",
+      "editorial_version": 5,
+      "province_period_key": "49468ba9be1618876049",
       "expires": "2026-12-03T01:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11786,
+      "media_id": 11587,
+      "last_wp_digest": "2b12037fd4908338029202cd621f8de6234af028c293a5cc482a386c60c87049",
+      "yoast_meta_digest": "c1e61ab9ad2634733c8b69345425a8b6a898e19a4c889a7327fe7ad8fd9abc96",
+      "status": "publish",
+      "last_payload_digest": "9ec77080bd100dd79ed7f735f67f7bb21bef31824122061c9bd87f87d6e3567b",
+      "marker_key": "8ea2011143e9ff48"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -17502,7 +17498,7 @@
     "Kalimantan Timur": "2026-12-02T14:52:51.235091+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-02T14:42:58.250652+00:00",
-    "Sulawesi Selatan": "2026-12-02T14:52:38.480191+00:00",
+    "Sulawesi Selatan": "2026-12-02T15:22:29.606540+00:00",
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
     "Banten": "2026-12-02T08:56:02.815760+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
@@ -37549,15 +37545,15 @@
     "49468ba9be1618876049": {
       "post_id": 11786,
       "media_id": 11587,
-      "last_wp_digest": "ffc191c5d472cfa0ce99bf6bc32bf9949553188c2881d2e5e93de37c2c8a0787",
-      "yoast_meta_digest": "0593f3193015a1853013be600b492c7118e2c6f3e47d8553845c6cbd8c7153c2",
+      "last_wp_digest": "2b12037fd4908338029202cd621f8de6234af028c293a5cc482a386c60c87049",
+      "yoast_meta_digest": "c1e61ab9ad2634733c8b69345425a8b6a898e19a4c889a7327fe7ad8fd9abc96",
       "status": "publish",
-      "last_payload_digest": "0bfd68a57789f84eaf71b5a85576599f91d73c7fb95dd60563da766fa19056bf",
+      "last_payload_digest": "9ec77080bd100dd79ed7f735f67f7bb21bef31824122061c9bd87f87d6e3567b",
       "marker_key": "8ea2011143e9ff48",
       "region": "Sulawesi Selatan",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "7f26678fc9f37daa",
+      "latest_key": "940f18299c1162bd",
       "entries": [
         {
           "key": "061b44f1003c9b2a",
@@ -37623,6 +37619,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "940f18299c1162bd",
+          "identifier": "2.49.0.1.360.0.2026.12.02.14.73.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 23:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BACUKIKI, BACUKIKI BARAT, BAJO, BAJO BARAT, BASSE SANGTEMPE, BELOPA, BELOPA UTARA, BUA PONRANG, KAMANRE, LANSIRANG, LAROMPONG, LATIMOJONG, MANDALLE, MATTIRO BULU, MENGKENDEK, PONRANG, PONRANG SELATAN, PUJANANTING, SEGERI, SOREANG, SULI, SULI BARAT, SUPPA, TANETE RILAU, UJUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 01:00 WITA.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-02T22:30:00+08:00",
+          "effective": "2026-12-02T23:00:00+08:00",
+          "expires": "2026-12-03T01:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
