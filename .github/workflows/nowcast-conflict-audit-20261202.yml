@@ -1,4 +1,4 @@
-name: Dataloka | Rekonsiliasi draf cuaca 11762
+name: Dataloka | Pemulihan draf cuaca 11762
 on:
   push:
     branches: [main]
@@ -35,7 +35,8 @@ jobs:
               province_period_key, period_details, active, verify_current, fingerprint, EDITORIAL_VERSION, UTC, MARKER)
           wp = WeatherWordPress(os.environ["WP_USERNAME"], os.environ["WP_APP_PASSWORD"])
           state = load_state()
-          entry = state.get("pending", {}).get("f4745d9df61d2773")
+          candidates = [e for e in state.get('pending', {}).values() if e['region'] == 'Kalimantan Tengah' and active(e, dt.datetime.now(UTC)) and state.get('skipped', {}).get(e['key'], {}).get('reason') == 'editorial conflict' and 'Post 11762 ' in state['skipped'][e['key']].get('detail', '')]
+          entry = max(candidates, key=lambda e: e['issued'], default=None)
           if not entry:
               print("No matching pending alert; nothing to do")
               raise SystemExit(0)
@@ -62,7 +63,28 @@ jobs:
           group = province_period_key(entry)
           assert not state.get("province_periods", {}).get(group), "Canonical record already exists"
           wp.current_alert = entry
-          mapping = wp.save(payload, ledger, "publish", MARKER + marker_key, event=dict(entry, province_period_key=group))
+          from dataloka_wp_cuaca import draft_snapshot, matching_draft_snapshot
+          snapshot = draft_snapshot(payload, int(post["featured_media"]))
+          if not matching_draft_snapshot(wp, post, [snapshot], payload["slug"], MARKER + marker_key):
+              try:
+                  wp.save(payload, ledger, "draft", MARKER + marker_key, event=dict(entry, province_period_key=group))
+              except RuntimeError:
+                  # A server error can follow a committed write; inspect before any retry.
+                  confirmed = wp.by_id(11762)
+                  if not matching_draft_snapshot(wp, confirmed, [snapshot], payload["slug"], MARKER + marker_key):
+                      raise
+          confirmed = wp.by_id(11762)
+          assert matching_draft_snapshot(wp, confirmed, [snapshot], payload["slug"], MARKER + marker_key), "Draft not verified"
+          verify_current(entry)
+          if confirmed["status"] == "draft":
+              try:
+                  wp.call("POST", "posts/11762", payload={"status": "publish"})
+              except RuntimeError:
+                  if wp.by_id(11762).get("status") != "publish":
+                      raise
+          confirmed = wp.by_id(11762)
+          assert confirmed["status"] == "publish" and matching_draft_snapshot(wp, confirmed, [snapshot], payload["slug"], MARKER + marker_key), "Publication not verified"
+          mapping = wp._mapping(confirmed, payload)
           day, period = period_details(entry)
           state.setdefault("province_periods", {})[group] = dict(mapping, marker_key=marker_key, region=entry["region"], day=day.isoformat(), period=period, latest_key=entry["key"], entries=[entry], editorial_version=EDITORIAL_VERSION)
           state["alerts"][entry["key"]] = dict(mapping, marker_key=marker_key, fingerprint=fingerprint(entry), editorial_version=EDITORIAL_VERSION, province_period_key=group, expires=entry["expires"])
@@ -74,6 +96,11 @@ jobs:
           PY
       - name: Persist verified ledger
         run: bash scripts/save-cuaca-state.sh
+      - name: Process remaining weather queue
+        if: always()
+        run: |
+          python -m pip install "Pillow==12.0.0"
+          bash scripts/run-cuaca-cycle.sh
       - name: Resume normal keeper
         if: always()
         env:
