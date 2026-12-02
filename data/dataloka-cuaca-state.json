@@ -14476,22 +14476,6 @@
     }
   },
   "pending": {
-    "4606d96bf389ebf1": {
-      "key": "4606d96bf389ebf1",
-      "identifier": "2.49.0.1.360.0.2026.12.02.22.62.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAPUAS HULU, MANDAU TALAWANG, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-03T05:05:00+07:00",
-      "effective": "2026-12-03T05:15:00+07:00",
-      "expires": "2026-12-03T07:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "6de7c285117e69ce": {
       "key": "6de7c285117e69ce",
       "identifier": "2.49.0.1.360.0.2026.12.02.23.12.005",
@@ -14519,6 +14503,38 @@
       "issued": "2026-12-03T04:04:00+07:00",
       "effective": "2026-12-03T04:14:00+07:00",
       "expires": "2026-12-03T07:35:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "227d230f9bd5793a": {
+      "key": "227d230f9bd5793a",
+      "identifier": "2.49.0.1.360.0.2026.12.02.23.71.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:05 WITA di sebagian wilayah Sulawesi Utara, khususnya di ESSANG, ESSANG SELATAN, GEMEH, KAIDIPANG, MIANGAS, PINOGALUMAN, TATAPAAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-03T07:03:00+08:00",
+      "effective": "2026-12-03T07:05:00+08:00",
+      "expires": "2026-12-03T09:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "b5b2bcd0103b059a": {
+      "key": "b5b2bcd0103b059a",
+      "identifier": "2.49.0.1.360.0.2026.12.02.23.62.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAPUAS HULU, MANDAU TALAWANG, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:30 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-03T05:05:00+07:00",
+      "effective": "2026-12-03T05:15:00+07:00",
+      "expires": "2026-12-03T07:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -18976,11 +18992,7 @@
     "4606d96bf389ebf1": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T07:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "779ddfe870e2f84bab9a1620016e3e1d1a5822efcb7a9166c38ceaf1d0ae9a73",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 4,
-      "last_attempt_at": "2026-12-02T23:04:45.972498+00:00"
+      "reason": "withdrawn"
     },
     "6ddd0d84ba007246": {
       "region": "Sumatera Barat",
@@ -18994,7 +19006,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-02T23:14:38.318007+00:00",
+  "last_checked_at": "2026-12-02T23:24:38.105983+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T22:26:31.815809+00:00",
