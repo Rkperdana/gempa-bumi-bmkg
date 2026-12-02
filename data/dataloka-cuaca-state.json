@@ -12499,7 +12499,24 @@
       "marker_key": "7a2992b5532c3654"
     }
   },
-  "pending": {},
+  "pending": {
+    "04d43abb39566b4c": {
+      "key": "04d43abb39566b4c",
+      "identifier": "2.49.0.1.360.0.2026.12.02.10.64.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU SOPANG, BIATAN, KARANGAN, KUARO, MUARA KOMAM, TABALAR, TALISAYAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:40 WITA.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-02T18:30:00+08:00",
+      "effective": "2026-12-02T18:40:00+08:00",
+      "expires": "2026-12-02T20:40:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16557,13 +16574,20 @@
       "region": "Maluku",
       "expires": "2026-12-02T21:05:00+09:00",
       "reason": "expired"
+    },
+    "459e546726a512f0": {
+      "region": "Maluku",
+      "expires": "2026-12-02T21:05:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261202004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261202002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261202005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202003_alert.xml"
   ],
   "last_checked_at": "2026-12-02T10:36:08.163817+00:00",
   "last_served": {
