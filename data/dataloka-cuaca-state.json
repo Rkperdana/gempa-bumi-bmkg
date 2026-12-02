@@ -14616,26 +14616,22 @@
       "status": "publish",
       "last_payload_digest": "9d1cf09830bba6a81cdd04a40da81ad51d8915ba7448d2eae0d8547638772a11",
       "marker_key": "fef128c789e2948d11c9"
-    }
-  },
-  "pending": {
+    },
     "5253786eabf3db09": {
-      "key": "5253786eabf3db09",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.72.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BAHODOPI, BUNGKU BARAT, BUNGKU TENGAH, BUNGKU TIMUR, ULUBONGKA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WITA.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-03T07:14:00+08:00",
-      "effective": "2026-12-03T07:30:00+08:00",
+      "fingerprint": "97d50d999b426e0a5786a51e9203e5bb5650c7731e5d94c0cc236850c4e64d9f",
+      "editorial_version": 5,
+      "province_period_key": "98ba4c76550bcf698c1d",
       "expires": "2026-12-03T09:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12056,
+      "media_id": 11578,
+      "last_wp_digest": "274a07164cf16e39d7eb0c9f2956dcb1c48f657b360a48ff77e7b950f113f9ed",
+      "yoast_meta_digest": "3ef089d817b17567a4ee4ce24dfd65e1e4a1410da5eb812df74e11f22ed9e69a",
+      "status": "publish",
+      "last_payload_digest": "72d2ce7afb58881cebe232a44b965dcbfa3bf5b5ea92184dac22a227cbbb0b20",
+      "marker_key": "98ba4c76550bcf698c1d"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19130,7 +19126,7 @@
     "Papua": "2026-12-02T14:32:59.809465+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
     "Riau": "2026-12-02T23:14:57.619646+00:00",
-    "Sulawesi Tengah": "2026-12-02T11:36:47.645626+00:00",
+    "Sulawesi Tengah": "2026-12-02T23:54:17.911057+00:00",
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-02T23:46:01.549386+00:00",
@@ -41870,20 +41866,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "98ba4c76550bcf698c1d": {
+      "post_id": 12056,
+      "media_id": 11578,
+      "last_wp_digest": "274a07164cf16e39d7eb0c9f2956dcb1c48f657b360a48ff77e7b950f113f9ed",
+      "yoast_meta_digest": "3ef089d817b17567a4ee4ce24dfd65e1e4a1410da5eb812df74e11f22ed9e69a",
+      "status": "publish",
+      "last_payload_digest": "72d2ce7afb58881cebe232a44b965dcbfa3bf5b5ea92184dac22a227cbbb0b20",
+      "marker_key": "98ba4c76550bcf698c1d",
+      "region": "Sulawesi Tengah",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "5253786eabf3db09",
+      "entries": [
+        {
+          "key": "5253786eabf3db09",
+          "identifier": "2.49.0.1.360.0.2026.12.02.23.72.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261202005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BAHODOPI, BUNGKU BARAT, BUNGKU TENGAH, BUNGKU TIMUR, ULUBONGKA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WITA.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-03T07:14:00+08:00",
+          "effective": "2026-12-03T07:30:00+08:00",
+          "expires": "2026-12-03T09:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "98ba4c76550bcf698c1d": [
-      {
-        "digest": "274a07164cf16e39d7eb0c9f2956dcb1c48f657b360a48ff77e7b950f113f9ed",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tengah, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  }
+  "draft_intents": {}
 }
