@@ -12538,7 +12538,24 @@
       "marker_key": "7a2992b5532c3654"
     }
   },
-  "pending": {},
+  "pending": {
+    "f4745d9df61d2773": {
+      "key": "f4745d9df61d2773",
+      "identifier": "2.49.0.1.360.0.2026.12.02.11.62.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 18:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BATANG KAWA, BELANTIKAN RAYA, DELANG, LAMANDAU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 20:30 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-02T18:15:00+07:00",
+      "effective": "2026-12-02T18:25:00+07:00",
+      "expires": "2026-12-02T20:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -16616,11 +16633,20 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-02T19:30:00+07:00",
       "reason": "expired"
+    },
+    "04d43abb39566b4c": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-02T20:40:00+08:00",
+      "reason": "expired"
+    },
+    "e88879134313af2b": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-02T19:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261202004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261202002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261202005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202004_alert.xml",
