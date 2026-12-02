@@ -12692,25 +12692,22 @@
       "status": "publish",
       "last_payload_digest": "083029032e4aae0367cabe2adb136579f23a9393efb47b5589eee5ce25c221fc",
       "marker_key": "11f9d32600de9f0a"
+    },
+    "eacf99ab5dbbe717": {
+      "fingerprint": "0cdd48dcbc3af8576111bcae434108d2c88a470ce8778e12a24ed3fe27c84fbd",
+      "editorial_version": 5,
+      "province_period_key": "60c97247240e01168809",
+      "expires": "2026-12-03T00:53:00+07:00",
+      "post_id": 11797,
+      "media_id": 11578,
+      "last_wp_digest": "07ce9017eff4ef2fe2aa85dd95f7cb7c86bda2cef2e4b83f8a98b99f3298d6c2",
+      "yoast_meta_digest": "365731a3b412c7e487f22c82091c26bf3f8b6c7fe83b038ce7c7fa23b3055094",
+      "status": "publish",
+      "last_payload_digest": "b5cabd5e0726d4cae2e98080f69bda9aa225c4ad6bafebc2b37725e31e0a6f3c",
+      "marker_key": "60c97247240e01168809"
     }
   },
   "pending": {
-    "eacf99ab5dbbe717": {
-      "key": "eacf99ab5dbbe717",
-      "identifier": "2.49.0.1.360.0.2026.12.02.12.17.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261202003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bengkulu",
-      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:32 WIB di sebagian wilayah Bengkulu, khususnya di AIR BESI, AIR NAPAL, AIR NIPIS, AIR PADANG, AIR RAMI, ARMA JAYA, BANG HAJI, BATIK NAU, GADING CEMPAKA, HULU PALIK, IPUH, KAMPUNG MELAYU, KARANG TINGGI, KAUR SELATAN, KAUR UTARA, KEDURANG, KETAHUN, KOTA ARGA MAKMUR, LAIS, LUAS, MAJE, MALIN DEMAN, MARGA SAKTI SEBELAT, MERIGI KELINDANG, MERIGI SAKTI, MUARA BANGKA HULU, MUARA SAHUNG, NASAL, PADANG GUCI HILIR, PADANG GUCI HULU, PEMATANG TIGA, PINANG RAYA, PINO RAYA, PONDOK KELAPA, PONDOK KUBANG, PONDOK SUGUH, PUTRI HIJAU, RATU AGUNG, RATU SAMBAN, SELEBAR, SEMIDANG ALAS, SEMIDANG ALAS MARAS, SINGARAN PATI, SUKARAJA, SUNGAI RUMBAI, SUNGAI SERUT, TABA PENANJUNG, TALANG EMPAT, TALO KECIL, TANJUNG AGUNG PALIK, TELUK SEGARA, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:53 WIB.",
-      "region": "Bengkulu",
-      "issued": "2026-12-02T19:22:00+07:00",
-      "effective": "2026-12-02T19:32:00+07:00",
-      "expires": "2026-12-03T00:53:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "f4745d9df61d2773": {
       "key": "f4745d9df61d2773",
       "identifier": "2.49.0.1.360.0.2026.12.02.11.62.005",
@@ -16899,7 +16896,7 @@
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-01T06:31:50.928901+00:00",
     "Kalimantan Utara": "2026-12-01T08:42:34.067667+00:00",
-    "Bengkulu": "2026-12-02T10:56:45.946578+00:00",
+    "Bengkulu": "2026-12-02T13:13:34.340219+00:00",
     "Sumatera Barat": "2026-12-02T13:12:37.060313+00:00",
     "Jawa Timur": "2026-12-02T13:02:53.164621+00:00",
     "Aceh": "2026-12-02T12:16:40.299420+00:00",
@@ -36948,20 +36945,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "60c97247240e01168809": {
+      "post_id": 11797,
+      "media_id": 11578,
+      "last_wp_digest": "07ce9017eff4ef2fe2aa85dd95f7cb7c86bda2cef2e4b83f8a98b99f3298d6c2",
+      "yoast_meta_digest": "365731a3b412c7e487f22c82091c26bf3f8b6c7fe83b038ce7c7fa23b3055094",
+      "status": "publish",
+      "last_payload_digest": "b5cabd5e0726d4cae2e98080f69bda9aa225c4ad6bafebc2b37725e31e0a6f3c",
+      "marker_key": "60c97247240e01168809",
+      "region": "Bengkulu",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "eacf99ab5dbbe717",
+      "entries": [
+        {
+          "key": "eacf99ab5dbbe717",
+          "identifier": "2.49.0.1.360.0.2026.12.02.12.17.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261202003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bengkulu",
+          "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:32 WIB di sebagian wilayah Bengkulu, khususnya di AIR BESI, AIR NAPAL, AIR NIPIS, AIR PADANG, AIR RAMI, ARMA JAYA, BANG HAJI, BATIK NAU, GADING CEMPAKA, HULU PALIK, IPUH, KAMPUNG MELAYU, KARANG TINGGI, KAUR SELATAN, KAUR UTARA, KEDURANG, KETAHUN, KOTA ARGA MAKMUR, LAIS, LUAS, MAJE, MALIN DEMAN, MARGA SAKTI SEBELAT, MERIGI KELINDANG, MERIGI SAKTI, MUARA BANGKA HULU, MUARA SAHUNG, NASAL, PADANG GUCI HILIR, PADANG GUCI HULU, PEMATANG TIGA, PINANG RAYA, PINO RAYA, PONDOK KELAPA, PONDOK KUBANG, PONDOK SUGUH, PUTRI HIJAU, RATU AGUNG, RATU SAMBAN, SELEBAR, SEMIDANG ALAS, SEMIDANG ALAS MARAS, SINGARAN PATI, SUKARAJA, SUNGAI RUMBAI, SUNGAI SERUT, TABA PENANJUNG, TALANG EMPAT, TALO KECIL, TANJUNG AGUNG PALIK, TELUK SEGARA, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:53 WIB.",
+          "region": "Bengkulu",
+          "issued": "2026-12-02T19:22:00+07:00",
+          "effective": "2026-12-02T19:32:00+07:00",
+          "expires": "2026-12-03T00:53:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "60c97247240e01168809": [
-      {
-        "digest": "07ce9017eff4ef2fe2aa85dd95f7cb7c86bda2cef2e4b83f8a98b99f3298d6c2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Bengkulu, Malam (2 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 2 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 2 Desember 2026 malam. Sebanyak 52 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.53 WIB."
-        },
-        "media_id": 11578
-      }
-    ]
-  }
+  "draft_intents": {}
 }
