@@ -423,6 +423,55 @@ class WeatherTests(unittest.TestCase):
         self.assertTrue(ledger["alerts"]["first"]["featured_tag_removed"])
         self.assertNotIn("featured_tag_removed", ledger["alerts"]["second"])
 
+    def test_new_period_marker_is_stable_across_replaced_cap(self):
+        first = example()
+        second = dict(first, key="replacement", identifier="REPLACEMENT")
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
+        for item in (first, second):
+            state = {"version": 1, "alerts": {}}
+            wp = DummyWP()
+            process([item], "live", now, wp, state)
+            self.assertIn("<!-- dataloka-nowcast:" + pub.province_period_key(first) + " -->",
+                          wp.calls[0][0]["content"])
+
+    def test_draft_intent_recovers_only_unchanged_bot_content(self):
+        wp = pub.WeatherWordPress("example", "not-a-secret")
+        entry = example()
+        key = pub.province_period_key(entry)
+        payload = article(entry, key)
+        post = {"id": 321, "status": "draft", "slug": payload["slug"],
+                "content": {"raw": payload["content"]},
+                "title": {"raw": payload["title"]}, "meta": payload["yoast_meta"],
+                "featured_media": 456}
+        snapshot = pub.draft_snapshot(payload, 456)
+        self.assertEqual(pub.matching_draft_snapshot(wp, post, [snapshot],
+                         payload["slug"], pub.MARKER + key), snapshot)
+        edited = dict(post, content={"raw": payload["content"] + "manual edit"})
+        self.assertIsNone(pub.matching_draft_snapshot(wp, edited, [snapshot],
+                          payload["slug"], pub.MARKER + key))
+        self.assertIsNone(pub.matching_draft_snapshot(wp, dict(post, featured_media=999),
+                          [snapshot], payload["slug"], pub.MARKER + key))
+
+    def test_publish_500_recovers_committed_status_without_second_write(self):
+        wp = pub.WeatherWordPress("example", "not-a-secret")
+        entry = example()
+        key = pub.province_period_key(entry)
+        payload = article(entry, key)
+        draft = {"id": 321, "status": "draft", "slug": payload["slug"],
+                 "content": {"raw": payload["content"]}, "title": {"raw": payload["title"]},
+                 "meta": payload["yoast_meta"], "featured_media": 456}
+        published = dict(draft, status="publish")
+        state = {}
+        checkpoint = mock.Mock()
+        with (mock.patch.object(wp, "by_slug", return_value=None),
+              mock.patch.object(wp, "save", return_value=wp._mapping(draft, payload)),
+              mock.patch.object(wp, "by_id", side_effect=[draft, published, published]),
+              mock.patch.object(wp, "call", side_effect=RuntimeError("HTTP 500")) as write):
+            mapping = pub.save_new_weather_period(wp, payload, state, key, key, entry, checkpoint)
+        self.assertEqual(mapping["status"], "publish")
+        self.assertEqual(checkpoint.call_count, 2)
+        write.assert_called_once()
+
     def test_timeout_draft_post_recovers_only_identical_slug_and_content(self):
         wp = pub.WeatherWordPress("example", "not-a-secret")
         entry = example()

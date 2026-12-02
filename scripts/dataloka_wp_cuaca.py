@@ -844,6 +844,83 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
         state["last_checked_at"] = now.isoformat()
 
 
+def draft_snapshot(payload, media_id=None):
+    """Record the exact intended bot content before a potentially ambiguous write."""
+    return {
+        "digest": hash_value(payload["content"]),
+        "title": html.unescape(payload["title"]).strip(),
+        "yoast": payload["yoast_meta"],
+        "media_id": media_id,
+    }
+
+
+def matching_draft_snapshot(wp, post, snapshots, slug, marker):
+    raw = post.get("content", {}).get("raw", "")
+    if (post.get("slug") != slug or post.get("status") not in ("draft", "publish")
+            or f"<!-- {marker} -->" not in raw
+            or not int(post.get("featured_media") or 0)):
+        return None
+    for snapshot in reversed(snapshots):
+        if (hash_value(raw) != snapshot["digest"]
+                or html.unescape(post.get("title", {}).get("raw", "")).strip() != snapshot["title"]
+                or (snapshot.get("media_id") and
+                    int(post["featured_media"]) != int(snapshot["media_id"]))):
+            continue
+        try:
+            wp._verified_yoast(post, snapshot["yoast"])
+        except RuntimeError:
+            continue
+        return snapshot
+    return None
+
+
+def save_new_weather_period(wp, payload, state, group_key, marker_key, entry, checkpoint):
+    """Use a durable write-ahead intent and publish only a verified active draft."""
+    marker = MARKER + marker_key
+    intents = state.setdefault("draft_intents", {})
+    snapshots = intents.get(group_key, [])
+    found = wp.by_slug(payload["slug"])
+    old = {}
+    if found:
+        # Never adopt a manual article or a draft whose recorded content/SEO changed.
+        match = matching_draft_snapshot(wp, found, snapshots, payload["slug"], marker)
+        if not match:
+            raise EditorialConflict(f"Post {found['id']} has no matching verified weather draft intent")
+        old = wp._mapping(found, payload)
+        old["bot_previous_titles"] = [match["title"]]
+        if found.get("status") == "publish":
+            if matching_draft_snapshot(wp, found, [draft_snapshot(payload)],
+                                       payload["slug"], marker):
+                return old
+            return wp.save(payload, old, "publish", marker, event=entry)
+    desired = draft_snapshot(payload, old.get("media_id"))
+    # Keep the prior confirmed snapshot as well as the proposed write, so a failed
+    # POST can be recovered whether WordPress committed it or not.
+    intents[group_key] = ([match] if found else []) + [desired]
+    checkpoint()
+    mapping = wp.save(payload, old, "draft", marker, event=entry)
+    confirmed = wp.by_id(mapping["post_id"])
+    snapshot = draft_snapshot(payload, mapping["media_id"])
+    if not matching_draft_snapshot(wp, confirmed, [snapshot], payload["slug"], marker):
+        raise EditorialConflict("Saved weather draft differs from recorded intent")
+    intents[group_key] = [snapshot]
+    checkpoint()
+    # A 500 or timeout may occur after WordPress actually commits publication.
+    # Read back once; never issue a blind second POST.
+    try:
+        wp.call("POST", f"posts/{mapping['post_id']}", payload={"status": "publish"})
+    except RuntimeError:
+        confirmed = wp.by_id(mapping["post_id"])
+        if (confirmed.get("status") != "publish" or not matching_draft_snapshot(
+                wp, confirmed, [snapshot], payload["slug"], marker)):
+            raise
+    confirmed = wp.by_id(mapping["post_id"])
+    if (confirmed.get("status") != "publish" or not matching_draft_snapshot(
+            wp, confirmed, [snapshot], payload["slug"], marker)):
+        raise RuntimeError("Weather publication not verified; draft intent retained")
+    return wp._mapping(confirmed, payload)
+
+
 def process(entries, mode, now=None, wp=None, state=None):
     if mode not in ("fixture", "dry-run", "live"):
         raise ValueError("Unsupported mode")
@@ -899,7 +976,7 @@ def process(entries, mode, now=None, wp=None, state=None):
                     old = prior
                     marker_key = prior.get("marker_key") or candidate["key"]
                     break
-        marker_key = marker_key or entry["key"]
+        marker_key = marker_key or group_key
         if old.get("post_id"):
             prior_entries = old.get("entries") or eligible
             prior = max(prior_entries, key=lambda e: (instant(e["issued"]), e["key"]))
@@ -940,9 +1017,22 @@ def process(entries, mode, now=None, wp=None, state=None):
         article_entry = dict(entry, province_period_key=group_key)
         try:
             wp.current_alert = entry
-            mapping = wp.save(
-                payload, old, "publish", f"{MARKER}{marker_key}", event=article_entry
-            )
+            if isinstance(wp, WeatherWordPress) and not old.get("post_id"):
+                def checkpoint():
+                    if persistent:
+                        write_state(state)
+                        if os.environ.get("GITHUB_ACTIONS") == "true":
+                            import subprocess
+                            if subprocess.run(["bash", "scripts/save-cuaca-state.sh"],
+                                              cwd=ROOT).returncode:
+                                raise RuntimeError("Cannot persist draft intent; no WordPress write attempted")
+                mapping = save_new_weather_period(
+                    wp, payload, state, group_key, marker_key, article_entry, checkpoint)
+            else:
+                mapping = wp.save(
+                    payload, old, "publish", f"{MARKER}{marker_key}", event=article_entry
+                )
+            state.get("draft_intents", {}).pop(group_key, None)
             period_day, period = period_details(entry)
             province_periods[group_key] = {
                 **mapping,
@@ -1027,7 +1117,7 @@ def cleanup_existing_featured(wp, state=None):
     for key, record in loaded["alerts"].items():
         if record.get("featured_tag_removed") or not record.get("post_id"):
             continue
-        marker = f"<!-- {MARKER}{key} -->"
+        marker = f"<!-- {MARKER}{record.get('marker_key') or key} -->"
         try:
             wp.remove_featured_tag(record["post_id"], marker,
                                    record.get("last_wp_digest"))
