@@ -14564,6 +14564,19 @@
       "status": "publish",
       "last_payload_digest": "ba02b6a778b267641f28a42166bd8c1021a3092cc1300aa0ed5275d3faa2f35d",
       "marker_key": "71bece599542b38901ec"
+    },
+    "7cdbe85fecad875c": {
+      "fingerprint": "b2b5d3c23351f53a03c8608262d5fa0fd7cf7f27bde9972049c0c6fa2cbe96ad",
+      "editorial_version": 5,
+      "province_period_key": "4f43d6d97449a7505411",
+      "expires": "2026-12-03T07:30:00+07:00",
+      "post_id": 12050,
+      "media_id": 11578,
+      "last_wp_digest": "55690ff145043ba02496a607f6dc89d1fc428fa82406530a14fb7f35c997a51e",
+      "yoast_meta_digest": "93a1805dbe720b6b353e05e22a95a3db3e963ea8aa31b6eb160b3215e2fd8594",
+      "status": "publish",
+      "last_payload_digest": "0f83e592cc095ec1909410821be314d9ecb3c5b7c8e9a54026b14be859a88f34",
+      "marker_key": "4f43d6d97449a7505411"
     }
   },
   "pending": {
@@ -14598,23 +14611,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "7cdbe85fecad875c": {
-      "key": "7cdbe85fecad875c",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.62.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAPUAS HULU, MANDAU TALAWANG, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-03T05:05:00+07:00",
-      "effective": "2026-12-03T05:15:00+07:00",
-      "expires": "2026-12-03T07:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-03T06:00:00+07:00"
     },
     "d27719b524c0e2d7": {
       "key": "d27719b524c0e2d7",
@@ -19143,7 +19139,7 @@
     "Sulawesi Tengah": "2026-12-02T11:36:47.645626+00:00",
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
-    "Kalimantan Tengah": "2026-12-02T10:46:51.376934+00:00",
+    "Kalimantan Tengah": "2026-12-02T23:46:01.549386+00:00",
     "Sulawesi Utara": "2026-12-02T23:27:21.769914+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
@@ -41765,20 +41761,40 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4f43d6d97449a7505411": {
+      "post_id": 12050,
+      "media_id": 11578,
+      "last_wp_digest": "55690ff145043ba02496a607f6dc89d1fc428fa82406530a14fb7f35c997a51e",
+      "yoast_meta_digest": "93a1805dbe720b6b353e05e22a95a3db3e963ea8aa31b6eb160b3215e2fd8594",
+      "status": "publish",
+      "last_payload_digest": "0f83e592cc095ec1909410821be314d9ecb3c5b7c8e9a54026b14be859a88f34",
+      "marker_key": "4f43d6d97449a7505411",
+      "region": "Kalimantan Tengah",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "7cdbe85fecad875c",
+      "entries": [
+        {
+          "key": "7cdbe85fecad875c",
+          "identifier": "2.49.0.1.360.0.2026.12.02.23.62.009",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202009_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAPUAS HULU, MANDAU TALAWANG, UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 07:30 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-12-03T05:05:00+07:00",
+          "effective": "2026-12-03T05:15:00+07:00",
+          "expires": "2026-12-03T07:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-03T06:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "4f43d6d97449a7505411": [
-      {
-        "digest": "55690ff145043ba02496a607f6dc89d1fc428fa82406530a14fb7f35c997a51e",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 3 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.30 WIB."
-        },
-        "media_id": 11578
-      }
-    ]
-  }
+  "draft_intents": {}
 }
