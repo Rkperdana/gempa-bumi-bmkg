@@ -13680,26 +13680,22 @@
       "status": "publish",
       "last_payload_digest": "b753901118685df9afba6887fa05669b9f1d780e1cd6db625be419620655bec2",
       "marker_key": "e3aadd9ffca6365ac8f7"
-    }
-  },
-  "pending": {
+    },
     "a4c0b7c2e8afe19c": {
-      "key": "a4c0b7c2e8afe19c",
-      "identifier": "2.49.0.1.360.0.2026.12.02.17.16.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 00:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BELITANG, BELITANG III, BELITANG JAYA, BETUNG, BUAY MADANG, BUAY MADANG TIMUR, BUAY PEMUKA BANGSA RAJA, BUAY PEMUKA PELIUNG, CENGAL, KELUANG, MESUJI MAKMUR, PULAU RIMAU, SUAK TAPEH, TANJUNG LAGO, TUNGKAL ILIR, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-02T23:30:00+07:00",
-      "effective": "2026-12-03T00:00:00+07:00",
+      "fingerprint": "99e14b97d8d62d143260b7fe13342b14bf1b0ee2b570ba0250200e7f90c1919a",
+      "editorial_version": 5,
+      "province_period_key": "ecb2d5bb3d9efa82cb71",
       "expires": "2026-12-03T03:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 11779,
+      "media_id": 11609,
+      "last_wp_digest": "ab50b19a24cda017ef44a3cfd87daccc43b2fd1d26ef1fb85ac2e8cbee891a3a",
+      "yoast_meta_digest": "4323f9a7f47c22ab92918c99d421db5f4cd49f5193b4fd38ba667994b5bbbb68",
+      "status": "publish",
+      "last_payload_digest": "d02f89cdd564728e9d6f669036a80e645dc912a9d09e09e27d15b1e5804d6720",
+      "marker_key": "edcd8a21b25e8d51"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -18050,7 +18046,7 @@
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
-    "Sumatera Selatan": "2026-12-02T16:23:07.494622+00:00",
+    "Sumatera Selatan": "2026-12-02T17:32:28.584093+00:00",
     "Gorontalo": "2026-12-02T10:57:23.181655+00:00",
     "Sulawesi Tenggara": "2026-12-02T16:43:27.450021+00:00",
     "Kalimantan Timur": "2026-12-02T17:22:29.963252+00:00",
@@ -37974,15 +37970,15 @@
     "ecb2d5bb3d9efa82cb71": {
       "post_id": 11779,
       "media_id": 11609,
-      "last_wp_digest": "dbf9f174d02bf5d813abae9f34eed8af18e38a169798f74b13daf7abe9bd4cbc",
-      "yoast_meta_digest": "e1162242a28c5e892402438a4fdc5caa6e0900ebfdba0fff61fdbba8895ea575",
+      "last_wp_digest": "ab50b19a24cda017ef44a3cfd87daccc43b2fd1d26ef1fb85ac2e8cbee891a3a",
+      "yoast_meta_digest": "4323f9a7f47c22ab92918c99d421db5f4cd49f5193b4fd38ba667994b5bbbb68",
       "status": "publish",
-      "last_payload_digest": "578401e44b2046009d35a393601f59f7738e061636d41138c0ba76721b796ffc",
+      "last_payload_digest": "d02f89cdd564728e9d6f669036a80e645dc912a9d09e09e27d15b1e5804d6720",
       "marker_key": "edcd8a21b25e8d51",
       "region": "Sumatera Selatan",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "f4d9a5741c5e7b62",
+      "latest_key": "a4c0b7c2e8afe19c",
       "entries": [
         {
           "key": "edcd8a21b25e8d51",
@@ -38027,6 +38023,22 @@
           "issued": "2026-12-02T21:30:00+07:00",
           "effective": "2026-12-02T22:00:00+07:00",
           "expires": "2026-12-03T00:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "a4c0b7c2e8afe19c",
+          "identifier": "2.49.0.1.360.0.2026.12.02.17.16.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261202006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 00:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BELITANG, BELITANG III, BELITANG JAYA, BETUNG, BUAY MADANG, BUAY MADANG TIMUR, BUAY PEMUKA BANGSA RAJA, BUAY PEMUKA PELIUNG, CENGAL, KELUANG, MESUJI MAKMUR, PULAU RIMAU, SUAK TAPEH, TANJUNG LAGO, TUNGKAL ILIR, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 03:00 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-02T23:30:00+07:00",
+          "effective": "2026-12-03T00:00:00+07:00",
+          "expires": "2026-12-03T03:00:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
