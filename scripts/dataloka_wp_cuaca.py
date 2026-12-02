@@ -82,21 +82,51 @@ def instant(value):
     return when
 
 
+def rss_build_time(raw):
+    from email.utils import parsedate_to_datetime
+    root = ET.fromstring(raw)
+    value = root.findtext("./channel/lastBuildDate")
+    if not value:
+        return None
+    try:
+        stamp = parsedate_to_datetime(value)
+        return stamp.astimezone(UTC) if stamp.tzinfo else None
+    except (ValueError, TypeError, OverflowError):
+        return None
+
+
 def fetch_rss():
-    """Use the API path published on data.bmkg.go.id; retry the official
-    RSS filename from BMKG's own code example on HTTP 404/405 only.
-    No website HTML scraping and no third-party endpoints.
+    """Use only official Indonesian CAP RSS paths.
+
+    Compare the official alternative on sparse feeds. Select it only if its
+    declared build time is strictly newer; never merge snapshots, because
+    disappearance from the active feed may mean withdrawal.
     """
     import urllib.error
     try:
         raw = fetch_xml(RSS_URL)
-        parse_rss(raw)  # also reject a 200 HTML response
-        return raw
+        items = parse_rss(raw)
     except urllib.error.HTTPError as exc:
         if exc.code not in (404, 405):
             raise
     except (ET.ParseError, ValueError):
         pass
+    else:
+        primary_time = rss_build_time(raw)
+        print(f"RSS primary: {len(items)} CAP links, build={primary_time}", flush=True)
+        if len(items) <= 1:
+            try:
+                other = fetch_xml(RSS_FALLBACK_URL)
+                other_items = parse_rss(other)
+                other_time = rss_build_time(other)
+                print(f"RSS alternative: {len(other_items)} CAP links, build={other_time}", flush=True)
+                now = dt.datetime.now(UTC)
+                if (primary_time is not None and other_time is not None
+                        and primary_time < other_time <= now + dt.timedelta(minutes=5)):
+                    return other
+            except (OSError, RuntimeError, ValueError, ET.ParseError) as exc:
+                print(f"WARNING: alternative RSS probe failed: {exc}", file=sys.stderr)
+        return raw
     print("WARNING: primary BMKG CAP RSS endpoint unavailable; trying official rss.xml",
           file=sys.stderr)
     raw = fetch_xml(RSS_FALLBACK_URL)

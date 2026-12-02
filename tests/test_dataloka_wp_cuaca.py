@@ -79,6 +79,22 @@ class WeatherTests(unittest.TestCase):
                 pub.fetch_rss()
         self.assertEqual(fetch.call_count, 1)
 
+    def test_sparse_rss_prefers_newer_official_snapshot(self):
+        from email.utils import format_datetime
+        now = dt.datetime.now(UTC)
+        def feed(stamp, links):
+            items = "".join(f"<item><link>{url}</link></item>" for url in links)
+            return (f"<rss><channel><lastBuildDate>{format_datetime(stamp)}</lastBuildDate>"
+                    f"{items}</channel></rss>").encode()
+        old = feed(now - dt.timedelta(minutes=20), [SOURCE])
+        new = feed(now - dt.timedelta(minutes=1), [
+            SOURCE, "https://www.bmkg.go.id/alerts/nowcast/id/CJB20251013002_alert.xml"])
+        with mock.patch.object(pub, "fetch_xml", side_effect=[old, new]):
+            self.assertEqual(pub.fetch_rss(), new)
+        with mock.patch.object(pub, "fetch_xml", side_effect=[old, feed(
+                now - dt.timedelta(minutes=30), [])]):
+            self.assertEqual(pub.fetch_rss(), old)
+
     def test_cap_details_and_region_exact(self):
         entry = example()
         self.assertEqual(entry["region"], "Jawa Barat")
