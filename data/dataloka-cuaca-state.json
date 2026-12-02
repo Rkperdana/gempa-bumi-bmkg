@@ -13097,7 +13097,40 @@
       "marker_key": "60c97247240e01168809"
     }
   },
-  "pending": {},
+  "pending": {
+    "59b0e69085895767": {
+      "key": "59b0e69085895767",
+      "identifier": "2.49.0.1.360.0.2026.12.02.14.64.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 20:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di BATU ENGAU, BATU SOPANG, KARANGAN, KELAY, LONG KALI, MUARA KOMAM, MUARA SAMU, TABALAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 23:00 WITA.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-02T20:39:00+08:00",
+      "effective": "2026-12-02T20:40:00+08:00",
+      "expires": "2026-12-02T23:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7f26678fc9f37daa": {
+      "key": "7f26678fc9f37daa",
+      "identifier": "2.49.0.1.360.0.2026.12.02.14.73.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 20:50 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAJO, BAJO BARAT, BASSE SANGTEMPE UTARA, BELOPA, BELOPA UTARA, BUA, KAMANRE, LAROMPONG, LATIMOJONG, MANGKUTANA, MUNGKAJANG, PONRANG SELATAN, RAMPI, SENDANA, SULI, SULI BARAT, WARA BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 23:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-02T20:20:00+08:00",
+      "effective": "2026-12-02T20:50:00+08:00",
+      "expires": "2026-12-02T23:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -17328,6 +17361,7 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261202006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261202004_alert.xml"
   ],
   "last_checked_at": "2026-12-02T14:22:20.784489+00:00",
