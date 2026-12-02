@@ -56,6 +56,8 @@ def fetch_xml(url):
     req = urllib.request.Request(url, headers={
         "User-Agent": "DatalokaNowcastEditorial/0.1 (BMKG official CAP)",
         "Accept": "application/xml,text/xml,application/rss+xml",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
     })
     global _last_request
     time.sleep(max(0, 1.1 - (time.monotonic() - _last_request)))
@@ -870,7 +872,7 @@ def main():
             return
     wp = WeatherWordPress(os.getenv("WP_USERNAME"), os.getenv("WP_APP_PASSWORD"))
     count = process(None, "live", wp=wp)
-    cleanup_existing_featured(wp)
+    # Historical maintenance is deliberately excluded from the real-time path.
     print(f"{count} weather alerts processed in {args.mode} mode")
 
 
