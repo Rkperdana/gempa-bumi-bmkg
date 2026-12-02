@@ -14291,6 +14291,19 @@
       "status": "publish",
       "last_payload_digest": "c2e7130059c88240e85f202c476f8afe970b41ce541b711001618b48e14b56b8",
       "marker_key": "4bcedb344390840a4d73"
+    },
+    "dafcb30629c702df": {
+      "fingerprint": "0c1c543004958c1939a3def455808d47e770c92904fbf98627f86430fff57bdd",
+      "editorial_version": 5,
+      "province_period_key": "eeba28eea7214526e4e6",
+      "expires": "2026-12-03T06:30:00+07:00",
+      "post_id": 11813,
+      "media_id": 11609,
+      "last_wp_digest": "606a1f594224e9ebda26ecfc20f92a153878913a5e2782c92575d2ba12505fe3",
+      "yoast_meta_digest": "a5104b4f870a70d25f3bc5507c9c108cedd0d97a9154d8d6aae0df5380b63fb3",
+      "status": "publish",
+      "last_payload_digest": "ee1fc563cd460f09467ae9617e07530e107acc6a4e6ca744d075481fdbd1d3d6",
+      "marker_key": "eeba28eea7214526e4e6"
     }
   },
   "pending": {
@@ -14353,22 +14366,6 @@
       "issued": "2026-12-03T04:04:00+07:00",
       "effective": "2026-12-03T04:14:00+07:00",
       "expires": "2026-12-03T07:35:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "dafcb30629c702df": {
-      "key": "dafcb30629c702df",
-      "identifier": "2.49.0.1.360.0.2026.12.02.22.14.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:10 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANGKO, BANGKO PUSAKO, KAMPAR KIRI, KOTO KAMPAR HULU, KUBU, KUBU BABUSSALAM, PASIR LIMAU KAPAS, PEKAITAN, RAMBAH, ROKAN IV KOTO, SIMPANG KANAN, SUNGAI SEMBILAN, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 06:30 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-03T04:00:00+07:00",
-      "effective": "2026-12-03T04:10:00+07:00",
-      "expires": "2026-12-03T06:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -18849,6 +18846,15 @@
       "region": "Jambi",
       "expires": "2026-12-03T05:00:00+07:00",
       "reason": "expired"
+    },
+    "9247a64c32318cf7": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-03T06:00:00+07:00",
+      "reason": "editorial conflict",
+      "fingerprint": "c42393d8ed86b685377e97f43b4b2e90276478a92b3fe340d6b4ff905160f198",
+      "detail": "Post 11762 has no matching verified weather draft intent",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-02T22:24:47.025589+00:00"
     }
   },
   "unread_urls": [],
@@ -18865,7 +18871,7 @@
     "Aceh": "2026-12-02T20:15:07.792317+00:00",
     "Papua": "2026-12-02T14:32:59.809465+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
-    "Riau": "2026-12-02T21:55:07.184269+00:00",
+    "Riau": "2026-12-02T22:25:02.852775+00:00",
     "Sulawesi Tengah": "2026-12-02T11:36:47.645626+00:00",
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
@@ -39858,15 +39864,15 @@
     "eeba28eea7214526e4e6": {
       "post_id": 11813,
       "media_id": 11609,
-      "last_wp_digest": "10e9c66b7a523ccd5f0c9c2e59b742d3f81e02bb392926df491ceaef3bdd625c",
+      "last_wp_digest": "606a1f594224e9ebda26ecfc20f92a153878913a5e2782c92575d2ba12505fe3",
       "yoast_meta_digest": "a5104b4f870a70d25f3bc5507c9c108cedd0d97a9154d8d6aae0df5380b63fb3",
       "status": "publish",
-      "last_payload_digest": "d76971de3ed2f761d85894140717c5cba0bc1df55edb73292aa7946d2183ae9d",
+      "last_payload_digest": "ee1fc563cd460f09467ae9617e07530e107acc6a4e6ca744d075481fdbd1d3d6",
       "marker_key": "eeba28eea7214526e4e6",
       "region": "Riau",
       "day": "2026-12-02",
       "period": "Malam",
-      "latest_key": "8f321c6604146b8f",
+      "latest_key": "dafcb30629c702df",
       "entries": [
         {
           "key": "c973196d2b4e2285",
@@ -40031,6 +40037,22 @@
         {
           "key": "8f321c6604146b8f",
           "identifier": "2.49.0.1.360.0.2026.12.02.21.14.008",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202008_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:10 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANGKO, BANGKO PUSAKO, KAMPAR KIRI, KOTO KAMPAR HULU, KUBU, KUBU BABUSSALAM, PASIR LIMAU KAPAS, PEKAITAN, RAMBAH, ROKAN IV KOTO, SIMPANG KANAN, SUNGAI SEMBILAN, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 06:30 WIB.",
+          "region": "Riau",
+          "issued": "2026-12-03T04:00:00+07:00",
+          "effective": "2026-12-03T04:10:00+07:00",
+          "expires": "2026-12-03T06:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "dafcb30629c702df",
+          "identifier": "2.49.0.1.360.0.2026.12.02.22.14.008",
           "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202008_alert.xml",
           "event": "Hujan Lebat dan Petir",
           "headline": "Hujan Lebat disertai Petir di Riau",
@@ -41057,5 +41079,18 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {}
+  "draft_intents": {
+    "5b302ad6417b24e27d06": [
+      {
+        "digest": "f8b641bc6ec87bca5573d17e792a8434fe1e513c3cbe56fb191c30bc2645d9a4",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Malam (2 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 2 Desember 2026 malam. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 06.50 WIB."
+        },
+        "media_id": null
+      }
+    ]
+  }
 }
