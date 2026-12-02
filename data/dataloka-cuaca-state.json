@@ -12682,9 +12682,41 @@
     }
   },
   "pending": {
-    "79f5c251bac6c3f6": {
-      "key": "79f5c251bac6c3f6",
-      "identifier": "2.49.0.1.360.0.2026.12.02.12.62.005",
+    "eacf99ab5dbbe717": {
+      "key": "eacf99ab5dbbe717",
+      "identifier": "2.49.0.1.360.0.2026.12.02.12.17.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261202003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bengkulu",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:32 WIB di sebagian wilayah Bengkulu, khususnya di AIR BESI, AIR NAPAL, AIR NIPIS, AIR PADANG, AIR RAMI, ARMA JAYA, BANG HAJI, BATIK NAU, GADING CEMPAKA, HULU PALIK, IPUH, KAMPUNG MELAYU, KARANG TINGGI, KAUR SELATAN, KAUR UTARA, KEDURANG, KETAHUN, KOTA ARGA MAKMUR, LAIS, LUAS, MAJE, MALIN DEMAN, MARGA SAKTI SEBELAT, MERIGI KELINDANG, MERIGI SAKTI, MUARA BANGKA HULU, MUARA SAHUNG, NASAL, PADANG GUCI HILIR, PADANG GUCI HULU, PEMATANG TIGA, PINANG RAYA, PINO RAYA, PONDOK KELAPA, PONDOK KUBANG, PONDOK SUGUH, PUTRI HIJAU, RATU AGUNG, RATU SAMBAN, SELEBAR, SEMIDANG ALAS, SEMIDANG ALAS MARAS, SINGARAN PATI, SUKARAJA, SUNGAI RUMBAI, SUNGAI SERUT, TABA PENANJUNG, TALANG EMPAT, TALO KECIL, TANJUNG AGUNG PALIK, TELUK SEGARA, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 00:53 WIB.",
+      "region": "Bengkulu",
+      "issued": "2026-12-02T19:22:00+07:00",
+      "effective": "2026-12-02T19:32:00+07:00",
+      "expires": "2026-12-03T00:53:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "dc55501308d902c4": {
+      "key": "dc55501308d902c4",
+      "identifier": "2.49.0.1.360.0.2026.12.02.12.13.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 02 December 2026, 19:30 WIB di sebagian wilayah Sumatera Barat, khususnya di AMPEK NAGARI, BATANG ANAI, BATANG KAPAS, BUNGUS TELUK KABUNG, ENAM LINGKUNG, KINALI, KURANJI, LUBUK ALUNG, LUBUK BEGALUNG, LUBUK KILANGAN, LUHAK NAN DUO, NANGGALO, PADANG BARAT, PADANG SELATAN, PADANG TIMUR, PADANG UTARA, PAUH, SINTUAK TOBOH GADANG, SUTERA, TANJUNG MUTIARA, ULAKAN TAPAKIH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 02 December 2026, 21:30 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-02T19:20:00+07:00",
+      "effective": "2026-12-02T19:30:00+07:00",
+      "expires": "2026-12-02T21:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "f4745d9df61d2773": {
+      "key": "f4745d9df61d2773",
+      "identifier": "2.49.0.1.360.0.2026.12.02.11.62.005",
       "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261202005_alert.xml",
       "event": "Hujan Lebat dan Petir",
       "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
@@ -16787,11 +16819,6 @@
       "expires": "2026-12-02T19:30:00+07:00",
       "reason": "expired"
     },
-    "f4745d9df61d2773": {
-      "region": "Kalimantan Tengah",
-      "expires": "2026-12-02T20:30:00+07:00",
-      "reason": "withdrawn"
-    },
     "ada4a5ab049e82ad": {
       "region": "Kalimantan Timur",
       "expires": "2026-12-02T20:40:00+08:00",
@@ -16845,18 +16872,18 @@
     "79f5c251bac6c3f6": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-02T20:30:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "0c3bd31d24ccaccb05b7b5bf62f08158c67f86f023d2cabe125090934d750b49",
-      "detail": "Post 11762 has no matching verified weather draft intent",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T13:02:33.025440+00:00"
+      "reason": "withdrawn"
+    },
+    "3eb2e59ef10749ce": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-02T20:12:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261202003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261202004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261202003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261202003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261202004_alert.xml"
   ],
   "last_checked_at": "2026-12-02T10:36:08.163817+00:00",
