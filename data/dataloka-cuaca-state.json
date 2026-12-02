@@ -14512,6 +14512,19 @@
       "status": "publish",
       "last_payload_digest": "8d1e961e8eb6a6a91767deb16d41e68339fb01615b833e453cac49f709f7466d",
       "marker_key": "4bcedb344390840a4d73"
+    },
+    "497c09151c3e63dd": {
+      "fingerprint": "b58c8a07afe3cf457aa8cf703d0671e98aa55e4dc1950da40d465c7a50a8e55e",
+      "editorial_version": 5,
+      "province_period_key": "f832e0096dc677142f4e",
+      "expires": "2026-12-03T06:50:00+07:00",
+      "post_id": 12042,
+      "media_id": 11587,
+      "last_wp_digest": "04e9e23513229ab7b387b792c22989a94847b8459d6c23ef9be7a80e65defab3",
+      "yoast_meta_digest": "d578639c3228fb4da238b7158fa60523b32b86827f3b7f60cc4d3458522ae9ec",
+      "status": "publish",
+      "last_payload_digest": "92768023d6832a92b1f6e209af83ec7ce7c37fc8d161322b83fe495bf6fb1bf1",
+      "marker_key": "f832e0096dc677142f4e"
     }
   },
   "pending": {
@@ -14558,23 +14571,6 @@
       "issued": "2026-12-03T05:05:00+07:00",
       "effective": "2026-12-03T05:15:00+07:00",
       "expires": "2026-12-03T07:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-03T06:00:00+07:00"
-    },
-    "497c09151c3e63dd": {
-      "key": "497c09151c3e63dd",
-      "identifier": "2.49.0.1.360.0.2026.12.02.23.19.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:50 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, SIMPANG RIMBA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 06:50 WIB.",
-      "region": "Kep. Bangka Belitung",
-      "issued": "2026-12-03T04:40:00+07:00",
-      "effective": "2026-12-03T04:50:00+07:00",
-      "expires": "2026-12-03T06:50:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19147,7 +19143,7 @@
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T23:32:47.340279+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
-    "Kep. Bangka Belitung": "2026-12-02T23:15:09.618362+00:00",
+    "Kep. Bangka Belitung": "2026-12-02T23:43:03.724697+00:00",
     "Kalimantan Utara": "2026-12-02T23:15:33.803679+00:00",
     "Bengkulu": "2026-12-02T17:22:44.241074+00:00",
     "Sumatera Barat": "2026-12-02T22:45:14.289568+00:00",
@@ -41649,19 +41645,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "f832e0096dc677142f4e": {
+      "post_id": 12042,
+      "media_id": 11587,
+      "last_wp_digest": "04e9e23513229ab7b387b792c22989a94847b8459d6c23ef9be7a80e65defab3",
+      "yoast_meta_digest": "d578639c3228fb4da238b7158fa60523b32b86827f3b7f60cc4d3458522ae9ec",
+      "status": "publish",
+      "last_payload_digest": "92768023d6832a92b1f6e209af83ec7ce7c37fc8d161322b83fe495bf6fb1bf1",
+      "marker_key": "f832e0096dc677142f4e",
+      "region": "Kep. Bangka Belitung",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "497c09151c3e63dd",
+      "entries": [
+        {
+          "key": "497c09151c3e63dd",
+          "identifier": "2.49.0.1.360.0.2026.12.02.23.19.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261202005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 04:50 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, SIMPANG RIMBA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 06:50 WIB.",
+          "region": "Kep. Bangka Belitung",
+          "issued": "2026-12-03T04:40:00+07:00",
+          "effective": "2026-12-03T04:50:00+07:00",
+          "expires": "2026-12-03T06:50:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-03T06:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "f832e0096dc677142f4e": [
+    "3202d5c324e13b602946": [
       {
-        "digest": "04e9e23513229ab7b387b792c22989a94847b8459d6c23ef9be7a80e65defab3",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (3 Desember 2026)",
+        "digest": "df579f6e30e385582d2417e499e645373546371d35db39a30d727a5d4f12a98b",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 06.50 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 3 Desember 2026 pagi. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.00 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   }
