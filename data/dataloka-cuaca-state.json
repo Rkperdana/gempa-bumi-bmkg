@@ -12003,27 +12003,22 @@
       "status": "publish",
       "last_payload_digest": "2793ca784c77de52d113c39e8bf7910f57a370531e096a87a159a1265d8586d0",
       "marker_key": "aefe4fa116f52e76"
-    }
-  },
-  "pending": {
+    },
     "9f86a696e9ff46d5": {
-      "key": "9f86a696e9ff46d5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-02T18:05:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa Tenggara: Ratahan Timur. Potensi perluasan wilayah: Kabupaten Minahasa: Danau Tondano, Tondano Timur, Eris, Kombi, Lembean Timur, Kakas, Tompaso, Remboken, Langowan Timur, Langowan Barat, Kawangkoan, Tondano Utara, Langowan Selatan, Langowan Utara, Kakas Barat, Kawangkoan Utara, Kawangkoan Barat, Tompaso Barat, Kabupaten Bolaang Mongondow: Sang Tombolang, Dumoga Barat, Dumoga Utara, Poigar, Kabupaten Minahasa Selatan: Modoinding, Tompaso Baru, Ranoyapo, Motoling, Sinonsayang, Tenga, Amurang, Kumelembuai, Maesaan, Amurang Barat, Amurang Timur, Motoling Barat, Motoling Timur, Kabupaten Minahasa Utara: Wori, Dimembe, Likupang Barat, Likupang Timur, Kalawat, Talawaan, Likupang Selatan, Kabupaten Minahasa Tenggara: Ratahan, Pusomaen, Belang, Ratatotok, Tombatu, Touluaan, Touluaan Selatan, Silian Raya, Tombatu Timur, Tombatu Utara, Pasan, Kabupaten Bolaang Mongondow Utara: Sangkub, Bintauna, Bolangitang Timur, Bolangitang Barat, Kaidipang, Pinogaluman, Kabupaten Bolaang Mongondow Timur: Tutuyan, Kotabunan, Nuangan, Modayag, Motongkad, Mooat, Kabupaten Bolaang Mongondow Selatan: Bolaang Uki, Posigadan, Pinolosian, Pinolosian Tengah, Pinolosian Timur, Helumo, Tomini, Kota Manado: Bunaken, Tuminting, Singkil, Mapanget, Paal Dua.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-02T18:05:00+08:00",
-      "effective": "2026-12-02T18:15:00+08:00",
+      "fingerprint": "1ff0dd8f19223abccfa110c12ebde82b054a0fa5b74f657f2a5ae166198ea82e",
+      "editorial_version": 5,
+      "province_period_key": "cd4945adea39ac78cfe0",
       "expires": "2026-12-02T21:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 11732,
+      "media_id": 11587,
+      "last_wp_digest": "99c00949348812c2e8d41317a570311434c6a01cb2994478075eed9da75706d1",
+      "yoast_meta_digest": "be0f36a496e9043dd96ecd316718dcd1aee343c2b5ce25f596bf5f61a966f53d",
+      "status": "publish",
+      "last_payload_digest": "09fa01e75ee48ff25ac8164a5c45362d9708800162894db7395e63b14174e9c0",
+      "marker_key": "9f86a696e9ff46d5"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -15974,7 +15969,7 @@
     "Kalimantan Barat": "2026-12-02T07:27:11.786180+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-02T08:57:05.436498+00:00",
-    "Sulawesi Utara": "2026-12-02T07:57:20.234280+00:00",
+    "Sulawesi Utara": "2026-12-02T10:17:37.494705+00:00",
     "Jawa Tengah": "2026-12-02T09:37:24.514371+00:00",
     "Kalimantan Selatan": "2026-12-02T09:55:53.789926+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
@@ -34969,6 +34964,39 @@
           "issued": "2026-12-02T16:35:00+07:00",
           "effective": "2026-12-02T16:45:00+07:00",
           "expires": "2026-12-02T20:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
+    },
+    "cd4945adea39ac78cfe0": {
+      "post_id": 11732,
+      "media_id": 11587,
+      "last_wp_digest": "99c00949348812c2e8d41317a570311434c6a01cb2994478075eed9da75706d1",
+      "yoast_meta_digest": "be0f36a496e9043dd96ecd316718dcd1aee343c2b5ce25f596bf5f61a966f53d",
+      "status": "publish",
+      "last_payload_digest": "09fa01e75ee48ff25ac8164a5c45362d9708800162894db7395e63b14174e9c0",
+      "marker_key": "9f86a696e9ff46d5",
+      "region": "Sulawesi Utara",
+      "day": "2026-12-02",
+      "period": "Malam",
+      "latest_key": "9f86a696e9ff46d5",
+      "entries": [
+        {
+          "key": "9f86a696e9ff46d5",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-02T18:05:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa Tenggara: Ratahan Timur. Potensi perluasan wilayah: Kabupaten Minahasa: Danau Tondano, Tondano Timur, Eris, Kombi, Lembean Timur, Kakas, Tompaso, Remboken, Langowan Timur, Langowan Barat, Kawangkoan, Tondano Utara, Langowan Selatan, Langowan Utara, Kakas Barat, Kawangkoan Utara, Kawangkoan Barat, Tompaso Barat, Kabupaten Bolaang Mongondow: Sang Tombolang, Dumoga Barat, Dumoga Utara, Poigar, Kabupaten Minahasa Selatan: Modoinding, Tompaso Baru, Ranoyapo, Motoling, Sinonsayang, Tenga, Amurang, Kumelembuai, Maesaan, Amurang Barat, Amurang Timur, Motoling Barat, Motoling Timur, Kabupaten Minahasa Utara: Wori, Dimembe, Likupang Barat, Likupang Timur, Kalawat, Talawaan, Likupang Selatan, Kabupaten Minahasa Tenggara: Ratahan, Pusomaen, Belang, Ratatotok, Tombatu, Touluaan, Touluaan Selatan, Silian Raya, Tombatu Timur, Tombatu Utara, Pasan, Kabupaten Bolaang Mongondow Utara: Sangkub, Bintauna, Bolangitang Timur, Bolangitang Barat, Kaidipang, Pinogaluman, Kabupaten Bolaang Mongondow Timur: Tutuyan, Kotabunan, Nuangan, Modayag, Motongkad, Mooat, Kabupaten Bolaang Mongondow Selatan: Bolaang Uki, Posigadan, Pinolosian, Pinolosian Tengah, Pinolosian Timur, Helumo, Tomini, Kota Manado: Bunaken, Tuminting, Singkil, Mapanget, Paal Dua.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-02T18:05:00+08:00",
+          "effective": "2026-12-02T18:15:00+08:00",
+          "expires": "2026-12-02T21:00:00+08:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
