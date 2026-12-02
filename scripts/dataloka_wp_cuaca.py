@@ -313,7 +313,7 @@ def canonical_province(entry):
 
 def period_details(entry):
     """Use the CAP's local time; 00.00–05.59 belongs to the previous night."""
-    issued = instant(entry["issued"])
+    issued = instant(entry.get("edition_at", entry["issued"]))
     if issued.utcoffset() not in (dt.timedelta(hours=7), dt.timedelta(hours=8),
                                   dt.timedelta(hours=9)):
         issued = issued.astimezone(WIB)
@@ -327,6 +327,25 @@ def period_details(entry):
     if hour < 18:
         return (issued.date(), "Sore")
     return (issued.date(), "Malam")
+
+
+def morning_handoff(entry, now):
+    """Carry a still-active overnight warning into a separate morning edition."""
+    issued = instant(entry["issued"])
+    zone = issued.tzinfo if issued.utcoffset() in (
+        dt.timedelta(hours=7), dt.timedelta(hours=8), dt.timedelta(hours=9)) else WIB
+    local = now.astimezone(zone)
+    if not (6 <= local.hour < 12 and active(entry, now)
+            and instant(entry["effective"]) <= now
+            and period_details(entry) == (local.date() - dt.timedelta(days=1), "Malam")):
+        return entry
+    edition = local.replace(hour=6, minute=0, second=0, microsecond=0)
+    # BMKG may rotate CAP identifiers for the same bulletin URL; the morning
+    # edition key remains stable without changing the original CAP facts.
+    key = hashlib.sha256(
+        f"morning|{entry['url']}|{local.date().isoformat()}".encode("utf-8")
+    ).hexdigest()[:16]
+    return dict(entry, key=key, edition_at=edition.isoformat())
 
 
 def province_period_key(entry):
@@ -368,7 +387,11 @@ def article(entries, marker_key=None):
     if len(headline) > 150:
         headline = headline_base
 
-    if issued_at.date() != period_day:
+    if latest.get("edition_at"):
+        lead_time = (f"yang masih berlaku pada {WEEKDAYS[period_day.weekday()]} "
+                     f"({period_day:%d/%m/%Y}) pagi, berdasarkan peringatan "
+                     f"yang diterbitkan {dated_time_label(latest['issued'])}")
+    elif issued_at.date() != period_day:
         lead_time = (f"pada {WEEKDAYS[issued_at.weekday()]} dini hari "
                      f"({issued_at:%d/%m/%Y}), dalam periode malam {date}")
     else:
@@ -810,12 +833,25 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
     pending = state.setdefault("pending", {})
     history = state.setdefault("skipped", {})
     newest = {}
+    cancelled = set(cancelled)
+    handoffs = set()
     for entry in entries:
+        if entry["identifier"] not in cancelled and entry["key"] not in {
+                hashlib.sha256(identifier.encode()).hexdigest()[:16] for identifier in cancelled}:
+            original_key = entry["key"]
+            entry = morning_handoff(entry, now)
+            if entry["key"] != original_key:
+                handoffs.add(original_key)
         key = entry["key"]
         if key not in newest or instant(entry["issued"]) >= instant(newest[key]["issued"]):
             newest[key] = entry
     cancelled_keys = {hashlib.sha256(identifier.encode()).hexdigest()[:16] for identifier in cancelled}
     for key, entry in list(pending.items()):
+        if key in handoffs:
+            history[key] = {"region": entry["region"], "expires": entry["expires"],
+                            "reason": "morning handoff"}
+            del pending[key]
+            continue
         if key in cancelled_keys or entry["identifier"] in cancelled:
             history[key] = {"region": entry["region"], "expires": entry["expires"], "reason": "cancelled"}
             del pending[key]
