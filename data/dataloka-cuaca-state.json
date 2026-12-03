@@ -14967,26 +14967,22 @@
       "status": "publish",
       "last_payload_digest": "8591e90c36f44cb4234525f287a049d0164281ea3a73afa4bafc452e9a27173b",
       "marker_key": "dab30d43d057c4b8144b"
-    }
-  },
-  "pending": {
+    },
     "3743f8f2668b07b4": {
-      "key": "3743f8f2668b07b4",
-      "identifier": "2.49.0.1.360.0.2026.12.03.02.15.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jambi",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:40 WIB di sebagian wilayah Jambi, khususnya di BATIN XXIV, MANDIANGIN, MUARA TABIR, TABIR TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 12:30 WIB.",
-      "region": "Jambi",
-      "issued": "2026-12-03T09:10:00+07:00",
-      "effective": "2026-12-03T09:40:00+07:00",
+      "fingerprint": "a75c54d3ebb570135284bb256c5bb942df76421fe2d764a05433bfff0ffde5d5",
+      "editorial_version": 5,
+      "province_period_key": "65fa9fde4dd77e1bcb86",
       "expires": "2026-12-03T12:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12139,
+      "media_id": 11584,
+      "last_wp_digest": "0e23048a60311f61c453740596ebbd08e4df90abb10b19c0e2871196f08b7609",
+      "yoast_meta_digest": "c44bbe65e0a1b832cfdc19e85a907530d46d6310e769eb7a6b30db78e0f19db1",
+      "status": "publish",
+      "last_payload_digest": "0145969d06b53529d49efdbfdeaa0a1ed781983bfbf2c921d9812124f487ca09",
+      "marker_key": "65fa9fde4dd77e1bcb86"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19576,7 +19572,7 @@
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
     "Maluku Utara": "2026-12-02T14:32:47.205985+00:00",
     "Maluku": "2026-12-02T11:46:39.179527+00:00",
-    "Jambi": "2026-12-02T21:15:09.324580+00:00",
+    "Jambi": "2026-12-03T02:33:07.602634+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-02T14:42:35.298145+00:00",
     "Papua Selatan": "2026-12-02T02:16:55.696681+00:00",
@@ -42809,20 +42805,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "65fa9fde4dd77e1bcb86": {
+      "post_id": 12139,
+      "media_id": 11584,
+      "last_wp_digest": "0e23048a60311f61c453740596ebbd08e4df90abb10b19c0e2871196f08b7609",
+      "yoast_meta_digest": "c44bbe65e0a1b832cfdc19e85a907530d46d6310e769eb7a6b30db78e0f19db1",
+      "status": "publish",
+      "last_payload_digest": "0145969d06b53529d49efdbfdeaa0a1ed781983bfbf2c921d9812124f487ca09",
+      "marker_key": "65fa9fde4dd77e1bcb86",
+      "region": "Jambi",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "3743f8f2668b07b4",
+      "entries": [
+        {
+          "key": "3743f8f2668b07b4",
+          "identifier": "2.49.0.1.360.0.2026.12.03.02.15.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jambi",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:40 WIB di sebagian wilayah Jambi, khususnya di BATIN XXIV, MANDIANGIN, MUARA TABIR, TABIR TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 12:30 WIB.",
+          "region": "Jambi",
+          "issued": "2026-12-03T09:10:00+07:00",
+          "effective": "2026-12-03T09:40:00+07:00",
+          "expires": "2026-12-03T12:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "65fa9fde4dd77e1bcb86": [
-      {
-        "digest": "0e23048a60311f61c453740596ebbd08e4df90abb10b19c0e2871196f08b7609",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jambi, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 3 Desember 2026 pagi. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.30 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
