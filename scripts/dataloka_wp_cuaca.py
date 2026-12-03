@@ -840,6 +840,7 @@ def collect_web_fallback(entries, state, now, failed):
         listing = web_listing(fetch_web(NOWCAST_WEB))
     except (ValueError, KeyError, OSError, RuntimeError) as exc:
         print(f"WARNING: BMKG website fallback unavailable: {exc}", file=sys.stderr)
+        failed.append(NOWCAST_WEB)
         failed.extend(e["url"] for e in state.get("pending", {}).values()
                       if e.get("source") == "bmkg-website")
         return False
@@ -853,7 +854,7 @@ def collect_web_fallback(entries, state, now, failed):
             entry = parse_web_alert(fetch_web(url), url, row, dt.datetime.now(UTC))
             matching = [e for e in entries if canonical_province(e) == canonical_province(entry)
                         and active(e, now)]
-            if matching and max(instant(e["issued"]) for e in matching) >= instant(entry["issued"]):
+            if matching and max(instant(e["issued"]) for e in matching) > instant(entry["issued"]):
                 continue
             entries[:] = [e for e in entries if canonical_province(e) != canonical_province(entry)]
             entries.append(entry)
@@ -1034,7 +1035,9 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
             if (history.get(key, {}).get("reason") != "editorial conflict"
                     or history[key].get("fingerprint") != fingerprint(entry)):
                 history.pop(key, None)
-    state["last_collection_at"] = now.isoformat()
+    state["last_collection_attempt_at"] = now.isoformat()
+    if newest or not failed_urls:
+        state["last_collection_at"] = now.isoformat()
     state["runner_id"] = os.getenv("GITHUB_RUN_ID", "local")
     state["active_province_count"] = len({canonical_province(e) for e in newest.values() if active(e, now)})
     state["unread_urls"] = sorted(set(failed_urls))

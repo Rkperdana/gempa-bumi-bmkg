@@ -165,7 +165,7 @@ class WeatherTests(unittest.TestCase):
               mock.patch.object(pub, "write_state") as write):
             pub.main()
             state = write.call_args.args[0]
-            self.assertEqual(state["unread_urls"], [cap])
+            self.assertEqual(state["unread_urls"], [cap, pub.NOWCAST_WEB])
             self.assertEqual(len(state["pending"]), 1)
             entry = next(iter(state["pending"].values()))
             self.assertEqual((entry["region"], entry["url"], entry["rss_anchor"]),

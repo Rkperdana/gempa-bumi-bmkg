@@ -20,6 +20,13 @@ class ResilienceTests(unittest.TestCase):
     def setUp(self):
         self.now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=p.UTC)
 
+    def test_total_source_failure_does_not_advance_success_heartbeat(self):
+        state={'alerts':{},'last_checked_at':'2026-11-22T00:00:00+00:00'}
+        p.collect([],state,self.now,failed_urls=[p.NOWCAST_WEB])
+        self.assertNotIn('last_collection_at',state)
+        self.assertEqual(state['last_checked_at'],'2026-11-22T00:00:00+00:00')
+        self.assertEqual(state['last_collection_attempt_at'],self.now.isoformat())
+
     def test_twenty_provinces_serial_and_no_repeat_requests(self):
         entries = [dict(example(), region=f'Province {i}', key=str(i)) for i in range(20)]
         wp, state = DummyWP(), {'alerts': {}}
