@@ -17696,7 +17696,42 @@
       "marker_key": "b89d738079d28db2d53d"
     }
   },
-  "pending": {},
+  "pending": {
+    "0e2413c2b0fa851a": {
+      "key": "0e2413c2b0fa851a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-03T20:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tabalong: Haruai, Murung Pudak, Muara Uya, Jaro, Bintang Ara. Potensi perluasan wilayah: Kabupaten Tabalong: Banua Lawas, Kelua, Tanta, Tanjung, Muara Harus, Pugaan, Upau, Kabupaten Balangan: Juai, Halong, Lampihong, Paringin, Paringin Selatan.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-03T20:20:00+08:00",
+      "effective": "2026-12-03T20:30:00+08:00",
+      "expires": "2026-12-03T22:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ba50cab687f543af": {
+      "key": "ba50cab687f543af",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-03T19:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pesisir Selatan: Ranah Pesisir, Lengayang, Batang Kapas, Iv Jurai, Bayang, Koto Xi Tarusan, Sutera, Lunang, Iv Nagari Bayang Utara, Ranah Ampek Hulu Tapan, Silaut, Kabupaten Solok: Lembah Gumanti, Ix Koto Sungai Lasi, Hiliran Gumanti, Tigo Lurah, Kabupaten Tanah Datar: X Koto, Kabupaten Padang Pariaman: Nan Sabaris, 2 X 11 Enam Lingkuang, Vii Koto Sungai Sarik, V Koto Kampung Dalam, Sungai Garingging, Sungai Limau, Iv Koto Aur Malintang, Ulakan Tapakih, Padang Sago, Batang Gasan, V Koto Timur, 2 X 11 Kayu Tanam, Patamuan, Enam Lingkung, Kabupaten Agam: Tanjung Mutiara, Lubuk Basung, Tanjung Raya, Matur, Pelembayan, Ampek Nagari, Malalak, Kabupaten Pasaman: Mapat Tunggul, Rao Selatan, Kabupaten Solok Selatan: Sangir Batang Hari, Kabupaten Pasaman Barat: Sungaiberemas, Lembah Melintang, Gunungtuleh, Ranah Batahan, Koto Balingka, Sungaiaur, Sasak Ranah Pesisir, Kota Padang: Padang Selatan, Padang Timur, Padang Barat, Padang Utara, Bungus Teluk Kabung, Lubuk Begalung, Lubuk Kilangan, Pauh, Kuranji, Nanggalo, Koto Tangah, Kota Sawahlunto: Silungkang, Kota Pariaman: Pariaman Tengah, Pariaman Utara, Pariaman Selatan, Pariaman Timur. Potensi perluasan wilayah: Kabupaten Pesisir Selatan: Pancung Soal, Linggo Sari Baganti, Basa Ampek Balai Tapan, Airpura, Kabupaten Solok: Pantai Cermin, Payung Sekaki, Lembang Jaya, Gunung Talang, Bukit Sundi, Kubung, X Koto Singkarak, X Koto Diatas, Danau Kembar, Kabupaten Sijunjung: Kupitan, Kabupaten Padang Pariaman: Lubuk Alung, Batang Anai, Sintuak Toboh Gadang, Kabupaten Pasaman: Panti, Duo Koto, Rao, Mapat Tunggul Selatan, Padang Gelugur, Rao Utara, Kabupaten Dharmasraya: Pulau Punjung, Sembilan Koto, Koto Besar, Kabupaten Solok Selatan: Koto Parik Gadang Diateh, Kabupaten Pasaman Barat: Pasaman, Talamau, Luhak Nan Duo, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Sawahlunto: Lembah Segar, Barangin.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-03T19:20:00+07:00",
+      "effective": "2026-12-03T19:30:00+07:00",
+      "expires": "2026-12-03T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22523,6 +22558,16 @@
     "a88d78492e158102": {
       "region": "Sulawesi Utara",
       "expires": "2026-12-03T18:30:00+08:00",
+      "reason": "expired"
+    },
+    "8ba86e64b1b964b7": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-03T20:30:00+08:00",
+      "reason": "expired"
+    },
+    "4656fb3f30edd95b": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-03T20:30:00+08:00",
       "reason": "expired"
     }
   },
@@ -50747,8 +50792,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T12:24:23.072533+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-03T12:34:21.858120+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261203005_alert.xml",
@@ -50759,10 +50804,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261203005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T12:24:42.211139+00:00",
-  "last_collection_at": "2026-12-03T12:24:42.211139+00:00",
+  "last_collection_attempt_at": "2026-12-03T12:34:39.886858+00:00",
+  "last_collection_at": "2026-12-03T12:34:39.886858+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "4bcedb344390840a4d73": "berakhir",
     "60c97247240e01168809": "berakhir",
@@ -50860,7 +50905,10 @@
     "39e14786b746e81c6881": "berakhir",
     "0f8197e807a6351c692e": "berakhir",
     "6881494b4c0e79db1528": "berakhir",
-    "47d741324ab1724657a4": "berakhir"
+    "47d741324ab1724657a4": "berakhir",
+    "990876eaaf14ced3f029": "berakhir",
+    "4cf536eb98400c4fa131": "berakhir",
+    "41f4a25cc920bd9e5be4": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
