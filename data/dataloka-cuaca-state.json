@@ -16516,24 +16516,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-03T15:00:00+07:00"
     },
-    "19549e2cb7e433c2": {
-      "key": "19549e2cb7e433c2",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-03T14:25:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Puding Besar, Kabupaten Belitung: Tanjung Pandan, Badau, Kabupaten Bangka Selatan: Air Gegas, Kabupaten Bangka Tengah: Sungai Selan, Kabupaten Bangka Barat: Kelapa, Tempilang, Kabupaten Belitung Timur: Simpang Renggiang. Potensi perluasan wilayah: Kabupaten Bangka: Mendo Barat, Bakam, Riau Silip, Kabupaten Belitung: Membalong, Selat Nasik, Sijuk, Kabupaten Bangka Selatan: Toboali, Simpang Rimba, Payung, Pulaubesar, Kabupaten Bangka Tengah: Koba, Simpang Katis, Namang, Lubuk Besar, Kabupaten Bangka Barat: Simpang Teritip, Kabupaten Belitung Timur: Manggar, Gantung, Dendang, Kelapa Kampit.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-03T14:25:00+07:00",
-      "effective": "2026-12-03T14:35:00+07:00",
-      "expires": "2026-12-03T17:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-03T15:00:00+07:00"
-    },
     "0de83701b8383f65": {
       "key": "0de83701b8383f65",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-03T13:50:00+07:00",
@@ -21292,6 +21274,11 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-03T16:00:00+08:00",
       "reason": "expired"
+    },
+    "19549e2cb7e433c2": {
+      "region": "Kepulauan Bangka Belitung",
+      "expires": "2026-12-03T17:00:00+07:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [
@@ -47386,6 +47373,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 3 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.00 WIB."
         },
         "media_id": 11584
+      }
+    ],
+    "55f907f64150b92912b6": [
+      {
+        "digest": "cc32c6c975a4db16636a5cbed8728323b19a9a90353835aa784d76b4f1b39738",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Sore (3 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 3 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 3 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.05 WIB."
+        },
+        "media_id": null
       }
     ]
   },
