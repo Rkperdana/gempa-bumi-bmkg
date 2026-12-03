@@ -17568,7 +17568,42 @@
       "marker_key": "21a4efe7fa19d6ae90ae"
     }
   },
-  "pending": {},
+  "pending": {
+    "c06a5b6e488d1036": {
+      "key": "c06a5b6e488d1036",
+      "identifier": "2.49.0.1.360.0.2026.12.03.10.19.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 17:05 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di GABEK, GERUNGGANG, MERAWANG, PEMALI, RIAU SILIP, SUNGAILIAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 19:00 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-03T16:55:00+07:00",
+      "effective": "2026-12-03T17:05:00+07:00",
+      "expires": "2026-12-03T19:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-03T18:00:00+07:00"
+    },
+    "6356a634e0764e26": {
+      "key": "6356a634e0764e26",
+      "identifier": "2.49.0.1.360.0.2026.12.03.10.53.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 17:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ALOR TIMUR, LEMBUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 20:35 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-03T17:05:00+08:00",
+      "effective": "2026-12-03T17:35:00+08:00",
+      "expires": "2026-12-03T20:35:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-03T18:00:00+08:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22371,10 +22406,20 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-03T19:30:00+08:00",
       "reason": "expired"
+    },
+    "5704dd63ea56a501": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-03T19:40:00+08:00",
+      "reason": "expired"
+    },
+    "7d48c1c212df79ab": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-03T18:50:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203005_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
   "last_checked_at": "2026-12-03T11:24:59.822540+00:00",
   "last_served": {
@@ -50426,20 +50471,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T11:44:34.151517+00:00",
-  "website_active_count": 19,
+  "website_checked_at": "2026-12-03T11:54:33.725231+00:00",
+  "website_active_count": 17,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203005_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
-  "last_collection_attempt_at": "2026-12-03T11:44:56.730554+00:00",
-  "last_collection_at": "2026-12-03T11:44:56.730554+00:00",
+  "last_collection_attempt_at": "2026-12-03T11:54:53.833136+00:00",
+  "last_collection_at": "2026-12-03T11:54:53.833136+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 19,
+  "active_province_count": 18,
   "status_updates": {
     "6b8d3d4da9d5422b7beb": "berakhir",
     "e3df50e5c1a3aae21823": "berakhir",
@@ -50538,7 +50580,8 @@
     "1bf35d3af94b8001b784": "berakhir",
     "5f82e5fae885ef91bee8": "berakhir",
     "501b0afb9c9ac133d18a": "berakhir",
-    "9a57cfc2cdc10fd68a89": "berakhir"
+    "9a57cfc2cdc10fd68a89": "berakhir",
+    "b89d738079d28db2d53d": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
