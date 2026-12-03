@@ -1,0 +1,103 @@
+name: Dataloka | Terbitkan satu peringatan Jawa Timur
+on:
+  push:
+    branches: [dataloka-nowcast-jatim-20261203]
+    paths: ['.github/workflows/publish-nowcast-jatim-20261203.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataloka-nowcast-only
+  cancel-in-progress: true
+
+jobs:
+  jatim:
+    if: vars.BMKG_NOWCAST_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    permissions:
+      contents: write
+      actions: write
+    env:
+      BMKG_NOWCAST_AUTHORIZED: 'true'
+      WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow==12.0.0"
+      - name: Check the existing publisher offline
+        run: python -m unittest discover -s tests -p 'test_dataloka_wp_cuaca.py'
+      - name: Publish only the active Jawa Timur warning
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import sys
+          
+          sys.path.insert(0, 'scripts')
+          import dataloka_wp_cuaca as p
+          
+          now = dt.datetime.now(p.UTC)
+          day = dt.date(2026, 12, 3)
+          if now.astimezone(p.WIB).date() != day:
+              raise SystemExit('Approved publication date has passed')
+          url = p.NOWCAST_WEB + '/35'
+          row = p.web_listing(p.fetch_web(p.NOWCAST_WEB)).get(url)
+          if not row or row[0].casefold() != 'jawa timur':
+              raise SystemExit('Jawa Timur is not confirmed on the active BMKG list')
+          entry = p.parse_web_alert(p.fetch_web(url), url, row, dt.datetime.now(p.UTC))
+          edition_date, period = p.period_details(entry)
+          if edition_date != day or not p.active(entry, dt.datetime.now(p.UTC)):
+              raise SystemExit('Jawa Timur bulletin is not current and active')
+          
+          wp = p.WeatherWordPress(os.environ['WP_USERNAME'], os.environ['WP_APP_PASSWORD'])
+          group = p.province_period_key(entry)
+          payload = p.article(entry, group)
+          def verify_and_print(post):
+              if not post or post.get('status') != 'publish' or post.get('slug') != payload['slug']:
+                  raise SystemExit('Publication is not yet verified in WordPress')
+              print('JATIM_VERIFIED ' + json.dumps({
+                  'id': post['id'], 'slug': post['slug'], 'status': post['status'],
+                  'link': post.get('link'), 'period': period, 'source_expires': entry['expires'],
+              }), flush=True)
+          
+          existing = wp.by_slug(payload['slug'])
+          if existing and existing.get('status') == 'publish':
+              verify_and_print(existing)
+              raise SystemExit(0)
+          
+          p.verify_current(entry)
+          state = p.load_state()
+          other_alerts = dict(state.get('pending', {}))
+          other_alerts.pop(entry['key'], None)
+          state['pending'] = {entry['key']: entry}
+          write_state = p.write_state
+          def preserve_other_alerts(current):
+              snapshot = dict(current)
+              snapshot['pending'] = {**other_alerts, **current.get('pending', {})}
+              write_state(snapshot)
+          
+          # Pass state through the regular persistent live path so every draft intent
+          # is saved before writes, while retaining queued alerts for other provinces.
+          p.load_state = lambda: state
+          p.write_state = preserve_other_alerts
+          p.MAX_ALERTS_PER_RUN = 1
+          p.process(None, 'live', wp=wp)
+          verify_and_print(wp.by_slug(payload['slug']))
+          PY
+      - name: Save the publication record
+        if: ${{ always() && !cancelled() }}
+        run: bash scripts/save-cuaca-state.sh
+      - name: Resume the ten-minute keeper
+        if: ${{ always() && !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dataloka-wp-cuaca-keeper.yml --ref main --repo "$GITHUB_REPOSITORY"
