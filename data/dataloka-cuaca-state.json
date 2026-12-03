@@ -18286,25 +18286,25 @@
       "published_at": "2026-12-03T11:01:56",
       "modified_at": "2026-12-03T17:06:54",
       "marker_key": "1bf35d3af94b8001b784"
+    },
+    "06702ef8b10b9c33": {
+      "fingerprint": "750b941cdc5885e5e7fbc3d871feaf7bf9f4f484d3db3a56fcb64e49de3382a1",
+      "editorial_version": 5,
+      "province_period_key": "9a57cfc2cdc10fd68a89",
+      "expires": "2026-12-04T01:30:00+08:00",
+      "post_id": 12409,
+      "media_id": 11587,
+      "last_wp_digest": "ee5890b6ac5e58dd4852db909fe643a72f046d0eba6e1d89eff4fe38a5d6cbb0",
+      "yoast_meta_digest": "7bd3fff509b61cc8f4892ea506c6714f451ebce8c65867a455796d37587d4ada",
+      "status": "publish",
+      "last_payload_digest": "853abd155cce74551d5067e99d746a8c0590fce68246c7033870f2b7d217419c",
+      "link": "https://dataloka.id/berita/12409/peringatan-dini-cuaca-kalimantan-timur-3-desember-2026-malam/",
+      "published_at": "2026-12-03T10:04:25",
+      "modified_at": "2026-12-03T17:07:12",
+      "marker_key": "9a57cfc2cdc10fd68a89"
     }
   },
   "pending": {
-    "06702ef8b10b9c33": {
-      "key": "06702ef8b10b9c33",
-      "identifier": "2.49.0.1.360.0.2026.12.03.16.64.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 23:25 WITA di sebagian wilayah Kalimantan Timur, khususnya di KELAY, KEMBANG JANGGUT, MUARA ANCALONG, TABANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 01:30 WITA.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-03T23:15:00+08:00",
-      "effective": "2026-12-03T23:25:00+08:00",
-      "expires": "2026-12-04T01:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "14fada0939fc93fd": {
       "key": "14fada0939fc93fd",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-04T00:54:00+08:00",
@@ -23363,7 +23363,7 @@
     "Sumatera Selatan": "2026-12-03T16:47:01.055695+00:00",
     "Gorontalo": "2026-12-03T08:51:57.471877+00:00",
     "Sulawesi Tenggara": "2026-12-03T10:31:57.139599+00:00",
-    "Kalimantan Timur": "2026-12-03T15:35:03.376826+00:00",
+    "Kalimantan Timur": "2026-12-03T17:07:16.752769+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-03T11:06:34.149624+00:00",
     "Sulawesi Selatan": "2026-12-03T10:06:56.147977+00:00",
@@ -50777,18 +50777,18 @@
     "9a57cfc2cdc10fd68a89": {
       "post_id": 12409,
       "media_id": 11587,
-      "last_wp_digest": "2645ebc6cad6fc68ff145f9c5b45d16cb610bdc5a660c1f8e850d8d7268a5160",
+      "last_wp_digest": "ee5890b6ac5e58dd4852db909fe643a72f046d0eba6e1d89eff4fe38a5d6cbb0",
       "yoast_meta_digest": "7bd3fff509b61cc8f4892ea506c6714f451ebce8c65867a455796d37587d4ada",
       "status": "publish",
-      "last_payload_digest": "92917a3c116ce1a23f86ba99f94f981ee02a302905e4f6153271232f1e1bb02b",
+      "last_payload_digest": "853abd155cce74551d5067e99d746a8c0590fce68246c7033870f2b7d217419c",
       "link": "https://dataloka.id/berita/12409/peringatan-dini-cuaca-kalimantan-timur-3-desember-2026-malam/",
       "published_at": "2026-12-03T10:04:25",
-      "modified_at": "2026-12-03T15:34:59",
+      "modified_at": "2026-12-03T17:07:12",
       "marker_key": "9a57cfc2cdc10fd68a89",
       "region": "Kalimantan Timur",
       "day": "2026-12-03",
       "period": "Malam",
-      "latest_key": "740c9acb2b64e709",
+      "latest_key": "06702ef8b10b9c33",
       "entries": [
         {
           "key": "0e326795c7cc53a1",
@@ -50824,6 +50824,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "06702ef8b10b9c33",
+          "identifier": "2.49.0.1.360.0.2026.12.03.16.64.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 23:25 WITA di sebagian wilayah Kalimantan Timur, khususnya di KELAY, KEMBANG JANGGUT, MUARA ANCALONG, TABANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 01:30 WITA.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-03T23:15:00+08:00",
+          "effective": "2026-12-03T23:25:00+08:00",
+          "expires": "2026-12-04T01:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "740c9acb2b64e709",
@@ -52403,16 +52419,16 @@
     }
   },
   "draft_intents": {
-    "9a57cfc2cdc10fd68a89": [
+    "fdc0042892500c8351e3": [
       {
-        "digest": "ee5890b6ac5e58dd4852db909fe643a72f046d0eba6e1d89eff4fe38a5d6cbb0",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (3 Desember 2026)",
+        "digest": "9f7f08d044525c40608f3612d31a9acc02bc488c2f65cf77c53402d0dbda10eb",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Malam (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 3 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.00 WITA."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -52490,10 +52506,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 73,
-    "updated": 93
+    "updated": 94
   },
-  "last_publication_at": "2026-12-03T17:06:58.222526+00:00",
-  "last_publication_post_id": 12439,
+  "last_publication_at": "2026-12-03T17:07:16.752716+00:00",
+  "last_publication_post_id": 12409,
   "last_publish_cycle_at": "2026-12-03T16:57:10.444496+00:00",
   "last_publish_cycle": {
     "processed": 1,
