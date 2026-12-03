@@ -18496,7 +18496,24 @@
       "marker_key": "1d67bbdca398e1058556"
     }
   },
-  "pending": {},
+  "pending": {
+    "39d7bccf5c02125c": {
+      "key": "39d7bccf5c02125c",
+      "identifier": "2.49.0.1.360.0.2026.12.03.18.35.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 23:00 WIB di sebagian wilayah Jawa Timur, khususnya di ASEM ROWO, DEKET, GLAGAH, GRESIK, KREMBANGAN, LAMONGAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 01:40 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-03T22:30:00+07:00",
+      "effective": "2026-12-03T23:00:00+07:00",
+      "expires": "2026-12-04T01:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23522,7 +23539,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
   ],
   "last_checked_at": "2026-12-03T17:56:32.925025+00:00",
   "last_served": {
@@ -52820,13 +52837,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T18:06:20.431284+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-03T18:16:15.310310+00:00",
+  "website_active_count": 10,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
   ],
-  "last_collection_attempt_at": "2026-12-03T18:06:35.362347+00:00",
-  "last_collection_at": "2026-12-03T18:06:35.362347+00:00",
+  "last_collection_attempt_at": "2026-12-03T18:16:27.398093+00:00",
+  "last_collection_at": "2026-12-03T18:16:27.398093+00:00",
   "runner_id": "47148479369",
   "active_province_count": 11,
   "status_updates": {
