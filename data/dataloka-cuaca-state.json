@@ -22913,10 +22913,20 @@
       "region": "Papua",
       "expires": "2026-12-03T23:08:00+09:00",
       "reason": "expired"
+    },
+    "22ce8ecc2e91fb99": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-12-03T21:15:00+07:00",
+      "reason": "expired"
+    },
+    "aea937978778c413": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-03T21:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T14:14:35.917864+00:00",
+  "last_checked_at": "2026-12-03T14:24:36.691586+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -51599,18 +51609,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T14:14:18.270790+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-03T14:24:20.966065+00:00",
+  "website_active_count": 13,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261203002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261203001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261203004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203010_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T14:14:35.917864+00:00",
-  "last_collection_at": "2026-12-03T14:14:35.917864+00:00",
+  "last_collection_attempt_at": "2026-12-03T14:24:36.691586+00:00",
+  "last_collection_at": "2026-12-03T14:24:36.691586+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 15,
+  "active_province_count": 13,
   "status_updates": {
     "4ac106957d15e7e57a6a": "berakhir",
     "8cfd9e8730e647aa4751": "berakhir",
