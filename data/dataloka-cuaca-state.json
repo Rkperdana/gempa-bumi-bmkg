@@ -15422,6 +15422,19 @@
       "status": "publish",
       "last_payload_digest": "0c45cedf5dcf25ccafe950a8e918d23ff4a1760c8c903406d8a6b613751d5893",
       "marker_key": "423a47746d7fbe7c8f59"
+    },
+    "fe5050bf2fc12527": {
+      "fingerprint": "a64773959108cf199f9736cd5660064645df3ef8c75586111d87b046376cf657",
+      "editorial_version": 5,
+      "province_period_key": "839c34fa106cc9c0ce1f",
+      "expires": "2026-12-03T14:30:00+07:00",
+      "post_id": 12197,
+      "media_id": 11584,
+      "last_wp_digest": "a3807126eeae1c9b4cbfe89f9d9bf36315a50bd8b07f2c52f5fee9199e0f482c",
+      "yoast_meta_digest": "e4fc6ecc183ef927500c051174854a089f1d28b52a48ae7793111b859bf8bdaf",
+      "status": "publish",
+      "last_payload_digest": "69bae4305bace94d44b61f8b8cb3ce76dd65f40cf942e1ba434588605f4f82c3",
+      "marker_key": "839c34fa106cc9c0ce1f"
     }
   },
   "pending": {
@@ -15437,23 +15450,6 @@
       "issued": "2026-12-03T13:00:00+08:00",
       "effective": "2026-12-03T13:30:00+08:00",
       "expires": "2026-12-03T15:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "fe5050bf2fc12527": {
-      "key": "fe5050bf2fc12527",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-03T12:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Banten",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lebak: Panggarangan, Gunungkencana, Cijaku, Cibeber, Cirinten, Cigemlong, Kabupaten Serang: Anyar, Cinangka, Mancak, Kota Cilegon: Pulomerak. Potensi perluasan wilayah: Kabupaten Pandeglang: Cibaliung, Cikeusik, Angsana, Munjul, Pagelaran, Bojong, Picung, Labuan, Menes, Saketi, Cipeucang, Jiput, Mandalawangi, Cimanuk, Cisata, Patia, Cikedal, Cibitung, Carita, Sukaresmi, Sindangresmi, Pulosari, Sobang, Kabupaten Lebak: Malingping, Bayah, Cipanas, Muncang, Leuwidamar, Bojongmanik, Banjarsari, Cileles, Sajira, Cilograng, Wanasalam, Sobang, Lebakgedong, Cihara, Kabupaten Serang: Bojonegara, Pulo Ampel, Ciomas, Padarincang, Kota Cilegon: Ciwandan, Gerogol, Purwakarta, Citangkil.",
-      "region": "Banten",
-      "issued": "2026-12-03T12:15:00+07:00",
-      "effective": "2026-12-03T12:25:00+07:00",
-      "expires": "2026-12-03T14:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -20104,7 +20100,7 @@
     "Lampung": "2026-12-03T03:13:04.616803+00:00",
     "Sulawesi Selatan": "2026-12-03T05:31:53.815797+00:00",
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
-    "Banten": "2026-12-03T02:13:38.786929+00:00",
+    "Banten": "2026-12-03T05:32:39.854218+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
     "Maluku Utara": "2026-12-03T04:55:22.192595+00:00",
     "Maluku": "2026-12-03T04:55:04.303470+00:00",
@@ -44115,19 +44111,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "839c34fa106cc9c0ce1f": {
+      "post_id": 12197,
+      "media_id": 11584,
+      "last_wp_digest": "a3807126eeae1c9b4cbfe89f9d9bf36315a50bd8b07f2c52f5fee9199e0f482c",
+      "yoast_meta_digest": "e4fc6ecc183ef927500c051174854a089f1d28b52a48ae7793111b859bf8bdaf",
+      "status": "publish",
+      "last_payload_digest": "69bae4305bace94d44b61f8b8cb3ce76dd65f40cf942e1ba434588605f4f82c3",
+      "marker_key": "839c34fa106cc9c0ce1f",
+      "region": "Banten",
+      "day": "2026-12-03",
+      "period": "Siang",
+      "latest_key": "fe5050bf2fc12527",
+      "entries": [
+        {
+          "key": "fe5050bf2fc12527",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-03T12:15:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Banten",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lebak: Panggarangan, Gunungkencana, Cijaku, Cibeber, Cirinten, Cigemlong, Kabupaten Serang: Anyar, Cinangka, Mancak, Kota Cilegon: Pulomerak. Potensi perluasan wilayah: Kabupaten Pandeglang: Cibaliung, Cikeusik, Angsana, Munjul, Pagelaran, Bojong, Picung, Labuan, Menes, Saketi, Cipeucang, Jiput, Mandalawangi, Cimanuk, Cisata, Patia, Cikedal, Cibitung, Carita, Sukaresmi, Sindangresmi, Pulosari, Sobang, Kabupaten Lebak: Malingping, Bayah, Cipanas, Muncang, Leuwidamar, Bojongmanik, Banjarsari, Cileles, Sajira, Cilograng, Wanasalam, Sobang, Lebakgedong, Cihara, Kabupaten Serang: Bojonegara, Pulo Ampel, Ciomas, Padarincang, Kota Cilegon: Ciwandan, Gerogol, Purwakarta, Citangkil.",
+          "region": "Banten",
+          "issued": "2026-12-03T12:15:00+07:00",
+          "effective": "2026-12-03T12:25:00+07:00",
+          "expires": "2026-12-03T14:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "839c34fa106cc9c0ce1f": [
+    "850f23ee47960fa17899": [
       {
-        "digest": "a3807126eeae1c9b4cbfe89f9d9bf36315a50bd8b07f2c52f5fee9199e0f482c",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Siang (3 Desember 2026)",
+        "digest": "35ab8b0319bf80b0073e6c10c0b8cc2ff2df9d9ec348ef6699d355bdd81bfd41",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.30 WITA."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   }
