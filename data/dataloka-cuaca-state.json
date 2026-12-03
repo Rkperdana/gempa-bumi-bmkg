@@ -16880,7 +16880,59 @@
       "marker_key": "55f907f64150b92912b6"
     }
   },
-  "pending": {},
+  "pending": {
+    "26083c653fe307e6": {
+      "key": "26083c653fe307e6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-03T17:25:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Loa Kulu, Kota Bangun, Muara Kaman, Tabang, Kabupaten Kutai Barat: Damai, Jempang, Bongan, Bentian Besar, Siluq Ngurai. Potensi perluasan wilayah: Kabupaten Paser: Tanjung Harapan, Paser Belengkong, Tanah Grogot, Kuaro, Long Ikis, Muara Komam, Long Kali, Kabupaten Kutai Kartanegara: Muara Muntai, Loa Janan, Tenggarong, Sebulu, Sanga Sanga, Tenggarong Seberang, Muara Wis, Kabupaten Kutai Timur: Muara Wahau, Busang, Telen, Kabupaten Penajam Paser Utara: Penajam, Waru, Babulu, Sepaku, Kabupaten Mahakam Ulu: Long Bagun, Long Apari, Long Pahangai, Kota Samarinda: Palaran, Samarinda Seberang, Samarinda Ulu, Samarinda Utara, Sungai Kunjang, Sambutan, Sungai Pinang, Loa Janan Ilir.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-03T17:25:00+08:00",
+      "effective": "2026-12-03T17:40:00+08:00",
+      "expires": "2026-12-03T19:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "c419760dd469a478": {
+      "key": "c419760dd469a478",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T17:05:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Alor: Alor Timur, Lembur. Potensi perluasan wilayah: Kabupaten Alor: Teluk Mutiara, Alor Barat Laut, Alor Barat Daya, Alor Selatan, Pantar, Alor Tengah Utara, Alor Timur Laut, Pantar Barat, Kabola, Pulau Pura, Mataru, Pureman, Pantar Timur, Pantar Tengah, Pantar Baru Laut.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-03T17:05:00+08:00",
+      "effective": "2026-12-03T17:35:00+08:00",
+      "expires": "2026-12-03T20:35:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "6307afc384ae6e2a": {
+      "key": "6307afc384ae6e2a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-03T16:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lebak: Maja, Kabupaten Serang: Ciruas, Kopo, Kota Serang: Serang, Kasemen, Walantaka, Cipocok Jaya. Potensi perluasan wilayah: Kabupaten Pandeglang: Banjar, Pandeglang, Cadasari, Karang Tanjung, Koroncong, Majasari, Kabupaten Lebak: Cipanas, Muncang, Leuwidamar, Cimarga, Sajira, Rangkasbitung, Warunggunung, Cikulur, Cibadak, Sobang, Curug Bitung, Kalanganyar, Lebakgedong, Kabupaten Serang: Kramatwatu, Waringinkurung, Kragilan, Pontang, Cikande, Kibin, Carenang, Binuang, Petir, Tunjung Teja, Baros, Cikeusal, Pamarayan, Jawilan, Pabuaran, Bandung, Lebak Wangi, Kota Serang: Curug, Taktakan.",
+      "region": "Banten",
+      "issued": "2026-12-03T16:30:00+07:00",
+      "effective": "2026-12-03T16:40:00+07:00",
+      "expires": "2026-12-03T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -21601,8 +21653,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203002_alert.xml"
   ],
   "last_checked_at": "2026-12-03T07:20:57.635321+00:00",
   "last_served": {
@@ -48330,8 +48381,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T09:30:39.270261+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-03T09:40:38.296492+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CML20261203003_alert.xml",
@@ -48348,15 +48399,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261203001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261203002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T09:31:05.709460+00:00",
-  "last_collection_at": "2026-12-03T09:31:05.709460+00:00",
+  "last_collection_attempt_at": "2026-12-03T09:41:07.814442+00:00",
+  "last_collection_at": "2026-12-03T09:41:07.814442+00:00",
   "runner_id": "47050411386",
-  "active_province_count": 23,
+  "active_province_count": 25,
   "status_updates": {
     "e94a776c509e918c7043": "berakhir",
     "2ac7892640655e62e89d": "berakhir",
