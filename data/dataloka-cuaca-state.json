@@ -21980,10 +21980,17 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-03T18:30:00+08:00",
       "reason": "expired"
+    },
+    "7f1429174a19e394": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-03T18:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
   ],
   "last_checked_at": "2026-12-03T07:20:57.635321+00:00",
   "last_served": {
@@ -49292,7 +49299,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T10:30:35.556286+00:00",
+  "website_checked_at": "2026-12-03T10:40:37.771249+00:00",
   "website_active_count": 23,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203004_alert.xml",
@@ -49316,12 +49323,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
   ],
-  "last_collection_attempt_at": "2026-12-03T10:31:03.283159+00:00",
-  "last_collection_at": "2026-12-03T10:31:03.283159+00:00",
+  "last_collection_attempt_at": "2026-12-03T10:41:08.285555+00:00",
+  "last_collection_at": "2026-12-03T10:41:08.285555+00:00",
   "runner_id": "47050411386",
-  "active_province_count": 23,
+  "active_province_count": 22,
   "status_updates": {
     "a6c9c671e0d9a2c098b0": "berakhir",
     "5a7d28f3fbfee89649aa": "berakhir",
@@ -49419,7 +49427,8 @@
     "f42362fe2d0be41d79ec": "berakhir",
     "1feb2489d2f08751cc92": "berakhir",
     "a696da5899661cf8c148": "berakhir",
-    "994f326db92e5af691a3": "berakhir"
+    "994f326db92e5af691a3": "berakhir",
+    "23a2526939f52982ed09": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
