@@ -18752,7 +18752,44 @@
       "marker_key": "21a4efe7fa19d6ae90ae"
     }
   },
-  "pending": {},
+  "pending": {
+    "e330fe42680e393c": {
+      "key": "e330fe42680e393c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-04T05:43:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Betayau. Potensi perluasan wilayah: Kabupaten Bulungan: Sekatak, Kabupaten Malinau: Malinau Kota, Malinau Utara, Malinau Barat, Kabupaten Nunukan: Sembakung, Lumbis, Sembakung Atulai, Kabupaten Tana Tidung: Muruk Rian.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-04T05:43:00+08:00",
+      "effective": "2026-12-04T05:55:00+08:00",
+      "expires": "2026-12-04T08:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-04T06:00:00+08:00"
+    },
+    "1c9aeb37f387c21b": {
+      "key": "1c9aeb37f387c21b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-04T04:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Rote Ndao: Rote Tengah, Pantai Baru, Rote Timur. Potensi perluasan wilayah: Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat Laut, Lobalain, Rote Barat, Rote Selatan, Landu Leko.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-04T04:30:00+08:00",
+      "effective": "2026-12-04T05:00:00+08:00",
+      "expires": "2026-12-04T08:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-04T06:00:00+08:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23818,7 +23855,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T21:57:47.928562+00:00",
+  "last_checked_at": "2026-12-03T22:07:43.396418+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T18:37:11.423715+00:00",
@@ -53420,14 +53457,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T21:57:38.315879+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-03T22:07:35.300306+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T21:57:47.928562+00:00",
-  "last_collection_at": "2026-12-03T21:57:47.928562+00:00",
+  "last_collection_attempt_at": "2026-12-03T22:07:43.396418+00:00",
+  "last_collection_at": "2026-12-03T22:07:43.396418+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 7,
+  "status_updates": {
+    "b89d738079d28db2d53d": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 73,
