@@ -15084,26 +15084,22 @@
       "status": "publish",
       "last_payload_digest": "93860b9bcb36026cd1f096d65ab30f76a37758d541ffb978e5c0d44ec65bc11c",
       "marker_key": "4f43d6d97449a7505411"
-    }
-  },
-  "pending": {
+    },
     "9cf798f99eb9ba68": {
-      "key": "9cf798f99eb9ba68",
-      "identifier": "2.49.0.1.360.0.2026.12.03.03.71.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:17 WITA di sebagian wilayah Sulawesi Utara, khususnya di KAKAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:30 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-03T11:05:00+08:00",
-      "effective": "2026-12-03T11:17:00+08:00",
+      "fingerprint": "db56a8308e95bbfb7212d0c023412578f55e8c8f8536807267f4beb61b37a7ca",
+      "editorial_version": 5,
+      "province_period_key": "81f9e757bc37ab2d30d2",
       "expires": "2026-12-03T13:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12039,
+      "media_id": 11584,
+      "last_wp_digest": "fc5d710d00c4f88db4cb865d11fb0bd19f8e47d43cd3196632beaff6d57be903",
+      "yoast_meta_digest": "ff671ffea1e1123393b0aa643d3fca5e968cddf79939fb1f7aa898a5d5a3773d",
+      "status": "publish",
+      "last_payload_digest": "c0722b2fc22897ade273e7bcb14964b2cb86ecc6eb36cd7580726b7ba9222ba4",
+      "marker_key": "81f9e757bc37ab2d30d2"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19700,7 +19696,7 @@
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-03T03:32:46.772044+00:00",
-    "Sulawesi Utara": "2026-12-03T03:12:44.921341+00:00",
+    "Sulawesi Utara": "2026-12-03T03:33:05.625134+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-03T03:13:24.304842+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
@@ -42161,15 +42157,15 @@
     "81f9e757bc37ab2d30d2": {
       "post_id": 12039,
       "media_id": 11584,
-      "last_wp_digest": "07260e5a77d57cd5275e6dc7979969f001345a494d1fd02118278aae3687fb59",
-      "yoast_meta_digest": "bb7d6751fe952a4768af4afd00321d8ee965af28ce1cba460ea0d7539e449dac",
+      "last_wp_digest": "fc5d710d00c4f88db4cb865d11fb0bd19f8e47d43cd3196632beaff6d57be903",
+      "yoast_meta_digest": "ff671ffea1e1123393b0aa643d3fca5e968cddf79939fb1f7aa898a5d5a3773d",
       "status": "publish",
-      "last_payload_digest": "d34471885e9a7e87072787e6d111b9bc35c4bf4a362b9a682b61f0e9d422579e",
+      "last_payload_digest": "c0722b2fc22897ade273e7bcb14964b2cb86ecc6eb36cd7580726b7ba9222ba4",
       "marker_key": "81f9e757bc37ab2d30d2",
       "region": "Sulawesi Utara",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "2f91a52ba34ada04",
+      "latest_key": "9cf798f99eb9ba68",
       "entries": [
         {
           "key": "227d230f9bd5793a",
@@ -42246,6 +42242,22 @@
           "issued": "2026-12-03T09:03:00+08:00",
           "effective": "2026-12-03T09:15:00+08:00",
           "expires": "2026-12-03T11:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "9cf798f99eb9ba68",
+          "identifier": "2.49.0.1.360.0.2026.12.03.03.71.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:17 WITA di sebagian wilayah Sulawesi Utara, khususnya di KAKAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:30 WITA.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-03T11:05:00+08:00",
+          "effective": "2026-12-03T11:17:00+08:00",
+          "expires": "2026-12-03T13:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -43127,18 +43139,5 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "81f9e757bc37ab2d30d2": [
-      {
-        "digest": "fc5d710d00c4f88db4cb865d11fb0bd19f8e47d43cd3196632beaff6d57be903",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.30 WITA."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
