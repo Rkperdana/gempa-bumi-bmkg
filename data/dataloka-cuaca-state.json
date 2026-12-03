@@ -15526,6 +15526,19 @@
       "status": "publish",
       "last_payload_digest": "7936b7cfe393b3c4c5634d3f3fe14b2b9d0f6cc71489defec67d57667234d159",
       "marker_key": "0f30d3566e26ad627d6c"
+    },
+    "749cd4a6331a838b": {
+      "fingerprint": "f944c836aee8a6e1b425cccca384b0f0025fe63b7e554440c4e53a9ac0eea555",
+      "editorial_version": 5,
+      "province_period_key": "f832e0096dc677142f4e",
+      "expires": "2026-12-03T13:30:00+07:00",
+      "post_id": 12042,
+      "media_id": 11587,
+      "last_wp_digest": "5d8732db3be9c0e65e13dc689d1a4b93d1abf7a02c49d0b12b1222f3350aa249",
+      "yoast_meta_digest": "b9ac10cc67f9c504088c3a211e4774333467b15e0a22744954e05d51b50e18b4",
+      "status": "publish",
+      "last_payload_digest": "f16830210c012c0a48b39dd33a32ec1d2cc598fc1f53c59eecfdb9afbcf5ab01",
+      "marker_key": "f832e0096dc677142f4e"
     }
   },
   "pending": {
@@ -15556,22 +15569,6 @@
       "issued": "2026-12-03T13:00:00+09:00",
       "effective": "2026-12-03T13:30:00+09:00",
       "expires": "2026-12-03T15:30:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "749cd4a6331a838b": {
-      "key": "749cd4a6331a838b",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.19.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di BELINYU, LUBUK BESAR, RIAU SILIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:30 WIB.",
-      "region": "Kep. Bangka Belitung",
-      "issued": "2026-12-03T11:25:00+07:00",
-      "effective": "2026-12-03T11:30:00+07:00",
-      "expires": "2026-12-03T13:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -20224,7 +20221,7 @@
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
     "Kep. Riau": "2026-12-03T05:49:24.885152+00:00",
-    "Kep. Bangka Belitung": "2026-12-03T01:23:48.363562+00:00",
+    "Kep. Bangka Belitung": "2026-12-03T05:58:30.016038+00:00",
     "Kalimantan Utara": "2026-12-03T05:48:26.506906+00:00",
     "Bengkulu": "2026-12-03T05:22:03.869811+00:00",
     "Sumatera Barat": "2026-12-03T02:12:49.362162+00:00",
@@ -42842,15 +42839,15 @@
     "f832e0096dc677142f4e": {
       "post_id": 12042,
       "media_id": 11587,
-      "last_wp_digest": "4e2ce73eca59a5e1bd386e0e01df7852486c8f26776fdd861ccf36b43d75a5cd",
-      "yoast_meta_digest": "1af7c82e95f315ccafae77dad494109de0c2cbac81478bcd4e8598c8b17c7a0a",
+      "last_wp_digest": "5d8732db3be9c0e65e13dc689d1a4b93d1abf7a02c49d0b12b1222f3350aa249",
+      "yoast_meta_digest": "b9ac10cc67f9c504088c3a211e4774333467b15e0a22744954e05d51b50e18b4",
       "status": "publish",
-      "last_payload_digest": "b55cef32bf4b9fba22104694f62810a27ebb42f4d8ce07cd7f724fa0b0dc6d05",
+      "last_payload_digest": "f16830210c012c0a48b39dd33a32ec1d2cc598fc1f53c59eecfdb9afbcf5ab01",
       "marker_key": "f832e0096dc677142f4e",
-      "region": "Kepulauan Bangka Belitung",
+      "region": "Kep. Bangka Belitung",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "3ba3220f9f2c85da",
+      "latest_key": "749cd4a6331a838b",
       "entries": [
         {
           "key": "497c09151c3e63dd",
@@ -42918,6 +42915,22 @@
           "certainty": null,
           "sender": "BMKG",
           "rss_anchor": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203002_alert.xml"
+        },
+        {
+          "key": "749cd4a6331a838b",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.19.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di BELINYU, LUBUK BESAR, RIAU SILIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:30 WIB.",
+          "region": "Kep. Bangka Belitung",
+          "issued": "2026-12-03T11:25:00+07:00",
+          "effective": "2026-12-03T11:30:00+07:00",
+          "expires": "2026-12-03T13:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -44429,16 +44442,16 @@
     }
   },
   "draft_intents": {
-    "f832e0096dc677142f4e": [
+    "648ba15ba14635f75e64": [
       {
-        "digest": "5d8732db3be9c0e65e13dc689d1a4b93d1abf7a02c49d0b12b1222f3350aa249",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (3 Desember 2026)",
+        "digest": "c8b843071be28b956a67452151d128003b67c32de5b68edc1df0367bad399135",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Maluku, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 3 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku 3 Desember 2026 siang. Sebanyak 18 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.30 WIT."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   }
