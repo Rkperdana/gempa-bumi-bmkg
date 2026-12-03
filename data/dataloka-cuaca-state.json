@@ -14735,7 +14735,56 @@
       "marker_key": "a0808b039be7168da819"
     }
   },
-  "pending": {},
+  "pending": {
+    "db2cd2d5ce40b1d7": {
+      "key": "db2cd2d5ce40b1d7",
+      "identifier": "2.49.0.1.360.0.2026.12.03.00.36.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Banten",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:35 WIB di sebagian wilayah Banten, khususnya di CIBALIUNG, CIBITUNG, CIKEUSIK, CIMANGGU, SUMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WIB.",
+      "region": "Banten",
+      "issued": "2026-12-03T07:25:00+07:00",
+      "effective": "2026-12-03T07:35:00+07:00",
+      "expires": "2026-12-03T09:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "374d3e5cd3fa3ad2": {
+      "key": "374d3e5cd3fa3ad2",
+      "identifier": "2.49.0.1.360.0.2026.12.03.00.19.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-03T07:20:00+07:00",
+      "effective": "2026-12-03T07:30:00+07:00",
+      "expires": "2026-12-03T09:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "8ff6e84d2514bdc7": {
+      "key": "8ff6e84d2514bdc7",
+      "identifier": "2.49.0.1.360.0.2026.12.03.00.18.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WIB di sebagian wilayah Lampung, khususnya di BAHUGA, BANDAR MATARAM, BANDAR SURABAYA, BANJAR AGUNG, BANJAR BARU, BANJAR MARGO, BLAMBANGAN UMPU, BUAY BAHUGA, BUMI AGUNG, BUMI WARAS, BUNGA MAYANG, GEDUNG AJI, GEDUNG MENENG, HULU SUNGKAI, JATI AGUNG, KATIBUNG, KOTABUMI UTARA, MENGGALA, MERAKSA AJI, MERBAU MATARAM, MUARA SUNGKAI, NEGARA BATIN, NEGERI AGUNG, NEGERI BESAR, PAGAR DEWA, PAKUAN RATU, PANJANG, PEMATANG SAWA, PENAWAR AJI, RAWA PITU, RUMBIA, SEKAMPUNG UDIK, SEPUTIH SURABAYA, SUKARAME, SUNGKAI SELATAN, SUNGKAI TENGAH, SUNGKAI UTARA, TAMAN NASIONAL WAY KAMBAS, TANJUNG BINTANG, TANJUNG SARI, TANJUNG SENANG, TELUKBETUNG SELATAN, TERUSAN NUNYAI, TULANG BAWANG TENGAH, TULANG BAWANG UDIK, TUMIJAJAR, WAY TUBA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 10:30 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-03T07:00:00+07:00",
+      "effective": "2026-12-03T07:30:00+07:00",
+      "expires": "2026-12-03T10:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19240,12 +19289,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261203001_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T00:32:20.628904+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T00:52:25.590082+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
