@@ -15331,27 +15331,22 @@
       "status": "publish",
       "last_payload_digest": "f5f6115d573621b8ee0f982e8b9fd4d55fba3c32ba7404398b71a0e7ac98fa08",
       "marker_key": "c744c20f732d7e177d6f"
-    }
-  },
-  "pending": {
+    },
     "0725fc84f84988d3": {
-      "key": "0725fc84f84988d3",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-03T11:30:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Sangkapura, Kabupaten Sumenep: Manding. Potensi perluasan wilayah: Kabupaten Gresik: Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Kalianget, Talango, Bluto, Saronggi, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Gapura, Batuan.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-03T11:30:00+07:00",
-      "effective": "2026-12-03T11:40:00+07:00",
+      "fingerprint": "6cc0f3690669b17208a230e00951d8f5f99bed13bf69d9f03af6dd706ac8d74d",
+      "editorial_version": 5,
+      "province_period_key": "5b10ad55ab8e83529fea",
       "expires": "2026-12-03T14:40:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12184,
+      "media_id": 11584,
+      "last_wp_digest": "705266a2b040eed7ee68a2523a479f32150704fbb901216fd2e2c513a3e54383",
+      "yoast_meta_digest": "5047c6ed80918232a32e0d9e21d3d466e1b259b07b0b9cd010b529baaae9044d",
+      "status": "publish",
+      "last_payload_digest": "7ab6cc48bc04a79ae08cb44ec49f378d5f39c600ef443d53b6b1e5976a7fa9c3",
+      "marker_key": "5b10ad55ab8e83529fea"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19955,7 +19950,7 @@
     "Kalimantan Utara": "2026-12-03T04:43:12.330663+00:00",
     "Bengkulu": "2026-12-02T17:22:44.241074+00:00",
     "Sumatera Barat": "2026-12-03T02:12:49.362162+00:00",
-    "Jawa Timur": "2026-12-02T18:33:05.547519+00:00",
+    "Jawa Timur": "2026-12-03T05:19:37.980311+00:00",
     "Aceh": "2026-12-02T20:15:07.792317+00:00",
     "Papua": "2026-12-03T04:53:29.490376+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
@@ -43773,20 +43768,40 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5b10ad55ab8e83529fea": {
+      "post_id": 12184,
+      "media_id": 11584,
+      "last_wp_digest": "705266a2b040eed7ee68a2523a479f32150704fbb901216fd2e2c513a3e54383",
+      "yoast_meta_digest": "5047c6ed80918232a32e0d9e21d3d466e1b259b07b0b9cd010b529baaae9044d",
+      "status": "publish",
+      "last_payload_digest": "7ab6cc48bc04a79ae08cb44ec49f378d5f39c600ef443d53b6b1e5976a7fa9c3",
+      "marker_key": "5b10ad55ab8e83529fea",
+      "region": "Jawa Timur",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "0725fc84f84988d3",
+      "entries": [
+        {
+          "key": "0725fc84f84988d3",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-03T11:30:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Sangkapura, Kabupaten Sumenep: Manding. Potensi perluasan wilayah: Kabupaten Gresik: Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Kalianget, Talango, Bluto, Saronggi, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Gapura, Batuan.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-03T11:30:00+07:00",
+          "effective": "2026-12-03T11:40:00+07:00",
+          "expires": "2026-12-03T14:40:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "5b10ad55ab8e83529fea": [
-      {
-        "digest": "705266a2b040eed7ee68a2523a479f32150704fbb901216fd2e2c513a3e54383",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 3 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.40 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
