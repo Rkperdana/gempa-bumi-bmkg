@@ -145,7 +145,8 @@ def parse_rss(raw):
             require_official_url(url)
         except ValueError:
             continue
-        items.append({"url": url, "title": text(item, "title")})
+        items.append({"url": url, "title": text(item, "title"),
+                      "pub_date": text(item, "pubDate")})
     return items
 
 
@@ -753,9 +754,10 @@ def parse_web_alert(raw, url, row, now):
         start += dt.timedelta(days=1)
     if end <= start:
         end += dt.timedelta(days=1)
-    if start != listed_start or end != listed_end:
+    if listed_start is not None and (start != listed_start or end != listed_end):
         raise ValueError("BMKG list and detail validity periods disagree")
-    if not (issued <= now + dt.timedelta(minutes=5) and start <= now < end):
+    if not (start < end <= start + dt.timedelta(hours=12)
+            and issued <= now + dt.timedelta(minutes=5) and start <= now < end):
         raise ValueError("BMKG website bulletin is not currently active")
     weather, places = g[6].strip(), g[10].strip()
     # Some BMKG regional bulletins use compact labels, e.g.
@@ -789,7 +791,7 @@ def collect_web_fallback(entries, state, now, failed):
         print(f"WARNING: BMKG website fallback unavailable: {exc}", file=sys.stderr)
         failed.extend(e["url"] for e in state.get("pending", {}).values()
                       if e.get("source") == "bmkg-website")
-        return
+        return False
     covered = {canonical_province(e) for e in entries if active(e, now)}
     for url, row in listing.items():
         region, start, end = row
@@ -807,9 +809,94 @@ def collect_web_fallback(entries, state, now, failed):
         except (ValueError, KeyError, OSError, RuntimeError) as exc:
             failed.append(url)
             print(f"WARNING: website detail not validated {region}: {exc}", file=sys.stderr)
+    return True
+
+
+# Exact BMKG RSS prefixes and official regional detail links, observed in the
+# publisher ledger and verified against BMKG's regional nowcasting pages.
+REGIONAL_RSS_FALLBACK = {
+    "CBB": ("Kepulauan Bangka Belitung", 19), "CBK": ("Bengkulu", 17),
+    "CGT": ("Gorontalo", 75), "CJT": ("Jawa Timur", 35),
+    "CKG": ("Kalimantan Tengah", 62), "CKR": ("Kepulauan Riau", 21),
+    "CKT": ("Kalimantan Timur", 64), "CNT": ("Nusa Tenggara Timur", 53),
+    "CST": ("Sulawesi Tenggara", 74),
+}
+
+
+def read_regional_rss_match(item, now, listing=None):
+    from email.utils import parsedate_to_datetime
+
+    cap = require_official_url(item["url"])
+    basename = urllib.parse.urlsplit(cap).path.rsplit("/", 1)[1]
+    target = REGIONAL_RSS_FALLBACK.get(basename[:3])
+    if not target:
+        raise ValueError("No verified BMKG regional route for CAP prefix")
+    region, code = target
+    url = NOWCAST_WEB + f"/{code}"
+    stamp = parsedate_to_datetime(item["pub_date"])
+    if stamp is None or stamp.tzinfo is None:
+        raise ValueError("BMKG RSS publication time has no timezone")
+    if listing is not None and url not in listing:
+        raise AlertChanged("Website bulletin no longer active")
+    row = listing[url] if listing is not None else (region, None, None)
+    if canonical_province({"region": row[0]}) != canonical_province({"region": region}):
+        raise ValueError("BMKG RSS and listed regions disagree")
+    entry = parse_web_alert(fetch_web(url), url, (region, row[1], row[2]), now)
+    if abs(instant(entry["issued"]) - stamp) > dt.timedelta(minutes=2):
+        raise ValueError("BMKG RSS and regional publication times disagree")
+    entry["rss_anchor"] = cap
+    return entry
+
+
+def collect_regional_recovery(entries, state, now, failed, missing_items):
+    covered = {canonical_province(e) for e in entries if active(e, now)}
+    for item in missing_items[:8]:
+        basename = item["url"].rsplit("/", 1)[1]
+        if basename[:3] not in REGIONAL_RSS_FALLBACK or not item.get("pub_date"):
+            continue
+        try:
+            entry = read_regional_rss_match(item, now)
+            region = canonical_province(entry)
+            old = state.get("province_periods", {}).get(province_period_key(entry), {})
+            if region in covered or any(
+                instant(x["issued"]) >= instant(entry["issued"]) for x in old.get("entries", [])
+            ):
+                continue
+            entries.append(entry)
+            covered.add(region)
+            failed[:] = [url for url in failed if url != entry["url"]]
+            print(f"BMKG regional recovery: {entry['region']} until {entry['expires']}", flush=True)
+        except (ValueError, KeyError, OSError, RuntimeError, TypeError) as exc:
+            print(f"WARNING: BMKG regional recovery skipped {item['url']}: {exc}", file=sys.stderr)
 
 
 def verify_current(entry):
+    if entry.get("rss_anchor"):
+        import urllib.error
+
+        cap = entry["rss_anchor"]
+        matching = next((item for item in parse_rss(fetch_rss()) if item["url"] == cap), None)
+        if not matching:
+            raise AlertChanged("Alert has left the active BMKG feed")
+        # If CAP is readable again, let the next cycle prefer the primary source.
+        try:
+            fetch_xml(cap)
+        except urllib.error.HTTPError as exc:
+            if exc.code != 404:
+                raise
+        else:
+            raise AlertChanged("BMKG CAP is available again")
+        try:
+            listing = web_listing(fetch_web(NOWCAST_WEB))
+        except (ValueError, KeyError, OSError, RuntimeError):
+            listing = None
+        try:
+            current = read_regional_rss_match(matching, dt.datetime.now(UTC), listing)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise AlertChanged(str(exc)) from exc
+        if fingerprint(current) != fingerprint(entry):
+            raise AlertChanged("BMKG regional bulletin changed")
+        return
     if entry.get("source") == "bmkg-website":
         listing = web_listing(fetch_web(NOWCAST_WEB))
         if entry["url"] not in listing:
@@ -1299,8 +1386,9 @@ def main():
         raise RuntimeError("BMKG written authorization not confirmed for live WordPress publication")
     if args.mode != "publish-queue":
         raw_rss = fetch_rss()
-        urls = dict.fromkeys(item["url"] for item in parse_rss(raw_rss))
-        entries, failed, cancelled = [], [], set()
+        items = {item["url"]: item for item in parse_rss(raw_rss)}
+        urls = list(items)
+        entries, failed, cancelled, missing = [], [], set(), []
         for url in urls:
             try:
                 raw = fetch_xml(url)
@@ -1311,13 +1399,16 @@ def main():
                 entries.append(parse_cap(raw, url))
             except (ValueError, ET.ParseError, OSError, RuntimeError) as exc:
                 failed.append(url)
+                if isinstance(exc, urllib.error.HTTPError) and exc.code == 404:
+                    missing.append(items[url])
                 print(f"WARNING: could not validate {url}: {exc}", file=sys.stderr)
         state = load_state()
         now = dt.datetime.now(UTC)
         # A fresh CAP feed can still omit a province whose warning is already
         # active in BMKG's public nowcast. Reconcile every cycle; the fallback
         # verifies list/detail agreement and keeps CAP as the preferred source.
-        collect_web_fallback(entries, state, now, failed)
+        if not collect_web_fallback(entries, state, now, failed):
+            collect_regional_recovery(entries, state, now, failed, missing)
         collect(entries, state, dt.datetime.now(UTC), failed, cancelled)
         print(f"BMKG: {len(urls)} URLs, {len(entries)} parsed, {len(failed)} unread, "
               f"{len(state['pending'])} queued")

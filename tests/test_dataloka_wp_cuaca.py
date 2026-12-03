@@ -134,6 +134,60 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual({entry["region"] for entry in queue.values()},
                          {"Jawa Barat", "Kepulauan Riau"})
 
+    def test_regional_recovery_when_cap_404_and_national_table_unreadable(self):
+        from email.utils import format_datetime
+        real_datetime = dt.datetime
+        now = real_datetime(2026, 12, 3, 5, 20, tzinfo=UTC)
+
+        class FrozenDateTime(real_datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return now.astimezone(tz) if tz else now.replace(tzinfo=None)
+
+        cap = pub.RSS_URL + "/CJT20261203001_alert.xml"
+        pubdate = format_datetime(real_datetime(2026, 12, 3, 4, 30, tzinfo=UTC))
+        feed = (f"<rss><channel><item><link>{cap}</link>"
+                f"<pubDate>{pubdate}</pubDate></item></channel></rss>").encode()
+        detail_url = pub.NOWCAST_WEB + "/35"
+        detail = ("Peringatan Dini Cuaca Wilayah Jawa Timur tgl 03 Desember 2026 "
+                  "pkl. 11:30 WIB berpotensi terjadi hujan sedang hingga lebat "
+                  "pada pkl 11:40 WIB di Kabupaten Gresik: Sangkapura "
+                  "Kondisi ini diperkirakan masih dapat berlangsung hingga pkl 14:40 WIB")
+        missing = urllib.error.HTTPError(cap, 404, "not found", {}, None)
+        def web(url):
+            return "<html>Table unavailable</html>" if url == pub.NOWCAST_WEB else detail
+        with (mock.patch.object(pub.dt, "datetime", FrozenDateTime),
+              mock.patch.object(sys, "argv", ["bot", "--mode", "collect"]),
+              mock.patch.object(pub, "fetch_rss", return_value=feed),
+              mock.patch.object(pub, "fetch_xml", side_effect=missing),
+              mock.patch.object(pub, "fetch_web", side_effect=web),
+              mock.patch.object(pub, "load_state", return_value={"alerts": {}}),
+              mock.patch.object(pub, "write_state") as write):
+            pub.main()
+            state = write.call_args.args[0]
+            self.assertEqual(state["unread_urls"], [cap])
+            self.assertEqual(len(state["pending"]), 1)
+            entry = next(iter(state["pending"].values()))
+            self.assertEqual((entry["region"], entry["url"], entry["rss_anchor"]),
+                             ("Jawa Timur", detail_url, cap))
+            pub.verify_current(entry)
+            with (mock.patch.object(pub, "fetch_rss", return_value=b"<rss><channel/></rss>"),
+                  self.assertRaises(pub.AlertChanged)):
+                pub.verify_current(entry)
+            with (mock.patch.object(pub, "fetch_xml", return_value=b"<xml/>"),
+                  self.assertRaises(pub.AlertChanged)):
+                pub.verify_current(entry)
+        item = {"url": cap, "pub_date": pubdate}
+        with mock.patch.object(pub, "fetch_web", return_value=detail):
+            with self.assertRaises(ValueError):
+                pub.read_regional_rss_match(item, now + dt.timedelta(hours=4))
+            with self.assertRaises(ValueError):
+                pub.read_regional_rss_match(
+                    dict(item, pub_date=(now - dt.timedelta(hours=1)).strftime("%a, %d %b %Y %H:%M:%S GMT")),
+                    now)
+            with self.assertRaises(pub.AlertChanged):
+                pub.read_regional_rss_match(item, now, listing={})
+
     def test_changed_web_alert_does_not_block_remaining_queue(self):
         entry = dict(example(), source="bmkg-website")
         entry["url"] = pub.NOWCAST_WEB + "/35"
