@@ -15344,26 +15344,22 @@
       "status": "publish",
       "last_payload_digest": "7ab6cc48bc04a79ae08cb44ec49f378d5f39c600ef443d53b6b1e5976a7fa9c3",
       "marker_key": "5b10ad55ab8e83529fea"
+    },
+    "7fcfdcbba7f60550": {
+      "fingerprint": "0110770a7c5a6ef7ca08076cdd72aa6321ac0efee4a1bf77a5fd43adf3864393",
+      "editorial_version": 5,
+      "province_period_key": "73a9557dba2a2116ff25",
+      "expires": "2026-12-03T14:45:00+08:00",
+      "post_id": 12186,
+      "media_id": 11578,
+      "last_wp_digest": "eb25bbc343822249d7e5d24e541afb140a786ea48fe60279d860692e5b7533ad",
+      "yoast_meta_digest": "44268f23f4778c01cfc60c75db6061c76dba2901ba8cb6c413b61b803928313f",
+      "status": "publish",
+      "last_payload_digest": "385dec299781e0547063984446a021fc4ebff258a84faed08aaee5ef9850a38b",
+      "marker_key": "73a9557dba2a2116ff25"
     }
   },
   "pending": {
-    "7fcfdcbba7f60550": {
-      "key": "7fcfdcbba7f60550",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-03T13:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Paser Belengkong, Tanah Grogot, Kuaro, Long Kali, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Loa Janan, Anggana, Muara Jawa, Kabupaten Berau: Kelay, Sambaliung, Segah, Gunung Tabur, Pulau Derawan, Tabalar, Kabupaten Kutai Barat: Damai, Nyuatan, Kabupaten Penajam Paser Utara: Penajam, Waru, Sepaku. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Long Ikis, Muara Komam, Kabupaten Kutai Kartanegara: Loa Kulu, Sanga Sanga, Kabupaten Berau: Tanjung Redeb, Teluk Bayur, Biatan, Kabupaten Kutai Barat: Melak, Barong Tongkok, Muara Lawa, Bongan, Bentian Besar, Linggang Bigung, Tering, Sekolaq Darat, Kabupaten Kutai Timur: Karangan, Kabupaten Penajam Paser Utara: Babulu, Kota Samarinda: Palaran, Sambutan.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-03T13:00:00+08:00",
-      "effective": "2026-12-03T13:15:00+08:00",
-      "expires": "2026-12-03T14:45:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "76076c8f9321bd1a": {
       "key": "76076c8f9321bd1a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T12:40:00+08:00",
@@ -20040,7 +20036,7 @@
     "Sumatera Selatan": "2026-12-03T04:43:34.008897+00:00",
     "Gorontalo": "2026-12-03T04:33:05.358870+00:00",
     "Sulawesi Tenggara": "2026-12-03T04:32:47.750403+00:00",
-    "Kalimantan Timur": "2026-12-03T04:33:47.068370+00:00",
+    "Kalimantan Timur": "2026-12-03T05:21:23.818501+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-03T03:13:04.616803+00:00",
     "Sulawesi Selatan": "2026-12-02T16:52:33.419775+00:00",
@@ -43875,19 +43871,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "73a9557dba2a2116ff25": {
+      "post_id": 12186,
+      "media_id": 11578,
+      "last_wp_digest": "eb25bbc343822249d7e5d24e541afb140a786ea48fe60279d860692e5b7533ad",
+      "yoast_meta_digest": "44268f23f4778c01cfc60c75db6061c76dba2901ba8cb6c413b61b803928313f",
+      "status": "publish",
+      "last_payload_digest": "385dec299781e0547063984446a021fc4ebff258a84faed08aaee5ef9850a38b",
+      "marker_key": "73a9557dba2a2116ff25",
+      "region": "Kalimantan Timur",
+      "day": "2026-12-03",
+      "period": "Siang",
+      "latest_key": "7fcfdcbba7f60550",
+      "entries": [
+        {
+          "key": "7fcfdcbba7f60550",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-03T13:00:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Paser Belengkong, Tanah Grogot, Kuaro, Long Kali, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Loa Janan, Anggana, Muara Jawa, Kabupaten Berau: Kelay, Sambaliung, Segah, Gunung Tabur, Pulau Derawan, Tabalar, Kabupaten Kutai Barat: Damai, Nyuatan, Kabupaten Penajam Paser Utara: Penajam, Waru, Sepaku. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Long Ikis, Muara Komam, Kabupaten Kutai Kartanegara: Loa Kulu, Sanga Sanga, Kabupaten Berau: Tanjung Redeb, Teluk Bayur, Biatan, Kabupaten Kutai Barat: Melak, Barong Tongkok, Muara Lawa, Bongan, Bentian Besar, Linggang Bigung, Tering, Sekolaq Darat, Kabupaten Kutai Timur: Karangan, Kabupaten Penajam Paser Utara: Babulu, Kota Samarinda: Palaran, Sambutan.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-03T13:00:00+08:00",
+          "effective": "2026-12-03T13:15:00+08:00",
+          "expires": "2026-12-03T14:45:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "73a9557dba2a2116ff25": [
+    "e5db4a2be9fc840b8502": [
       {
-        "digest": "eb25bbc343822249d7e5d24e541afb140a786ea48fe60279d860692e5b7533ad",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Siang (3 Desember 2026)",
+        "digest": "36f64dd973cfd2621ec889ab068d3d99d0db124867842821e4c232817f4c1cd1",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.45 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   }
