@@ -14605,7 +14605,7 @@
       "marker_key": "dab30d43d057c4b8144b"
     },
     "d27719b524c0e2d7": {
-      "fingerprint": "0b1c4dda73c4383388be878ad2350cb00c57d3006b472efa60da7cc914bbbf77",
+      "fingerprint": "305dd314f49541d1447da20b7fe00a3038e4a2a6485f70a1bc133d1ce04994c5",
       "editorial_version": 5,
       "province_period_key": "fef128c789e2948d11c9",
       "expires": "2026-12-03T08:00:00+07:00",
@@ -14642,6 +14642,19 @@
       "status": "publish",
       "last_payload_digest": "5f162347fa08a4bc26c4e0e1271a2a54c8ecdb4364658e6d2260fefb39bde18a",
       "marker_key": "4ac106957d15e7e57a6a"
+    },
+    "fc87452befd6db25": {
+      "fingerprint": "9ed0d4c2cde99875d2031f27bbf34413e1e2aeaa5e2d1e783242f8f999a99d17",
+      "editorial_version": 5,
+      "province_period_key": "81f9e757bc37ab2d30d2",
+      "expires": "2026-12-03T09:00:00+08:00",
+      "post_id": 12039,
+      "media_id": 11584,
+      "last_wp_digest": "965a1491b1a7809575716acf9be992f6e0c47b4538f339c742b676031aabac2f",
+      "yoast_meta_digest": "d47962d56cb4b91dbf6431b182a20a6c39b4dfcc502b293c5fb97f5269838118",
+      "status": "publish",
+      "last_payload_digest": "33acb06ed75309eeb2059e342f603031a76fc73f1f72e7fe1faf11f2e9d8e25f",
+      "marker_key": "81f9e757bc37ab2d30d2"
     }
   },
   "pending": {
@@ -14708,39 +14721,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "fc87452befd6db25": {
-      "key": "fc87452befd6db25",
-      "identifier": "2.49.0.1.360.0.2026.12.03.00.71.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:05 WITA di sebagian wilayah Sulawesi Utara, khususnya di ESSANG, ESSANG SELATAN, GEMEH, KAIDIPANG, MIANGAS, PINOGALUMAN, TATAPAAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-03T07:03:00+08:00",
-      "effective": "2026-12-03T07:05:00+08:00",
-      "expires": "2026-12-03T09:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "d27719b524c0e2d7": {
-      "key": "d27719b524c0e2d7",
-      "identifier": "2.49.0.1.360.0.2026.12.03.00.12.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 05:00 WIB di sebagian wilayah Sumatera Utara, khususnya di AEK KUASAN, AEK KUO, AEK LEDONG, AEK NATAS, DOLOK MERAWAN, KUALUH HILIR, KUALUH HULU, KUALUH LEIDONG, KUALUH SELATAN, NA IX - X, PULAU RAKYAT, PULAU-PULAU BATU, SEI KEPAYANG, SEI KEPAYANG TIMUR, SIPISPIS, TEBING SYAHBANDAR, TEBING TINGGI, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 08:00 WIB.",
-      "region": "Sumatera Utara",
-      "issued": "2026-12-03T04:30:00+07:00",
-      "effective": "2026-12-03T05:00:00+07:00",
-      "expires": "2026-12-03T08:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-03T06:00:00+07:00"
     }
   },
   "skipped": {
@@ -19243,7 +19223,7 @@
   "last_checked_at": "2026-12-03T00:08:49.768816+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
-    "Sumatera Utara": "2026-12-02T23:53:34.682949+00:00",
+    "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
     "Kep. Riau": "2026-12-02T12:53:47.538654+00:00",
     "Kep. Bangka Belitung": "2026-12-02T23:43:03.724697+00:00",
     "Kalimantan Utara": "2026-12-02T23:44:28.087177+00:00",
@@ -19258,7 +19238,7 @@
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-03T00:18:52.802108+00:00",
-    "Sulawesi Utara": "2026-12-02T23:27:21.769914+00:00",
+    "Sulawesi Utara": "2026-12-03T00:19:18.436844+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
@@ -41719,19 +41699,35 @@
     "81f9e757bc37ab2d30d2": {
       "post_id": 12039,
       "media_id": 11584,
-      "last_wp_digest": "239bbf92e4b3df615c75b189e375655a0524084130921f8c5d2c412be0c76ca8",
+      "last_wp_digest": "965a1491b1a7809575716acf9be992f6e0c47b4538f339c742b676031aabac2f",
       "yoast_meta_digest": "d47962d56cb4b91dbf6431b182a20a6c39b4dfcc502b293c5fb97f5269838118",
       "status": "publish",
-      "last_payload_digest": "c4ac8ae18cd6797e95207c6293ce8fb996ccf2d7ca4e023a1f18de5178f15ce1",
+      "last_payload_digest": "33acb06ed75309eeb2059e342f603031a76fc73f1f72e7fe1faf11f2e9d8e25f",
       "marker_key": "81f9e757bc37ab2d30d2",
       "region": "Sulawesi Utara",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "227d230f9bd5793a",
+      "latest_key": "fc87452befd6db25",
       "entries": [
         {
           "key": "227d230f9bd5793a",
           "identifier": "2.49.0.1.360.0.2026.12.02.23.71.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:05 WITA di sebagian wilayah Sulawesi Utara, khususnya di ESSANG, ESSANG SELATAN, GEMEH, KAIDIPANG, MIANGAS, PINOGALUMAN, TATAPAAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WITA.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-03T07:03:00+08:00",
+          "effective": "2026-12-03T07:05:00+08:00",
+          "expires": "2026-12-03T09:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "fc87452befd6db25",
+          "identifier": "2.49.0.1.360.0.2026.12.03.00.71.007",
           "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261202007_alert.xml",
           "event": "Hujan Lebat dan Petir",
           "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
@@ -41977,7 +41973,7 @@
       "entries": [
         {
           "key": "d27719b524c0e2d7",
-          "identifier": "2.49.0.1.360.0.2026.12.02.23.12.005",
+          "identifier": "2.49.0.1.360.0.2026.12.03.00.12.005",
           "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261202005_alert.xml",
           "event": "Hujan Lebat dan Petir",
           "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
@@ -42062,16 +42058,16 @@
     }
   },
   "draft_intents": {
-    "81f9e757bc37ab2d30d2": [
+    "98ba4c76550bcf698c1d": [
       {
-        "digest": "965a1491b1a7809575716acf9be992f6e0c47b4538f339c742b676031aabac2f",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
+        "digest": "8cdbf25241aef190f6b9df82eb300e4c795c40644c2672019af0597d7e0b4080",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tengah, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WITA."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   }
