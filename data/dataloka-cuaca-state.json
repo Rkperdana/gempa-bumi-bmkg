@@ -17630,27 +17630,25 @@
       "published_at": "2026-12-03T10:06:07",
       "modified_at": "2026-12-03T12:05:50",
       "marker_key": "b9fb4d054536b1ae1735"
-    }
-  },
-  "pending": {
+    },
     "0ca66e81bed59320": {
-      "key": "0ca66e81bed59320",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-03T18:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis. Potensi perluasan wilayah: Kabupaten Bangka: Merawang, Mendo Barat, Puding Besar, Kabupaten Belitung: Membalong, Selat Nasik, Sijuk, Kabupaten Bangka Selatan: Simpang Rimba, Payung, Kabupaten Bangka Tengah: Pangkalan Baru, Namang, Kabupaten Bangka Barat: Tempilang, Kota Pangkalpinang: Bukitintan, Taman Sari, Pangkal Balam, Rangkui, Gerunggang, Gabek, Girimaya.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-03T18:50:00+07:00",
-      "effective": "2026-12-03T19:00:00+07:00",
+      "fingerprint": "870b5a70444be40ed17ba59846e8b37012349976a8a553125dc291f1ae9adf5a",
+      "editorial_version": 5,
+      "province_period_key": "6881494b4c0e79db1528",
       "expires": "2026-12-03T21:15:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12454,
+      "media_id": 11609,
+      "last_wp_digest": "1090eff289395a80239d882cb4d5210867fcdb3ff80ae9b29a1bd78f4a1e5209",
+      "yoast_meta_digest": "459a944822aea5b7a24d5c484274c795c71f0cfb5c6e99f0fd14528ed688e5ae",
+      "status": "publish",
+      "last_payload_digest": "8fe297e74f94f683bfc44468787a8cd9a6e65fe20125154e4b130d9c506252cf",
+      "link": "https://dataloka.id/berita/12454/peringatan-dini-cuaca-kep-bangka-belitung-3-desember-2026-malam/",
+      "published_at": "2026-12-03T11:08:18",
+      "modified_at": "2026-12-03T12:06:11",
+      "marker_key": "6881494b4c0e79db1528"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22521,7 +22519,7 @@
     "Papua Selatan": "2026-12-03T09:02:16.145332+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T11:22:17.890420+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-03T11:08:27.009979+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-03T12:06:21.907813+00:00",
     "Kepulauan Riau": "2026-12-03T08:03:55.359865+00:00"
   },
   "province_days": {
@@ -50188,18 +50186,18 @@
     "6881494b4c0e79db1528": {
       "post_id": 12454,
       "media_id": 11609,
-      "last_wp_digest": "918b963c31b465ce70eafe32cd59e5bb4a20ba245c44f58ecd6cc30df2f99fd0",
-      "yoast_meta_digest": "d174e765ea64e3547b59d42b2b3108189a595d25aad24a23cf95c189bca51953",
+      "last_wp_digest": "1090eff289395a80239d882cb4d5210867fcdb3ff80ae9b29a1bd78f4a1e5209",
+      "yoast_meta_digest": "459a944822aea5b7a24d5c484274c795c71f0cfb5c6e99f0fd14528ed688e5ae",
       "status": "publish",
-      "last_payload_digest": "41cfd1a966013e4669cdfc1b851d4711b602415fd301a33572f4f46c6fb63bfb",
+      "last_payload_digest": "8fe297e74f94f683bfc44468787a8cd9a6e65fe20125154e4b130d9c506252cf",
       "link": "https://dataloka.id/berita/12454/peringatan-dini-cuaca-kep-bangka-belitung-3-desember-2026-malam/",
       "published_at": "2026-12-03T11:08:18",
-      "modified_at": "2026-12-03T11:55:16",
+      "modified_at": "2026-12-03T12:06:11",
       "marker_key": "6881494b4c0e79db1528",
-      "region": "Kep. Bangka Belitung",
+      "region": "Kepulauan Bangka Belitung",
       "day": "2026-12-03",
       "period": "Malam",
-      "latest_key": "c06a5b6e488d1036",
+      "latest_key": "0ca66e81bed59320",
       "entries": [
         {
           "key": "3798af67a52bc97c",
@@ -50235,6 +50233,23 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-03T18:00:00+07:00"
+        },
+        {
+          "key": "0ca66e81bed59320",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-03T18:50:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis. Potensi perluasan wilayah: Kabupaten Bangka: Merawang, Mendo Barat, Puding Besar, Kabupaten Belitung: Membalong, Selat Nasik, Sijuk, Kabupaten Bangka Selatan: Simpang Rimba, Payung, Kabupaten Bangka Tengah: Pangkalan Baru, Namang, Kabupaten Bangka Barat: Tempilang, Kota Pangkalpinang: Bukitintan, Taman Sari, Pangkal Balam, Rangkui, Gerunggang, Gabek, Girimaya.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-03T18:50:00+07:00",
+          "effective": "2026-12-03T19:00:00+07:00",
+          "expires": "2026-12-03T21:15:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -50607,14 +50622,14 @@
     }
   },
   "draft_intents": {
-    "6881494b4c0e79db1528": [
+    "ecb2d5bb3d9efa82cb71": [
       {
-        "digest": "1090eff289395a80239d882cb4d5210867fcdb3ff80ae9b29a1bd78f4a1e5209",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Malam (3 Desember 2026)",
+        "digest": "eeee23b6052307a9955c967e45ac5da43d417367729ead77eb079e9ead2d6a7f",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Malam (2 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.15 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 2 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.00 WIB."
         },
         "media_id": 11609
       }
@@ -50734,13 +50749,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 70,
-    "updated": 55
+    "updated": 56
   },
-  "last_publication_at": "2026-12-03T12:05:54.727633+00:00",
-  "last_publication_post_id": 12413,
-  "last_publish_cycle_at": "2026-12-03T11:55:41.324877+00:00",
+  "last_publication_at": "2026-12-03T12:06:21.907783+00:00",
+  "last_publication_post_id": 12454,
+  "last_publish_cycle_at": "2026-12-03T12:06:22.062314+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
