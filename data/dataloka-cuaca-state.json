@@ -15591,26 +15591,22 @@
       "status": "publish",
       "last_payload_digest": "d84dc8379d56bb36769d3efc30ff51a57eb73adba024fb48a16fdc97310999e9",
       "marker_key": "920e4c33549110d775be"
-    }
-  },
-  "pending": {
+    },
     "833ccd14d4c15152": {
-      "key": "833ccd14d4c15152",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.35.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:40 WIB di sebagian wilayah Jawa Timur, khususnya di MANDING, SANGKAPURA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:40 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-03T11:30:00+07:00",
-      "effective": "2026-12-03T11:40:00+07:00",
+      "fingerprint": "370b82fb5d72a047806c7cf810e0b4ff741642aaf9fa483ea0b7a2694b93ed08",
+      "editorial_version": 5,
+      "province_period_key": "5b10ad55ab8e83529fea",
       "expires": "2026-12-03T14:40:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12184,
+      "media_id": 11584,
+      "last_wp_digest": "9eab422443a1e1146c60045c0ab52bc9017ed0782b6434dfe308de275c7605a2",
+      "yoast_meta_digest": "0c85dada21efbcfaa20d5b9cfaf04d509f0bf1a8053d30710b96f76a9669552c",
+      "status": "publish",
+      "last_payload_digest": "11df2ab03cf80bf547bb2d68452ac1e5a9237e812ae1edb7e1b69575658a54b6",
+      "marker_key": "5b10ad55ab8e83529fea"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -20270,7 +20266,7 @@
     "Kalimantan Utara": "2026-12-03T05:48:26.506906+00:00",
     "Bengkulu": "2026-12-03T05:22:03.869811+00:00",
     "Sumatera Barat": "2026-12-03T02:12:49.362162+00:00",
-    "Jawa Timur": "2026-12-03T05:59:03.796464+00:00",
+    "Jawa Timur": "2026-12-03T06:09:09.862806+00:00",
     "Aceh": "2026-12-02T20:15:07.792317+00:00",
     "Papua": "2026-12-03T05:49:44.050874+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
@@ -44240,15 +44236,15 @@
     "5b10ad55ab8e83529fea": {
       "post_id": 12184,
       "media_id": 11584,
-      "last_wp_digest": "7217facedcb4d446e3bbc580a434eaf8bf8c2fb943d922a9e2e2bdb2be90886c",
+      "last_wp_digest": "9eab422443a1e1146c60045c0ab52bc9017ed0782b6434dfe308de275c7605a2",
       "yoast_meta_digest": "0c85dada21efbcfaa20d5b9cfaf04d509f0bf1a8053d30710b96f76a9669552c",
       "status": "publish",
-      "last_payload_digest": "bc1c3af21891b4f4f5af32c5d1c73cfbc4ab7c80a7ccb80962142a02cc0b8301",
+      "last_payload_digest": "11df2ab03cf80bf547bb2d68452ac1e5a9237e812ae1edb7e1b69575658a54b6",
       "marker_key": "5b10ad55ab8e83529fea",
       "region": "Jawa Timur",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "519e7050c061d5d8",
+      "latest_key": "833ccd14d4c15152",
       "entries": [
         {
           "key": "0725fc84f84988d3",
@@ -44270,6 +44266,22 @@
         {
           "key": "519e7050c061d5d8",
           "identifier": "2.49.0.1.360.0.2026.12.03.05.35.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:40 WIB di sebagian wilayah Jawa Timur, khususnya di MANDING, SANGKAPURA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:40 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-03T11:30:00+07:00",
+          "effective": "2026-12-03T11:40:00+07:00",
+          "expires": "2026-12-03T14:40:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "833ccd14d4c15152",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.35.001",
           "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203001_alert.xml",
           "event": "Hujan Lebat dan Petir",
           "headline": "Hujan Lebat disertai Petir di Jawa Timur",
@@ -44550,18 +44562,5 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "5b10ad55ab8e83529fea": [
-      {
-        "digest": "9eab422443a1e1146c60045c0ab52bc9017ed0782b6434dfe308de275c7605a2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Timur, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.40 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
