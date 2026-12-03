@@ -15136,26 +15136,22 @@
       "status": "publish",
       "last_payload_digest": "e7471b2d8ca95b44becf42190164a070efcaf9038b7e7636169665b0b400c3f2",
       "marker_key": "81f9e757bc37ab2d30d2"
-    }
-  },
-  "pending": {
+    },
     "a164bc8a2aa713e1": {
-      "key": "a164bc8a2aa713e1",
-      "identifier": "2.49.0.1.360.0.2026.12.03.03.63.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:47 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ANJIR MUARA, ANJIR PASAR, ARANIO, BAJUIN, BAKUMPAI, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BARAMBAI, BATU AMPAR, BELAWANG, BERUNTUNG BARU, CANDI LARAS UTARA, CERBON, GAMBUT, HAMPANG, JEJANGKIT, JORONG, KARANG INTAN, KELUMPANG UTARA, KINTAP, KURANJI, KUSAN HILIR, KUSAN HULU, LIANG ANGGANG, MANDASTANA, MARABAHAN, MEKARSARI, PAMUKAN SELATAN, PANYIPATAN, PELAIHARI, PULAULAUT TENGAH, PULAULAUT TIMUR, PULAUSEBUKU, RANTAU BADAUH, SAMPANAHAN, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN, TATAH MAKMUR, WANARAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:30 WITA.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-03T11:35:00+08:00",
-      "effective": "2026-12-03T11:47:00+08:00",
+      "fingerprint": "b0a267eba6e93fcc223e4f4851ea6edcdd193d9f4dc1b0ddc5c2ba5c3918a610",
+      "editorial_version": 5,
+      "province_period_key": "c744c20f732d7e177d6f",
       "expires": "2026-12-03T14:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12144,
+      "media_id": 11584,
+      "last_wp_digest": "754f3838695f60add051bb1dc7684a3be1be617710e17139733f863d4ef9276c",
+      "yoast_meta_digest": "239596c72f2a5dabc19c7a56d4af38d40dff64c7f054cad03c44b39247ff0405",
+      "status": "publish",
+      "last_payload_digest": "c1a528ed9dc87ea661cc89e0efbfcbd802630d8dc6fba305d1214a9b32bc93ee",
+      "marker_key": "c744c20f732d7e177d6f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19751,7 +19747,7 @@
     "Kalimantan Tengah": "2026-12-03T03:32:46.772044+00:00",
     "Sulawesi Utara": "2026-12-03T04:02:45.264605+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
-    "Kalimantan Selatan": "2026-12-03T03:13:24.304842+00:00",
+    "Kalimantan Selatan": "2026-12-03T04:03:04.437422+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
     "Gorontalo": "2026-12-03T03:23:00.022826+00:00",
@@ -43162,15 +43158,15 @@
     "c744c20f732d7e177d6f": {
       "post_id": 12144,
       "media_id": 11584,
-      "last_wp_digest": "8d860ef505f7512a7ebe0c760d637c04aeaf1a6d21595082345d2d34bc19eced",
-      "yoast_meta_digest": "cd4492d4419eeb9435b6de6b401b387912b9f19905fe13bf9c2fa7739300b9fb",
+      "last_wp_digest": "754f3838695f60add051bb1dc7684a3be1be617710e17139733f863d4ef9276c",
+      "yoast_meta_digest": "239596c72f2a5dabc19c7a56d4af38d40dff64c7f054cad03c44b39247ff0405",
       "status": "publish",
-      "last_payload_digest": "8d8a169e53a35cf5f07d952a4505aaf05162ca822fe22792d600d47757681cc3",
+      "last_payload_digest": "c1a528ed9dc87ea661cc89e0efbfcbd802630d8dc6fba305d1214a9b32bc93ee",
       "marker_key": "c744c20f732d7e177d6f",
       "region": "Kalimantan Selatan",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "1796ac4b4c4e33be",
+      "latest_key": "a164bc8a2aa713e1",
       "entries": [
         {
           "key": "1796ac4b4c4e33be",
@@ -43199,6 +43195,22 @@
           "issued": "2026-12-03T10:20:00+08:00",
           "effective": "2026-12-03T10:30:00+08:00",
           "expires": "2026-12-03T12:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "a164bc8a2aa713e1",
+          "identifier": "2.49.0.1.360.0.2026.12.03.03.63.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:47 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ANJIR MUARA, ANJIR PASAR, ARANIO, BAJUIN, BAKUMPAI, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BARAMBAI, BATU AMPAR, BELAWANG, BERUNTUNG BARU, CANDI LARAS UTARA, CERBON, GAMBUT, HAMPANG, JEJANGKIT, JORONG, KARANG INTAN, KELUMPANG UTARA, KINTAP, KURANJI, KUSAN HILIR, KUSAN HULU, LIANG ANGGANG, MANDASTANA, MARABAHAN, MEKARSARI, PAMUKAN SELATAN, PANYIPATAN, PELAIHARI, PULAULAUT TENGAH, PULAULAUT TIMUR, PULAUSEBUKU, RANTAU BADAUH, SAMPANAHAN, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN, TATAH MAKMUR, WANARAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:30 WITA.",
+          "region": "Kalimantan Selatan",
+          "issued": "2026-12-03T11:35:00+08:00",
+          "effective": "2026-12-03T11:47:00+08:00",
+          "expires": "2026-12-03T14:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -43272,18 +43284,5 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "c744c20f732d7e177d6f": [
-      {
-        "digest": "754f3838695f60add051bb1dc7684a3be1be617710e17139733f863d4ef9276c",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Selatan, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Selatan 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Selatan 3 Desember 2026 pagi. Sebanyak 47 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.30 WITA."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
