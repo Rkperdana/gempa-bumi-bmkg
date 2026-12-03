@@ -14733,6 +14733,19 @@
       "status": "publish",
       "last_payload_digest": "18e28d1cf320cb680f3ac690ef78283d061254b7e1559104f20743ac1d4dcb4e",
       "marker_key": "a0808b039be7168da819"
+    },
+    "374d3e5cd3fa3ad2": {
+      "fingerprint": "819fce8d9eafe781ff65f44346082ae6d2b6c8c4a54b2ff42363d91d00665370",
+      "editorial_version": 5,
+      "province_period_key": "f832e0096dc677142f4e",
+      "expires": "2026-12-03T09:00:00+07:00",
+      "post_id": 12042,
+      "media_id": 11587,
+      "last_wp_digest": "7ff856393f9ba2835cf5eb9cdbcbbeada88ec679273cdee13c1f80620509b2be",
+      "yoast_meta_digest": "fc35193877987c7cc07597d5fd52543e5d7f8130c78d552576756c45c91aeb60",
+      "status": "publish",
+      "last_payload_digest": "e295c5336d87eb2ad766fa043fa741909b57e4c023c127afae0a12915220662b",
+      "marker_key": "f832e0096dc677142f4e"
     }
   },
   "pending": {
@@ -14747,22 +14760,6 @@
       "issued": "2026-12-03T07:25:00+07:00",
       "effective": "2026-12-03T07:35:00+07:00",
       "expires": "2026-12-03T09:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "374d3e5cd3fa3ad2": {
-      "key": "374d3e5cd3fa3ad2",
-      "identifier": "2.49.0.1.360.0.2026.12.03.00.19.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WIB.",
-      "region": "Kep. Bangka Belitung",
-      "issued": "2026-12-03T07:20:00+07:00",
-      "effective": "2026-12-03T07:30:00+07:00",
-      "expires": "2026-12-03T09:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19295,7 +19292,7 @@
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
     "Kep. Riau": "2026-12-03T00:20:01.197140+00:00",
-    "Kep. Bangka Belitung": "2026-12-02T23:43:03.724697+00:00",
+    "Kep. Bangka Belitung": "2026-12-03T00:52:48.036499+00:00",
     "Kalimantan Utara": "2026-12-03T00:33:49.062156+00:00",
     "Bengkulu": "2026-12-02T17:22:44.241074+00:00",
     "Sumatera Barat": "2026-12-03T00:23:15.281257+00:00",
@@ -41817,15 +41814,15 @@
     "f832e0096dc677142f4e": {
       "post_id": 12042,
       "media_id": 11587,
-      "last_wp_digest": "04e9e23513229ab7b387b792c22989a94847b8459d6c23ef9be7a80e65defab3",
-      "yoast_meta_digest": "d578639c3228fb4da238b7158fa60523b32b86827f3b7f60cc4d3458522ae9ec",
+      "last_wp_digest": "7ff856393f9ba2835cf5eb9cdbcbbeada88ec679273cdee13c1f80620509b2be",
+      "yoast_meta_digest": "fc35193877987c7cc07597d5fd52543e5d7f8130c78d552576756c45c91aeb60",
       "status": "publish",
-      "last_payload_digest": "92768023d6832a92b1f6e209af83ec7ce7c37fc8d161322b83fe495bf6fb1bf1",
+      "last_payload_digest": "e295c5336d87eb2ad766fa043fa741909b57e4c023c127afae0a12915220662b",
       "marker_key": "f832e0096dc677142f4e",
       "region": "Kep. Bangka Belitung",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "497c09151c3e63dd",
+      "latest_key": "374d3e5cd3fa3ad2",
       "entries": [
         {
           "key": "497c09151c3e63dd",
@@ -41843,6 +41840,22 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-03T06:00:00+07:00"
+        },
+        {
+          "key": "374d3e5cd3fa3ad2",
+          "identifier": "2.49.0.1.360.0.2026.12.03.00.19.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:00 WIB.",
+          "region": "Kep. Bangka Belitung",
+          "issued": "2026-12-03T07:20:00+07:00",
+          "effective": "2026-12-03T07:30:00+07:00",
+          "expires": "2026-12-03T09:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -42256,16 +42269,16 @@
     }
   },
   "draft_intents": {
-    "f832e0096dc677142f4e": [
+    "37446fe97d8f98080b39": [
       {
-        "digest": "7ff856393f9ba2835cf5eb9cdbcbbeada88ec679273cdee13c1f80620509b2be",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (3 Desember 2026)",
+        "digest": "a27efef86a9db33a777b2d6adeb07d03ed115c38e50d8042d26eeace8ce58194",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Banten, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 3 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   }
