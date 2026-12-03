@@ -18176,7 +18176,42 @@
       "marker_key": "21a4efe7fa19d6ae90ae"
     }
   },
-  "pending": {},
+  "pending": {
+    "740c9acb2b64e709": {
+      "key": "740c9acb2b64e709",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-03T23:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Kembang Janggut, Tabang, Kabupaten Berau: Kelay, Kabupaten Kutai Timur: Muara Ancalong. Potensi perluasan wilayah: Kabupaten Kutai Timur: Muara Wahau, Busang, Kabupaten Mahakam Ulu: Long Bagun, Long Hubung, Laham.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-03T23:15:00+08:00",
+      "effective": "2026-12-03T23:25:00+08:00",
+      "expires": "2026-12-04T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "0e9a8f3485b84153": {
+      "key": "0e9a8f3485b84153",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T23:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Amarasi, Nekamese, Amarasi Barat, Amarasi Selatan, Semau Selatan, Taebenu, Kabupaten Timor Tengah Selatan: Boking, Kabupaten Sikka: Paga, Mego, Lela, Nita, Alok, Palue, Nelle, Waigete, Kewapante, Bola, Magepanda, Alok Barat, Alok Timur, Koting, Tana Wawo, Hewokloang, Kangae, Doreng. Potensi perluasan wilayah: Kabupaten Kupang: Semau, Kupang Barat, Kupang Timur, Kupang Tengah, Amarasi Timur, Amabi Oefeto Timur, Amabi Oefeto, Kabupaten Timor Tengah Selatan: Amanuban Selatan, Kuanfatu, Nunkolo, Kolbano, Kot Olin, Kualin, Kabupaten Sikka: Talibura, Waiblama, Mapitara, Kabupaten Ende: Wolowaru, Maurole, Lio Timur, Kota Baru, Kelimutu, Detukeli, Ndori, Lepembusu Kelisoke, Kota Kupang: Alak, Maulafa, Kelapa Lima, Oebobo, Kota Raja, Kota Lama.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-03T23:00:00+08:00",
+      "effective": "2026-12-03T23:30:00+08:00",
+      "expires": "2026-12-04T02:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23131,11 +23166,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203011_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T15:14:31.110234+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T15:34:38.756128+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -52050,18 +52082,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T15:24:22.794809+00:00",
-  "website_active_count": 13,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203011_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-03T15:24:38.280914+00:00",
-  "last_collection_at": "2026-12-03T15:24:38.280914+00:00",
+  "website_checked_at": "2026-12-03T15:34:20.508390+00:00",
+  "website_active_count": 15,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-03T15:34:38.756128+00:00",
+  "last_collection_at": "2026-12-03T15:34:38.756128+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 14,
+  "active_province_count": 15,
   "status_updates": {
     "a81bfea070cb503ca38d": "berakhir",
     "423a47746d7fbe7c8f59": "berakhir",
