@@ -18720,7 +18720,25 @@
       "marker_key": "41f4a25cc920bd9e5be4"
     }
   },
-  "pending": {},
+  "pending": {
+    "e65caa3edb9e5f7d": {
+      "key": "e65caa3edb9e5f7d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-04T04:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indragiri Hulu: Kelayang, Peranap, Batang Cenaku, Lubuk Batu Jaya, Rakit Kulim, Batang Peranap, Kabupaten Pelalawan: Ukui, Kabupaten Siak: Kandis, Kabupaten Kuantan Singingi: Kuantan Mudik, Kuantan Tengah, Singingi, Kuantan Hilir, Cerenti, Benai, Gunungtoar, Singingi Hilir, Pangean, Logas Tanah Darat, Inuman, Hulu Kuantan, Kuantan Hilir Seberang, Sentajo Raya, Pucuk Rantau. Potensi perluasan wilayah: Kabupaten Kampar: Kampar Kiri Hulu, Tapung, Tapung Hilir, Tapung Hulu, Kabupaten Indragiri Hulu: Batang Gangsal, Kabupaten Rokan Hulu: Kepenuhan, Kunto Darussalam, Bonai Darussalam, Pagaran Tapah Darussalam, Kabupaten Rokan Hilir: Kubu, Bangko, Bagan Sinembah, Sinaboi, Pujud, Bangko Pusako, Batu Hampar, Pekaitan, Kubu Babussalam, Kabupaten Siak: Minas, Kota Pekanbaru: Rumbai, Rumbai Pesisir.",
+      "region": "Riau",
+      "issued": "2026-12-04T04:25:00+07:00",
+      "effective": "2026-12-04T04:35:00+07:00",
+      "expires": "2026-12-04T07:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23781,7 +23799,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T21:37:47.110327+00:00",
+  "last_checked_at": "2026-12-03T21:47:47.108433+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T18:37:11.423715+00:00",
@@ -53349,15 +53367,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T21:37:38.190561+00:00",
-  "website_active_count": 7,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203009_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-03T21:37:47.110327+00:00",
-  "last_collection_at": "2026-12-03T21:37:47.110327+00:00",
+  "website_checked_at": "2026-12-03T21:47:37.872543+00:00",
+  "website_active_count": 8,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-03T21:47:47.108433+00:00",
+  "last_collection_at": "2026-12-03T21:47:47.108433+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 7,
+  "active_province_count": 8,
   "status_updates": {
     "fdc0042892500c8351e3": "berakhir",
     "b9fb4d054536b1ae1735": "berakhir",
