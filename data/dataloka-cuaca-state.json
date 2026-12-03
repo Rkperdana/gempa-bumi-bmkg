@@ -18928,7 +18928,42 @@
       "marker_key": "a8171eb294352eecd8a1"
     }
   },
-  "pending": {},
+  "pending": {
+    "2abc62e2487a987e": {
+      "key": "2abc62e2487a987e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-04T08:15:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Wondama: Wasior, Windesi, Teluk Duairi, Wondiboy, Wamesa, Rasiei, Kuri Wamesa, Nikiwar. Potensi perluasan wilayah: Kabupaten Manokwari: Warmare, Prafi, Masni, Manokwari Barat, Manokwari Timur, Manokwari Utara, Manokwari Selatan, Tanah Rubuh, Sidey, Kabupaten Fakfak: Kokas, Bomberay, Teluk Patipi, Wartutin, Arguni, Kayauni, Furwagi, Tomage, Kabupaten Teluk Bintuni: Bintuni, Babo, Aranday, Wamesa, Fafurwar, Kuri, Manimeri, Sumuri, Kaitaro, Aroba, Tomu, Kabupaten Teluk Wondama: Naikere, Soug Jaya, Kabupaten Kaimana: Buruway, Teluk Arguni Atas, Kabupaten Manokwari Selatan: Ransiki, Oransbari, Momi Waren, Tahota, Kabupaten Pegunungan Arfak: Catubouw, Testega, Minyambaouw.",
+      "region": "Papua Barat",
+      "issued": "2026-12-04T08:15:00+09:00",
+      "effective": "2026-12-04T08:30:00+09:00",
+      "expires": "2026-12-04T10:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "87c169f926961924": {
+      "key": "87c169f926961924",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-04T06:22:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Utara: Lais, Batik Nau, Ketahun, Putri Hijau, Pinang Raya, Kabupaten Mukomuko: Ipuh, Sungai Rumbai. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Kedurang Ilir, Kabupaten Bengkulu Utara: Kerkap, Kota Arga Makmur, Giri Mulya, Padang Jaya, Napal Putih, Air Besi, Air Napal, Hulu Palik, Air Padang, Arma Jaya, Tanjung Agung Palik, Ulok Kupai, Marga Sakti Sebelat, Kabupaten Kaur: Tanjung Kemuning, Kaur Tengah, Kaur Selatan, Semidang Gumay, Luas, Tetap, Kabupaten Mukomuko: Lubuk Pinang, Kota Mukomuko, Teras Terunjam, Pondok Suguh, Malin Deman, Air Rami, Teramang Jaya, Selagan Raya, Penarik, Xiv Koto, V Koto, Air Majunto, Air Dikit, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Pinang Belapis, Kabupaten Bengkulu Tengah: Pondok Kelapa, Pematang Tiga, Bang Haji.",
+      "region": "Bengkulu",
+      "issued": "2026-12-04T06:22:00+07:00",
+      "effective": "2026-12-04T06:32:00+07:00",
+      "expires": "2026-12-04T08:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24011,10 +24046,15 @@
       "region": "Bengkulu",
       "expires": "2026-12-04T06:01:00+07:00",
       "reason": "expired"
+    },
+    "bb6d722a59d992bd": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-04T06:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T23:27:47.543224+00:00",
+  "last_checked_at": "2026-12-03T23:37:50.594274+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -53964,14 +54004,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T23:27:38.256932+00:00",
-  "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T23:27:47.543224+00:00",
-  "last_collection_at": "2026-12-03T23:27:47.543224+00:00",
+  "website_checked_at": "2026-12-03T23:37:40.282378+00:00",
+  "website_active_count": 9,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261203003_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-03T23:37:50.594274+00:00",
+  "last_collection_at": "2026-12-03T23:37:50.594274+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "41f4a25cc920bd9e5be4": "berakhir",
+    "a1b168cacae6f286834e": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 81,
