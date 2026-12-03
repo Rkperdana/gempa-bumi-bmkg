@@ -15792,7 +15792,42 @@
       "marker_key": "dfcac5305be9f704c767"
     }
   },
-  "pending": {},
+  "pending": {
+    "a75a0a89d6c304c6": {
+      "key": "a75a0a89d6c304c6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-03T15:25:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Seram Utara, Tehoru, Seram Utara Barat, Teluk Elpaputih, Kabupaten Kepulauan Tanimbar: Tanimbar Selatan, Selaru, Wer Tamrian, Kormomolin, Kabupaten Buru: Waeapo, Waplau, Lolong Guba, Waelata, Lilialy, Kabupaten Seram Bagian Barat: Kairatu, Taniwel, Amalatu, Inamosol, Kairatu Barat, Taniwel Timur, Elpaputih, Seram Barat, Kabupaten Kepulauan Aru: Aru Selatan, Aru Tengah, Aru Selatan Utara, Kabupaten Buru Selatan: Namrole, Waesama, Leksula, Fena Fafan. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Pulau Haruku, Salahutu, Kabupaten Buru: Air Buaya, Fena Leisela, Kabupaten Seram Bagian Barat: Huamual, Kabupaten Buru Selatan: Kepala Madan.",
+      "region": "Maluku",
+      "issued": "2026-12-03T15:25:00+09:00",
+      "effective": "2026-12-03T15:35:00+09:00",
+      "expires": "2026-12-03T17:35:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "9824327c5de64b45": {
+      "key": "9824327c5de64b45",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-03T13:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Bangkinang Kota, Kampar, Xiii Koto Kampar, Siak Hulu, Kampar Kiri, Kampar Kiri Hulu, Kabupaten Indragiri Hulu: Rengat Barat, Kabupaten Bengkalis: Mandau, Kabupaten Pelalawan: Pangkalan Kuras, Pangkalan Lesung, Teluk Meranti, Bandar Sei Kijang, Kabupaten Rokan Hulu: Rokan Iv Koto, Kunto Darussalam, Kabun, Pendalian Iv Koto, Kabupaten Rokan Hilir: Rimba Melintang, Bagan Sinembah, Pujud, Tanah Putih Tanjung Melawan, Bangko Pusako, Kabupaten Siak: Kerinci Kanan, Kandis, Kabupaten Kuantan Singingi: Kuantan Tengah, Singingi, Gunungtoar, Logas Tanah Darat, Hulu Kuantan, Sentajo Raya, Kabupaten Kepulauan Meranti: Tebing Tinggi Timur, Kota Pekanbaru: Bukit Raya, Tenayan Raya, Kota Dumai: Dumai Barat. Potensi perluasan wilayah: Kabupaten Kampar: Kuok, Tapung Hulu, Salo, Perhentian Raja, Koto Kampar Hulu, Kabupaten Pelalawan: Pangkalan Kerinci, Langgam, Kabupaten Rokan Hulu: Rambah Samo, Tambusai Utara, Kabupaten Rokan Hilir: Simpang Kanan, Kubu Babussalam, Kabupaten Siak: Sungai Apit, Kabupaten Kuantan Singingi: Singingi Hilir, Kota Pekanbaru: Sail, Marpoyan Damai.",
+      "region": "Riau",
+      "issued": "2026-12-03T13:30:00+07:00",
+      "effective": "2026-12-03T13:40:00+07:00",
+      "expires": "2026-12-03T16:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -20440,10 +20475,15 @@
       "region": "Maluku",
       "expires": "2026-12-03T15:30:00+09:00",
       "reason": "expired"
+    },
+    "44d072933d1a5994": {
+      "region": "Papua",
+      "expires": "2026-12-03T15:12:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T06:30:54.954962+00:00",
+  "last_checked_at": "2026-12-03T06:40:57.583867+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
@@ -45155,8 +45195,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T06:30:34.739630+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-03T06:40:34.019038+00:00",
+  "website_active_count": 20,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261203001_alert.xml",
@@ -45171,15 +45211,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261203001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261203001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T06:30:54.954962+00:00",
-  "last_collection_at": "2026-12-03T06:30:54.954962+00:00",
+  "last_collection_attempt_at": "2026-12-03T06:40:57.583867+00:00",
+  "last_collection_at": "2026-12-03T06:40:57.583867+00:00",
   "runner_id": "47050411386",
-  "active_province_count": 18,
+  "active_province_count": 20,
   "status_updates": {
     "6372353e2c8c2550106e": "berakhir",
     "27984b129865089e293c": "berakhir",
