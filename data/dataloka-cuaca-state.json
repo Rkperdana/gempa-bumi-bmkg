@@ -17728,7 +17728,58 @@
       "marker_key": "41f4a25cc920bd9e5be4"
     }
   },
-  "pending": {},
+  "pending": {
+    "f8891ff1577925c4": {
+      "key": "f8891ff1577925c4",
+      "identifier": "2.49.0.1.360.0.2026.12.03.11.31.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 18:15 WIB di sebagian wilayah Jakarta, khususnya di BOJONG GEDE, CARIU, CIBARUSAH, CILODONG, CIMANGGIS, CIPAYUNG, CIRACAS, CISEENG, GUNUNG PUTRI, JATI SEMPURNA, JONGGOL, PANCORAN MAS, SUKAMAKMUR, SUKMAJAYA, TANJUNGSARI, TAPOS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 20:00 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-03T18:12:00+07:00",
+      "effective": "2026-12-03T18:15:00+07:00",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "1dbecac32d7d328b": {
+      "key": "1dbecac32d7d328b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T20:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Alor: Alor Barat Daya, Pulau Pura, Mataru, Pantar Timur. Potensi perluasan wilayah: Kabupaten Alor: Teluk Mutiara, Alor Barat Laut, Alor Selatan, Pantar, Alor Tengah Utara, Kabola, Pureman, Pantar Tengah.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-03T20:15:00+08:00",
+      "effective": "2026-12-03T20:50:00+08:00",
+      "expires": "2026-12-03T23:45:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "1e56e61ea22ec047": {
+      "key": "1e56e61ea22ec047",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-03T18:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Batanghari: Pemayung, Maro Sebo Ilir, Kabupaten Tanjung Jabung Barat: Tungkal Ulu, Merlung, Batang Asam, Muara Papalik. Potensi perluasan wilayah: Kabupaten Batanghari: Mersam, Muara Tembesi, Muara Bulian, Bajubang, Kabupaten Muaro Jambi: Jambi Luar Kota, Mestong, Kabupaten Tanjung Jabung Barat: Renah Mendaluh, Senyerang.",
+      "region": "Jambi",
+      "issued": "2026-12-03T18:45:00+07:00",
+      "effective": "2026-12-03T19:45:00+07:00",
+      "expires": "2026-12-03T21:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22571,13 +22622,20 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-03T20:30:00+08:00",
       "reason": "expired"
+    },
+    "e2ba1c608f768985": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-03T20:45:00+08:00",
+      "reason": "expired"
+    },
+    "e83ee90921e878c5": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-03T20:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203004_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T12:04:53.068716+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T12:54:45.153453+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T11:15:42.606392+00:00",
@@ -50864,7 +50922,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T12:44:28.924808+00:00",
+  "website_checked_at": "2026-12-03T12:54:27.086088+00:00",
   "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203005_alert.xml",
@@ -50875,14 +50933,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T12:44:47.012702+00:00",
-  "last_collection_at": "2026-12-03T12:44:47.012702+00:00",
+  "last_collection_attempt_at": "2026-12-03T12:54:45.153453+00:00",
+  "last_collection_at": "2026-12-03T12:54:45.153453+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 16,
+  "active_province_count": 17,
   "status_updates": {
     "24c052be7c167f18c4ce": "berakhir",
     "12b0dfbc80ac41477141": "berakhir",
@@ -50980,7 +51036,8 @@
     "990876eaaf14ced3f029": "berakhir",
     "4cf536eb98400c4fa131": "berakhir",
     "41f4a25cc920bd9e5be4": "berakhir",
-    "bd726069686ef9f20379": "berakhir"
+    "bd726069686ef9f20379": "berakhir",
+    "4fb163fa03af86e3446e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
