@@ -14629,27 +14629,22 @@
       "status": "publish",
       "last_payload_digest": "72d2ce7afb58881cebe232a44b965dcbfa3bf5b5ea92184dac22a227cbbb0b20",
       "marker_key": "98ba4c76550bcf698c1d"
-    }
-  },
-  "pending": {
+    },
     "abca89cf5b324b88": {
-      "key": "abca89cf5b324b88",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-03T06:52:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Natuna: Serasan Timur. Potensi perluasan wilayah: Kabupaten Natuna: Serasan, Subi.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-03T06:52:00+07:00",
-      "effective": "2026-12-03T07:02:00+07:00",
+      "fingerprint": "5741da8cf2af8bd6aa64ae912af4d5510770884f019d2891533e34c251083e0a",
+      "editorial_version": 5,
+      "province_period_key": "4ac106957d15e7e57a6a",
       "expires": "2026-12-03T08:45:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12058,
+      "media_id": 11609,
+      "last_wp_digest": "05c86b2b482d6bab43f79d9065af0043686dce723996a66601e275df40695fce",
+      "yoast_meta_digest": "a573d4684e46358f72d9210b4186e3132a9fc656d1b460282b9333d255f4900f",
+      "status": "publish",
+      "last_payload_digest": "5f162347fa08a4bc26c4e0e1271a2a54c8ecdb4364658e6d2260fefb39bde18a",
+      "marker_key": "4ac106957d15e7e57a6a"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19181,7 +19176,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-02T11:26:48.683963+00:00",
     "Kepulauan Bangka Belitung": "2026-12-02T07:46:15.413771+00:00",
-    "Kepulauan Riau": "2026-12-02T07:07:15.231299+00:00"
+    "Kepulauan Riau": "2026-12-03T00:10:05.877338+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -41926,20 +41921,40 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4ac106957d15e7e57a6a": {
+      "post_id": 12058,
+      "media_id": 11609,
+      "last_wp_digest": "05c86b2b482d6bab43f79d9065af0043686dce723996a66601e275df40695fce",
+      "yoast_meta_digest": "a573d4684e46358f72d9210b4186e3132a9fc656d1b460282b9333d255f4900f",
+      "status": "publish",
+      "last_payload_digest": "5f162347fa08a4bc26c4e0e1271a2a54c8ecdb4364658e6d2260fefb39bde18a",
+      "marker_key": "4ac106957d15e7e57a6a",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "abca89cf5b324b88",
+      "entries": [
+        {
+          "key": "abca89cf5b324b88",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-03T06:52:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Natuna: Serasan Timur. Potensi perluasan wilayah: Kabupaten Natuna: Serasan, Subi.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-03T06:52:00+07:00",
+          "effective": "2026-12-03T07:02:00+07:00",
+          "expires": "2026-12-03T08:45:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "4ac106957d15e7e57a6a": [
-      {
-        "digest": "05c86b2b482d6bab43f79d9065af0043686dce723996a66601e275df40695fce",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 3 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.45 WIB."
-        },
-        "media_id": 11609
-      }
-    ]
-  }
+  "draft_intents": {}
 }
