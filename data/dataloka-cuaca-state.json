@@ -18592,7 +18592,25 @@
       "marker_key": "b80917b30e3efb87d812"
     }
   },
-  "pending": {},
+  "pending": {
+    "92dfbc42c8fb1fc0": {
+      "key": "92dfbc42c8fb1fc0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-04T02:31:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Tengah, Semidang Gumay, Luas, Tetap, Kabupaten Mukomuko: Pondok Suguh, Teramang Jaya, Sungai Rumbai. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Pino, Manna, Kota Manna, Pino Raya, Kedurang Ilir, Air Nipis, Ulu Manna, Bunga Mas, Pasar Manna, Kabupaten Bengkulu Utara: Kerkap, Kota Arga Makmur, Giri Mulya, Padang Jaya, Lais, Batik Nau, Ketahun, Napal Putih, Putri Hijau, Air Besi, Air Napal, Hulu Palik, Air Padang, Arma Jaya, Tanjung Agung Palik, Ulok Kupai, Pinang Raya, Marga Sakti Sebelat, Kabupaten Kaur: Kaur Utara, Kaur Selatan, Maje, Nasal, Kelam Tengah, Muara Sahung, Lungkang Kule, Padang Guci Hilir, Padang Guci Hulu, Kabupaten Seluma: Sukaraja, Seluma, Talo, Semidang Alas, Semidang Alas Maras, Air Periukan, Lubuk Sandi, Seluma Barat, Seluma Timur, Seluma Selatan, Talo Kecil, Ilir Talo, Kabupaten Mukomuko: Lubuk Pinang, Kota Mukomuko, Teras Terunjam, Ipuh, Malin Deman, Air Rami, Selagan Raya, Penarik, Xiv Koto, V Koto, Air Majunto, Air Dikit, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Pinang Belapis, Kabupaten Bengkulu Tengah: Karang Tinggi, Talang Empat, Pondok Kelapa, Pematang Tiga, Pondok Kubang, Bang Haji, Kota Bengkulu: Selebar, Gading Cempaka, Muara Bangka Hulu, Kampung Melayu, Ratu Agung, Sungai Serut, Singaran Pati.",
+      "region": "Bengkulu",
+      "issued": "2026-12-04T02:31:00+07:00",
+      "effective": "2026-12-04T02:41:00+07:00",
+      "expires": "2026-12-04T06:01:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23630,10 +23648,15 @@
       "region": "Jambi",
       "expires": "2026-12-04T02:10:00+07:00",
       "reason": "expired"
+    },
+    "ffff7ab2f017dcd3": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-04T02:40:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T19:36:29.347579+00:00",
+  "last_checked_at": "2026-12-03T19:46:29.772854+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T18:37:11.423715+00:00",
@@ -53046,11 +53069,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T19:36:14.989644+00:00",
+  "website_checked_at": "2026-12-03T19:46:16.140585+00:00",
   "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T19:36:29.347579+00:00",
-  "last_collection_at": "2026-12-03T19:36:29.347579+00:00",
+  "last_collection_attempt_at": "2026-12-03T19:46:29.772854+00:00",
+  "last_collection_at": "2026-12-03T19:46:29.772854+00:00",
   "runner_id": "47148479369",
   "active_province_count": 10,
   "status_updates": {
