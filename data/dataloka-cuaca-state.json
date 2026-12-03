@@ -17232,7 +17232,25 @@
       "marker_key": "1feb2489d2f08751cc92"
     }
   },
-  "pending": {},
+  "pending": {
+    "e392f51a9b3bf1e9": {
+      "key": "e392f51a9b3bf1e9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-03T17:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mojokerto: Jatirejo, Kabupaten Jombang: Wonosalam, Kabupaten Lamongan: Ngimbang, Sambeng. Potensi perluasan wilayah: Kabupaten Kediri: Puncu, Purwoasri, Plemahan, Pare, Kepung, Kandangan, Kunjang, Badas, Kabupaten Malang: Dau, Karang Ploso, Pujon, Ngantang, Kasembon, Kabupaten Pasuruan: Prigen, Kabupaten Sidoarjo: Tarik, Prambon, Krembung, Tulangan, Wonoayu, Krian, Balongbendo, Kabupaten Mojokerto: Gondang, Pacet, Trawas, Ngoro, Pungging, Kutorejo, Mojosari, Dlanggu, Bangsal, Puri, Trowulan, Sooko, Gedeg, Kemlagi, Jetis, Dawarblandong, Mojoanyar, Kabupaten Jombang: Perak, Gudo, Ngoro, Bareng, Mojoagung, Mojowarno, Diwek, Jombang, Peterongan, Sumobito, Kesamben, Tembelang, Ploso, Plandaan, Kabuh, Kudu, Bandarkedungmulyo, Jogoroto, Megaluh, Ngusikan, Kabupaten Nganjuk: Kertosono, Patianrowo, Baron, Tanjunganom, Sukomoro, Nganjuk, Bagor, Wilangan, Rejoso, Gondang, Ngluyu, Lengkong, Jatikalen, Kabupaten Madiun: Saradan, Kabupaten Bojonegoro: Ngambon, Ngasem, Bubulan, Dander, Sugihwaras, Kedungadem, Kepohbaru, Baureno, Kanor, Sumberejo, Balen, Kapas, Bojonegoro, Kalitidu, Temayang, Trucuk, Sukosewu, Gondang, Sekar, Kabupaten Tuban: Parengan, Soko, Rengel, Kabupaten Lamongan: Sukorame, Bluluk, Modo, Babat, Kedungpring, Sekaran, Sugio, Pucuk, Mantup, Sukodadi, Kembangbahu, Turi, Lamongan, Tikung, Sarirejo, Kabupaten Gresik: Balongpanggang, Benjeng, Wringinanom, Kedamean, Driyorejo, Kota Malang: Lowokwaru, Kota Mojokerto: Prajurit Kulon, Magersari, Kranggan, Kota Batu: Batu, Bumiaji, Junrejo.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-03T17:30:00+07:00",
+      "effective": "2026-12-03T17:40:00+07:00",
+      "expires": "2026-12-03T20:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -21985,12 +22003,15 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-03T18:30:00+08:00",
       "reason": "expired"
+    },
+    "943cdeb392e0b70a": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-03T18:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml"
   ],
   "last_checked_at": "2026-12-03T07:20:57.635321+00:00",
   "last_served": {
@@ -49307,9 +49328,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T10:40:37.771249+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-03T10:50:37.630852+00:00",
+  "website_active_count": 22,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203006_alert.xml",
@@ -49326,16 +49349,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CML20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261203004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T10:41:08.285555+00:00",
-  "last_collection_at": "2026-12-03T10:41:08.285555+00:00",
+  "last_collection_attempt_at": "2026-12-03T10:51:05.469945+00:00",
+  "last_collection_at": "2026-12-03T10:51:05.469945+00:00",
   "runner_id": "47050411386",
   "active_province_count": 22,
   "status_updates": {
@@ -49434,7 +49451,8 @@
     "1feb2489d2f08751cc92": "berakhir",
     "a696da5899661cf8c148": "berakhir",
     "994f326db92e5af691a3": "berakhir",
-    "23a2526939f52982ed09": "berakhir"
+    "23a2526939f52982ed09": "berakhir",
+    "21a4efe7fa19d6ae90ae": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
