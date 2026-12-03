@@ -15125,7 +15125,40 @@
       "marker_key": "c7ce50abac9918abe426"
     }
   },
-  "pending": {},
+  "pending": {
+    "a164bc8a2aa713e1": {
+      "key": "a164bc8a2aa713e1",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.63.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:47 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ANJIR MUARA, ANJIR PASAR, ARANIO, BAJUIN, BAKUMPAI, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BARAMBAI, BATU AMPAR, BELAWANG, BERUNTUNG BARU, CANDI LARAS UTARA, CERBON, GAMBUT, HAMPANG, JEJANGKIT, JORONG, KARANG INTAN, KELUMPANG UTARA, KINTAP, KURANJI, KUSAN HILIR, KUSAN HULU, LIANG ANGGANG, MANDASTANA, MARABAHAN, MEKARSARI, PAMUKAN SELATAN, PANYIPATAN, PELAIHARI, PULAULAUT TENGAH, PULAULAUT TIMUR, PULAUSEBUKU, RANTAU BADAUH, SAMPANAHAN, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN, TATAH MAKMUR, WANARAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:30 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-03T11:35:00+08:00",
+      "effective": "2026-12-03T11:47:00+08:00",
+      "expires": "2026-12-03T14:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "1f6d7df95bc44297": {
+      "key": "1f6d7df95bc44297",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.71.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:42 WITA di sebagian wilayah Sulawesi Utara, khususnya di KAKAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:30 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-03T11:30:00+08:00",
+      "effective": "2026-12-03T11:42:00+08:00",
+      "expires": "2026-12-03T13:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19700,11 +19733,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203003_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T03:22:16.427098+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T04:02:22.764331+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
