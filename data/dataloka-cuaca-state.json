@@ -14902,6 +14902,19 @@
       "status": "publish",
       "last_payload_digest": "ad46730b77bbdaca592862ac90e3e0be42b21db55a352e001197b0ee185f7ba6",
       "marker_key": "8cfd9e8730e647aa4751"
+    },
+    "fdd17816becf95d5": {
+      "fingerprint": "04c1f2048f16fae698d822f0cf843767fabf3d6bd61fd140c110da4c593bc26a",
+      "editorial_version": 5,
+      "province_period_key": "37446fe97d8f98080b39",
+      "expires": "2026-12-03T09:30:00+07:00",
+      "post_id": 12070,
+      "media_id": 11578,
+      "last_wp_digest": "a000be76ace92a11de4bd301bc9f5d116ea2b4ba50bbe8ba6971ed2972e94a0b",
+      "yoast_meta_digest": "2989b4d932009f53b28f2ad5ad2f6e3b77adfbc7cce85b1763654d1842e400d3",
+      "status": "publish",
+      "last_payload_digest": "f931861b4874e66a103b3e72bfd0ff84b36d37f7e03a7cc505336ebfe36170d2",
+      "marker_key": "37446fe97d8f98080b39"
     }
   },
   "pending": {
@@ -14948,22 +14961,6 @@
       "issued": "2026-12-03T09:00:00+08:00",
       "effective": "2026-12-03T09:12:00+08:00",
       "expires": "2026-12-03T11:12:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "fdd17816becf95d5": {
-      "key": "fdd17816becf95d5",
-      "identifier": "2.49.0.1.360.0.2026.12.03.02.36.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Banten",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:35 WIB di sebagian wilayah Banten, khususnya di CIBALIUNG, CIBITUNG, CIKEUSIK, CIMANGGU, SUMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WIB.",
-      "region": "Banten",
-      "issued": "2026-12-03T07:25:00+07:00",
-      "effective": "2026-12-03T07:35:00+07:00",
-      "expires": "2026-12-03T09:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19561,7 +19558,7 @@
     "Lampung": "2026-12-03T01:33:18.470047+00:00",
     "Sulawesi Selatan": "2026-12-02T16:52:33.419775+00:00",
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
-    "Banten": "2026-12-03T01:32:45.086847+00:00",
+    "Banten": "2026-12-03T02:13:38.786929+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
     "Maluku Utara": "2026-12-02T14:32:47.205985+00:00",
     "Maluku": "2026-12-02T11:46:39.179527+00:00",
@@ -42674,15 +42671,15 @@
     "37446fe97d8f98080b39": {
       "post_id": 12070,
       "media_id": 11578,
-      "last_wp_digest": "51e7fd1c4de4079c18d286607aa556e0baa54e7628aec178023019956333a2c0",
+      "last_wp_digest": "a000be76ace92a11de4bd301bc9f5d116ea2b4ba50bbe8ba6971ed2972e94a0b",
       "yoast_meta_digest": "2989b4d932009f53b28f2ad5ad2f6e3b77adfbc7cce85b1763654d1842e400d3",
       "status": "publish",
-      "last_payload_digest": "69a65c4676380b7661ff92193fa854fca37285f18792c629fb54300e23c9d197",
+      "last_payload_digest": "f931861b4874e66a103b3e72bfd0ff84b36d37f7e03a7cc505336ebfe36170d2",
       "marker_key": "37446fe97d8f98080b39",
       "region": "Banten",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "8c90c69da86dce19",
+      "latest_key": "fdd17816becf95d5",
       "entries": [
         {
           "key": "8c90c69da86dce19",
@@ -42715,22 +42712,38 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "fdd17816becf95d5",
+          "identifier": "2.49.0.1.360.0.2026.12.03.02.36.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Banten",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:35 WIB di sebagian wilayah Banten, khususnya di CIBALIUNG, CIBITUNG, CIKEUSIK, CIMANGGU, SUMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WIB.",
+          "region": "Banten",
+          "issued": "2026-12-03T07:25:00+07:00",
+          "effective": "2026-12-03T07:35:00+07:00",
+          "expires": "2026-12-03T09:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
     }
   },
   "draft_intents": {
-    "37446fe97d8f98080b39": [
+    "4ac106957d15e7e57a6a": [
       {
-        "digest": "a000be76ace92a11de4bd301bc9f5d116ea2b4ba50bbe8ba6971ed2972e94a0b",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Banten, Pagi (3 Desember 2026)",
+        "digest": "a995d20358ba9d7bc28f17f7821893ed73dd5d17ba18844e920f95f43d0990e6",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.09 WIB."
         },
-        "media_id": 11578
+        "media_id": 11609
       }
     ]
   }
