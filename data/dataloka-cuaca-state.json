@@ -15162,6 +15162,19 @@
       "status": "publish",
       "last_payload_digest": "3c56659b5fd044e97e2ece0508e5f6015f04cb4c09a1c8754b79df61fc42c245",
       "marker_key": "71bece599542b38901ec"
+    },
+    "970b7bb6aa4c5407": {
+      "fingerprint": "149c5d737b2833e6c5e8de83895440738c7387c8fecba463dc76881ef4e89127",
+      "editorial_version": 5,
+      "province_period_key": "bf236abf7719929d2a92",
+      "expires": "2026-12-03T13:00:00+08:00",
+      "post_id": 12066,
+      "media_id": 11584,
+      "last_wp_digest": "df41550346a9c4ff33885a0668a9b648b2300067f6825685a6dba76f758ed272",
+      "yoast_meta_digest": "7b83641cfc46e01655eb8025a95f3648c8a4b9173a1de899ccac5135f387bc07",
+      "status": "publish",
+      "last_payload_digest": "8afbcf7a471614a8d4d54743edb1520990abfb31b51a0977b0721b983cf7476b",
+      "marker_key": "bf236abf7719929d2a92"
     }
   },
   "pending": {
@@ -15288,22 +15301,6 @@
       "issued": "2026-12-03T10:03:00+07:00",
       "effective": "2026-12-03T10:10:00+07:00",
       "expires": "2026-12-03T12:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "970b7bb6aa4c5407": {
-      "key": "970b7bb6aa4c5407",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.75.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:00 WITA di sebagian wilayah Gorontalo, khususnya di BONE RAYA, LEMITO, PULUBALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:00 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-03T10:48:00+08:00",
-      "effective": "2026-12-03T11:00:00+08:00",
-      "expires": "2026-12-03T13:00:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19924,7 +19921,7 @@
     "Kalimantan Selatan": "2026-12-03T04:03:04.437422+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
-    "Gorontalo": "2026-12-03T03:23:00.022826+00:00",
+    "Gorontalo": "2026-12-03T04:33:05.358870+00:00",
     "Sulawesi Tenggara": "2026-12-03T04:32:47.750403+00:00",
     "Kalimantan Timur": "2026-12-03T03:53:27.593278+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
@@ -43172,15 +43169,15 @@
     "bf236abf7719929d2a92": {
       "post_id": 12066,
       "media_id": 11584,
-      "last_wp_digest": "7f2c28b10f6b7338eae97a1e72f26d4cb26170f1ca5845e09c960f36b9b98a1d",
+      "last_wp_digest": "df41550346a9c4ff33885a0668a9b648b2300067f6825685a6dba76f758ed272",
       "yoast_meta_digest": "7b83641cfc46e01655eb8025a95f3648c8a4b9173a1de899ccac5135f387bc07",
       "status": "publish",
-      "last_payload_digest": "a8b64c2f9e3a43068b01a1b7c309bb8f10c1d857c556113b693a9997b18bcb72",
+      "last_payload_digest": "8afbcf7a471614a8d4d54743edb1520990abfb31b51a0977b0721b983cf7476b",
       "marker_key": "bf236abf7719929d2a92",
       "region": "Gorontalo",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "ab84706075a02741",
+      "latest_key": "970b7bb6aa4c5407",
       "entries": [
         {
           "key": "5f2b27eeecc748f4",
@@ -43209,6 +43206,22 @@
           "issued": "2026-12-03T09:00:00+08:00",
           "effective": "2026-12-03T09:12:00+08:00",
           "expires": "2026-12-03T11:12:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "970b7bb6aa4c5407",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.75.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Gorontalo",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:00 WITA di sebagian wilayah Gorontalo, khususnya di BONE RAYA, LEMITO, PULUBALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:00 WITA.",
+          "region": "Gorontalo",
+          "issued": "2026-12-03T10:48:00+08:00",
+          "effective": "2026-12-03T11:00:00+08:00",
+          "expires": "2026-12-03T13:00:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -43475,16 +43488,16 @@
     }
   },
   "draft_intents": {
-    "bf236abf7719929d2a92": [
+    "4f43d6d97449a7505411": [
       {
-        "digest": "df41550346a9c4ff33885a0668a9b648b2300067f6825685a6dba76f758ed272",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Gorontalo, Pagi (3 Desember 2026)",
+        "digest": "4207a3e03d3a1c0bf1844832bbcafcb9d28dcf15c4b27c2a8dd50233502c08e5",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 3 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 3 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   }
