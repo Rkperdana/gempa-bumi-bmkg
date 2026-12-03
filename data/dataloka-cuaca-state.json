@@ -15240,6 +15240,19 @@
       "status": "publish",
       "last_payload_digest": "a6a3577d6d389ac79ef1133ebc58f7c0aea657b52d801f54349e4556ef5b5238",
       "marker_key": "a0808b039be7168da819"
+    },
+    "2e20ca54c9c53dd3": {
+      "fingerprint": "3070953c1aca60e941e13b2e5136924ec99f2e5542f2024d3aec2e8ce5ca596f",
+      "editorial_version": 5,
+      "province_period_key": "3202d5c324e13b602946",
+      "expires": "2026-12-03T13:10:00+07:00",
+      "post_id": 12044,
+      "media_id": 11609,
+      "last_wp_digest": "048e87d5d01adbc0244a871ab92e03a623fffa44f96d788b117aa85f68588a54",
+      "yoast_meta_digest": "337efbd4519cb5b39391a15f18344f1701dc2e180d26a29b3320089e24aa33f8",
+      "status": "publish",
+      "last_payload_digest": "bd8f8191c0c84caed442a961c61e3c4843a400654f1b35db468077dd3f59bd45",
+      "marker_key": "3202d5c324e13b602946"
     }
   },
   "pending": {
@@ -15254,22 +15267,6 @@
       "issued": "2026-12-03T12:42:00+09:00",
       "effective": "2026-12-03T13:12:00+09:00",
       "expires": "2026-12-03T15:12:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "2e20ca54c9c53dd3": {
-      "key": "2e20ca54c9c53dd3",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.16.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:10 WIB di sebagian wilayah Sumatera Selatan, khususnya di BATANG HARI LEKO, NIBUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:10 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-03T10:40:00+07:00",
-      "effective": "2026-12-03T11:10:00+07:00",
-      "expires": "2026-12-03T13:10:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19905,7 +19902,7 @@
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-03T04:03:04.437422+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
-    "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
+    "Sumatera Selatan": "2026-12-03T04:43:34.008897+00:00",
     "Gorontalo": "2026-12-03T04:33:05.358870+00:00",
     "Sulawesi Tenggara": "2026-12-03T04:32:47.750403+00:00",
     "Kalimantan Timur": "2026-12-03T04:33:47.068370+00:00",
@@ -42571,15 +42568,15 @@
     "3202d5c324e13b602946": {
       "post_id": 12044,
       "media_id": 11609,
-      "last_wp_digest": "df579f6e30e385582d2417e499e645373546371d35db39a30d727a5d4f12a98b",
-      "yoast_meta_digest": "a429071c429142c92f7f6bb6e28945dc47f5cbdcf97e13a1c482912f16c78430",
+      "last_wp_digest": "048e87d5d01adbc0244a871ab92e03a623fffa44f96d788b117aa85f68588a54",
+      "yoast_meta_digest": "337efbd4519cb5b39391a15f18344f1701dc2e180d26a29b3320089e24aa33f8",
       "status": "publish",
-      "last_payload_digest": "1aed2ecf6c309a0527e2404c823d2567113267786e9781f63802c07924fa19c7",
+      "last_payload_digest": "bd8f8191c0c84caed442a961c61e3c4843a400654f1b35db468077dd3f59bd45",
       "marker_key": "3202d5c324e13b602946",
       "region": "Sumatera Selatan",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "600f6b6df6e3a915",
+      "latest_key": "2e20ca54c9c53dd3",
       "entries": [
         {
           "key": "600f6b6df6e3a915",
@@ -42597,6 +42594,22 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-03T06:00:00+07:00"
+        },
+        {
+          "key": "2e20ca54c9c53dd3",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.16.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:10 WIB di sebagian wilayah Sumatera Selatan, khususnya di BATANG HARI LEKO, NIBUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:10 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-03T10:40:00+07:00",
+          "effective": "2026-12-03T11:10:00+07:00",
+          "expires": "2026-12-03T13:10:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -43553,16 +43566,16 @@
     }
   },
   "draft_intents": {
-    "3202d5c324e13b602946": [
+    "0f30d3566e26ad627d6c": [
       {
-        "digest": "048e87d5d01adbc0244a871ab92e03a623fffa44f96d788b117aa85f68588a54",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Pagi (3 Desember 2026)",
+        "digest": "3b0d266eef6a78e065d59bca49b20227ae1571ac76fb245242a2d7ada1f46377",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.10 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 3 Desember 2026 siang. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.12 WIT."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   }
