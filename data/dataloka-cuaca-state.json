@@ -15099,7 +15099,40 @@
       "marker_key": "81f9e757bc37ab2d30d2"
     }
   },
-  "pending": {},
+  "pending": {
+    "ef22cdf9167a8357": {
+      "key": "ef22cdf9167a8357",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.64.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:40 WITA di sebagian wilayah Kalimantan Timur, khususnya di BALIKPAPAN SELATAN, BALIKPAPAN TIMUR, BALIKPAPAN UTARA, BATU ENGAU, BATU SOPANG, BIATAN, KALIORANG, KARANGAN, KAUBUN, KELAY, LOA JANAN, LONG IKIS, MARATUA, MUARA JAWA, PULAU DERAWAN, SAMBALIUNG, SAMBOJA, SANGKULIRANG, SEGAH, SEPAKU, TABALAR, TALISAYAN, TELUK BAYUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:15 WITA.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-03T11:25:00+08:00",
+      "effective": "2026-12-03T11:40:00+08:00",
+      "expires": "2026-12-03T13:15:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "34ee8a4a47932212": {
+      "key": "34ee8a4a47932212",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.82.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:30 WIT di sebagian wilayah Maluku Utara, khususnya di IBU SELATAN, KAO BARAT, MANGOLI TENGAH, MANGOLI TIMUR, MANGOLI UTARA, OBI SELATAN, SANANA, SANANA UTARA, SULABESI BARAT, SULABESI TENGAH, TABONA, TALIABU SELATAN, TALIABU TIMUR, TALIABU TIMUR SELATAN, TALIABU UTARA, WASILE SELATAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:30 WIT.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-03T12:15:00+09:00",
+      "effective": "2026-12-03T12:30:00+09:00",
+      "expires": "2026-12-03T15:30:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19675,8 +19708,8 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203003_alert.xml"
   ],
   "last_checked_at": "2026-12-03T03:22:16.427098+00:00",
   "last_served": {
