@@ -556,6 +556,8 @@ class WeatherWordPress(WordPress):
         """Serial, bounded reads; writes are never retried without reconciliation."""
         import urllib.error
         from email.utils import parsedate_to_datetime
+        if getattr(self, "retry_after", 0):
+            raise RuntimeError("WordPress overload circuit open; retry next cycle")
         url = "https://dataloka.id/wp-json/wp/v2/" + route
         if params:
             url += "?" + urllib.parse.urlencode(params)

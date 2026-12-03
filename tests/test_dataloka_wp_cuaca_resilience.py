@@ -81,6 +81,9 @@ class ResilienceTests(unittest.TestCase):
             with self.assertRaises(RuntimeError): wp.request('GET','posts')
         self.assertEqual(request.call_count,1)
         self.assertEqual(wp.retry_after,1200)
+        with mock.patch.object(p.urllib.request,'urlopen') as blocked:
+            with self.assertRaisesRegex(RuntimeError,'circuit open'): wp.request('POST','posts',payload={})
+            blocked.assert_not_called()
         state={'alerts':{}}; fake=DummyWP(); fake.retry_after=1200
         with mock.patch.object(fake,'save',side_effect=RuntimeError('HTTP 429')):
             with self.assertRaises(RuntimeError): p.process([example()],'live',self.now,fake,state)
