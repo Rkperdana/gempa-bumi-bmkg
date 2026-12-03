@@ -758,6 +758,11 @@ def parse_web_alert(raw, url, row, now):
     if not (issued <= now + dt.timedelta(minutes=5) and start <= now < end):
         raise ValueError("BMKG website bulletin is not currently active")
     weather, places = g[6].strip(), g[10].strip()
+    # Some BMKG regional bulletins use compact labels, e.g.
+    # "Hujansedang-Lebat, Anginkencang". Normalize only explicit labels.
+    weather = re.sub(r"\bhujan\s*sedang\s*(?:[-–—]|hingga)\s*lebat\b",
+                     "hujan sedang hingga lebat", weather, flags=re.I)
+    weather = re.sub(r"\bangin\s*kencang\b", "angin kencang", weather, flags=re.I)
     if not re.search(r"\bhujan\b", weather, re.I) or not re.search(r"(Kabupaten|Kota)\s+[^:]+:", places):
         raise ValueError("BMKG bulletin lacks explicit weather or affected areas")
     if len(places) > 16000:

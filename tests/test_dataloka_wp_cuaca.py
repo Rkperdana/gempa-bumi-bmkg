@@ -176,6 +176,26 @@ class WeatherTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             pub.parse_web_alert(detail, url, rows[url], now + dt.timedelta(hours=3))
 
+    def test_web_accepts_compact_gorontalo_weather_labels(self):
+        now = dt.datetime(2026, 12, 3, 0, 20, tzinfo=UTC)
+        wita = dt.timezone(dt.timedelta(hours=8))
+        row = ("Gorontalo", dt.datetime(2026, 12, 3, 8, 14, tzinfo=wita),
+               dt.datetime(2026, 12, 3, 9, 14, tzinfo=wita))
+        url = pub.NOWCAST_WEB + "/75"
+        detail = ("Peringatan Dini Cuaca Wilayah Gorontalo tgl 03 Desember 2026 "
+                  "pkl. 08:02 WITA berpotensi terjadi Hujansedang-Lebat, Anginkencang "
+                  "pada pkl 08:14 WITA di Kabupaten Boalemo: Tilamuta "
+                  "Dan dapat meluas ke wilayah Kabupaten Boalemo: Dulupi "
+                  "Kondisi ini diperkirakan masih dapat berlangsung hingga pkl 09:14 WITA")
+        entry = pub.parse_web_alert(detail, url, row, now)
+        self.assertEqual(entry["event"], "Hujan Sedang hingga Lebat")
+        self.assertIn("hujan sedang hingga lebat, angin kencang", entry["description"])
+        self.assertIn("Tilamuta", entry["description"])
+        with self.assertRaises(ValueError):
+            pub.parse_web_alert(detail.replace("Hujansedang-Lebat, ", ""), url, row, now)
+        with self.assertRaises(ValueError):
+            pub.parse_web_alert(detail.replace("09:14", "09:15"), url, row, now)
+
     def test_cap_details_and_region_exact(self):
         entry = example()
         self.assertEqual(entry["region"], "Jawa Barat")
