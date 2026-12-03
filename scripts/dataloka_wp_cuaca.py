@@ -1309,9 +1309,10 @@ def main():
                 print(f"WARNING: could not validate {url}: {exc}", file=sys.stderr)
         state = load_state()
         now = dt.datetime.now(UTC)
-        build_time = rss_build_time(raw_rss)
-        if len(urls) <= 1 or (build_time and now-build_time > dt.timedelta(minutes=30)):
-            collect_web_fallback(entries, state, now, failed)
+        # A fresh CAP feed can still omit a province whose warning is already
+        # active in BMKG's public nowcast. Reconcile every cycle; the fallback
+        # verifies list/detail agreement and keeps CAP as the preferred source.
+        collect_web_fallback(entries, state, now, failed)
         collect(entries, state, dt.datetime.now(UTC), failed, cancelled)
         print(f"BMKG: {len(urls)} URLs, {len(entries)} parsed, {len(failed)} unread, "
               f"{len(state['pending'])} queued")

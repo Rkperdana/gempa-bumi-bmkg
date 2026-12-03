@@ -95,6 +95,45 @@ class WeatherTests(unittest.TestCase):
                 now - dt.timedelta(minutes=30), [])]):
             self.assertEqual(pub.fetch_rss(), old)
 
+    def test_collect_reconciles_provinces_even_when_rss_is_fresh_and_populated(self):
+        from email.utils import format_datetime
+
+        now = dt.datetime.now(UTC)
+        published = dict(example(), issued=(now - dt.timedelta(minutes=20)).isoformat(),
+                         effective=(now - dt.timedelta(minutes=10)).isoformat(),
+                         expires=(now + dt.timedelta(hours=1)).isoformat())
+        extra = SOURCE.replace("001_alert", "002_alert")
+        feed = (f"<rss><channel><lastBuildDate>{format_datetime(now)}</lastBuildDate>"
+                f"<item><link>{SOURCE}</link></item><item><link>{extra}</link></item>"
+                "</channel></rss>").encode()
+        missing_url = pub.NOWCAST_WEB + "/21"
+        covered_url = pub.NOWCAST_WEB + "/32"
+        expired_url = pub.NOWCAST_WEB + "/13"
+        listing = {
+            missing_url: ("Kepulauan Riau", now - dt.timedelta(minutes=5),
+                          now + dt.timedelta(hours=1)),
+            covered_url: ("Jawa Barat", now - dt.timedelta(minutes=10),
+                          now + dt.timedelta(hours=1)),
+            expired_url: ("Sumatera Barat", now - dt.timedelta(hours=2),
+                          now - dt.timedelta(minutes=1)),
+        }
+        fallback = dict(published, key="web-kepri", identifier="web-kepri",
+                        region="Kepulauan Riau", url=missing_url, source="bmkg-website")
+        with (mock.patch.object(sys, "argv", ["bot", "--mode", "collect"]),
+              mock.patch.object(pub, "fetch_rss", return_value=feed),
+              mock.patch.object(pub, "fetch_xml", return_value=FIXTURE.read_bytes()),
+              mock.patch.object(pub, "parse_cap", return_value=published),
+              mock.patch.object(pub, "fetch_web", return_value="BMKG") as web,
+              mock.patch.object(pub, "web_listing", return_value=listing),
+              mock.patch.object(pub, "parse_web_alert", return_value=fallback),
+              mock.patch.object(pub, "load_state", return_value={"alerts": {}}),
+              mock.patch.object(pub, "write_state") as write):
+            pub.main()
+        self.assertEqual(web.call_args_list, [mock.call(pub.NOWCAST_WEB), mock.call(missing_url)])
+        queue = write.call_args.args[0]["pending"]
+        self.assertEqual({entry["region"] for entry in queue.values()},
+                         {"Jawa Barat", "Kepulauan Riau"})
+
     def test_changed_web_alert_does_not_block_remaining_queue(self):
         entry = dict(example(), source="bmkg-website")
         entry["url"] = pub.NOWCAST_WEB + "/35"
