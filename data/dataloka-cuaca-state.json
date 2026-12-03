@@ -14681,25 +14681,22 @@
       "status": "publish",
       "last_payload_digest": "23d3684687e33271fff5717d6bba60cf37e4de7e57dea92b9214f4a1cdc6d63e",
       "marker_key": "4ac106957d15e7e57a6a"
+    },
+    "6bac7922f6ed2935": {
+      "fingerprint": "275231ac28a1f9aad58952a452fe5406ead04d649b2b56296eaae7f8c8735dee",
+      "editorial_version": 5,
+      "province_period_key": "8cfd9e8730e647aa4751",
+      "expires": "2026-12-03T09:15:00+07:00",
+      "post_id": 12063,
+      "media_id": 11609,
+      "last_wp_digest": "02bd3118339016a2aa6bd554fb61acd407658d01fe0c11bbdee060ef3589fc90",
+      "yoast_meta_digest": "b25a522ea8018654e1237425b8929e6d4df5a7394c65003370e71c87640d4a33",
+      "status": "publish",
+      "last_payload_digest": "bf7d9f719416cba348f3bc33faba272c5fedd83d4df84947dee51960ef6f1bb7",
+      "marker_key": "8cfd9e8730e647aa4751"
     }
   },
   "pending": {
-    "6bac7922f6ed2935": {
-      "key": "6bac7922f6ed2935",
-      "identifier": "2.49.0.1.360.0.2026.12.03.00.13.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:15 WIB di sebagian wilayah Sumatera Barat, khususnya di LINTAU BUO UTARA, LUBUK SIKAPING, MAPAT TUNGGUL, RAO UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:15 WIB.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-03T06:50:00+07:00",
-      "effective": "2026-12-03T07:15:00+07:00",
-      "expires": "2026-12-03T09:15:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "90e42b03166a4cf5": {
       "key": "90e42b03166a4cf5",
       "identifier": "2.49.0.1.360.0.2026.12.03.00.18.007",
@@ -19225,7 +19222,7 @@
     "Kep. Bangka Belitung": "2026-12-02T23:43:03.724697+00:00",
     "Kalimantan Utara": "2026-12-02T23:44:28.087177+00:00",
     "Bengkulu": "2026-12-02T17:22:44.241074+00:00",
-    "Sumatera Barat": "2026-12-02T22:45:14.289568+00:00",
+    "Sumatera Barat": "2026-12-03T00:23:15.281257+00:00",
     "Jawa Timur": "2026-12-02T18:33:05.547519+00:00",
     "Aceh": "2026-12-02T20:15:07.792317+00:00",
     "Papua": "2026-12-02T14:32:59.809465+00:00",
@@ -42084,19 +42081,51 @@
         }
       ],
       "editorial_version": 5
+    },
+    "8cfd9e8730e647aa4751": {
+      "post_id": 12063,
+      "media_id": 11609,
+      "last_wp_digest": "02bd3118339016a2aa6bd554fb61acd407658d01fe0c11bbdee060ef3589fc90",
+      "yoast_meta_digest": "b25a522ea8018654e1237425b8929e6d4df5a7394c65003370e71c87640d4a33",
+      "status": "publish",
+      "last_payload_digest": "bf7d9f719416cba348f3bc33faba272c5fedd83d4df84947dee51960ef6f1bb7",
+      "marker_key": "8cfd9e8730e647aa4751",
+      "region": "Sumatera Barat",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "6bac7922f6ed2935",
+      "entries": [
+        {
+          "key": "6bac7922f6ed2935",
+          "identifier": "2.49.0.1.360.0.2026.12.03.00.13.008",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261202008_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:15 WIB di sebagian wilayah Sumatera Barat, khususnya di LINTAU BUO UTARA, LUBUK SIKAPING, MAPAT TUNGGUL, RAO UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:15 WIB.",
+          "region": "Sumatera Barat",
+          "issued": "2026-12-03T06:50:00+07:00",
+          "effective": "2026-12-03T07:15:00+07:00",
+          "expires": "2026-12-03T09:15:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "8cfd9e8730e647aa4751": [
+    "dab30d43d057c4b8144b": [
       {
-        "digest": "02bd3118339016a2aa6bd554fb61acd407658d01fe0c11bbdee060ef3589fc90",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Barat, Pagi (3 Desember 2026)",
+        "digest": "6793f4376992f5ad3519266b71bff6471168eede0cd5a55da72c5007641d36c3",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Lampung, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 3 Desember 2026 pagi. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.15 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 3 Desember 2026 pagi. Sebanyak 37 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   }
