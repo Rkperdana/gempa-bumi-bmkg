@@ -17758,27 +17758,25 @@
       "published_at": "2026-12-03T11:01:56",
       "modified_at": "2026-12-03T12:55:34",
       "marker_key": "1bf35d3af94b8001b784"
-    }
-  },
-  "pending": {
+    },
     "1dbecac32d7d328b": {
-      "key": "1dbecac32d7d328b",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T20:15:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Alor: Alor Barat Daya, Pulau Pura, Mataru, Pantar Timur. Potensi perluasan wilayah: Kabupaten Alor: Teluk Mutiara, Alor Barat Laut, Alor Selatan, Pantar, Alor Tengah Utara, Kabola, Pureman, Pantar Tengah.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-03T20:15:00+08:00",
-      "effective": "2026-12-03T20:50:00+08:00",
+      "fingerprint": "ebf2c860405279a44ed99f58e8bcfc298b2d1ae09042eabcdd5ca35cf10c09e4",
+      "editorial_version": 5,
+      "province_period_key": "b9fb4d054536b1ae1735",
       "expires": "2026-12-03T23:45:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12413,
+      "media_id": 11609,
+      "last_wp_digest": "50126b56eb3434b33e3279277b75ef6e20b0ffecbdadc80ee566fc600c890347",
+      "yoast_meta_digest": "6beb9ec673e8ed0220e156677a9bb12b46453e75e05ab4e61e4a059fcfa9f00e",
+      "status": "publish",
+      "last_payload_digest": "777ff5abbf24edda98044088d7d8267182ce8a9b0a93fe090caaf286d0e4a528",
+      "link": "https://dataloka.id/berita/12413/peringatan-dini-cuaca-nusa-tenggara-timur-3-desember-2026-malam/",
+      "published_at": "2026-12-03T10:06:07",
+      "modified_at": "2026-12-03T12:55:55",
+      "marker_key": "b9fb4d054536b1ae1735"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22670,7 +22668,7 @@
     "Maluku": "2026-12-03T09:22:06.546515+00:00",
     "Jambi": "2026-12-03T12:55:41.053397+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-03T12:05:54.727660+00:00",
+    "Nusa Tenggara Timur": "2026-12-03T12:55:59.373027+00:00",
     "Papua Selatan": "2026-12-03T09:02:16.145332+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T11:22:17.890420+00:00",
@@ -49962,18 +49960,18 @@
     "b9fb4d054536b1ae1735": {
       "post_id": 12413,
       "media_id": 11609,
-      "last_wp_digest": "2602028af68ce553110823aac15d93aed0d6b7dac3c3d4bb701ba7c594c7202e",
-      "yoast_meta_digest": "87d808d098a866539d1d916e043bf1ad108b01dbdcb45f4d3e15149844b6e519",
+      "last_wp_digest": "50126b56eb3434b33e3279277b75ef6e20b0ffecbdadc80ee566fc600c890347",
+      "yoast_meta_digest": "6beb9ec673e8ed0220e156677a9bb12b46453e75e05ab4e61e4a059fcfa9f00e",
       "status": "publish",
-      "last_payload_digest": "e7bbc789178e4ca185c02baf366c410e0655c85af9c2825e6bf4b0497ff90d6f",
+      "last_payload_digest": "777ff5abbf24edda98044088d7d8267182ce8a9b0a93fe090caaf286d0e4a528",
       "link": "https://dataloka.id/berita/12413/peringatan-dini-cuaca-nusa-tenggara-timur-3-desember-2026-malam/",
       "published_at": "2026-12-03T10:06:07",
-      "modified_at": "2026-12-03T12:05:50",
+      "modified_at": "2026-12-03T12:55:55",
       "marker_key": "b9fb4d054536b1ae1735",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-03",
       "period": "Malam",
-      "latest_key": "b0a35333e8ef2bcb",
+      "latest_key": "1dbecac32d7d328b",
       "entries": [
         {
           "key": "6356a634e0764e26",
@@ -50022,6 +50020,23 @@
           "issued": "2026-12-03T19:30:00+08:00",
           "effective": "2026-12-03T20:00:00+08:00",
           "expires": "2026-12-03T22:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "1dbecac32d7d328b",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T20:15:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Alor: Alor Barat Daya, Pulau Pura, Mataru, Pantar Timur. Potensi perluasan wilayah: Kabupaten Alor: Teluk Mutiara, Alor Barat Laut, Alor Selatan, Pantar, Alor Tengah Utara, Kabola, Pureman, Pantar Tengah.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-03T20:15:00+08:00",
+          "effective": "2026-12-03T20:50:00+08:00",
+          "expires": "2026-12-03T23:45:00+08:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -50954,16 +50969,16 @@
     }
   },
   "draft_intents": {
-    "b9fb4d054536b1ae1735": [
+    "24c052be7c167f18c4ce": [
       {
-        "digest": "50126b56eb3434b33e3279277b75ef6e20b0ffecbdadc80ee566fc600c890347",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Malam (3 Desember 2026)",
+        "digest": "85c75ad4c5ac798d24bd23286aa3c86d02e219530f3a0b9fa80de45f72d22c96",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Malam (2 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.45 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 2 Desember 2026 malam. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.00 WIT."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   },
@@ -51087,13 +51102,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 71,
-    "updated": 62
+    "updated": 63
   },
-  "last_publication_at": "2026-12-03T12:55:41.053369+00:00",
-  "last_publication_post_id": 12439,
-  "last_publish_cycle_at": "2026-12-03T12:44:49.426292+00:00",
+  "last_publication_at": "2026-12-03T12:55:59.373004+00:00",
+  "last_publication_post_id": 12413,
+  "last_publish_cycle_at": "2026-12-03T12:55:59.530936+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
