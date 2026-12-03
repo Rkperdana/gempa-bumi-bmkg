@@ -17918,27 +17918,25 @@
       "published_at": "2026-12-03T11:17:46",
       "modified_at": "2026-12-03T13:45:05",
       "marker_key": "285b1885ab2e851a1cf5"
-    }
-  },
-  "pending": {
+    },
     "3129922e5293eda1": {
-      "key": "3129922e5293eda1",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T21:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Alok, Magepanda, Alok Barat, Alok Timur, Kangae. Potensi perluasan wilayah: Kabupaten Sikka: Mego, Nita, Nelle, Koting, Tana Wawo.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-03T21:30:00+08:00",
-      "effective": "2026-12-03T21:42:00+08:00",
+      "fingerprint": "4b86db19fb88ef3d8cd72b2e495e67f5e38a8addc15ff101da1fe7c3d57652de",
+      "editorial_version": 5,
+      "province_period_key": "b9fb4d054536b1ae1735",
       "expires": "2026-12-04T01:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12413,
+      "media_id": 11609,
+      "last_wp_digest": "08137d2620273eba246a8db161e11e72c37ff0c9e7143a2a24f30c5ac2740eea",
+      "yoast_meta_digest": "f6cf709cb701c12233e151810a3d3bd490258e7c44f0c66a09e82a6f1652e7b1",
+      "status": "publish",
+      "last_payload_digest": "20a75f713120b77e3316075fdb238c6db23a14e8f807ecb94138906f737a45a6",
+      "link": "https://dataloka.id/berita/12413/peringatan-dini-cuaca-nusa-tenggara-timur-3-desember-2026-malam/",
+      "published_at": "2026-12-03T10:06:07",
+      "modified_at": "2026-12-03T13:45:24",
+      "marker_key": "b9fb4d054536b1ae1735"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22875,7 +22873,7 @@
     "Maluku": "2026-12-03T09:22:06.546515+00:00",
     "Jambi": "2026-12-03T13:35:10.471908+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-03T13:35:36.547428+00:00",
+    "Nusa Tenggara Timur": "2026-12-03T13:45:28.777421+00:00",
     "Papua Selatan": "2026-12-03T09:02:16.145332+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T11:22:17.890420+00:00",
@@ -50224,18 +50222,18 @@
     "b9fb4d054536b1ae1735": {
       "post_id": 12413,
       "media_id": 11609,
-      "last_wp_digest": "ca1e0e607fe1256f91628e10cac80ef283ff73e06aefb6423aa12afed4928dd7",
-      "yoast_meta_digest": "0a77d2b4227bc21b541e6c14e06d52196275b361312eab02420e205d8707d097",
+      "last_wp_digest": "08137d2620273eba246a8db161e11e72c37ff0c9e7143a2a24f30c5ac2740eea",
+      "yoast_meta_digest": "f6cf709cb701c12233e151810a3d3bd490258e7c44f0c66a09e82a6f1652e7b1",
       "status": "publish",
-      "last_payload_digest": "750bff1cec1b1ced0e7693fecef00f5051d5bb0eb1d6bcd6f9de6ff08b67a7d5",
+      "last_payload_digest": "20a75f713120b77e3316075fdb238c6db23a14e8f807ecb94138906f737a45a6",
       "link": "https://dataloka.id/berita/12413/peringatan-dini-cuaca-nusa-tenggara-timur-3-desember-2026-malam/",
       "published_at": "2026-12-03T10:06:07",
-      "modified_at": "2026-12-03T13:35:28",
+      "modified_at": "2026-12-03T13:45:24",
       "marker_key": "b9fb4d054536b1ae1735",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-03",
       "period": "Malam",
-      "latest_key": "c6c057191da64279",
+      "latest_key": "3129922e5293eda1",
       "entries": [
         {
           "key": "6356a634e0764e26",
@@ -50321,6 +50319,23 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "3129922e5293eda1",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-03T21:30:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Alok, Magepanda, Alok Barat, Alok Timur, Kangae. Potensi perluasan wilayah: Kabupaten Sikka: Mego, Nita, Nelle, Koting, Tana Wawo.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-03T21:30:00+08:00",
+          "effective": "2026-12-03T21:42:00+08:00",
+          "expires": "2026-12-04T01:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -51386,16 +51401,16 @@
     }
   },
   "draft_intents": {
-    "b9fb4d054536b1ae1735": [
+    "f832e0096dc677142f4e": [
       {
-        "digest": "08137d2620273eba246a8db161e11e72c37ff0c9e7143a2a24f30c5ac2740eea",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Malam (3 Desember 2026)",
+        "digest": "aa8f22721bac121fb05dc0319fb37352e722b3387ba7367d3ca0f6c0951aaa27",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 3 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   },
@@ -51511,13 +51526,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 72,
-    "updated": 71
+    "updated": 72
   },
-  "last_publication_at": "2026-12-03T13:45:10.204659+00:00",
-  "last_publication_post_id": 12470,
-  "last_publish_cycle_at": "2026-12-03T13:36:05.813374+00:00",
+  "last_publication_at": "2026-12-03T13:45:28.777397+00:00",
+  "last_publication_post_id": 12413,
+  "last_publish_cycle_at": "2026-12-03T13:45:28.865083+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
