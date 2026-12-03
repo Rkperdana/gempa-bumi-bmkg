@@ -15305,6 +15305,19 @@
       "status": "publish",
       "last_payload_digest": "1066d6f7d33dc774cdb7692164fd08cd2e4e3af06661d29f005bb1738d99321d",
       "marker_key": "648ba15ba14635f75e64"
+    },
+    "b456eb06635d3f02": {
+      "fingerprint": "0891fb90aaafbda4e3c95dc398a5749aefb67a0a32a7cc2eedf820d8b58bff16",
+      "editorial_version": 5,
+      "province_period_key": "c7ce50abac9918abe426",
+      "expires": "2026-12-03T15:30:00+09:00",
+      "post_id": 12160,
+      "media_id": 11578,
+      "last_wp_digest": "49e675969575dc48f5b1b370dfae95d63298aea7b5869c18afcd4d9403da9bf0",
+      "yoast_meta_digest": "88a4db3e8bd52cd93b2357da448d5d75cfc4a467831130cbf4624b97f0d3df04",
+      "status": "publish",
+      "last_payload_digest": "a0cd77d59ea78ad87b2723e68d0aef22785b2751700e44887aad2eaea8586f52",
+      "marker_key": "c7ce50abac9918abe426"
     }
   },
   "pending": {
@@ -15319,22 +15332,6 @@
       "issued": "2026-12-03T11:35:00+08:00",
       "effective": "2026-12-03T11:47:00+08:00",
       "expires": "2026-12-03T14:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "b456eb06635d3f02": {
-      "key": "b456eb06635d3f02",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.82.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:30 WIT di sebagian wilayah Maluku Utara, khususnya di IBU SELATAN, KAO BARAT, MANGOLI TENGAH, MANGOLI TIMUR, MANGOLI UTARA, OBI SELATAN, SANANA, SANANA UTARA, SULABESI BARAT, SULABESI TENGAH, TABONA, TALIABU SELATAN, TALIABU TIMUR, TALIABU TIMUR SELATAN, TALIABU UTARA, WASILE SELATAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:30 WIT.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-03T12:15:00+09:00",
-      "effective": "2026-12-03T12:30:00+09:00",
-      "expires": "2026-12-03T15:30:00+09:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19952,7 +19949,7 @@
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
     "Banten": "2026-12-03T02:13:38.786929+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
-    "Maluku Utara": "2026-12-03T03:54:05.547278+00:00",
+    "Maluku Utara": "2026-12-03T04:55:22.192595+00:00",
     "Maluku": "2026-12-03T04:55:04.303470+00:00",
     "Jambi": "2026-12-03T04:34:06.443059+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
@@ -43591,19 +43588,35 @@
     "c7ce50abac9918abe426": {
       "post_id": 12160,
       "media_id": 11578,
-      "last_wp_digest": "3e9fc73c95806aa172f6a63f74e85baab5617b4412907606782e8f71c8bb868f",
+      "last_wp_digest": "49e675969575dc48f5b1b370dfae95d63298aea7b5869c18afcd4d9403da9bf0",
       "yoast_meta_digest": "88a4db3e8bd52cd93b2357da448d5d75cfc4a467831130cbf4624b97f0d3df04",
       "status": "publish",
-      "last_payload_digest": "7df575d01ffdd205ba167c9935bc93e513d468d81831cfc17e5f0dfe30aaf137",
+      "last_payload_digest": "a0cd77d59ea78ad87b2723e68d0aef22785b2751700e44887aad2eaea8586f52",
       "marker_key": "c7ce50abac9918abe426",
       "region": "Maluku Utara",
       "day": "2026-12-03",
       "period": "Siang",
-      "latest_key": "34ee8a4a47932212",
+      "latest_key": "b456eb06635d3f02",
       "entries": [
         {
           "key": "34ee8a4a47932212",
           "identifier": "2.49.0.1.360.0.2026.12.03.03.82.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:30 WIT di sebagian wilayah Maluku Utara, khususnya di IBU SELATAN, KAO BARAT, MANGOLI TENGAH, MANGOLI TIMUR, MANGOLI UTARA, OBI SELATAN, SANANA, SANANA UTARA, SULABESI BARAT, SULABESI TENGAH, TABONA, TALIABU SELATAN, TALIABU TIMUR, TALIABU TIMUR SELATAN, TALIABU UTARA, WASILE SELATAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:30 WIT.",
+          "region": "Maluku Utara",
+          "issued": "2026-12-03T12:15:00+09:00",
+          "effective": "2026-12-03T12:30:00+09:00",
+          "expires": "2026-12-03T15:30:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "b456eb06635d3f02",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.82.001",
           "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203001_alert.xml",
           "event": "Hujan Lebat dan Petir",
           "headline": "Hujan Lebat disertai Petir di Maluku Utara",
@@ -43717,18 +43730,5 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "c7ce50abac9918abe426": [
-      {
-        "digest": "49e675969575dc48f5b1b370dfae95d63298aea7b5869c18afcd4d9403da9bf0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Maluku Utara, Siang (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 3 Desember 2026 siang. Sebanyak 16 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.30 WIT."
-        },
-        "media_id": 11578
-      }
-    ]
-  }
+  "draft_intents": {}
 }
