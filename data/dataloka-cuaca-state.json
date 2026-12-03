@@ -18144,7 +18144,42 @@
       "marker_key": "b9fb4d054536b1ae1735"
     }
   },
-  "pending": {},
+  "pending": {
+    "451b65173046d9a1": {
+      "key": "451b65173046d9a1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-03T23:07:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Tengah, Sekatak, Bunyu, Kabupaten Tana Tidung: Sesayap Hilir. Potensi perluasan wilayah: Kabupaten Bulungan: Peso, Peso Hilir, Kabupaten Malinau: Pujungan, Kayan Hilir, Malinau Selatan, Malinau Barat, Malinau Selatan Hilir, Malinau Selatan Hulu, Kabupaten Tana Tidung: Sesayap, Betayau, Muruk Rian, Kota Tarakan: Tarakan Barat, Tarakan Tengah, Tarakan Timur, Tarakan Utara.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-03T23:07:00+08:00",
+      "effective": "2026-12-03T23:19:00+08:00",
+      "expires": "2026-12-04T02:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "a0fa655849b424d1": {
+      "key": "a0fa655849b424d1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-03T22:11:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Danau Kerinci, Batang Merangin, Kabupaten Merangin: Muara Siau, Lembah Masurai, Pangkalan Jambu, Jangkat Timur, Kabupaten Batanghari: Mersam, Batin Xxiv, Kabupaten Tanjung Jabung Barat: Batang Asam, Kabupaten Bungo: Tanah Tumbuh. Potensi perluasan wilayah: Kabupaten Kerinci: Sitinjau Laut, Bukitkerman, Kabupaten Merangin: Jangkat, Kabupaten Sarolangun: Batang Asai, Mandiangin, Kabupaten Batanghari: Muara Tembesi, Bajubang, Kabupaten Muaro Jambi: Bahar Selatan, Kabupaten Tanjung Jabung Barat: Tungkal Ulu, Merlung, Tebing Tinggi, Renah Mendaluh, Kabupaten Bungo: Rantau Pandan, Limbur Lubuk Mengkuang, Muko-Muko Bathin Vii, Bathin Ii Pelayang.",
+      "region": "Jambi",
+      "issued": "2026-12-03T22:11:00+07:00",
+      "effective": "2026-12-03T22:21:00+07:00",
+      "expires": "2026-12-04T00:21:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23099,7 +23134,10 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203011_alert.xml"
+  ],
   "last_checked_at": "2026-12-03T15:14:31.110234+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -51979,13 +52017,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T15:14:17.475017+00:00",
-  "website_active_count": 12,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T15:14:31.110234+00:00",
-  "last_collection_at": "2026-12-03T15:14:31.110234+00:00",
+  "website_checked_at": "2026-12-03T15:24:22.794809+00:00",
+  "website_active_count": 13,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203011_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-03T15:24:38.280914+00:00",
+  "last_collection_at": "2026-12-03T15:24:38.280914+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 13,
+  "active_province_count": 14,
   "status_updates": {
     "e5db4a2be9fc840b8502": "berakhir",
     "920e4c33549110d775be": "berakhir",
