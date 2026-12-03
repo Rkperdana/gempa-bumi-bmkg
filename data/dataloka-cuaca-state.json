@@ -17792,7 +17792,42 @@
       "marker_key": "16f4e16adef50b2a2c9c"
     }
   },
-  "pending": {},
+  "pending": {
+    "117d74b94f917ab9": {
+      "key": "117d74b94f917ab9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-03T22:07:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Airu, Kabupaten Waropen: Inggerus, Kirihi, Kabupaten Mamberamo Raya: Mamberamo Hulu. Potensi perluasan wilayah: Kabupaten Jayapura: Kaureh, Kabupaten Waropen: Waropen Bawah, Masirei, Risei Sayati, Urei Faisei, Oudate, Demba, Wonti, Soyoi Mambai, Kabupaten Mamberamo Raya: Rufaer, Mamberamo Tengah Timur, Waropen Atas, Benuki, Sawai.",
+      "region": "Papua",
+      "issued": "2026-12-03T22:07:00+09:00",
+      "effective": "2026-12-03T22:08:00+09:00",
+      "expires": "2026-12-03T23:08:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "2786d54d0c5864e2": {
+      "key": "2786d54d0c5864e2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-03T19:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Perairan: Waduk Cirata, Kabupaten Purwakarta: Waduk Jatiluhur, Sukatani, Darangdan, Wanayasa, Pasawahan, Bojong, Cibatu, Pondoksalam, Kiarapedes, Kabupaten Kuningan: Cimahi, Kabupaten Cirebon: Losari, Pabedilan, Gebang, Kabupaten Subang: Cipeunduey. Potensi perluasan wilayah: Kabupaten Cianjur: Ciranjang, Bojongpicung, Karangtengah, Mande, Sukaluyu, Cikalongkulon, Haurwangi, Kabupaten Kuningan: Subang, Ciwaru, Cibingbin, Luragung, Lebakwangi, Ciawigebang, Cidahu, Cilebak, Kalimanggis, Cibeureum, Karang Kancana, Maleber, Kabupaten Cirebon: Waled, Ciledug, Babakan, Karangsembung, Lemahabang, Susukan Lebak, Astanajapura, Pangenan, Pasaleman, Pabuaran, Karangwareng, Kabupaten Subang: Sagalaherang, Subang, Kalijati, Pabuaran, Purwadadi, Pagaden, Jalancagak, Cijambe, Cikaum, Serangpanjang, Dawuan, Pagaden Barat, Ciater, Kabupaten Purwakarta: Purwakarta, Campaka, Jatiluhur, Plered, Maniis, Tegalwaru, Babakancikao, Bungursari, Sukasari, Kabupaten Karawang: Pangkalan, Telukjambe Timur, Ciampel, Klari, Cikampek, Telukjambe Barat, Tegalwaru, Kabupaten Bandung Barat: Parongpong, Cisarua, Cikalongwetan, Cipeundeuy, Ngamprah, Cipatat, Padalarang.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-03T19:50:00+07:00",
+      "effective": "2026-12-03T20:00:00+07:00",
+      "expires": "2026-12-03T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22660,10 +22695,35 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-03T20:45:00+08:00",
       "reason": "expired"
+    },
+    "270323ff0d31d698": {
+      "region": "Jakarta",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "62f84f90e48c6747": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "174ac272685739be": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-03T20:30:00+08:00",
+      "reason": "expired"
+    },
+    "a3f8446094cf7b45": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-03T20:10:00+07:00",
+      "reason": "expired"
+    },
+    "246a2cf7edb0e8e0": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-03T20:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T13:04:40.980028+00:00",
+  "last_checked_at": "2026-12-03T13:14:42.994330+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:05:13.239187+00:00",
@@ -51033,17 +51093,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T13:04:25.591299+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-03T13:14:27.150867+00:00",
+  "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T13:04:40.980028+00:00",
-  "last_collection_at": "2026-12-03T13:04:40.980028+00:00",
+  "last_collection_attempt_at": "2026-12-03T13:14:42.994330+00:00",
+  "last_collection_at": "2026-12-03T13:14:42.994330+00:00",
   "runner_id": "47095510408",
   "active_province_count": 14,
   "status_updates": {
@@ -51142,7 +51200,9 @@
     "bd726069686ef9f20379": "berakhir",
     "4fb163fa03af86e3446e": "berakhir",
     "42a9e6734ab9c9b85fcc": "berakhir",
-    "1d3343f66d46d1daf7dc": "berakhir"
+    "1d3343f66d46d1daf7dc": "berakhir",
+    "2876e617bd5b233afe41": "berakhir",
+    "16f4e16adef50b2a2c9c": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
