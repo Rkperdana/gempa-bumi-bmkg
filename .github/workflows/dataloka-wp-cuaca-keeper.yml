@@ -2,18 +2,15 @@ name: Dataloka | Penjaga cuaca tiap 10 menit
 
 on:
   workflow_dispatch:
-  schedule:
-    # Hourly recovery trigger; concurrency prevents simultaneous publishers.
-    # Recovery requested for the evening BMKG bulletin on 2026-12-02.
-    - cron: '37 * * * *'
   push:
     branches: [main]
     paths:
       - '.github/workflows/dataloka-wp-cuaca-keeper.yml'
       - 'scripts/dataloka_wp_cuaca.py'
-      - 'scripts/dataloka_wp_gempa.py'
       - 'scripts/dataloka_cuaca_image.py'
-      - 'tests/test_dataloka_wp_cuaca.py'
+      - 'tests/test_dataloka_wp_cuaca*.py'
+      - 'scripts/save_cuaca_state.py'
+      - 'scripts/save-cuaca-state.sh'
       - 'scripts/dataloka-cuaca-keeper.sh'
       - 'scripts/run-cuaca-cycle.sh'
 
@@ -22,8 +19,7 @@ permissions:
 
 concurrency:
   group: dataloka-nowcast-only
-  # Only an explicit recovery push replaces a stalled session; routine triggers queue.
-  cancel-in-progress: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Recover stalled Dataloka nowcast keeper' }}
+  cancel-in-progress: false
 
 jobs:
   keeper:
@@ -52,10 +48,10 @@ jobs:
           python -m py_compile scripts/dataloka_wp_cuaca.py scripts/dataloka_cuaca_image.py
           for script in scripts/save-cuaca-state.sh scripts/run-cuaca-cycle.sh scripts/dataloka-cuaca-keeper.sh; do bash -n "$script" || exit 1; done
       - name: Run isolated weather tests
-        run: python -m unittest discover -s tests -p 'test_dataloka_wp_cuaca.py' -v
+        run: python -m unittest discover -s tests -p 'test_dataloka_wp_cuaca*.py' -v
       - name: Check BMKG and WordPress every 10 minutes
         id: weather
-        run: bash scripts/dataloka-cuaca-keeper.sh 34 600
+        run: bash scripts/dataloka-cuaca-keeper.sh 30 600
       - name: Queue the next keeper run
         if: ${{ !cancelled() && (steps.weather.outcome == 'success' || steps.weather.outcome == 'failure') }}
         env:

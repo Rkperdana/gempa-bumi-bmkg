@@ -129,7 +129,7 @@ class WeatherTests(unittest.TestCase):
               mock.patch.object(pub, "load_state", return_value={"alerts": {}}),
               mock.patch.object(pub, "write_state") as write):
             pub.main()
-        self.assertEqual(web.call_args_list, [mock.call(pub.NOWCAST_WEB), mock.call(missing_url)])
+        self.assertEqual(web.call_args_list, [mock.call(pub.NOWCAST_WEB), mock.call(missing_url), mock.call(covered_url)])
         queue = write.call_args.args[0]["pending"]
         self.assertEqual({entry["region"] for entry in queue.values()},
                          {"Jawa Barat", "Kepulauan Riau"})
@@ -205,7 +205,7 @@ class WeatherTests(unittest.TestCase):
                 raise pub.AlertChanged("Website bulletin changed")
             return original_save(payload, ledger, status, marker, event)
         wp.save = save
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         self.assertEqual(process([entry, other], "live", now, wp, state), 1)
         self.assertEqual(len(wp.calls), 1)
 
@@ -260,7 +260,7 @@ class WeatherTests(unittest.TestCase):
 
     def test_lifecycle_reject_expired_or_unverified(self):
         entry = example()
-        inside = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        inside = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         late = dt.datetime(2026, 11, 22, 7, 0, tzinfo=UTC)
         self.assertTrue(active(entry, inside))
         self.assertFalse(active(entry, late))
@@ -368,19 +368,19 @@ class WeatherTests(unittest.TestCase):
         wp = DummyWP()
         self.assertEqual(process([morning], "live",
             dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC), wp, state), 1)
-        # Crossing noon alone does not create a new article.
+        # Still-active warnings carry into the next period.
         self.assertEqual(process([morning], "live",
-            dt.datetime(2026, 11, 22, 5, 5, tzinfo=UTC), wp, state), 0)
+            dt.datetime(2026, 11, 22, 5, 5, tzinfo=UTC), wp, state), 1)
         self.assertEqual(process([noon], "live",
             dt.datetime(2026, 11, 22, 5, 15, tzinfo=UTC), wp, state), 1)
         self.assertEqual(process([later], "live",
             dt.datetime(2026, 11, 22, 5, 45, tzinfo=UTC), wp, state), 1)
         self.assertEqual([call[1].get("post_id") for call in wp.calls],
-                         [None, None, 124])
+                         [None, None, 124, 124])
         self.assertEqual(len(state["province_periods"]), 2)
         self.assertEqual({p["post_id"] for p in state["province_periods"].values()},
                          {123, 124})
-        self.assertEqual(wp.calls[-1][0]["content"].count("<li>"), 2)
+        self.assertEqual(wp.calls[-1][0]["content"].count("<li>"), 3)
         self.assertEqual(process([later], "live",
             dt.datetime(2026, 11, 22, 5, 50, tzinfo=UTC), wp, state), 0)
 
@@ -419,7 +419,7 @@ class WeatherTests(unittest.TestCase):
         self.assertIn("30 November 2026 pukul 00.15 WIB",
                       wp.calls[-1][0]["content"])
 
-    def test_jabodetabek_update_reuses_bot_post_and_replaces_old_cover(self):
+    def test_jabodetabek_update_preserves_existing_cover(self):
         entry = dict(example(), region="Jakarta",
                      url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261122001_alert.xml")
         wp = pub.WeatherWordPress("example", "not-a-secret")
@@ -430,8 +430,8 @@ class WeatherTests(unittest.TestCase):
               mock.patch.object(wp, "cover_image", return_value=789) as cover,
               mock.patch.object(pub.WordPress, "save", return_value={"post_id": 123}) as save):
             wp.save(article(entry), ledger, "publish", "dataloka-nowcast:old", entry)
-        cover.assert_called_once_with(entry)
-        self.assertEqual(save.call_args.args[0]["featured_media"], 789)
+        cover.assert_not_called()
+        self.assertNotIn("featured_media", save.call_args.args[0])
 
     def test_jabodetabek_update_does_not_replace_editor_cover(self):
         entry = dict(example(), region="Jakarta",
@@ -452,7 +452,7 @@ class WeatherTests(unittest.TestCase):
         draft = {"status": "draft", "featured_media": 0, "tags": [7]}
         with (
             mock.patch.object(wp, "by_id", return_value=draft),
-            mock.patch.object(pub.WordPress, "call") as write,
+            mock.patch.object(pub.WeatherWordPress, "request") as write,
         ):
             with self.assertRaisesRegex(RuntimeError, "featured image missing"):
                 wp.call("POST", "posts/123", payload={"status": "publish"})
@@ -463,7 +463,7 @@ class WeatherTests(unittest.TestCase):
         draft = {"status": "draft", "featured_media": 901, "tags": [3]}
         with (
             mock.patch.object(wp, "by_id", return_value=draft),
-            mock.patch.object(pub.WordPress, "call", return_value={
+            mock.patch.object(pub.WeatherWordPress, "request", return_value={
                 "id": 123, "status": "publish"}) as write,
             mock.patch.object(wp, "resolve_tags") as resolve,
         ):
@@ -482,7 +482,7 @@ class WeatherTests(unittest.TestCase):
         verified = {"id": 123, "content": {"raw": content}, "tags": [3, 9]}
         with (
             mock.patch.object(wp, "by_id", side_effect=[post, verified]),
-            mock.patch.object(pub.WordPress, "call", side_effect=[
+            mock.patch.object(pub.WeatherWordPress, "request", side_effect=[
                 [{"id": 7, "name": "Featured", "slug": "featured"}],
                 {"id": 123},
             ]) as call,
@@ -498,7 +498,7 @@ class WeatherTests(unittest.TestCase):
                 "tags": [3, 7]}
         with (
             mock.patch.object(wp, "by_id", return_value=post),
-            mock.patch.object(pub.WordPress, "call") as call,
+            mock.patch.object(pub.WeatherWordPress, "request") as call,
         ):
             with self.assertRaises(pub.EditorialConflict):
                 wp.remove_featured_tag(123, marker, "digest-from-ledger")
@@ -516,7 +516,7 @@ class WeatherTests(unittest.TestCase):
             },
         }}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         self.assertEqual(process([entry], "live", now, wp, state), 0)
         self.assertEqual(wp.calls, [])
 
@@ -612,7 +612,7 @@ class WeatherTests(unittest.TestCase):
     def test_cap_transport_id_change_does_not_change_verified_warning(self):
         original = example()
         changed_id = dict(original, identifier="new transport identifier")
-        self.assertNotEqual(fingerprint(original), fingerprint(changed_id))
+        self.assertEqual(fingerprint(original), fingerprint(changed_id))
         self.assertEqual(pub.verification_fingerprint(original),
                          pub.verification_fingerprint(changed_id))
         self.assertNotEqual(pub.verification_fingerprint(original),
@@ -666,7 +666,7 @@ class WeatherTests(unittest.TestCase):
             "content": {"raw": payload["content"]},
         }
         with (
-            mock.patch.object(pub.WordPress, "call", side_effect=RuntimeError(
+            mock.patch.object(pub.WeatherWordPress, "request", side_effect=RuntimeError(
                 "WordPress network error on POST posts: TimeoutError")),
             mock.patch.object(wp, "by_slug", return_value=draft) as lookup,
         ):
@@ -688,7 +688,7 @@ class WeatherTests(unittest.TestCase):
             "content": {"raw": "unrelated article"},
         }
         with (
-            mock.patch.object(pub.WordPress, "call", side_effect=RuntimeError(
+            mock.patch.object(pub.WeatherWordPress, "request", side_effect=RuntimeError(
                 "WordPress network error on POST posts: TimeoutError")),
             mock.patch.object(wp, "by_slug", return_value=draft),
         ):
@@ -699,9 +699,10 @@ class WeatherTests(unittest.TestCase):
                     "content": payload["content"],
                 })
 
+    @mock.patch.object(pub, "MAX_ALERTS_PER_RUN", 5)
     def test_five_regions_then_resume_older_active_warning(self):
         first = example()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         entries = [dict(first, key=str(i), identifier=f"warning{i}", region=region,
                         issued=(now - dt.timedelta(minutes=100)).isoformat())
                    for i, region in enumerate(["Bali", "Bali", "Jawa Barat",
@@ -723,7 +724,7 @@ class WeatherTests(unittest.TestCase):
         first = example()
         second = dict(first, key="second", identifier="other")
         state = {"version": 1, "alerts": {}}
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         pub.collect([first, second], state, now)
         pub.collect([first], state, now, cancelled={first["identifier"]})
         self.assertFalse(state["pending"])
@@ -732,7 +733,7 @@ class WeatherTests(unittest.TestCase):
 
     def test_editorial_conflict_retries_and_clears_only_on_success(self):
         entry = example()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         state = {"version": 1, "alerts": {}}
         wp = DummyWP()
         with mock.patch.object(wp, "save", side_effect=pub.EditorialConflict("editor changed title")):
@@ -750,7 +751,7 @@ class WeatherTests(unittest.TestCase):
 
     def test_legacy_editorial_conflict_is_requeued_while_active(self):
         entry = example()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         key = entry["key"]
         state = {"version": 1, "alerts": {}, "skipped": {key: {
             "region": entry["region"], "expires": entry["expires"],
@@ -766,7 +767,7 @@ class WeatherTests(unittest.TestCase):
         first = example()
         second = dict(first, key="1234567890abcdef", identifier="ANOTHER")
         state = {"version": 1, "alerts": {}}
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         class FailWP:
             calls = 0
             def save(self, *args, **kwargs):
@@ -841,7 +842,7 @@ class WeatherTests(unittest.TestCase):
         entry = example()
         state = {"version": 1, "alerts": {}}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         self.assertEqual(process([entry], "live", now, wp, state), 1)
         self.assertEqual(process([entry], "live", now, wp, state), 0)
         self.assertEqual(len(wp.calls), 1)
@@ -859,7 +860,7 @@ class WeatherTests(unittest.TestCase):
                       effective="2026-11-22T11:35:00+07:00")
         state = {"version": 1, "alerts": {}}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         self.assertEqual(process([first], "live", now, wp, state), 1)
         self.assertEqual(process([second], "live", now, wp, state), 1)
         self.assertEqual(len(wp.calls), 2)
@@ -872,10 +873,10 @@ class WeatherTests(unittest.TestCase):
         first = example()
         second = dict(first, key="new-event", identifier="NEW-EVENT",
                       event="Angin Kencang",
-                      issued="2026-11-22T11:30:00+07:00")
+                      issued="2026-11-22T11:30:00+07:00", expires="2026-11-22T13:30:00+07:00")
         state = {"version": 1, "alerts": {}}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         process([first], "live", now, wp, state)
         process([second], "live", now, wp, state)
         self.assertEqual(wp.calls[-1][1]["post_id"], 123)
@@ -888,10 +889,10 @@ class WeatherTests(unittest.TestCase):
         first = dict(example(), region="Jakarta",
                      url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261122001_alert.xml")
         next_warning = dict(first, key="second-cjk", identifier="ANOTHER",
-                            issued="2026-11-22T11:30:00+07:00")
+                            issued="2026-11-22T11:30:00+07:00", expires="2026-11-22T13:30:00+07:00")
         state = {"version": 1, "alerts": {}}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         process([first], "live", now, wp, state)
         process([next_warning], "live", now, wp, state)
         self.assertEqual(wp.calls[-1][1]["post_id"], 123)
@@ -910,7 +911,7 @@ class WeatherTests(unittest.TestCase):
         state = {"version": 1, "alerts": {entry["key"]: old},
                  "province_days": {old_key: dict(old, region=entry["region"])}}
         wp = DummyWP()
-        now = dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC)
+        now = dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC)
         self.assertEqual(process([entry], "live", now, wp, state), 0)
         self.assertFalse(wp.calls)
         self.assertFalse(state["province_periods"])
@@ -928,7 +929,7 @@ class WeatherTests(unittest.TestCase):
                  "province_days": {daily_key: dict(daily, region=old["region"])}}
         wp = DummyWP()
         self.assertEqual(process([old, fresh], "live",
-            dt.datetime(2026, 11, 22, 5, 0, tzinfo=UTC), wp, state), 1)
+            dt.datetime(2026, 11, 22, 4, 30, tzinfo=UTC), wp, state), 1)
         self.assertFalse(wp.calls[0][1].get("post_id"))
         self.assertEqual(state["province_days"][daily_key]["post_id"], 900)
         self.assertEqual(len(state["province_periods"]), 1)

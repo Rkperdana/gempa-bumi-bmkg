@@ -35,7 +35,7 @@ MONTHS = ("Januari", "Februari", "Maret", "April", "Mei", "Juni",
 WEEKDAYS = ("Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu")
 MARKER = "dataloka-nowcast:"
 EDITORIAL_VERSION = 5  # One article per province, local date, and time period
-MAX_ALERTS_PER_RUN = 5
+MAX_ALERTS_PER_RUN = min(20, max(1, int(os.getenv("CUACA_MAX_ALERTS", "20"))))
 _last_request = 0.0
 MAX_BYTES = 600_000
 
@@ -275,19 +275,29 @@ def media_copy(entry):
     }
 
 
+def normalized_description(value):
+    value = " ".join(html.unescape(str(value)).casefold().split())
+    # Sort only explicit comma-separated area lists, retaining each district's
+    # association and the affected/expansion boundary.
+    def areas(match):
+        names = re.split(r",\s*(?:dan\s+)?|\s+dan\s+", match.group(2))
+        return match.group(1) + ", ".join(sorted(set(n.strip() for n in names if n.strip())))
+    value = re.sub(r"(khususnya di\s+)(.+?)(?=\.\s+kondisi ini)", areas, value)
+    value = re.sub(r"((?:kabupaten|kota)\s+[^:;.]+:\s*)([^:;.]+?)(?=\s+(?:kabupaten|kota)\s+[^:;.]+:|[.;]|$)", areas, value)
+    return value
+
+
 def fingerprint(entry):
-    keep = ("identifier", "event", "headline", "description", "region",
-            "issued", "effective", "expires", "severity", "urgency", "certainty")
-    return hash_value(json.dumps({x: entry[x] for x in keep},
-                                 sort_keys=True, ensure_ascii=False))
+    facts = {k: normalized_description(entry.get(k, ""))
+             for k in ("event", "description", "severity", "urgency", "certainty")}
+    facts["region"] = canonical_province(entry)
+    for key in ("effective", "expires"):
+        facts[key] = instant(entry[key]).astimezone(UTC).isoformat()
+    return hash_value(json.dumps(facts, sort_keys=True, ensure_ascii=False))
 
 
 def verification_fingerprint(entry):
-    """Ignore CAP transport identifier churn, but never ignore changed warning facts."""
-    keep = ("event", "headline", "description", "region", "issued", "effective",
-            "expires", "severity", "urgency", "certainty")
-    return hash_value(json.dumps({x: entry[x] for x in keep},
-                                 sort_keys=True, ensure_ascii=False))
+    return fingerprint(entry)
 
 
 def province_day_key(entry):
@@ -307,9 +317,21 @@ def canonical_province(entry):
         "di yogyakarta": "diy", "d.i. yogyakarta": "diy",
         "daerah istimewa yogyakarta": "diy",
         "ntb": "nusa tenggara barat", "ntt": "nusa tenggara timur",
-        "babel": "kepulauan bangka belitung",
+        "babel": "kep. bangka belitung",
+        "kep bangka belitung": "kep. bangka belitung",
     }
     return aliases.get(province, province)
+
+
+def province_zone(entry):
+    name = canonical_province(entry)
+    if name.startswith("papua") or name in ("maluku", "maluku utara"):
+        return dt.timezone(dt.timedelta(hours=9))
+    if name.startswith("sulawesi") or name in (
+            "bali", "nusa tenggara barat", "nusa tenggara timur", "gorontalo",
+            "kalimantan utara", "kalimantan timur", "kalimantan selatan"):
+        return dt.timezone(dt.timedelta(hours=8))
+    return WIB
 
 
 def period_details(entry):
@@ -317,7 +339,7 @@ def period_details(entry):
     issued = instant(entry.get("edition_at", entry["issued"]))
     if issued.utcoffset() not in (dt.timedelta(hours=7), dt.timedelta(hours=8),
                                   dt.timedelta(hours=9)):
-        issued = issued.astimezone(WIB)
+        issued = issued.astimezone(province_zone(entry))
     hour = issued.hour
     if hour < 6:
         return (issued.date() - dt.timedelta(days=1), "Malam")
@@ -331,20 +353,19 @@ def period_details(entry):
 
 
 def morning_handoff(entry, now):
-    """Carry a still-active overnight warning into a separate morning edition."""
+    """Carry active warnings across every local period boundary."""
     issued = instant(entry["issued"])
     zone = issued.tzinfo if issued.utcoffset() in (
-        dt.timedelta(hours=7), dt.timedelta(hours=8), dt.timedelta(hours=9)) else WIB
+        dt.timedelta(hours=7), dt.timedelta(hours=8), dt.timedelta(hours=9)) else province_zone(entry)
     local = now.astimezone(zone)
-    if not (6 <= local.hour < 12 and active(entry, now)
-            and instant(entry["effective"]) <= now
-            and period_details(entry) == (local.date() - dt.timedelta(days=1), "Malam")):
+    current_day, current_period = period_details(dict(entry, edition_at=local.isoformat()))
+    if (not active(entry, now) or instant(entry["effective"]) > now
+            or period_details(entry) == (current_day, current_period)):
         return entry
-    edition = local.replace(hour=6, minute=0, second=0, microsecond=0)
-    # BMKG may rotate CAP identifiers for the same bulletin URL; the morning
-    # edition key remains stable without changing the original CAP facts.
+    hour = {"Pagi": 6, "Siang": 12, "Sore": 15, "Malam": 18}[current_period]
+    edition = dt.datetime.combine(current_day, dt.time(hour), zone)
     key = hashlib.sha256(
-        f"morning|{entry['url']}|{local.date().isoformat()}".encode("utf-8")
+        f"period|{canonical_province(entry)}|{edition.isoformat()}|{entry['key']}".encode()
     ).hexdigest()[:16]
     return dict(entry, key=key, edition_at=edition.isoformat())
 
@@ -390,7 +411,7 @@ def article(entries, marker_key=None):
 
     if latest.get("edition_at"):
         lead_time = (f"yang masih berlaku pada {WEEKDAYS[period_day.weekday()]} "
-                     f"({period_day:%d/%m/%Y}) pagi, berdasarkan peringatan "
+                     f"({period_day:%d/%m/%Y}) {period.lower()}, berdasarkan peringatan "
                      f"yang diterbitkan {dated_time_label(latest['issued'])}")
     elif issued_at.date() != period_day:
         lead_time = (f"pada {WEEKDAYS[issued_at.weekday()]} dini hari "
@@ -446,14 +467,15 @@ def article(entries, marker_key=None):
         f'dan Geofisika (BMKG) mengeluarkan peringatan dini cuaca {clean_region} '
         f'{lead_time}. {clean_phenomenon} berpotensi terjadi di sejumlah wilayah '
         f'hingga {end_detail}.</p>'
-        f'<p>Berdasarkan pembaruan informasi BMKG pada pukul {issued}, '
+        f'<p><strong>Pembaruan terakhir BMKG: {issued}.</strong> '
         f'peringatan tersebut berlaku mulai pukul {start} hingga {end_detail}.</p>'
         f'{area_heading}{area_body}'
         f'{area_note}'
         f'{impact_html}{advice_html}'
         f'<h2>Masa Berlaku Peringatan Dini Cuaca BMKG</h2>'
         f'<p>Berdasarkan informasi terbaru BMKG, peringatan untuk {clean_region} '
-        f'berlaku hingga {dated_time_label(latest["expires"])}.</p>'
+        f'berlaku hingga {dated_time_label(latest["expires"])} '
+        f'(setara {time_label(expires_at.astimezone(WIB).isoformat())}).</p>'
         f'<p>Peringatan dini cuaca memiliki masa berlaku terbatas dan dapat '
         f'berubah mengikuti perkembangan kondisi atmosfer. Pembaca dapat '
         f'memantau pembaruan melalui kanal resmi BMKG.</p>'
@@ -492,16 +514,10 @@ def article(entries, marker_key=None):
 class WeatherWordPress(WordPress):
     """Require a featured *image*, but do not require the Featured *tag*."""
 
-    def save(self, payload, ledger, status, marker, event=None):
-        if (event and display_region(event) != event["region"]
-                and ledger.get("post_id") and ledger.get("last_wp_digest")):
-            post = self.by_id(ledger["post_id"])
-            if (hash_value(post.get("content", {}).get("raw", ""))
-                    == ledger["last_wp_digest"]
-                    and int(post.get("featured_media") or 0)
-                    == int(ledger.get("media_id") or 0)):
-                payload = dict(payload, featured_media=self.cover_image(event))
-        return super().save(payload, ledger, status, marker, event=event)
+    @staticmethod
+    def _mapping(post, payload):
+        return {**WordPress._mapping(post, payload), "link": post.get("link"),
+                "published_at": post.get("date_gmt"), "modified_at": post.get("modified_gmt")}
 
     def call(self, method, route, params=None, payload=None):
         # The parent publisher creates a draft, verifies Yoast and then switches
@@ -517,7 +533,7 @@ class WeatherWordPress(WordPress):
                 and getattr(self, "current_alert", None)):
             verify_current(self.current_alert)
         try:
-            return super().call(method, route, params=params, payload=payload)
+            return self.request(method, route, params=params, payload=payload)
         except RuntimeError as exc:
             # A POST is not safe to retry: WordPress may have committed the
             # draft before the client timed out. Query its stable slug instead.
@@ -535,6 +551,41 @@ class WeatherWordPress(WordPress):
                               flush=True)
                         return found
             raise
+
+    def request(self, method, route, params=None, payload=None):
+        """Serial, bounded reads; writes are never retried without reconciliation."""
+        import urllib.error
+        from email.utils import parsedate_to_datetime
+        url = "https://dataloka.id/wp-json/wp/v2/" + route
+        if params:
+            url += "?" + urllib.parse.urlencode(params)
+        data = None if payload is None else json.dumps(payload, ensure_ascii=False).encode()
+        req = urllib.request.Request(url, data=data, method=method, headers={
+            "Authorization": self.authorization, "Accept": "application/json",
+            "Content-Type": "application/json; charset=utf-8", "User-Agent": "Dataloka-BMKG/1.0"})
+        for attempt in range(2 if method == "GET" else 1):
+            time.sleep(max(0, 1.0 - (time.monotonic() - getattr(self, "last_request", 0))))
+            self.last_request = time.monotonic()
+            try:
+                with urllib.request.urlopen(req, timeout=45 if method == "GET" else 35) as response:
+                    return json.loads(response.read(1_000_000).decode())
+            except urllib.error.HTTPError as exc:
+                if exc.code in (429, 502, 503, 504, 522):
+                    delay = 60
+                    retry = exc.headers.get("Retry-After", "") if exc.headers else ""
+                    try:
+                        delay = max(delay, float(retry) if retry.isdigit() else
+                                    (parsedate_to_datetime(retry) - dt.datetime.now(UTC)).total_seconds())
+                    except (ValueError, TypeError, OverflowError):
+                        pass
+                    self.retry_after = delay
+                    # Stop the cycle instead of sleeping while holding the publisher.
+                    raise RuntimeError(f"WordPress returned HTTP {exc.code} on {method} {route}") from None
+                raise RuntimeError(f"WordPress returned HTTP {exc.code} on {method} {route}") from None
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                if method != "GET" or attempt == 1:
+                    raise RuntimeError(f"WordPress network error on {method} {route}: {type(exc).__name__}") from None
+                time.sleep(2 ** (attempt + 1))
 
     def remove_featured_tag(self, post_id, marker, expected_digest):
         """Remove only the Featured taxonomy tag from a verified bot-owned post.
@@ -792,18 +843,19 @@ def collect_web_fallback(entries, state, now, failed):
         failed.extend(e["url"] for e in state.get("pending", {}).values()
                       if e.get("source") == "bmkg-website")
         return False
-    covered = {canonical_province(e) for e in entries if active(e, now)}
+    state["website_checked_at"] = now.isoformat()
+    state["website_active_count"] = sum(start <= now < end for _, start, end in listing.values())
     for url, row in listing.items():
         region, start, end = row
-        if not start <= now < end or canonical_province({"region": region}) in covered:
+        if not start <= now < end:
             continue
         try:
             entry = parse_web_alert(fetch_web(url), url, row, dt.datetime.now(UTC))
-            existing = state.get("province_periods", {}).get(province_period_key(entry), {})
-            # Do not republish an already-covered CAP period from a different source.
-            if existing.get("post_id") and any(x.get("source") != "bmkg-website"
-                                                for x in existing.get("entries", [])):
+            matching = [e for e in entries if canonical_province(e) == canonical_province(entry)
+                        and active(e, now)]
+            if matching and max(instant(e["issued"]) for e in matching) >= instant(entry["issued"]):
                 continue
+            entries[:] = [e for e in entries if canonical_province(e) != canonical_province(entry)]
             entries.append(entry)
             print(f"BMKG website fallback: {region} until {entry['expires']}", flush=True)
         except (ValueError, KeyError, OSError, RuntimeError) as exc:
@@ -954,12 +1006,19 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
             del pending[key]
     for key, entry in newest.items():
         old = state["alerts"].get(key, {})
+        period_record = state.get("province_periods", {}).get(province_period_key(entry), {})
+        prior_entries = period_record.get("entries", [])
+        latest_prior = max(prior_entries, key=lambda e: instant(e["issued"]), default=None)
+        unchanged_period = (period_record.get("status") == "publish" and latest_prior
+                            and fingerprint(latest_prior) == fingerprint(entry))
         if key in cancelled_keys or entry["identifier"] in cancelled:
             history[key] = {"region": entry["region"], "expires": entry["expires"], "reason": "cancelled"}
             pending.pop(key, None)
         elif not active(entry, now):
             history[key] = {"region": entry["region"], "expires": entry["expires"],
                             "reason": "expired" if instant(entry["expires"]) <= now else "inactive"}
+            pending.pop(key, None)
+        elif unchanged_period:
             pending.pop(key, None)
         elif (old.get("fingerprint") == fingerprint(entry)
               and (old.get("post_id") or old.get("editorial_version") in (2, 3, 4, 5))):
@@ -975,7 +1034,19 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
             if (history.get(key, {}).get("reason") != "editorial conflict"
                     or history[key].get("fingerprint") != fingerprint(entry)):
                 history.pop(key, None)
-    state["unread_urls"] = sorted(failed_urls)
+    state["last_collection_at"] = now.isoformat()
+    state["runner_id"] = os.getenv("GITHUB_RUN_ID", "local")
+    state["active_province_count"] = len({canonical_province(e) for e in newest.values() if active(e, now)})
+    state["unread_urls"] = sorted(set(failed_urls))
+    for group, record in state.get("province_periods", {}).items():
+        prior = record.get("entries", [])
+        if not prior or record.get("status") != "publish" or record.get("expiry_noted"):
+            continue
+        latest = max(prior, key=lambda e: instant(e["issued"]))
+        expired = instant(latest["expires"]) <= now
+        revoked = latest["identifier"] in cancelled or latest["key"] in cancelled_keys
+        if (expired or revoked) and now - instant(latest["expires"]) < dt.timedelta(hours=24):
+            state.setdefault("status_updates", {})[group] = "dicabut oleh BMKG" if revoked else "berakhir"
     if not failed_urls:
         state["last_checked_at"] = now.isoformat()
 
@@ -1096,6 +1167,9 @@ def process(entries, mode, now=None, wp=None, state=None):
     if entries is not None:
         collect(entries, state, clock())
     pending = state.setdefault("pending", {})
+    if state.get("publish_retry_at") and instant(state["publish_retry_at"]) > clock():
+        print("WordPress cooldown active; queue retained")
+        return 0
     province_periods = state.setdefault("province_periods", {})
     last_served = state.setdefault("last_served", {})
     candidates = [e for e in pending.values() if e["url"] not in state.get("unread_urls", [])]
@@ -1106,10 +1180,12 @@ def process(entries, mode, now=None, wp=None, state=None):
     served = {}
     updated = 0
     failures = []
-    while groups and updated < MAX_ALERTS_PER_RUN:
+    deadline = time.monotonic() + 480
+    while groups and updated < MAX_ALERTS_PER_RUN and time.monotonic() < deadline:
         group_key, group_entries = min(
             groups,
             key=lambda item: (
+                bool(province_periods.get(item[0], {}).get("post_id")),
                 served.get(item[1][0]["region"], 0),
                 min(instant(e["expires"]) for e in item[1]),
                 last_served.get(item[1][0]["region"], ""),
@@ -1191,6 +1267,15 @@ def process(entries, mode, now=None, wp=None, state=None):
                             if subprocess.run(["bash", "scripts/save-cuaca-state.sh"],
                                               cwd=ROOT).returncode:
                                 raise RuntimeError("Cannot persist draft intent; no WordPress write attempted")
+                            persisted = load_state()
+                            # Preserve live dictionary references while importing all
+                            # remote records acknowledged by the state saver.
+                            for name, value in persisted.items():
+                                if isinstance(value, dict) and isinstance(state.get(name), dict):
+                                    state[name].clear()
+                                    state[name].update(value)
+                                else:
+                                    state[name] = value
                 if old.get("post_id"):
                     mapping = save_existing_weather_period(
                         wp, payload, old, state, group_key, marker_key, article_entry, checkpoint)
@@ -1232,6 +1317,14 @@ def process(entries, mode, now=None, wp=None, state=None):
                 record["marker_key"] = marker_key
                 state["alerts"][item["key"]] = record
                 state.setdefault("skipped", {}).pop(item["key"], None)
+            state["publish_failures"] = 0
+            state.pop("publish_retry_at", None)
+            metrics = state.setdefault("publication_totals", {"created": 0, "updated": 0})
+            metrics["updated" if old.get("post_id") else "created"] += 1
+            state["last_publication_at"] = clock().isoformat()
+            state["last_publication_post_id"] = mapping["post_id"]
+            print(f"VERIFIED PUBLISHED post_id={mapping['post_id']} status={mapping['status']} "
+                  f"url={mapping.get('link')} media_id={mapping.get('media_id')}", flush=True)
             last_served[region] = clock().isoformat()
             if persistent:
                 write_state(state)
@@ -1268,14 +1361,73 @@ def process(entries, mode, now=None, wp=None, state=None):
             print(f"ERROR: failed to publish weather alert {entry['key']}: {exc}",
                   file=sys.stderr)
             failures.append(entry["key"])
+            attempts = state.get("publish_failures", 0) + 1
+            state["publish_failures"] = attempts
+            delay = max(min(60 * 2 ** min(attempts - 1, 6), 3600), getattr(wp, "retry_after", 0))
+            state["publish_retry_at"] = (clock() + dt.timedelta(seconds=delay)).isoformat()
             # Avoid flooding WordPress after the first failed write.
             break
+    if persistent:
+        write_state(state)
+    state["last_publish_cycle_at"] = clock().isoformat()
+    state["last_publish_cycle"] = {"processed": updated, "pending": len(pending), "failures": failures}
     if persistent:
         write_state(state)
     print(f"Queue: {len(pending)} pending, {updated} province-period article(s) processed")
     if failures:
         raise RuntimeError(f"Failed live weather alerts: {','.join(failures)}")
     return updated
+
+def process_status_updates(wp, state, checkpoint, now=None, maximum=2):
+    """Annotate recent expired/revoked bot posts once; preserve editorial edits."""
+    now = now or dt.datetime.now(UTC)
+    if state.get("pending") or (state.get("publish_retry_at") and instant(state["publish_retry_at"]) > now):
+        return 0
+    count = 0
+    for group, reason in list(state.get("status_updates", {}).items())[:maximum]:
+        old = state["province_periods"].get(group, {})
+        if not old.get("post_id") or old.get("expiry_noted"):
+            state["status_updates"].pop(group, None)
+            continue
+        entries = old["entries"]
+        entry = max(entries, key=lambda e: instant(e["issued"]))
+        if reason == "berakhir" and instant(entry["expires"]) > now:
+            state["status_updates"].pop(group, None)
+            continue
+        marker = old.get("marker_key", group)
+        payload = article(entries, marker)
+        # Use the actual previous body only when its ownership digest matches.
+        post = wp.by_id(old["post_id"])
+        raw = post.get("content", {}).get("raw", "")
+        if hash_value(raw) != old.get("last_wp_digest"):
+            state.setdefault("status_conflicts", {})[group] = "manual body edit"
+            state["status_updates"].pop(group, None)
+            continue
+        payload["content"] = (f'<p><strong>Status peringatan: masa berlaku telah {reason}.</strong> '
+                              f'Diperbarui {dated_time_label(now.astimezone(WIB).isoformat())}.</p>' + raw)
+        if html.unescape(post["title"]["raw"]) != html.unescape(payload["title"]):
+            state.setdefault("status_conflicts", {})[group] = "manual title edit"
+            state["status_updates"].pop(group, None)
+            continue
+        payload["title"] = post["title"]["raw"]
+        payload["slug"] = post["slug"]
+        # Never change SEO for an expiry annotation.
+        payload["yoast_meta"] = {k: post["meta"][k] for k in payload["yoast_meta"]}
+        wp.current_alert = None
+        try:
+            mapping = save_existing_weather_period(wp, payload, old, state, group, marker, entry, checkpoint)
+        except EditorialConflict as exc:
+            state.setdefault("status_conflicts", {})[group] = str(exc)
+            state["status_updates"].pop(group, None)
+            continue
+        state["province_periods"][group].update(mapping, expiry_noted=reason)
+        state["draft_intents"].pop(group, None)
+        state["status_updates"].pop(group, None)
+        state["last_publication_at"] = now.isoformat()
+        count += 1
+        checkpoint()
+    return count
+
 
 def cleanup_existing_featured(wp, state=None):
     """Gradually remove Featured from old, unmodified, bot-owned weather posts.
@@ -1385,8 +1537,12 @@ def main():
     if args.mode in ("live", "publish-queue") and os.environ.get("BMKG_NOWCAST_AUTHORIZED") != "true":
         raise RuntimeError("BMKG written authorization not confirmed for live WordPress publication")
     if args.mode != "publish-queue":
-        raw_rss = fetch_rss()
-        items = {item["url"]: item for item in parse_rss(raw_rss)}
+        try:
+            raw_rss = fetch_rss()
+            items = {item["url"]: item for item in parse_rss(raw_rss)}
+        except (OSError, RuntimeError, ValueError, ET.ParseError) as exc:
+            print(f"WARNING: RSS unavailable; checking official website: {exc}", file=sys.stderr)
+            items = {}
         urls = list(items)
         entries, failed, cancelled, missing = [], [], set(), []
         for url in urls:
@@ -1409,6 +1565,10 @@ def main():
         # verifies list/detail agreement and keeps CAP as the preferred source.
         if not collect_web_fallback(entries, state, now, failed):
             collect_regional_recovery(entries, state, now, failed, missing)
+        state["source_errors"] = list(failed)
+        web_regions = {canonical_province(e) for e in entries if e.get("source") == "bmkg-website" and active(e, now)}
+        failed = [url for url in failed if canonical_province({"region":
+                  items.get(url, {}).get("title", "").rsplit(" di ", 1)[-1]}) not in web_regions]
         collect(entries, state, dt.datetime.now(UTC), failed, cancelled)
         print(f"BMKG: {len(urls)} URLs, {len(entries)} parsed, {len(failed)} unread, "
               f"{len(state['pending'])} queued")
@@ -1423,9 +1583,15 @@ def main():
     wp = WeatherWordPress(os.getenv("WP_USERNAME"), os.getenv("WP_APP_PASSWORD"))
     count = process(None, "live", wp=wp)
     # Historical maintenance is deliberately excluded from the real-time path.
+    state = load_state()
+    def checkpoint_status():
+        write_state(state)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            import subprocess
+            subprocess.run(["bash", "scripts/save-cuaca-state.sh"], cwd=ROOT, check=True)
+    process_status_updates(wp, state, checkpoint_status)
+    write_state(state)
     print(f"{count} weather alerts processed in {args.mode} mode")
-    if args.mode == "publish-queue" and count == 0:
-        repair_today_website_covers(wp)
 
 
 if __name__ == "__main__":

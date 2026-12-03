@@ -1,0 +1,26 @@
+name: Dataloka | Watchdog peringatan dini
+on:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: dataloka-nowcast-watchdog
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: vars.BMKG_NOWCAST_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python scripts/cuaca_watchdog.py
+        env:
+          GH_TOKEN: ${{ github.token }}

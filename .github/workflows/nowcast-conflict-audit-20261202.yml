@@ -1,14 +1,12 @@
 name: Dataloka | Pemulihan draf cuaca 11762
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/nowcast-conflict-audit-20261202.yml']
   workflow_dispatch:
+
 permissions:
   contents: read
 concurrency:
   group: dataloka-nowcast-only
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   recover:
     runs-on: ubuntu-latest
