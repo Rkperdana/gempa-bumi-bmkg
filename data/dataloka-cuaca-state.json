@@ -15567,7 +15567,56 @@
       "marker_key": "5b10ad55ab8e83529fea"
     }
   },
-  "pending": {},
+  "pending": {
+    "833ccd14d4c15152": {
+      "key": "833ccd14d4c15152",
+      "identifier": "2.49.0.1.360.0.2026.12.03.04.35.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:40 WIB di sebagian wilayah Jawa Timur, khususnya di MANDING, SANGKAPURA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:40 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-03T11:30:00+07:00",
+      "effective": "2026-12-03T11:40:00+07:00",
+      "expires": "2026-12-03T14:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "1dae92b30689798c": {
+      "key": "1dae92b30689798c",
+      "identifier": "2.49.0.1.360.0.2026.12.03.05.75.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:26 WITA di sebagian wilayah Gorontalo, khususnya di BILUHU, BONE, MOOTILANGO, PULUBALA, TALUDITI, TILAMUTA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:05 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-03T12:14:00+08:00",
+      "effective": "2026-12-03T12:26:00+08:00",
+      "expires": "2026-12-03T15:05:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "39cddb6583c0705a": {
+      "key": "39cddb6583c0705a",
+      "identifier": "2.49.0.1.360.0.2026.12.03.05.63.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:47 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ANJIR MUARA, ANJIR PASAR, ARANIO, BAJUIN, BAKUMPAI, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BARAMBAI, BATU AMPAR, BELAWANG, BERUNTUNG BARU, CANDI LARAS UTARA, CERBON, GAMBUT, HAMPANG, JEJANGKIT, JORONG, KARANG INTAN, KELUMPANG UTARA, KINTAP, KURANJI, KUSAN HILIR, KUSAN HULU, LIANG ANGGANG, MANDASTANA, MARABAHAN, MEKARSARI, PAMUKAN SELATAN, PANYIPATAN, PELAIHARI, PULAULAUT TENGAH, PULAULAUT TIMUR, PULAUSEBUKU, RANTAU BADAUH, SAMPANAHAN, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN, TATAH MAKMUR, WANARAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 14:30 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-03T11:35:00+08:00",
+      "effective": "2026-12-03T11:47:00+08:00",
+      "expires": "2026-12-03T14:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -20191,22 +20240,31 @@
       "expires": "2026-12-03T14:30:00+08:00",
       "reason": "withdrawn"
     },
-    "39cddb6583c0705a": {
-      "region": "Kalimantan Selatan",
-      "expires": "2026-12-03T14:30:00+08:00",
-      "reason": "withdrawn"
-    },
     "e586171f8c870534": {
       "region": "Kalimantan Tengah",
       "expires": "2026-12-03T12:40:00+07:00",
       "reason": "expired"
+    },
+    "8caa9538b17ede17": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-03T14:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261203001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261203002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261203001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203002_alert.xml"
   ],
   "last_checked_at": "2026-12-03T04:42:21.678793+00:00",
