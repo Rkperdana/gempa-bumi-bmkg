@@ -17537,6 +17537,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "ef55edffa3d781d2": {
+      "key": "ef55edffa3d781d2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-03T18:12:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Jakarta Timur: Ciracas, Kabupaten Bogor: Gunung Putri, Jonggol, Cariu, Sukamakmur, Bojong Gede, Ciseeng, Tanjungsari, Kabupaten Bekasi: Cibarusah, Kota Bekasi: Jati Sempurna, Kota Depok: Pancoran Mas, Cimanggis, Sukmajaya, Cipayung, Cilodong, Tapos. Potensi perluasan wilayah: Kota Jakarta Selatan: Pasar Minggu, Cilandak, Jagakarsa, Kota Jakarta Timur: Kramatjati, Pasar Rebo, Makasar, Cipayung, Kabupaten Bogor: Cibinong, Citeureup, Sukaraja, Babakan Madang, Cileungsi, Parung, Gunung Sindur, Kemang, Rumpin, Jasinga, Parung Panjang, Cigudeg, Tenjo, Klapanunggal, Ranca Bungur, Tajurhalang, Kabupaten Bekasi: Cikarang Barat, Setu, Cikarang Selatan, Cikarang Pusat, Serang Baru, Bojongmangu, Kota Bekasi: Rawa Lumbu, Bantar Gebang, Jatiasih, Mustika Jaya, Pondok Melati, Kota Depok: Sawangan, Limo, Beji, Cinere, Bojongsari, Kabupaten Tangerang: Cisauk, Kota Tangerang Selatan: Serpong, Ciputat, Ciputat Timur, Pamulang, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-03T18:12:00+07:00",
+      "effective": "2026-12-03T18:15:00+07:00",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "299bb41e1584376c": {
+      "key": "299bb41e1584376c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-03T18:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Pelabuhanratu, Simpenan, Kabupaten Cianjur: Cianjur, Bojongpicung, Karangtengah, Mande, Sukaluyu, Cugenang, Sukaresmi, Kabupaten Subang: Cipeunduey, Kabupaten Karawang: Pangkalan, Tegalwaru, Kabupaten Bandung Barat: Sindangkerta. Potensi perluasan wilayah: Kabupaten Sukabumi: Cikakak, Bantargadung, Cikidang, Lengkong, Warung Kiara, Kabupaten Cianjur: Warungkondang, Cibeber, Cilaku, Ciranjang, Pacet, Cikalongkulon, Gekbrong, Cipanas, Haurwangi, Kabupaten Bandung: Ciwidey, Rancabali, Kabupaten Subang: Sagalaherang, Kalijati, Serangpanjang, Dawuan, Kabupaten Purwakarta: Purwakarta, Campaka, Jatiluhur, Plered, Sukatani, Darangdan, Maniis, Tegalwaru, Wanayasa, Pasawahan, Bojong, Babakancikao, Bungursari, Cibatu, Sukasari, Pondoksalam, Kiarapedes, Kabupaten Karawang: Telukjambe Timur, Ciampel, Telukjambe Barat, Kabupaten Bandung Barat: Parongpong, Cikalongwetan, Cipeundeuy, Cipatat, Padalarang, Batujajar, Cihampelas, Cililin, Cipongkor, Rongga, Gununghalu.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-03T18:10:00+07:00",
+      "effective": "2026-12-03T18:20:00+07:00",
+      "expires": "2026-12-03T20:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -22306,10 +22340,15 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-03T18:30:00+08:00",
       "reason": "expired"
+    },
+    "09c8fca81b0411ff": {
+      "region": "Maluku",
+      "expires": "2026-12-03T20:20:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T11:11:07.396195+00:00",
+  "last_checked_at": "2026-12-03T11:21:05.559205+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T11:15:42.606392+00:00",
@@ -50276,8 +50315,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T11:10:39.431629+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-03T11:20:38.086224+00:00",
+  "website_active_count": 23,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203003_alert.xml",
@@ -50294,10 +50333,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T11:11:07.396195+00:00",
-  "last_collection_at": "2026-12-03T11:11:07.396195+00:00",
+  "last_collection_attempt_at": "2026-12-03T11:21:05.559205+00:00",
+  "last_collection_at": "2026-12-03T11:21:05.559205+00:00",
   "runner_id": "47050411386",
-  "active_province_count": 25,
+  "active_province_count": 24,
   "status_updates": {
     "e4d27bea39a0ebfcd7cd": "berakhir",
     "59716d79efcf1eb39f6d": "berakhir",
@@ -50394,7 +50433,8 @@
     "994f326db92e5af691a3": "berakhir",
     "23a2526939f52982ed09": "berakhir",
     "21a4efe7fa19d6ae90ae": "berakhir",
-    "ed78624690cbda9d5eff": "berakhir"
+    "ed78624690cbda9d5eff": "berakhir",
+    "0cf9b3aa77475f2a823b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
