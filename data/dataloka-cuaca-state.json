@@ -15500,25 +15500,22 @@
       "status": "publish",
       "last_payload_digest": "88e681b6c7936e9087a9d2e397a5170ba34636d49ec27cb4985340ca63009730",
       "marker_key": "3202d5c324e13b602946"
+    },
+    "dcbea7eed9c6b367": {
+      "fingerprint": "09ce31385f5cff67c9707b4da1c2dd1d2b809e513382e02108c60db6ef6d2799",
+      "editorial_version": 5,
+      "province_period_key": "4ac106957d15e7e57a6a",
+      "expires": "2026-12-03T13:12:00+07:00",
+      "post_id": 12058,
+      "media_id": 11609,
+      "last_wp_digest": "b930bd75b538331e43e392e1cebeae0a97dd417e5772b3a02df25753057fca23",
+      "yoast_meta_digest": "dd2c010f514011af79a6adfdea22f3d2e7291827c5f8d082b7a7ce223bce5638",
+      "status": "publish",
+      "last_payload_digest": "2d798cb3aa80bf61521a6303e50b4c50ffaef75a30ca291117c4e6d7a00d0ee7",
+      "marker_key": "4ac106957d15e7e57a6a"
     }
   },
   "pending": {
-    "dcbea7eed9c6b367": {
-      "key": "dcbea7eed9c6b367",
-      "identifier": "2.49.0.1.360.0.2026.12.03.05.21.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:00 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN TIMUR, BUKIT BESTARI, LINGGA, LINGGA TIMUR, LINGGA UTARA, SENAYANG, TANJUNG PINANG BARAT, TANJUNG PINANG KOTA, TANJUNG PINANG TIMUR, TOAPAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:12 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-03T11:50:00+07:00",
-      "effective": "2026-12-03T12:00:00+07:00",
-      "expires": "2026-12-03T13:12:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "519e7050c061d5d8": {
       "key": "519e7050c061d5d8",
       "identifier": "2.49.0.1.360.0.2026.12.03.05.35.001",
@@ -20241,7 +20238,7 @@
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
-    "Kep. Riau": "2026-12-03T02:14:28.665464+00:00",
+    "Kep. Riau": "2026-12-03T05:49:24.885152+00:00",
     "Kep. Bangka Belitung": "2026-12-03T01:23:48.363562+00:00",
     "Kalimantan Utara": "2026-12-03T05:48:26.506906+00:00",
     "Bengkulu": "2026-12-03T05:22:03.869811+00:00",
@@ -43495,15 +43492,15 @@
     "4ac106957d15e7e57a6a": {
       "post_id": 12058,
       "media_id": 11609,
-      "last_wp_digest": "a995d20358ba9d7bc28f17f7821893ed73dd5d17ba18844e920f95f43d0990e6",
-      "yoast_meta_digest": "8468fc2798654659939efbf86fb2e53f64bdb58b168dedaac49ef4c2b2967f57",
+      "last_wp_digest": "b930bd75b538331e43e392e1cebeae0a97dd417e5772b3a02df25753057fca23",
+      "yoast_meta_digest": "dd2c010f514011af79a6adfdea22f3d2e7291827c5f8d082b7a7ce223bce5638",
       "status": "publish",
-      "last_payload_digest": "fee169595df95b887e7b54026e0d78a8b61d6d22c42ab3e0df1f921c83e61556",
+      "last_payload_digest": "2d798cb3aa80bf61521a6303e50b4c50ffaef75a30ca291117c4e6d7a00d0ee7",
       "marker_key": "4ac106957d15e7e57a6a",
       "region": "Kep. Riau",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "acb4a3c906dee8e7",
+      "latest_key": "dcbea7eed9c6b367",
       "entries": [
         {
           "key": "0b1bf2506c8f0133",
@@ -43581,6 +43578,22 @@
           "issued": "2026-12-03T08:01:00+07:00",
           "effective": "2026-12-03T08:11:00+07:00",
           "expires": "2026-12-03T10:09:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "dcbea7eed9c6b367",
+          "identifier": "2.49.0.1.360.0.2026.12.03.05.21.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 12:00 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN TIMUR, BUKIT BESTARI, LINGGA, LINGGA TIMUR, LINGGA UTARA, SENAYANG, TANJUNG PINANG BARAT, TANJUNG PINANG KOTA, TANJUNG PINANG TIMUR, TOAPAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:12 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-03T11:50:00+07:00",
+          "effective": "2026-12-03T12:00:00+07:00",
+          "expires": "2026-12-03T13:12:00+07:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -44415,16 +44428,16 @@
     }
   },
   "draft_intents": {
-    "4ac106957d15e7e57a6a": [
+    "0f30d3566e26ad627d6c": [
       {
-        "digest": "b930bd75b538331e43e392e1cebeae0a97dd417e5772b3a02df25753057fca23",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Pagi (3 Desember 2026)",
+        "digest": "1bdda83134a943f3e6fb4b4dee2d1447c6c78e6ab3384dc9e22a7ca9302e96c6",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 3 Desember 2026 pagi. Sebanyak 10 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.12 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 3 Desember 2026 siang. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.12 WIT."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   }
