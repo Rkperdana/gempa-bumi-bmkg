@@ -14631,7 +14631,25 @@
       "marker_key": "98ba4c76550bcf698c1d"
     }
   },
-  "pending": {},
+  "pending": {
+    "abca89cf5b324b88": {
+      "key": "abca89cf5b324b88",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-03T06:52:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Natuna: Serasan Timur. Potensi perluasan wilayah: Kabupaten Natuna: Serasan, Subi.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-03T06:52:00+07:00",
+      "effective": "2026-12-03T07:02:00+07:00",
+      "expires": "2026-12-03T08:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19122,7 +19140,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T00:02:01.095369+00:00",
+  "last_checked_at": "2026-12-03T00:08:49.768816+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-02T23:53:34.682949+00:00",
