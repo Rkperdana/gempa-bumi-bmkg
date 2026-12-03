@@ -18256,7 +18256,25 @@
       "marker_key": "285b1885ab2e851a1cf5"
     }
   },
-  "pending": {},
+  "pending": {
+    "8a734e3bcd15411a": {
+      "key": "8a734e3bcd15411a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-03T23:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tapanuli Tengah: Manduamas, Kabupaten Nias: Gido, Idanogawo, Bawolato, Ulugawo, Somolo-Molo, Sogae'Adu, Kabupaten Langkat: Bahorok, Salapian, Kuala, Sei Bingei, Selesai, Tanjung Pura, Gebang, Babalan, Kutambaru, Kabupaten Mandailing Natal: Batahan, Sinunukan, Kabupaten Nias Selatan: Lolomatua, Gomo, Lahusa, Amandraya, Hilimegai, Toma, Umbunasi, Pulau-Pulau Batu Timur, Ulunoyo, O'O'U, Ulususua, Sidua'Ori, Somambawa, Boronadu, Ulu Idanotae, Idanotae, Kota Gunungsitoli: Gunungsitoli Idanoi. Potensi perluasan wilayah: Kabupaten Tapanuli Tengah: Barus, Sorkam, Pandan, Pinangsori, Kolang, Tapian Nauli, Sibabangun, Sosor Gadong, Sorkam Barat, Sirandorung, Andam Dewi, Sitahuis, Tukka, Badiri, Pasaribu Tobing, Barus Utara, Suka Bangun, Lumut, Sarudik, Kabupaten Tapanuli Utara: Adian Koting, Parmonangan, Kabupaten Tapanuli Selatan: Muara Batang Toru, Angkola Sangkunur, Kabupaten Nias: Hiliduho, Hiliserangkai, Botomuzoi, Ma'U, Kabupaten Langkat: Binjai, Stabat, Wampu, Secanggang, Hinai, Padang Tualang, Pangkalan Susu, Besitang, Sei Lepan, Brandan Barat, Batang Serangan, Sawit Seberang, Sirapit, Pematang Jaya, Kabupaten Karo: Berastagi, Laubaleng, Mardingding, Simpang Empat, Kutabuluh, Dolat Rayat, Merdeka, Naman Teran, Tiganderket, Kabupaten Deli Serdang: Sibolangit, Kutalimbaru, Pancur Batu, Sibiru-Biru, Sunggal, Hamparan Perak, Kabupaten Simalungun: Bandar, Bandar Masilam, Kabupaten Dairi: Silima Pungga Pungga, Tanah Pinem, Siempat Nempu Hilir, Lae Parira, Kabupaten Mandailing Natal: Batang Natal, Lingga Bayu, Natal, Muara Batang Gadis, Ranto Baek, Kabupaten Nias Selatan: Hibala, Pulau-Pulau Batu, Teluk Dalam, Lolowau, Susua, Maniamolo, Mazino, Aramo, Mazo, Fanayama, Huruna, Onohazumba, Hilisalawa'Ahe, Simuk, Pulau-Pulau Batu Barat, Pulau-Pulau Batu Utara, Tanah Masa, Luahagundre Maniamolo, Onolalu, Kabupaten Pakpak Bharat: Sitelu Tali Urang Jehe, Kerajaan, Salak, Pergetteng Getteng Sengkut, Pagindar, Tinada, Kabupaten Humbang Hasundutan: Parlilitan, Onan Ganjang, Pakkat, Tarabintang, Kabupaten Serdang Bedagai: Teluk Mengkudu, Tanjung Beringin, Bandar Khalifah, Kabupaten Batu Bara: Medang Deras, Sei Suka, Air Putih, Lima Puluh, Talawi, Kabupaten Nias Utara: Lotu, Sawo, Tuhemberua, Sitolu Ori, Namohalu Esiwa, Alasa Talumuzoi, Alasa, Tugala Oyo, Afulu, Lahewa, Lahewa Timur, Kabupaten Nias Barat: Lahomi, Sirombu, Mandrehe Barat, Moro'O, Mandrehe, Mandrehe Utara, Lolofitu Moi, Ulu Moro'O, Kota Medan: Medan Belawan, Medan Marelan, Kota Sibolga: Sibolga Utara, Sibolga Kota, Sibolga Selatan, Sibolga Sambas, Kota Binjai: Binjai Utara, Binjai Kota, Binjai Barat, Binjai Timur, Binjai Selatan, Kota Gunungsitoli: Gunungsitoli, Gunungsitoli Selatan, Gunungsitoli Utara, Gunungsitoli Alo'Oa, Gunungsitoli Barat.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-03T23:40:00+07:00",
+      "effective": "2026-12-03T23:55:00+07:00",
+      "expires": "2026-12-04T03:55:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23252,7 +23270,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T16:46:34.657739+00:00",
+  "last_checked_at": "2026-12-03T16:56:45.548215+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -52282,13 +52300,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T16:46:17.390894+00:00",
-  "website_active_count": 13,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T16:46:34.657739+00:00",
-  "last_collection_at": "2026-12-03T16:46:34.657739+00:00",
+  "website_checked_at": "2026-12-03T16:56:25.380584+00:00",
+  "website_active_count": 14,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203008_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-03T16:56:45.548215+00:00",
+  "last_collection_at": "2026-12-03T16:56:45.548215+00:00",
   "runner_id": "47148479369",
-  "active_province_count": 13,
+  "active_province_count": 14,
   "status_updates": {
     "83000f8f3730ea5cb3c5": "berakhir",
     "967a0f71343b8286efb2": "berakhir",
