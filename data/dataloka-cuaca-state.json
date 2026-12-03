@@ -22566,9 +22566,15 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-03T20:30:00+08:00",
       "reason": "expired"
+    },
+    "cc5281a065217a44": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-03T20:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203004_alert.xml"
   ],
   "last_checked_at": "2026-12-03T12:04:53.068716+00:00",
@@ -50850,20 +50856,23 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T12:34:21.858120+00:00",
+  "website_checked_at": "2026-12-03T12:44:28.924808+00:00",
   "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261203005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T12:34:39.886858+00:00",
-  "last_collection_at": "2026-12-03T12:34:39.886858+00:00",
+  "last_collection_attempt_at": "2026-12-03T12:44:47.012702+00:00",
+  "last_collection_at": "2026-12-03T12:44:47.012702+00:00",
   "runner_id": "47095510408",
   "active_province_count": 16,
   "status_updates": {
@@ -50964,7 +50973,8 @@
     "47d741324ab1724657a4": "berakhir",
     "990876eaaf14ced3f029": "berakhir",
     "4cf536eb98400c4fa131": "berakhir",
-    "41f4a25cc920bd9e5be4": "berakhir"
+    "41f4a25cc920bd9e5be4": "berakhir",
+    "bd726069686ef9f20379": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
