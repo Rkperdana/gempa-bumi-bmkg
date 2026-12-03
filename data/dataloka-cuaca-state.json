@@ -18736,7 +18736,25 @@
       "marker_key": "1d67bbdca398e1058556"
     }
   },
-  "pending": {},
+  "pending": {
+    "97d2627494e501b5": {
+      "key": "97d2627494e501b5",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-04T05:43:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Betayau. Potensi perluasan wilayah: Kabupaten Bulungan: Sekatak, Kabupaten Malinau: Malinau Kota, Malinau Utara, Malinau Barat, Kabupaten Nunukan: Sembakung, Lumbis, Sembakung Atulai, Kabupaten Tana Tidung: Muruk Rian.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-04T05:43:00+08:00",
+      "effective": "2026-12-04T05:55:00+08:00",
+      "expires": "2026-12-04T08:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23794,10 +23812,15 @@
       "region": "Jawa Barat",
       "expires": "2026-12-04T04:30:00+07:00",
       "reason": "expired"
+    },
+    "6c318d1875ff3940": {
+      "region": "Aceh",
+      "expires": "2026-12-04T04:56:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T21:47:47.108433+00:00",
+  "last_checked_at": "2026-12-03T21:57:47.928562+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T18:37:11.423715+00:00",
@@ -53382,15 +53405,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T21:47:37.872543+00:00",
+  "website_checked_at": "2026-12-03T21:57:38.315879+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T21:47:47.108433+00:00",
-  "last_collection_at": "2026-12-03T21:47:47.108433+00:00",
+  "last_collection_attempt_at": "2026-12-03T21:57:47.928562+00:00",
+  "last_collection_at": "2026-12-03T21:57:47.928562+00:00",
   "runner_id": "47203203115",
   "active_province_count": 8,
   "status_updates": {
-    "b89d738079d28db2d53d": "berakhir"
+    "b89d738079d28db2d53d": "berakhir",
+    "2c8e83f681e9319b983d": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
