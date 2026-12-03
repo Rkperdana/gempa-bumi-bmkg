@@ -17824,7 +17824,41 @@
       "marker_key": "b80917b30e3efb87d812"
     }
   },
-  "pending": {},
+  "pending": {
+    "f77846a7489f52d6": {
+      "key": "f77846a7489f52d6",
+      "identifier": "2.49.0.1.360.0.2026.12.03.12.15.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 19:45 WIB di sebagian wilayah Jambi, khususnya di BATANG ASAM, MARO SEBO ILIR, MERLUNG, MUARA PAPALIK, PEMAYUNG, TUNGKAL ULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 21:45 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-03T18:45:00+07:00",
+      "effective": "2026-12-03T19:45:00+07:00",
+      "expires": "2026-12-03T21:45:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "405d82a22933dbb0": {
+      "key": "405d82a22933dbb0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-03T21:07:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanah Grogot, Kabupaten Kutai Kartanegara: Loa Kulu, Loa Janan, Muara Kaman, Muara Jawa, Sanga Sanga, Kabupaten Berau: Kelay, Kabupaten Kutai Barat: Muara Pahu, Bongan, Kabupaten Kutai Timur: Busang, Telen, Batu Ampar, Long Mesangat, Kabupaten Penajam Paser Utara: Sepaku, Kota Samarinda: Palaran. Potensi perluasan wilayah: Kabupaten Paser: Long Kali, Kabupaten Kutai Kartanegara: Sebulu, Kabupaten Berau: Segah, Kabupaten Kutai Barat: Jempang, Penyinggahan.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-03T21:07:00+08:00",
+      "effective": "2026-12-03T21:17:00+08:00",
+      "expires": "2026-12-03T22:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22717,9 +22751,17 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-03T20:45:00+08:00",
       "reason": "expired"
+    },
+    "83155d59113b0a65": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-03T20:10:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203003_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
   "last_checked_at": "2026-12-03T13:14:42.994330+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -51151,17 +51193,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T13:14:27.150867+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-03T13:24:22.491260+00:00",
+  "website_active_count": 15,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261203002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203008_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
   ],
-  "last_collection_attempt_at": "2026-12-03T13:14:42.994330+00:00",
-  "last_collection_at": "2026-12-03T13:14:42.994330+00:00",
+  "last_collection_attempt_at": "2026-12-03T13:24:40.455739+00:00",
+  "last_collection_at": "2026-12-03T13:24:40.455739+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 14,
+  "active_province_count": 15,
   "status_updates": {
     "ebe2878fdd7ea15eb5bf": "berakhir",
     "f5597cc4048716463a90": "berakhir",
