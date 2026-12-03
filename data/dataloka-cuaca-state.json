@@ -22850,10 +22850,20 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-03T20:10:00+07:00",
       "reason": "expired"
+    },
+    "6cc72bc759616b3a": {
+      "region": "Riau",
+      "expires": "2026-12-03T21:00:00+07:00",
+      "reason": "expired"
+    },
+    "7dee71d0434c785c": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-03T22:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T13:54:47.083785+00:00",
+  "last_checked_at": "2026-12-03T14:04:43.566528+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -51450,21 +51460,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T13:54:28.275510+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-03T14:04:27.692606+00:00",
+  "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261203002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T13:54:47.083785+00:00",
-  "last_collection_at": "2026-12-03T13:54:47.083785+00:00",
+  "last_collection_attempt_at": "2026-12-03T14:04:43.566528+00:00",
+  "last_collection_at": "2026-12-03T14:04:43.566528+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 16,
+  "active_province_count": 14,
   "status_updates": {
     "4f43d6d97449a7505411": "berakhir",
     "dab30d43d057c4b8144b": "berakhir",
@@ -51555,7 +51561,8 @@
     "2876e617bd5b233afe41": "berakhir",
     "16f4e16adef50b2a2c9c": "berakhir",
     "7831b21fda497834ca5f": "berakhir",
-    "285b1885ab2e851a1cf5": "berakhir"
+    "285b1885ab2e851a1cf5": "berakhir",
+    "1d67bbdca398e1058556": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
