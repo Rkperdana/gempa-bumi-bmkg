@@ -14980,26 +14980,22 @@
       "status": "publish",
       "last_payload_digest": "0145969d06b53529d49efdbfdeaa0a1ed781983bfbf2c921d9812124f487ca09",
       "marker_key": "65fa9fde4dd77e1bcb86"
-    }
-  },
-  "pending": {
+    },
     "494eae30fbcbd405": {
-      "key": "494eae30fbcbd405",
-      "identifier": "2.49.0.1.360.0.2026.12.03.02.63.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 10:30 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ARANIO, BAJUIN, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BATU AMPAR, BELAWANG, JORONG, KINTAP, KUSAN HILIR, MANDASTANA, MEKARSARI, PANYIPATAN, PELAIHARI, PULAULAUT TIMUR, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 12:30 WITA.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-03T10:20:00+08:00",
-      "effective": "2026-12-03T10:30:00+08:00",
+      "fingerprint": "b5dfc6203e2678e5b947ead8046264505a4f3f752cb8bbf3fea10cc278990672",
+      "editorial_version": 5,
+      "province_period_key": "c744c20f732d7e177d6f",
       "expires": "2026-12-03T12:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12144,
+      "media_id": 11584,
+      "last_wp_digest": "81fe0c23447f25fe9eb4ab240dbd0196c55a1ad16aa708877e539bf03174bf8d",
+      "yoast_meta_digest": "cd4492d4419eeb9435b6de6b401b387912b9f19905fe13bf9c2fa7739300b9fb",
+      "status": "publish",
+      "last_payload_digest": "eed8d3b737a98c12819819ca77f4d8e6d10e2bae81e08609e60e2b636168e6c0",
+      "marker_key": "c744c20f732d7e177d6f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19575,7 +19571,7 @@
     "Kalimantan Tengah": "2026-12-03T00:18:52.802108+00:00",
     "Sulawesi Utara": "2026-12-03T02:15:19.901247+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
-    "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
+    "Kalimantan Selatan": "2026-12-03T02:53:17.746836+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
     "Gorontalo": "2026-12-03T02:14:59.449583+00:00",
@@ -42854,20 +42850,39 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c744c20f732d7e177d6f": {
+      "post_id": 12144,
+      "media_id": 11584,
+      "last_wp_digest": "81fe0c23447f25fe9eb4ab240dbd0196c55a1ad16aa708877e539bf03174bf8d",
+      "yoast_meta_digest": "cd4492d4419eeb9435b6de6b401b387912b9f19905fe13bf9c2fa7739300b9fb",
+      "status": "publish",
+      "last_payload_digest": "eed8d3b737a98c12819819ca77f4d8e6d10e2bae81e08609e60e2b636168e6c0",
+      "marker_key": "c744c20f732d7e177d6f",
+      "region": "Kalimantan Selatan",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "494eae30fbcbd405",
+      "entries": [
+        {
+          "key": "494eae30fbcbd405",
+          "identifier": "2.49.0.1.360.0.2026.12.03.02.63.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 10:30 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANGSANA, ARANIO, BAJUIN, BANJARMASIN SELATAN, BANJARMASIN TENGAH, BANJARMASIN TIMUR, BANJARMASIN UTARA, BATU AMPAR, BELAWANG, JORONG, KINTAP, KUSAN HILIR, MANDASTANA, MEKARSARI, PANYIPATAN, PELAIHARI, PULAULAUT TIMUR, SATUI, SUNGAI LOBAN, SUNGAI TABUK, TABUNGANEN, TAMBAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 12:30 WITA.",
+          "region": "Kalimantan Selatan",
+          "issued": "2026-12-03T10:20:00+08:00",
+          "effective": "2026-12-03T10:30:00+08:00",
+          "expires": "2026-12-03T12:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "c744c20f732d7e177d6f": [
-      {
-        "digest": "81fe0c23447f25fe9eb4ab240dbd0196c55a1ad16aa708877e539bf03174bf8d",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Selatan, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Selatan 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Selatan 3 Desember 2026 pagi. Sebanyak 24 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.30 WITA."
-        },
-        "media_id": 11584
-      }
-    ]
-  }
+  "draft_intents": {}
 }
