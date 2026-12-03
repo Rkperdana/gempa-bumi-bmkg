@@ -17776,7 +17776,25 @@
       "marker_key": "b9fb4d054536b1ae1735"
     }
   },
-  "pending": {},
+  "pending": {
+    "c018446faca4fe14": {
+      "key": "c018446faca4fe14",
+      "identifier": "2.49.0.1.360.0.2026.12.03.10.12.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 17:10 WIB di sebagian wilayah Sumatera Utara, khususnya di ADIAN KOTING, ALASA TALUMUZOI, ANDAM DEWI, ANGKOLA SANGKUNUR, ANGKOLA TIMUR, BAHOROK, BARUS, BARUS UTARA, BATAHAN, BATANG NATAL, BATANG SERANGAN, BATANG TORU, BESITANG, BINJAI, BINJAI BARAT, BINJAI KOTA, BINJAI SELATAN, BINJAI TIMUR, BINJAI UTARA, BINTANG BAYU, DELI TUA, DOLOK MASIHUL, HALONGONAN, HULU SIHAPAS, HURISTAK, HUTA RAJA TINGGI, KUTALIMBARU, LINGGA BAYU, LOTU, LUBUK BARUMUN, LUMUT, MANDUAMAS, MEDAN JOHOR, MEDAN TUNTUNGAN, MUARA BATANG TORU, NAMOHALU ESIWA, NAMORAMBE, NATAL, PADANG BOLAK JULU, PAGINDAR, PAKKAT, PANCUR BATU, PARLILITAN, PARMONANGAN, PERGETTENG GETTENG SENGKUT, PINANGSORI, RANTO BAEK, SALAK, SARUDIK, SELESAI, SIBABANGUN, SILOU KAHEAN, SIMANGAMBAT, SINUNUKAN, SIPIROK, SIRANDORUNG, SITAHUIS, SITELU TALI URANG JULU, SITOLU ORI, SOSA, SUKA BANGUN, TARABINTANG, TEBING TINGGI, TORGAMBA, TUKKA, WAMPU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 20:10 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-03T16:40:00+07:00",
+      "effective": "2026-12-03T17:10:00+07:00",
+      "expires": "2026-12-03T20:10:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-03T18:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22629,10 +22647,25 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-03T20:30:00+08:00",
       "reason": "expired"
+    },
+    "f8891ff1577925c4": {
+      "region": "Jakarta",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "3551bf49a4463624": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-03T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "d1dde431ca9433b7": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-03T20:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T12:54:45.153453+00:00",
+  "last_checked_at": "2026-12-03T13:04:40.980028+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T11:15:42.606392+00:00",
@@ -50977,23 +51010,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T12:54:27.086088+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-03T13:04:25.591299+00:00",
+  "website_active_count": 13,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203007_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T12:54:45.153453+00:00",
-  "last_collection_at": "2026-12-03T12:54:45.153453+00:00",
+  "last_collection_attempt_at": "2026-12-03T13:04:40.980028+00:00",
+  "last_collection_at": "2026-12-03T13:04:40.980028+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 17,
+  "active_province_count": 14,
   "status_updates": {
     "09db8c9d4538f842d86b": "berakhir",
     "c6311d1d04d28db6604e": "berakhir",
@@ -51090,7 +51119,9 @@
     "4cf536eb98400c4fa131": "berakhir",
     "41f4a25cc920bd9e5be4": "berakhir",
     "bd726069686ef9f20379": "berakhir",
-    "4fb163fa03af86e3446e": "berakhir"
+    "4fb163fa03af86e3446e": "berakhir",
+    "42a9e6734ab9c9b85fcc": "berakhir",
+    "1d3343f66d46d1daf7dc": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
