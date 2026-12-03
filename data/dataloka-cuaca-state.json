@@ -17936,7 +17936,25 @@
       "marker_key": "b9fb4d054536b1ae1735"
     }
   },
-  "pending": {},
+  "pending": {
+    "8325b36dad1320d9": {
+      "key": "8325b36dad1320d9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-03T20:44:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Trumon, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Darul Hasanah, Kabupaten Aceh Timur: Peureulak, Rantau Selamat, Rantau Peureulak, Peureulak Barat, Sungai Raya, Kabupaten Aceh Besar: Seulimeum, Lembah Seulawah, Simpang Tiga, Kabupaten Pidie: Muara Tiga, Padang Tiji, Kabupaten Aceh Singkil: Kuala Baru, Kabupaten Aceh Jaya: Jaya, Kabupaten Aceh Tamiang: Manyak Payed, Kota Sabang: Sukakarya, Kota Langsa: Langsa Timur, Langsa Barat, Langsa Kota, Langsa Lama, Kota Subulussalam: Rundeng, Sultan Daulat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Kluet Utara, Kluet Selatan, Meukek, Samadua, Sawang, Tapaktuan, Pasi Raja, Kluet Tengah, Kluet Timur, Kabupaten Aceh Tenggara: Bambel, Badar, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Lawe Sumur, Tanoh Alas, Leuser, Kabupaten Aceh Timur: Darul Aman, Birem Bayeun, Nurussalam, Idi Tunong, Banda Alam, Simpang Jernih, Peunaron, Kabupaten Aceh Barat: Arongan Lambalek, Woyla Barat, Kabupaten Aceh Besar: Indrapuri, Montasik, Mesjid Raya, Kota Jantho, Kota Cot Glie, Blang Bintang, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Kabupaten Gayo Lues: Pining, Puteri Betung, Dabun Gelang, Kabupaten Aceh Jaya: Teunom, Krueng Sabee, Panga, Indra Jaya, Pasie Raya, Kabupaten Aceh Tamiang: Tamiang Hulu, Bandar Pusaka, Sekerak.",
+      "region": "Aceh",
+      "issued": "2026-12-03T20:44:00+07:00",
+      "effective": "2026-12-03T20:54:00+07:00",
+      "expires": "2026-12-04T01:14:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22837,7 +22855,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T13:44:45.304356+00:00",
+  "last_checked_at": "2026-12-03T13:54:47.083785+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -51409,17 +51427,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T13:44:26.535037+00:00",
+  "website_checked_at": "2026-12-03T13:54:28.275510+00:00",
   "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261203009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261203002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T13:44:45.304356+00:00",
-  "last_collection_at": "2026-12-03T13:44:45.304356+00:00",
+  "last_collection_attempt_at": "2026-12-03T13:54:47.083785+00:00",
+  "last_collection_at": "2026-12-03T13:54:47.083785+00:00",
   "runner_id": "47095510408",
   "active_province_count": 16,
   "status_updates": {
