@@ -53656,17 +53656,20 @@
   "runner_id": "47203203115",
   "active_province_count": 8,
   "status_updates": {},
-  "publish_failures": 0,
+  "publish_failures": 1,
   "publication_totals": {
     "created": 75,
     "updated": 125
   },
   "last_publication_at": "2026-12-03T22:48:10.671907+00:00",
   "last_publication_post_id": 12439,
-  "last_publish_cycle_at": "2026-12-03T22:48:10.765260+00:00",
+  "last_publish_cycle_at": "2026-12-03T22:57:53.012352+00:00",
   "last_publish_cycle": {
-    "processed": 1,
-    "pending": 0,
-    "failures": []
-  }
+    "processed": 0,
+    "pending": 1,
+    "failures": [
+      "13f0a7813d129fb1"
+    ]
+  },
+  "publish_retry_at": "2026-12-03T22:58:52.963131+00:00"
 }
