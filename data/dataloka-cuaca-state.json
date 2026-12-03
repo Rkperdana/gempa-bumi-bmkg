@@ -17390,6 +17390,22 @@
       "published_at": "2026-12-03T11:09:13",
       "modified_at": "2026-12-03T11:09:13",
       "marker_key": "b80917b30e3efb87d812"
+    },
+    "7bd926b965970c75": {
+      "fingerprint": "3ef0cf55fbd8caca002e80f6cc06edb22894b36ccf162d7de982b16e3d590c39",
+      "editorial_version": 5,
+      "province_period_key": "501b0afb9c9ac133d18a",
+      "expires": "2026-12-03T18:30:00+07:00",
+      "post_id": 12458,
+      "media_id": 11578,
+      "last_wp_digest": "f29549648234a86adfaa6dc205790ac847fc3665130ec837867e29c8f7184663",
+      "yoast_meta_digest": "3805397e74e2e7f6e4a91e55f201ae90b74d8a432b45576faf226de64029b49e",
+      "status": "publish",
+      "last_payload_digest": "701efc19a51ce871727b5d0aba9a1e2809708421dbadbda6cfeb3355e77024d6",
+      "link": "https://dataloka.id/berita/12458/peringatan-dini-cuaca-jakarta-3-desember-2026-malam/",
+      "published_at": "2026-12-03T11:11:59",
+      "modified_at": "2026-12-03T11:11:59",
+      "marker_key": "501b0afb9c9ac133d18a"
     }
   },
   "pending": {
@@ -17534,23 +17550,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
-      "edition_at": "2026-12-03T18:00:00+07:00"
-    },
-    "7bd926b965970c75": {
-      "key": "7bd926b965970c75",
-      "identifier": "2.49.0.1.360.0.2026.12.03.09.31.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 16:30 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, CARIU, CIAMPEA, CIBINONG, CIBUNGBULANG, CIGUDEG, CIJERUK, CIOMAS, DRAMAGA, JASINGA, JONGGOL, KEMANG, KLAPANUNGGAL, LEUWILIANG, LEUWISADENG, PAMIJAHAN, PARUNG PANJANG, RANCA BUNGUR, RUMPIN, SOLEAR, TAMANSARI, TANAH SAREAL, TENJO, TENJOLAYA, TIGARAKSA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 18:30 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-03T16:23:00+07:00",
-      "effective": "2026-12-03T16:30:00+07:00",
-      "expires": "2026-12-03T18:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "edition_at": "2026-12-03T18:00:00+07:00"
     }
   },
@@ -22353,7 +22352,7 @@
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-03T11:06:34.149624+00:00",
     "Sulawesi Selatan": "2026-12-03T10:06:56.147977+00:00",
-    "Jakarta": "2026-12-01T09:59:50.100199+00:00",
+    "Jakarta": "2026-12-03T11:12:04.759534+00:00",
     "Banten": "2026-12-03T11:03:45.207636+00:00",
     "Jawa Barat": "2026-12-03T11:09:17.853628+00:00",
     "Maluku Utara": "2026-12-03T09:03:21.600314+00:00",
@@ -49993,19 +49992,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "501b0afb9c9ac133d18a": {
+      "post_id": 12458,
+      "media_id": 11578,
+      "last_wp_digest": "f29549648234a86adfaa6dc205790ac847fc3665130ec837867e29c8f7184663",
+      "yoast_meta_digest": "3805397e74e2e7f6e4a91e55f201ae90b74d8a432b45576faf226de64029b49e",
+      "status": "publish",
+      "last_payload_digest": "701efc19a51ce871727b5d0aba9a1e2809708421dbadbda6cfeb3355e77024d6",
+      "link": "https://dataloka.id/berita/12458/peringatan-dini-cuaca-jakarta-3-desember-2026-malam/",
+      "published_at": "2026-12-03T11:11:59",
+      "modified_at": "2026-12-03T11:11:59",
+      "marker_key": "501b0afb9c9ac133d18a",
+      "region": "Jakarta",
+      "day": "2026-12-03",
+      "period": "Malam",
+      "latest_key": "7bd926b965970c75",
+      "entries": [
+        {
+          "key": "7bd926b965970c75",
+          "identifier": "2.49.0.1.360.0.2026.12.03.09.31.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 16:30 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, CARIU, CIAMPEA, CIBINONG, CIBUNGBULANG, CIGUDEG, CIJERUK, CIOMAS, DRAMAGA, JASINGA, JONGGOL, KEMANG, KLAPANUNGGAL, LEUWILIANG, LEUWISADENG, PAMIJAHAN, PARUNG PANJANG, RANCA BUNGUR, RUMPIN, SOLEAR, TAMANSARI, TANAH SAREAL, TENJO, TENJOLAYA, TIGARAKSA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 18:30 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-03T16:23:00+07:00",
+          "effective": "2026-12-03T16:30:00+07:00",
+          "expires": "2026-12-03T18:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-03T18:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "501b0afb9c9ac133d18a": [
+    "47d741324ab1724657a4": [
       {
-        "digest": "f29549648234a86adfaa6dc205790ac847fc3665130ec837867e29c8f7184663",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Malam (3 Desember 2026)",
+        "digest": "b0ed5e973d3d8c1add3b8292a419991db8e16c6e283131fd3aed54b4baeb9e1b",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Malam (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 3 Desember 2026 malam. Sebanyak 27 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 18.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 3 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.05 WIB."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   },
@@ -50131,11 +50166,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 62,
+    "created": 63,
     "updated": 48
   },
-  "last_publication_at": "2026-12-03T11:09:17.853602+00:00",
-  "last_publication_post_id": 12456,
+  "last_publication_at": "2026-12-03T11:12:04.759506+00:00",
+  "last_publication_post_id": 12458,
   "last_publish_cycle_at": "2026-12-03T11:09:17.910922+00:00",
   "last_publish_cycle": {
     "processed": 9,
