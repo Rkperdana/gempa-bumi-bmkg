@@ -18096,7 +18096,42 @@
       "marker_key": "0f8197e807a6351c692e"
     }
   },
-  "pending": {},
+  "pending": {
+    "6a074f860491d0da": {
+      "key": "6a074f860491d0da",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-03T23:47:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boven Digoel: Subur, Fofi, Ki, Kabupaten Asmat: Safan, Kabupaten Mappi: Venaha, Passue, Yakomi, Minyamur. Potensi perluasan wilayah: Kabupaten Asmat: Der Koumur, Fayit, Pantai Kasuari, Kopay, Kabupaten Merauke: Muting, Ulilin, Kaptel, Elikobal, Kabupaten Mappi: Obaa, Mambioman Bapai, Bamgi, Syahcame, Edera, Haju, Kabupaten Boven Digoel: Jair.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-03T23:47:00+09:00",
+      "effective": "2026-12-04T00:00:00+09:00",
+      "expires": "2026-12-04T02:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "29857d2e58235f71": {
+      "key": "29857d2e58235f71",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-03T21:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sintang: Sintang, Dedai, Sungai Tebelian, Kabupaten Kapuas Hulu: Badau, Kabupaten Sekadau: Belitang Hilir, Kabupaten Melawi: Nanga Pinoh, Pinoh Selatan. Potensi perluasan wilayah: Kabupaten Sintang: Tempunak, Sepauk, Kayan Hilir, Kelam Permai, Binjai Hulu, Kabupaten Kapuas Hulu: Embaloh Hulu, Batang Lupar, Empanang, Puring Kencana, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Nanga Taman, Nanga Mahap, Belitang, Kabupaten Melawi: Belimbing, Ella Hilir, Sayan, Tanah Pinoh, Pinoh Utara, Belimbing Hulu, Tanah Pinoh Barat.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-03T21:30:00+07:00",
+      "effective": "2026-12-03T22:00:00+07:00",
+      "expires": "2026-12-04T00:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23039,12 +23074,20 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-03T22:30:00+08:00",
       "reason": "expired"
+    },
+    "de637b5ae7e8aa45": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-03T22:00:00+07:00",
+      "reason": "expired"
+    },
+    "cbd2a73f5f31b81a": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-03T22:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261203006_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T14:34:31.706590+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T15:04:45.006585+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T13:36:05.729987+00:00",
@@ -51860,19 +51903,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T14:54:31.745465+00:00",
-  "website_active_count": 12,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261203006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261203008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203007_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-03T14:54:46.104878+00:00",
-  "last_collection_at": "2026-12-03T14:54:46.104878+00:00",
+  "website_checked_at": "2026-12-03T15:04:28.966831+00:00",
+  "website_active_count": 13,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-03T15:04:45.006585+00:00",
+  "last_collection_at": "2026-12-03T15:04:45.006585+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {
     "0f30d3566e26ad627d6c": "berakhir",
     "dfcac5305be9f704c767": "berakhir",
@@ -51955,7 +51992,8 @@
     "1d67bbdca398e1058556": "berakhir",
     "fd63c6c076849ce13a47": "berakhir",
     "b62e9ae95f424342273e": "berakhir",
-    "6267403b6daf8e63c218": "berakhir"
+    "6267403b6daf8e63c218": "berakhir",
+    "b80917b30e3efb87d812": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
