@@ -15047,7 +15047,40 @@
       "marker_key": "65fa9fde4dd77e1bcb86"
     }
   },
-  "pending": {},
+  "pending": {
+    "ab84706075a02741": {
+      "key": "ab84706075a02741",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.75.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:00 WITA di sebagian wilayah Gorontalo, khususnya di BONE RAYA, LEMITO, PULUBALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:00 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-03T10:48:00+08:00",
+      "effective": "2026-12-03T11:00:00+08:00",
+      "expires": "2026-12-03T13:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "314a13b7f1701175": {
+      "key": "314a13b7f1701175",
+      "identifier": "2.49.0.1.360.0.2026.12.03.03.74.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 11:00 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AERE, BASALA, BAULA, DANGIA, DURUKA, KAMBOWA, KAPONTORI, LADONGI, LAEYA, LAMBANDIA, LANTARI JAYA, LASALIMU, LASALIMU SELATAN, LOEA, LOHIA, PALANGGA, PASARWAJO, POLI POLIA, POMALAA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 13:00 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-03T10:30:00+08:00",
+      "effective": "2026-12-03T11:00:00+08:00",
+      "expires": "2026-12-03T13:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19612,10 +19645,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
-  ],
-  "last_checked_at": "2026-12-03T03:02:23.367963+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T03:22:16.427098+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
