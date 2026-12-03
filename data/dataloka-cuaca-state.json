@@ -17838,26 +17838,25 @@
       "published_at": "2026-12-03T10:04:25",
       "modified_at": "2026-12-03T13:25:09",
       "marker_key": "9a57cfc2cdc10fd68a89"
-    }
-  },
-  "pending": {
+    },
     "f77846a7489f52d6": {
-      "key": "f77846a7489f52d6",
-      "identifier": "2.49.0.1.360.0.2026.12.03.12.15.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jambi",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 19:45 WIB di sebagian wilayah Jambi, khususnya di BATANG ASAM, MARO SEBO ILIR, MERLUNG, MUARA PAPALIK, PEMAYUNG, TUNGKAL ULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 21:45 WIB.",
-      "region": "Jambi",
-      "issued": "2026-12-03T18:45:00+07:00",
-      "effective": "2026-12-03T19:45:00+07:00",
+      "fingerprint": "c0c6552842b4334a206659f57092f19fc840b0c81ddcb32976b4501e6fd0c0a5",
+      "editorial_version": 5,
+      "province_period_key": "1bf35d3af94b8001b784",
       "expires": "2026-12-03T21:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12439,
+      "media_id": 11584,
+      "last_wp_digest": "d2ce8eeb6b210319878e32dd22342cc1cb562de2554aa055fd50c4979bb7797e",
+      "yoast_meta_digest": "c81888c939855ec0d71e0f66a0dd232016f436ed8284d25a53eb682223a64b15",
+      "status": "publish",
+      "last_payload_digest": "834da50c1d76bb61427f1a1b7e2fd4d5e940891ff81b43b091a0f6b264ae0714",
+      "link": "https://dataloka.id/berita/12439/peringatan-dini-cuaca-jambi-3-desember-2026-malam/",
+      "published_at": "2026-12-03T11:01:56",
+      "modified_at": "2026-12-03T13:25:34",
+      "marker_key": "1bf35d3af94b8001b784"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -22795,7 +22794,7 @@
     "Jawa Barat": "2026-12-03T13:15:48.418149+00:00",
     "Maluku Utara": "2026-12-03T09:03:21.600314+00:00",
     "Maluku": "2026-12-03T09:22:06.546515+00:00",
-    "Jambi": "2026-12-03T12:55:41.053397+00:00",
+    "Jambi": "2026-12-03T13:25:41.931619+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-03T12:55:59.373027+00:00",
     "Papua Selatan": "2026-12-03T09:02:16.145332+00:00",
@@ -50291,18 +50290,18 @@
     "1bf35d3af94b8001b784": {
       "post_id": 12439,
       "media_id": 11584,
-      "last_wp_digest": "2c9da931a61483430a9cd3adbaacdecf72562903d840613f930fc6a400b813b1",
-      "yoast_meta_digest": "f38003ee8a0fd58c7d69631a808ddf9c604e9184c7acad3c1af84bb47fc2b687",
+      "last_wp_digest": "d2ce8eeb6b210319878e32dd22342cc1cb562de2554aa055fd50c4979bb7797e",
+      "yoast_meta_digest": "c81888c939855ec0d71e0f66a0dd232016f436ed8284d25a53eb682223a64b15",
       "status": "publish",
-      "last_payload_digest": "812d3fbccd68aa141042d2c520e2ff6d589bbd6c7de7656cee2e191bfdae0933",
+      "last_payload_digest": "834da50c1d76bb61427f1a1b7e2fd4d5e940891ff81b43b091a0f6b264ae0714",
       "link": "https://dataloka.id/berita/12439/peringatan-dini-cuaca-jambi-3-desember-2026-malam/",
       "published_at": "2026-12-03T11:01:56",
-      "modified_at": "2026-12-03T12:55:34",
+      "modified_at": "2026-12-03T13:25:34",
       "marker_key": "1bf35d3af94b8001b784",
       "region": "Jambi",
       "day": "2026-12-03",
       "period": "Malam",
-      "latest_key": "1e56e61ea22ec047",
+      "latest_key": "f77846a7489f52d6",
       "entries": [
         {
           "key": "4e6b5ccba3886527",
@@ -50338,6 +50337,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "f77846a7489f52d6",
+          "identifier": "2.49.0.1.360.0.2026.12.03.12.15.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jambi",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 19:45 WIB di sebagian wilayah Jambi, khususnya di BATANG ASAM, MARO SEBO ILIR, MERLUNG, MUARA PAPALIK, PEMAYUNG, TUNGKAL ULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 21:45 WIB.",
+          "region": "Jambi",
+          "issued": "2026-12-03T18:45:00+07:00",
+          "effective": "2026-12-03T19:45:00+07:00",
+          "expires": "2026-12-03T21:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -51209,16 +51224,16 @@
     }
   },
   "draft_intents": {
-    "1bf35d3af94b8001b784": [
+    "ebe2878fdd7ea15eb5bf": [
       {
-        "digest": "d2ce8eeb6b210319878e32dd22342cc1cb562de2554aa055fd50c4979bb7797e",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jambi, Malam (3 Desember 2026)",
+        "digest": "61aa752a14a4b443cb8688f60bae3085acac4e4ebe18a8d55bc394fcb801d68e",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jambi, Malam (2 Desember 2026)",
         "yoast": {
           "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 3 Desember 2026 malam. Sebanyak 6 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.45 WIB."
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 2 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 2 Desember 2026 malam. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 05.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -51337,11 +51352,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 72,
-    "updated": 66
+    "updated": 67
   },
-  "last_publication_at": "2026-12-03T13:25:17.298246+00:00",
-  "last_publication_post_id": 12409,
-  "last_publish_cycle_at": "2026-12-03T13:15:48.577855+00:00",
+  "last_publication_at": "2026-12-03T13:25:41.931595+00:00",
+  "last_publication_post_id": 12439,
+  "last_publish_cycle_at": "2026-12-03T13:25:42.017225+00:00",
   "last_publish_cycle": {
     "processed": 2,
     "pending": 0,
