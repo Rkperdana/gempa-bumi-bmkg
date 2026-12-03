@@ -14709,7 +14709,40 @@
       "marker_key": "dab30d43d057c4b8144b"
     }
   },
-  "pending": {},
+  "pending": {
+    "1d1eca07a46b6685": {
+      "key": "1d1eca07a46b6685",
+      "identifier": "2.49.0.1.360.0.2026.12.03.00.65.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 08:19 WITA di sebagian wilayah Kalimantan Utara, khususnya di MALINAU SELATAN, MALINAU SELATAN HULU, PESO, PESO HILIR, TANJUNG PALAS BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 10:00 WITA.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-03T08:07:00+08:00",
+      "effective": "2026-12-03T08:19:00+08:00",
+      "expires": "2026-12-03T10:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "5f2b27eeecc748f4": {
+      "key": "5f2b27eeecc748f4",
+      "identifier": "2.49.0.1.360.0.2026.12.03.00.75.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 08:14 WITA di sebagian wilayah Gorontalo, khususnya di TILAMUTA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:14 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-03T08:02:00+08:00",
+      "effective": "2026-12-03T08:14:00+08:00",
+      "expires": "2026-12-03T09:14:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -19207,10 +19240,15 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-03T08:10:00+08:00",
       "reason": "expired"
+    },
+    "b2520c0fd8fe51b4": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-03T07:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T00:22:18.519730+00:00",
+  "last_checked_at": "2026-12-03T00:32:20.628904+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T00:19:21.534302+00:00",
