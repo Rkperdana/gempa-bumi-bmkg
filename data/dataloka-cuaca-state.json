@@ -15448,28 +15448,22 @@
       "status": "publish",
       "last_payload_digest": "a3ea04a8aaf099aa9b841a08f2e20d7dd5557d2eec8eab11bafc98f9cd2b8e5c",
       "marker_key": "850f23ee47960fa17899"
-    }
-  },
-  "pending": {
+    },
     "3ba3220f9f2c85da": {
-      "key": "3ba3220f9f2c85da",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-03T11:25:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Riau Silip, Kabupaten Bangka Tengah: Lubuk Besar. Potensi perluasan wilayah: Kabupaten Bangka: Sungailiat, Pemali, Bakam, Kabupaten Bangka Selatan: Toboali, Lepar Pongok, Air Gegas, Tukak Sadai, Kabupaten Bangka Tengah: Koba, Kabupaten Bangka Barat: Jebus, Kelapa, Parittiga.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-03T11:25:00+07:00",
-      "effective": "2026-12-03T11:30:00+07:00",
+      "fingerprint": "f0fa1f34458d6bda1c3de9cfaa14f29647c2be99e8794a816dabef1dbf37fcfa",
+      "editorial_version": 5,
+      "province_period_key": "f832e0096dc677142f4e",
       "expires": "2026-12-03T13:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "rss_anchor": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203002_alert.xml"
+      "post_id": 12042,
+      "media_id": 11587,
+      "last_wp_digest": "4e2ce73eca59a5e1bd386e0e01df7852486c8f26776fdd861ccf36b43d75a5cd",
+      "yoast_meta_digest": "1af7c82e95f315ccafae77dad494109de0c2cbac81478bcd4e8598c8b17c7a0a",
+      "status": "publish",
+      "last_payload_digest": "b55cef32bf4b9fba22104694f62810a27ebb42f4d8ce07cd7f724fa0b0dc6d05",
+      "marker_key": "f832e0096dc677142f4e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -20124,7 +20118,7 @@
     "Papua Selatan": "2026-12-02T02:16:55.696681+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-02T11:26:48.683963+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-02T07:46:15.413771+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-03T05:38:33.592414+00:00",
     "Kepulauan Riau": "2026-12-03T00:10:05.877338+00:00"
   },
   "province_days": {
@@ -42707,15 +42701,15 @@
     "f832e0096dc677142f4e": {
       "post_id": 12042,
       "media_id": 11587,
-      "last_wp_digest": "326b381d31bbfaa82280dfd29eafa6473682807651100d455a3a7b3dcecb82e8",
-      "yoast_meta_digest": "fc35193877987c7cc07597d5fd52543e5d7f8130c78d552576756c45c91aeb60",
+      "last_wp_digest": "4e2ce73eca59a5e1bd386e0e01df7852486c8f26776fdd861ccf36b43d75a5cd",
+      "yoast_meta_digest": "1af7c82e95f315ccafae77dad494109de0c2cbac81478bcd4e8598c8b17c7a0a",
       "status": "publish",
-      "last_payload_digest": "64bdb31483d54e43c507871a02d69a399a1d141b992719af3c928255f75ee820",
+      "last_payload_digest": "b55cef32bf4b9fba22104694f62810a27ebb42f4d8ce07cd7f724fa0b0dc6d05",
       "marker_key": "f832e0096dc677142f4e",
-      "region": "Kep. Bangka Belitung",
+      "region": "Kepulauan Bangka Belitung",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "cb4088cc325047d5",
+      "latest_key": "3ba3220f9f2c85da",
       "entries": [
         {
           "key": "497c09151c3e63dd",
@@ -42765,6 +42759,24 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "3ba3220f9f2c85da",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-03T11:25:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Riau Silip, Kabupaten Bangka Tengah: Lubuk Besar. Potensi perluasan wilayah: Kabupaten Bangka: Sungailiat, Pemali, Bakam, Kabupaten Bangka Selatan: Toboali, Lepar Pongok, Air Gegas, Tukak Sadai, Kabupaten Bangka Tengah: Koba, Kabupaten Bangka Barat: Jebus, Kelapa, Parittiga.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-03T11:25:00+07:00",
+          "effective": "2026-12-03T11:30:00+07:00",
+          "expires": "2026-12-03T13:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "rss_anchor": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261203002_alert.xml"
         }
       ],
       "editorial_version": 5
@@ -44193,18 +44205,5 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "f832e0096dc677142f4e": [
-      {
-        "digest": "4e2ce73eca59a5e1bd386e0e01df7852486c8f26776fdd861ccf36b43d75a5cd",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Pagi (3 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 3 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
-        },
-        "media_id": 11587
-      }
-    ]
-  }
+  "draft_intents": {}
 }
