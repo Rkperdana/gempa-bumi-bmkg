@@ -14850,6 +14850,19 @@
       "status": "publish",
       "last_payload_digest": "d693f97605b1979d764fb98488c586e3f0bc8eb485b3b637b7b2beda411b750b",
       "marker_key": "8cfd9e8730e647aa4751"
+    },
+    "8c90c69da86dce19": {
+      "fingerprint": "48e3c4fa3f39249c62a75587939fdf2a32a2f123eea04574bafe48c94e052c08",
+      "editorial_version": 5,
+      "province_period_key": "37446fe97d8f98080b39",
+      "expires": "2026-12-03T09:30:00+07:00",
+      "post_id": 12070,
+      "media_id": 11578,
+      "last_wp_digest": "51e7fd1c4de4079c18d286607aa556e0baa54e7628aec178023019956333a2c0",
+      "yoast_meta_digest": "2989b4d932009f53b28f2ad5ad2f6e3b77adfbc7cce85b1763654d1842e400d3",
+      "status": "publish",
+      "last_payload_digest": "69a65c4676380b7661ff92193fa854fca37285f18792c629fb54300e23c9d197",
+      "marker_key": "37446fe97d8f98080b39"
     }
   },
   "pending": {
@@ -14864,22 +14877,6 @@
       "issued": "2026-12-03T09:03:00+08:00",
       "effective": "2026-12-03T09:15:00+08:00",
       "expires": "2026-12-03T11:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "8c90c69da86dce19": {
-      "key": "8c90c69da86dce19",
-      "identifier": "2.49.0.1.360.0.2026.12.03.01.36.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Banten",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:35 WIB di sebagian wilayah Banten, khususnya di CIBALIUNG, CIBITUNG, CIKEUSIK, CIMANGGU, SUMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WIB.",
-      "region": "Banten",
-      "issued": "2026-12-03T07:25:00+07:00",
-      "effective": "2026-12-03T07:35:00+07:00",
-      "expires": "2026-12-03T09:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19462,7 +19459,7 @@
     "Lampung": "2026-12-03T00:54:00.964192+00:00",
     "Sulawesi Selatan": "2026-12-02T16:52:33.419775+00:00",
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
-    "Banten": "2026-12-03T00:53:39.968331+00:00",
+    "Banten": "2026-12-03T01:32:45.086847+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
     "Maluku Utara": "2026-12-02T14:32:47.205985+00:00",
     "Maluku": "2026-12-02T11:46:39.179527+00:00",
@@ -42527,16 +42524,32 @@
     "37446fe97d8f98080b39": {
       "post_id": 12070,
       "media_id": 11578,
-      "last_wp_digest": "a27efef86a9db33a777b2d6adeb07d03ed115c38e50d8042d26eeace8ce58194",
+      "last_wp_digest": "51e7fd1c4de4079c18d286607aa556e0baa54e7628aec178023019956333a2c0",
       "yoast_meta_digest": "2989b4d932009f53b28f2ad5ad2f6e3b77adfbc7cce85b1763654d1842e400d3",
       "status": "publish",
-      "last_payload_digest": "575a1844a751e4556b10587cd10880bfad124b0eb4755475bb9e1748b96a5ea4",
+      "last_payload_digest": "69a65c4676380b7661ff92193fa854fca37285f18792c629fb54300e23c9d197",
       "marker_key": "37446fe97d8f98080b39",
       "region": "Banten",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "db2cd2d5ce40b1d7",
+      "latest_key": "8c90c69da86dce19",
       "entries": [
+        {
+          "key": "8c90c69da86dce19",
+          "identifier": "2.49.0.1.360.0.2026.12.03.01.36.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Banten",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 07:35 WIB di sebagian wilayah Banten, khususnya di CIBALIUNG, CIBITUNG, CIKEUSIK, CIMANGGU, SUMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:30 WIB.",
+          "region": "Banten",
+          "issued": "2026-12-03T07:25:00+07:00",
+          "effective": "2026-12-03T07:35:00+07:00",
+          "expires": "2026-12-03T09:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "db2cd2d5ce40b1d7",
           "identifier": "2.49.0.1.360.0.2026.12.03.00.36.001",
@@ -42558,16 +42571,16 @@
     }
   },
   "draft_intents": {
-    "37446fe97d8f98080b39": [
+    "81f9e757bc37ab2d30d2": [
       {
-        "digest": "51e7fd1c4de4079c18d286607aa556e0baa54e7628aec178023019956333a2c0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Banten, Pagi (3 Desember 2026)",
+        "digest": "8f357215b5fdf5dc69b5996ab4235244cd813819c6bd666de631144e9c2a5263",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.30 WITA."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   }
