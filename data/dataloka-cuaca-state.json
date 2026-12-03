@@ -16718,6 +16718,22 @@
       "published_at": "2026-12-03T08:19:37",
       "modified_at": "2026-12-03T08:52:47",
       "marker_key": "7831b21fda497834ca5f"
+    },
+    "eb31689441099f15": {
+      "fingerprint": "237a2ec75928d35cef28d89b355d25c68873d237ce7fc23e759e452c2a880833",
+      "editorial_version": 5,
+      "province_period_key": "520bf2ddd44bf3cb9806",
+      "expires": "2026-12-03T18:45:00+09:00",
+      "post_id": 12363,
+      "media_id": 11609,
+      "last_wp_digest": "1b1b8cf82e78ba64282dc1161c1623470a1dfbf9f25221f7124ca22cf1d669fc",
+      "yoast_meta_digest": "086a2c44c72073cc7ea8044a0e28c7a2590150141e82a6ac78f2b104982ecdb9",
+      "status": "publish",
+      "last_payload_digest": "33eed2776f529979763aa04cb36bd93f866f60204bc40e744cd766680579b0a1",
+      "link": "https://dataloka.id/berita/12363/peringatan-dini-cuaca-papua-selatan-3-desember-2026-malam/",
+      "published_at": "2026-12-03T09:02:11",
+      "modified_at": "2026-12-03T09:02:11",
+      "marker_key": "520bf2ddd44bf3cb9806"
     }
   },
   "pending": {
@@ -16733,24 +16749,6 @@
       "issued": "2026-12-03T17:30:00+09:00",
       "effective": "2026-12-03T17:45:00+09:00",
       "expires": "2026-12-03T20:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-03T18:00:00+09:00"
-    },
-    "eb31689441099f15": {
-      "key": "eb31689441099f15",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-03T16:32:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Jagebob, Animha, Kaptel, Tanah Miring, Kabupaten Boven Digoel: Ninati, Firiwage. Potensi perluasan wilayah: Kabupaten Merauke: Muting, Elikobal, Kabupaten Boven Digoel: Mandobo, Waropko, Kouh, Arimop, Iniyandit, Kawagit, Sesnuk, Kombay, Bomakia, Mindiptana, Yaniruma, Kombut, Kabupaten Mappi: Yakomi, Edera.",
-      "region": "Papua Selatan",
-      "issued": "2026-12-03T16:32:00+09:00",
-      "effective": "2026-12-03T16:40:00+09:00",
-      "expires": "2026-12-03T18:45:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -21539,7 +21537,7 @@
     "Jambi": "2026-12-03T04:34:06.443059+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-03T08:51:38.563178+00:00",
-    "Papua Selatan": "2026-12-03T07:42:08.362862+00:00",
+    "Papua Selatan": "2026-12-03T09:02:16.145332+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T08:17:46.695267+00:00",
     "Kepulauan Bangka Belitung": "2026-12-03T08:22:23.395826+00:00",
@@ -47944,19 +47942,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "520bf2ddd44bf3cb9806": {
+      "post_id": 12363,
+      "media_id": 11609,
+      "last_wp_digest": "1b1b8cf82e78ba64282dc1161c1623470a1dfbf9f25221f7124ca22cf1d669fc",
+      "yoast_meta_digest": "086a2c44c72073cc7ea8044a0e28c7a2590150141e82a6ac78f2b104982ecdb9",
+      "status": "publish",
+      "last_payload_digest": "33eed2776f529979763aa04cb36bd93f866f60204bc40e744cd766680579b0a1",
+      "link": "https://dataloka.id/berita/12363/peringatan-dini-cuaca-papua-selatan-3-desember-2026-malam/",
+      "published_at": "2026-12-03T09:02:11",
+      "modified_at": "2026-12-03T09:02:11",
+      "marker_key": "520bf2ddd44bf3cb9806",
+      "region": "Papua Selatan",
+      "day": "2026-12-03",
+      "period": "Malam",
+      "latest_key": "eb31689441099f15",
+      "entries": [
+        {
+          "key": "eb31689441099f15",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-03T16:32:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Jagebob, Animha, Kaptel, Tanah Miring, Kabupaten Boven Digoel: Ninati, Firiwage. Potensi perluasan wilayah: Kabupaten Merauke: Muting, Elikobal, Kabupaten Boven Digoel: Mandobo, Waropko, Kouh, Arimop, Iniyandit, Kawagit, Sesnuk, Kombay, Bomakia, Mindiptana, Yaniruma, Kombut, Kabupaten Mappi: Yakomi, Edera.",
+          "region": "Papua Selatan",
+          "issued": "2026-12-03T16:32:00+09:00",
+          "effective": "2026-12-03T16:40:00+09:00",
+          "expires": "2026-12-03T18:45:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-03T18:00:00+09:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "520bf2ddd44bf3cb9806": [
+    "ed78624690cbda9d5eff": [
       {
-        "digest": "1b1b8cf82e78ba64282dc1161c1623470a1dfbf9f25221f7124ca22cf1d669fc",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Selatan, Malam (3 Desember 2026)",
+        "digest": "e89c0b5117cd6109aee6c3a4335212688b262bc3e951c64aaf989b60ce9fd379",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku Utara, Malam (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Selatan 3 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Selatan 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.45 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 3 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WIT."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -48102,11 +48137,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 41,
+    "created": 42,
     "updated": 27
   },
-  "last_publication_at": "2026-12-03T08:52:52.796880+00:00",
-  "last_publication_post_id": 12341,
+  "last_publication_at": "2026-12-03T09:02:16.145309+00:00",
+  "last_publication_post_id": 12363,
   "last_publish_cycle_at": "2026-12-03T08:52:52.762445+00:00",
   "last_publish_cycle": {
     "processed": 5,
