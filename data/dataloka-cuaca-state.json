@@ -17535,6 +17535,23 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-03T18:00:00+07:00"
+    },
+    "7bd926b965970c75": {
+      "key": "7bd926b965970c75",
+      "identifier": "2.49.0.1.360.0.2026.12.03.09.31.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 16:30 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, CARIU, CIAMPEA, CIBINONG, CIBUNGBULANG, CIGUDEG, CIJERUK, CIOMAS, DRAMAGA, JASINGA, JONGGOL, KEMANG, KLAPANUNGGAL, LEUWILIANG, LEUWISADENG, PAMIJAHAN, PARUNG PANJANG, RANCA BUNGUR, RUMPIN, SOLEAR, TAMANSARI, TANAH SAREAL, TENJO, TENJOLAYA, TIGARAKSA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 18:30 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-03T16:23:00+07:00",
+      "effective": "2026-12-03T16:30:00+07:00",
+      "expires": "2026-12-03T18:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-03T18:00:00+07:00"
     }
   },
   "skipped": {
@@ -22299,12 +22316,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-03T20:00:00+09:00",
       "reason": "expired"
+    },
+    "2646da3a26cbc28e": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-03T18:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml"
-  ],
-  "last_checked_at": "2026-12-03T07:20:57.635321+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-03T11:11:07.396195+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T10:12:29.918701+00:00",
@@ -49976,7 +49996,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T11:00:39.405810+00:00",
+  "website_checked_at": "2026-12-03T11:10:39.431629+00:00",
   "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203005_alert.xml",
@@ -49992,13 +50012,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261203003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T11:01:08.891370+00:00",
-  "last_collection_at": "2026-12-03T11:01:08.891370+00:00",
+  "last_collection_attempt_at": "2026-12-03T11:11:07.396195+00:00",
+  "last_collection_at": "2026-12-03T11:11:07.396195+00:00",
   "runner_id": "47050411386",
-  "active_province_count": 24,
+  "active_province_count": 25,
   "status_updates": {
     "e4d27bea39a0ebfcd7cd": "berakhir",
     "59716d79efcf1eb39f6d": "berakhir",
