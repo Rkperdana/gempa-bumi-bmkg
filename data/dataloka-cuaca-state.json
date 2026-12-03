@@ -15333,7 +15333,25 @@
       "marker_key": "c744c20f732d7e177d6f"
     }
   },
-  "pending": {},
+  "pending": {
+    "0725fc84f84988d3": {
+      "key": "0725fc84f84988d3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-03T11:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Sangkapura, Kabupaten Sumenep: Manding. Potensi perluasan wilayah: Kabupaten Gresik: Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Kalianget, Talango, Bluto, Saronggi, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Gapura, Batuan.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-03T11:30:00+07:00",
+      "effective": "2026-12-03T11:40:00+07:00",
+      "expires": "2026-12-03T14:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43757,5 +43775,18 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {}
+  "draft_intents": {
+    "5b10ad55ab8e83529fea": [
+      {
+        "digest": "705266a2b040eed7ee68a2523a479f32150704fbb901216fd2e2c513a3e54383",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (3 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 3 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.40 WIB."
+        },
+        "media_id": null
+      }
+    ]
+  }
 }
