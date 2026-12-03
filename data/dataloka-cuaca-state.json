@@ -22341,9 +22341,26 @@
       "region": "Maluku",
       "expires": "2026-12-03T20:20:00+09:00",
       "reason": "expired"
+    },
+    "674bbb6304a5240d": {
+      "region": "Jakarta",
+      "expires": "2026-12-03T18:30:00+07:00",
+      "reason": "expired"
+    },
+    "7b3bba25728568c7": {
+      "region": "Jambi",
+      "expires": "2026-12-03T18:30:00+07:00",
+      "reason": "expired"
+    },
+    "fc5462f8c265bd5e": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-03T19:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261203004_alert.xml"
+  ],
   "last_checked_at": "2026-12-03T11:24:59.822540+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -50378,8 +50395,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T11:24:34.104715+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-03T11:34:36.973848+00:00",
+  "website_active_count": 20,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203003_alert.xml",
@@ -50396,10 +50413,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261203005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-03T11:24:59.822540+00:00",
-  "last_collection_at": "2026-12-03T11:24:59.822540+00:00",
+  "last_collection_attempt_at": "2026-12-03T11:34:59.381897+00:00",
+  "last_collection_at": "2026-12-03T11:34:59.381897+00:00",
   "runner_id": "47095510408",
-  "active_province_count": 24,
+  "active_province_count": 20,
   "status_updates": {
     "fcfaf64c454265de55b7": "berakhir",
     "0726782c0e33160bae0d": "berakhir",
@@ -50493,7 +50510,15 @@
     "23a2526939f52982ed09": "berakhir",
     "21a4efe7fa19d6ae90ae": "berakhir",
     "ed78624690cbda9d5eff": "berakhir",
-    "0cf9b3aa77475f2a823b": "berakhir"
+    "0cf9b3aa77475f2a823b": "berakhir",
+    "0b957f17015ff9319bd4": "berakhir",
+    "4fc27669873b227be5b4": "berakhir",
+    "55f907f64150b92912b6": "berakhir",
+    "9298647262f4810d58a0": "berakhir",
+    "fdc0042892500c8351e3": "berakhir",
+    "1bf35d3af94b8001b784": "berakhir",
+    "5f82e5fae885ef91bee8": "berakhir",
+    "501b0afb9c9ac133d18a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
