@@ -15266,25 +15266,22 @@
       "status": "publish",
       "last_payload_digest": "393b365ffb84edc74e768972390ee282db961130b9d7acd1ed819b9e81db46e5",
       "marker_key": "4f43d6d97449a7505411"
+    },
+    "0783146e5c25d6be": {
+      "fingerprint": "1a61327495f0b10da7335cd482ec9b4e9cd28ddfe1be6beec68ddfd879b4b398",
+      "editorial_version": 5,
+      "province_period_key": "0f30d3566e26ad627d6c",
+      "expires": "2026-12-03T15:12:00+09:00",
+      "post_id": 12175,
+      "media_id": 11578,
+      "last_wp_digest": "3b0d266eef6a78e065d59bca49b20227ae1571ac76fb245242a2d7ada1f46377",
+      "yoast_meta_digest": "fec7dd423e90bb0736251300d285d9c94e7951fe18755a8835ea506de3f1f93e",
+      "status": "publish",
+      "last_payload_digest": "7ef7dc69cf23bd14ea6373a2c51f097d36988198405301caa62ecbe34a009d43",
+      "marker_key": "0f30d3566e26ad627d6c"
     }
   },
   "pending": {
-    "0783146e5c25d6be": {
-      "key": "0783146e5c25d6be",
-      "identifier": "2.49.0.1.360.0.2026.12.03.04.91.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 13:12 WIT di sebagian wilayah Papua, khususnya di ARSO BARAT, ARSO TIMUR, KOSIWO, SKANTO, SUPIORI BARAT, WARIS, YAPEN BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:12 WIT.",
-      "region": "Papua",
-      "issued": "2026-12-03T12:42:00+09:00",
-      "effective": "2026-12-03T13:12:00+09:00",
-      "expires": "2026-12-03T15:12:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "8dc4b45163ecd236": {
       "key": "8dc4b45163ecd236",
       "identifier": "2.49.0.1.360.0.2026.12.03.04.63.002",
@@ -19940,7 +19937,7 @@
     "Sumatera Barat": "2026-12-03T02:12:49.362162+00:00",
     "Jawa Timur": "2026-12-02T18:33:05.547519+00:00",
     "Aceh": "2026-12-02T20:15:07.792317+00:00",
-    "Papua": "2026-12-02T14:32:59.809465+00:00",
+    "Papua": "2026-12-03T04:53:29.490376+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
     "Riau": "2026-12-02T23:14:57.619646+00:00",
     "Sulawesi Tengah": "2026-12-03T01:22:47.917189+00:00",
@@ -43628,19 +43625,51 @@
         }
       ],
       "editorial_version": 5
+    },
+    "0f30d3566e26ad627d6c": {
+      "post_id": 12175,
+      "media_id": 11578,
+      "last_wp_digest": "3b0d266eef6a78e065d59bca49b20227ae1571ac76fb245242a2d7ada1f46377",
+      "yoast_meta_digest": "fec7dd423e90bb0736251300d285d9c94e7951fe18755a8835ea506de3f1f93e",
+      "status": "publish",
+      "last_payload_digest": "7ef7dc69cf23bd14ea6373a2c51f097d36988198405301caa62ecbe34a009d43",
+      "marker_key": "0f30d3566e26ad627d6c",
+      "region": "Papua",
+      "day": "2026-12-03",
+      "period": "Siang",
+      "latest_key": "0783146e5c25d6be",
+      "entries": [
+        {
+          "key": "0783146e5c25d6be",
+          "identifier": "2.49.0.1.360.0.2026.12.03.04.91.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 13:12 WIT di sebagian wilayah Papua, khususnya di ARSO BARAT, ARSO TIMUR, KOSIWO, SKANTO, SUPIORI BARAT, WARIS, YAPEN BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 15:12 WIT.",
+          "region": "Papua",
+          "issued": "2026-12-03T12:42:00+09:00",
+          "effective": "2026-12-03T13:12:00+09:00",
+          "expires": "2026-12-03T15:12:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "0f30d3566e26ad627d6c": [
+    "dfcac5305be9f704c767": [
       {
-        "digest": "3b0d266eef6a78e065d59bca49b20227ae1571ac76fb245242a2d7ada1f46377",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Siang (3 Desember 2026)",
+        "digest": "db6b1458eb2a4ea05e9a6040274e9a76d5178eef0ef7c2c2dddfac5809c2542f",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Barat, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 3 Desember 2026 siang. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.12 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 3 Desember 2026 siang. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.30 WITA."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   }
