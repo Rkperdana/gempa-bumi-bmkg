@@ -14928,6 +14928,19 @@
       "status": "publish",
       "last_payload_digest": "fee169595df95b887e7b54026e0d78a8b61d6d22c42ab3e0df1f921c83e61556",
       "marker_key": "4ac106957d15e7e57a6a"
+    },
+    "f138057446f8d478": {
+      "fingerprint": "055528acc4c7ad2cbea088eaeffc3918e92fcf7079544b94fb20cda13389e11a",
+      "editorial_version": 5,
+      "province_period_key": "bf236abf7719929d2a92",
+      "expires": "2026-12-03T11:12:00+08:00",
+      "post_id": 12066,
+      "media_id": 11584,
+      "last_wp_digest": "6b71a0e8906c61f1f72852f2bf33547abbea44d7a8ad1e4e69623f6801996114",
+      "yoast_meta_digest": "42c62e33bd6861639aa868c46483a787fa99eab2035272b53e37f7f201e56429",
+      "status": "publish",
+      "last_payload_digest": "1e7f340fcaacd8d55bbea9820a061f01987b5820daf73da7f572253ebef1bab2",
+      "marker_key": "bf236abf7719929d2a92"
     }
   },
   "pending": {
@@ -14942,22 +14955,6 @@
       "issued": "2026-12-03T09:03:00+08:00",
       "effective": "2026-12-03T09:15:00+08:00",
       "expires": "2026-12-03T11:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "f138057446f8d478": {
-      "key": "f138057446f8d478",
-      "identifier": "2.49.0.1.360.0.2026.12.03.02.75.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:12 WITA di sebagian wilayah Gorontalo, khususnya di BUNTULIA, DENGILO, POPAYATO, POPAYATO BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 11:12 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-03T09:00:00+08:00",
-      "effective": "2026-12-03T09:12:00+08:00",
-      "expires": "2026-12-03T11:12:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19548,7 +19545,7 @@
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
-    "Gorontalo": "2026-12-03T00:33:29.148137+00:00",
+    "Gorontalo": "2026-12-03T02:14:59.449583+00:00",
     "Sulawesi Tenggara": "2026-12-02T23:45:10.240674+00:00",
     "Kalimantan Timur": "2026-12-02T17:22:29.963252+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
@@ -42652,15 +42649,15 @@
     "bf236abf7719929d2a92": {
       "post_id": 12066,
       "media_id": 11584,
-      "last_wp_digest": "8012972aa6ab62fda432d48e72f7f0699fc50c4d6905e8a389081637a24f2ee7",
-      "yoast_meta_digest": "b20cb17e4e1af69cba6b492be0b206d9805b3b74c04f7fc31d3326b963e460e2",
+      "last_wp_digest": "6b71a0e8906c61f1f72852f2bf33547abbea44d7a8ad1e4e69623f6801996114",
+      "yoast_meta_digest": "42c62e33bd6861639aa868c46483a787fa99eab2035272b53e37f7f201e56429",
       "status": "publish",
-      "last_payload_digest": "20f30995a965aae72f9f4cc2caa2946955612370b8ebfb99d8de26e7d33bbfa1",
+      "last_payload_digest": "1e7f340fcaacd8d55bbea9820a061f01987b5820daf73da7f572253ebef1bab2",
       "marker_key": "bf236abf7719929d2a92",
       "region": "Gorontalo",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "5f2b27eeecc748f4",
+      "latest_key": "f138057446f8d478",
       "entries": [
         {
           "key": "5f2b27eeecc748f4",
@@ -42673,6 +42670,22 @@
           "issued": "2026-12-03T08:02:00+08:00",
           "effective": "2026-12-03T08:14:00+08:00",
           "expires": "2026-12-03T09:14:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "f138057446f8d478",
+          "identifier": "2.49.0.1.360.0.2026.12.03.02.75.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Gorontalo",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:12 WITA di sebagian wilayah Gorontalo, khususnya di BUNTULIA, DENGILO, POPAYATO, POPAYATO BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 11:12 WITA.",
+          "region": "Gorontalo",
+          "issued": "2026-12-03T09:00:00+08:00",
+          "effective": "2026-12-03T09:12:00+08:00",
+          "expires": "2026-12-03T11:12:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -42747,14 +42760,14 @@
     }
   },
   "draft_intents": {
-    "bf236abf7719929d2a92": [
+    "81f9e757bc37ab2d30d2": [
       {
-        "digest": "6b71a0e8906c61f1f72852f2bf33547abbea44d7a8ad1e4e69623f6801996114",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Gorontalo, Pagi (3 Desember 2026)",
+        "digest": "15d6daff7bb3bae8a3479274ecc283b42a18de65aca52a107ff91a7e932f05da",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 3 Desember 2026 pagi. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.12 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.30 WITA."
         },
         "media_id": 11584
       }
