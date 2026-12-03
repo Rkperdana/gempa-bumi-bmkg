@@ -14707,6 +14707,19 @@
       "status": "publish",
       "last_payload_digest": "9fb7b137ed3e8c2dbb9d080499bd8a939f5bcec158673b15faadce9006b6c555",
       "marker_key": "dab30d43d057c4b8144b"
+    },
+    "5f2b27eeecc748f4": {
+      "fingerprint": "e7f9fcd0a09f6e5ea9db7f0aaf84586d2f76e3423cab3fd836ad1a9ca122dce3",
+      "editorial_version": 5,
+      "province_period_key": "bf236abf7719929d2a92",
+      "expires": "2026-12-03T09:14:00+08:00",
+      "post_id": 12066,
+      "media_id": 11584,
+      "last_wp_digest": "8012972aa6ab62fda432d48e72f7f0699fc50c4d6905e8a389081637a24f2ee7",
+      "yoast_meta_digest": "b20cb17e4e1af69cba6b492be0b206d9805b3b74c04f7fc31d3326b963e460e2",
+      "status": "publish",
+      "last_payload_digest": "20f30995a965aae72f9f4cc2caa2946955612370b8ebfb99d8de26e7d33bbfa1",
+      "marker_key": "bf236abf7719929d2a92"
     }
   },
   "pending": {
@@ -14721,22 +14734,6 @@
       "issued": "2026-12-03T08:07:00+08:00",
       "effective": "2026-12-03T08:19:00+08:00",
       "expires": "2026-12-03T10:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "5f2b27eeecc748f4": {
-      "key": "5f2b27eeecc748f4",
-      "identifier": "2.49.0.1.360.0.2026.12.03.00.75.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 08:14 WITA di sebagian wilayah Gorontalo, khususnya di TILAMUTA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:14 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-03T08:02:00+08:00",
-      "effective": "2026-12-03T08:14:00+08:00",
-      "expires": "2026-12-03T09:14:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -19271,7 +19268,7 @@
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-02T23:43:42.543337+00:00",
-    "Gorontalo": "2026-12-02T10:57:23.181655+00:00",
+    "Gorontalo": "2026-12-03T00:33:29.148137+00:00",
     "Sulawesi Tenggara": "2026-12-02T23:45:10.240674+00:00",
     "Kalimantan Timur": "2026-12-02T17:22:29.963252+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
@@ -42163,19 +42160,51 @@
         }
       ],
       "editorial_version": 5
+    },
+    "bf236abf7719929d2a92": {
+      "post_id": 12066,
+      "media_id": 11584,
+      "last_wp_digest": "8012972aa6ab62fda432d48e72f7f0699fc50c4d6905e8a389081637a24f2ee7",
+      "yoast_meta_digest": "b20cb17e4e1af69cba6b492be0b206d9805b3b74c04f7fc31d3326b963e460e2",
+      "status": "publish",
+      "last_payload_digest": "20f30995a965aae72f9f4cc2caa2946955612370b8ebfb99d8de26e7d33bbfa1",
+      "marker_key": "bf236abf7719929d2a92",
+      "region": "Gorontalo",
+      "day": "2026-12-03",
+      "period": "Pagi",
+      "latest_key": "5f2b27eeecc748f4",
+      "entries": [
+        {
+          "key": "5f2b27eeecc748f4",
+          "identifier": "2.49.0.1.360.0.2026.12.03.00.75.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Gorontalo",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 08:14 WITA di sebagian wilayah Gorontalo, khususnya di TILAMUTA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 09:14 WITA.",
+          "region": "Gorontalo",
+          "issued": "2026-12-03T08:02:00+08:00",
+          "effective": "2026-12-03T08:14:00+08:00",
+          "expires": "2026-12-03T09:14:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "bf236abf7719929d2a92": [
+    "a0808b039be7168da819": [
       {
-        "digest": "8012972aa6ab62fda432d48e72f7f0699fc50c4d6905e8a389081637a24f2ee7",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Gorontalo, Pagi (3 Desember 2026)",
+        "digest": "fb0804734d76637449d2a261c5ceca8f8a3517223248382f47c23c97f488a648",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Utara, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 3 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.14 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 3 Desember 2026 pagi. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.00 WITA."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   }
