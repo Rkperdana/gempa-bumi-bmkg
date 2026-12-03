@@ -15982,6 +15982,22 @@
       "published_at": "2026-12-03T07:06:35",
       "modified_at": "2026-12-03T07:06:35",
       "marker_key": "0a2d10dcd5585144ef5b"
+    },
+    "2ccaa610c645dc79": {
+      "fingerprint": "041a795eef52d5da1c694ecdb2defa1bc07b4d14c0870a13ef4ce78d8b2789a3",
+      "editorial_version": 5,
+      "province_period_key": "239f471d3f2de64ffaa7",
+      "expires": "2026-12-03T16:00:00+07:00",
+      "post_id": 12265,
+      "media_id": 11587,
+      "last_wp_digest": "9bc069691eb8c7e963d0b7d83259e3799c1590aeeed4d16db8d949f13e4a8627",
+      "yoast_meta_digest": "85a4e4386aeea93811f71b074b4108402ee4405a299a5bcb3af6d0f8a94bb6a1",
+      "status": "publish",
+      "last_payload_digest": "d451da3cf28da5148f0e9201723d5ee60cdaa8713380e2fd11217b36c33c042b",
+      "link": "https://dataloka.id/berita/12265/peringatan-dini-cuaca-kepulauan-riau-3-desember-2026-siang/",
+      "published_at": "2026-12-03T07:07:19",
+      "modified_at": "2026-12-03T07:07:19",
+      "marker_key": "239f471d3f2de64ffaa7"
     }
   },
   "pending": {
@@ -16033,23 +16049,6 @@
       "issued": "2026-12-03T13:50:00+07:00",
       "effective": "2026-12-03T14:00:00+07:00",
       "expires": "2026-12-03T17:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "2ccaa610c645dc79": {
-      "key": "2ccaa610c645dc79",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-03T13:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Timur, Teluk Bintan, Mantang, Seri Kuala Lobam, Kabupaten Natuna: Bunguran Barat, Bunguran Batubi, Kabupaten Lingga: Singkep, Lingga, Singkep Barat, Lingga Utara, Singkep Pesisir, Lingga Timur, Singkep Selatan, Kota Tanjungpinang: Tanjung Pinang Kota. Potensi perluasan wilayah: Kabupaten Lingga: Selayar, Kepulauan Posek, Kota Batam: Galang.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-03T13:50:00+07:00",
-      "effective": "2026-12-03T14:00:00+07:00",
-      "expires": "2026-12-03T16:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -20791,7 +20790,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T07:06:42.618102+00:00",
     "Kepulauan Bangka Belitung": "2026-12-03T06:19:06.190206+00:00",
-    "Kepulauan Riau": "2026-12-03T00:10:05.877338+00:00"
+    "Kepulauan Riau": "2026-12-03T07:07:24.919864+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -45898,19 +45897,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "239f471d3f2de64ffaa7": {
+      "post_id": 12265,
+      "media_id": 11587,
+      "last_wp_digest": "9bc069691eb8c7e963d0b7d83259e3799c1590aeeed4d16db8d949f13e4a8627",
+      "yoast_meta_digest": "85a4e4386aeea93811f71b074b4108402ee4405a299a5bcb3af6d0f8a94bb6a1",
+      "status": "publish",
+      "last_payload_digest": "d451da3cf28da5148f0e9201723d5ee60cdaa8713380e2fd11217b36c33c042b",
+      "link": "https://dataloka.id/berita/12265/peringatan-dini-cuaca-kepulauan-riau-3-desember-2026-siang/",
+      "published_at": "2026-12-03T07:07:19",
+      "modified_at": "2026-12-03T07:07:19",
+      "marker_key": "239f471d3f2de64ffaa7",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-03",
+      "period": "Siang",
+      "latest_key": "2ccaa610c645dc79",
+      "entries": [
+        {
+          "key": "2ccaa610c645dc79",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-03T13:50:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Timur, Teluk Bintan, Mantang, Seri Kuala Lobam, Kabupaten Natuna: Bunguran Barat, Bunguran Batubi, Kabupaten Lingga: Singkep, Lingga, Singkep Barat, Lingga Utara, Singkep Pesisir, Lingga Timur, Singkep Selatan, Kota Tanjungpinang: Tanjung Pinang Kota. Potensi perluasan wilayah: Kabupaten Lingga: Selayar, Kepulauan Posek, Kota Batam: Galang.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-03T13:50:00+07:00",
+          "effective": "2026-12-03T14:00:00+07:00",
+          "expires": "2026-12-03T16:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "239f471d3f2de64ffaa7": [
+    "f18c3ec9f8f5025b9f0c": [
       {
-        "digest": "9bc069691eb8c7e963d0b7d83259e3799c1590aeeed4d16db8d949f13e4a8627",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Siang (3 Desember 2026)",
+        "digest": "82deb04fdc7492d9849945a8c45a01685e8cd2698b798a13be43146228aaa4c4",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Barat, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -46028,11 +46063,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 19,
+    "created": 20,
     "updated": 3
   },
-  "last_publication_at": "2026-12-03T07:06:42.618081+00:00",
-  "last_publication_post_id": 12263,
+  "last_publication_at": "2026-12-03T07:07:24.919842+00:00",
+  "last_publication_post_id": 12265,
   "last_publish_cycle_at": "2026-12-03T06:52:10.474888+00:00",
   "last_publish_cycle": {
     "processed": 2,
