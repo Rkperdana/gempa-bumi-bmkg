@@ -18576,7 +18576,25 @@
       "marker_key": "16f4e16adef50b2a2c9c"
     }
   },
-  "pending": {},
+  "pending": {
+    "1279e250773a18fa": {
+      "key": "1279e250773a18fa",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-04T01:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indramayu: Krangkeng, Karangampel, Losarang, Kandanghaur. Potensi perluasan wilayah: Kabupaten Cirebon: Plumbon, Kedawung, Gunung Jati, Kapetakan, Klangenan, Arjawinangun, Panguragan, Ciwaringin, Susukan, Gegesik, Kaliwedi, Tengah Tani, Plered, Suranenggala, Jamblang, Kabupaten Indramayu: Gabuswetan, Cikedung, Lelea, Bangodua, Widasari, Kertasemaya, Juntinyuat, Sliyeg, Jatibarang, Balongan, Indramayu, Sindang, Cantigi, Lohbener, Arahan, Bongas, Anjatan, Sukra, Trisi, Sukagumiwang, Kedokan Bunder, Pasekan, Tukdana, Patrol, Kabupaten Subang: Pusakanagara, Pusakajaya, Kota Cirebon: Kejaksan.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-04T01:55:00+07:00",
+      "effective": "2026-12-04T02:05:00+07:00",
+      "expires": "2026-12-04T04:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23602,7 +23620,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T18:56:33.120258+00:00",
+  "last_checked_at": "2026-12-03T19:06:30.014919+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T18:37:11.423715+00:00",
@@ -52991,13 +53009,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T18:56:16.139383+00:00",
-  "website_active_count": 11,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T18:56:33.120258+00:00",
-  "last_collection_at": "2026-12-03T18:56:33.120258+00:00",
+  "website_checked_at": "2026-12-03T19:06:15.794309+00:00",
+  "website_active_count": 12,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261203006_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-03T19:06:30.014919+00:00",
+  "last_collection_at": "2026-12-03T19:06:30.014919+00:00",
   "runner_id": "47148479369",
-  "active_province_count": 11,
+  "active_province_count": 12,
   "status_updates": {
     "0cf9b3aa77475f2a823b": "berakhir",
     "0b957f17015ff9319bd4": "berakhir",
