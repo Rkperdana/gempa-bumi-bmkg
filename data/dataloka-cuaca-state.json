@@ -14863,25 +14863,22 @@
       "status": "publish",
       "last_payload_digest": "69a65c4676380b7661ff92193fa854fca37285f18792c629fb54300e23c9d197",
       "marker_key": "37446fe97d8f98080b39"
+    },
+    "04725b34597f406d": {
+      "fingerprint": "2eefac83cde5dfcdcf760345ee23a53e1cd10d0f317474e525499d26a25e3086",
+      "editorial_version": 5,
+      "province_period_key": "81f9e757bc37ab2d30d2",
+      "expires": "2026-12-03T11:30:00+08:00",
+      "post_id": 12039,
+      "media_id": 11584,
+      "last_wp_digest": "8f357215b5fdf5dc69b5996ab4235244cd813819c6bd666de631144e9c2a5263",
+      "yoast_meta_digest": "bb7d6751fe952a4768af4afd00321d8ee965af28ce1cba460ea0d7539e449dac",
+      "status": "publish",
+      "last_payload_digest": "178b9b54cd7a494278f00b005a2c48d8372b4a8d926d01651f37b843349489c0",
+      "marker_key": "81f9e757bc37ab2d30d2"
     }
   },
   "pending": {
-    "04725b34597f406d": {
-      "key": "04725b34597f406d",
-      "identifier": "2.49.0.1.360.0.2026.12.03.01.71.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:15 WITA di sebagian wilayah Sulawesi Utara, khususnya di TOMBARIRI TIMUR, TOMOHON BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 11:30 WITA.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-03T09:03:00+08:00",
-      "effective": "2026-12-03T09:15:00+08:00",
-      "expires": "2026-12-03T11:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "079f20767266d275": {
       "key": "079f20767266d275",
       "identifier": "2.49.0.1.360.0.2026.12.03.01.18.001",
@@ -19447,7 +19444,7 @@
     "Kalimantan Barat": "2026-12-02T18:22:45.166836+00:00",
     "Nusa Tenggara Barat": "2026-12-02T05:56:41.773555+00:00",
     "Kalimantan Tengah": "2026-12-03T00:18:52.802108+00:00",
-    "Sulawesi Utara": "2026-12-03T00:19:18.436844+00:00",
+    "Sulawesi Utara": "2026-12-03T01:33:01.286490+00:00",
     "Jawa Tengah": "2026-12-02T16:32:31.158488+00:00",
     "Kalimantan Selatan": "2026-12-02T16:23:19.715413+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
@@ -41908,15 +41905,15 @@
     "81f9e757bc37ab2d30d2": {
       "post_id": 12039,
       "media_id": 11584,
-      "last_wp_digest": "965a1491b1a7809575716acf9be992f6e0c47b4538f339c742b676031aabac2f",
-      "yoast_meta_digest": "d47962d56cb4b91dbf6431b182a20a6c39b4dfcc502b293c5fb97f5269838118",
+      "last_wp_digest": "8f357215b5fdf5dc69b5996ab4235244cd813819c6bd666de631144e9c2a5263",
+      "yoast_meta_digest": "bb7d6751fe952a4768af4afd00321d8ee965af28ce1cba460ea0d7539e449dac",
       "status": "publish",
-      "last_payload_digest": "33acb06ed75309eeb2059e342f603031a76fc73f1f72e7fe1faf11f2e9d8e25f",
+      "last_payload_digest": "178b9b54cd7a494278f00b005a2c48d8372b4a8d926d01651f37b843349489c0",
       "marker_key": "81f9e757bc37ab2d30d2",
       "region": "Sulawesi Utara",
       "day": "2026-12-03",
       "period": "Pagi",
-      "latest_key": "fc87452befd6db25",
+      "latest_key": "04725b34597f406d",
       "entries": [
         {
           "key": "227d230f9bd5793a",
@@ -41945,6 +41942,22 @@
           "issued": "2026-12-03T07:03:00+08:00",
           "effective": "2026-12-03T07:05:00+08:00",
           "expires": "2026-12-03T09:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "04725b34597f406d",
+          "identifier": "2.49.0.1.360.0.2026.12.03.01.71.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261203001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 09:15 WITA di sebagian wilayah Sulawesi Utara, khususnya di TOMBARIRI TIMUR, TOMOHON BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 11:30 WITA.",
+          "region": "Sulawesi Utara",
+          "issued": "2026-12-03T09:03:00+08:00",
+          "effective": "2026-12-03T09:15:00+08:00",
+          "expires": "2026-12-03T11:30:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -42571,16 +42584,16 @@
     }
   },
   "draft_intents": {
-    "81f9e757bc37ab2d30d2": [
+    "dab30d43d057c4b8144b": [
       {
-        "digest": "8f357215b5fdf5dc69b5996ab4235244cd813819c6bd666de631144e9c2a5263",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Pagi (3 Desember 2026)",
+        "digest": "ef07fd07819590a53510b7e0eb938c19b03ab3ba3c01cec1225e112e487ecca5",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Lampung, Pagi (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 3 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 3 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 3 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 3 Desember 2026 pagi. Sebanyak 47 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.30 WIB."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   }
