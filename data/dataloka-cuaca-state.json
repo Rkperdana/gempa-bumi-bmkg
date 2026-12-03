@@ -16222,25 +16222,25 @@
       "published_at": "2026-12-03T07:42:01",
       "modified_at": "2026-12-03T07:42:01",
       "marker_key": "dc91a5a0d282c2e24e65"
+    },
+    "504e9d3d8cdc0d2b": {
+      "fingerprint": "3b4be2b0233ff18d05b7eb02edc809b79f0610d473a084372e0e4fed66ed6ae5",
+      "editorial_version": 5,
+      "province_period_key": "23a2526939f52982ed09",
+      "expires": "2026-12-03T16:00:00+07:00",
+      "post_id": 12232,
+      "media_id": 11584,
+      "last_wp_digest": "50ab0662aec95df2618ac1b0e3f8796e1a70c2e4ffac067e13c6d1bdc63b86e8",
+      "yoast_meta_digest": "5f80c6cfd1b8f30a4037e809f60b796ac3684ca954d82ea5d4e454a0751959f7",
+      "status": "publish",
+      "last_payload_digest": "0836926796f3c4686d3cca2d375a5d5c9a224d174aebcf5cff314e1b1402d842",
+      "link": "https://dataloka.id/berita/12232/peringatan-dini-cuaca-jawa-timur-3-desember-2026-siang/",
+      "published_at": "2026-12-03T06:36:15",
+      "modified_at": "2026-12-03T07:42:22",
+      "marker_key": "23a2526939f52982ed09"
     }
   },
   "pending": {
-    "504e9d3d8cdc0d2b": {
-      "key": "504e9d3d8cdc0d2b",
-      "identifier": "2.49.0.1.360.0.2026.12.03.06.35.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 13:00 WIB di sebagian wilayah Jawa Timur, khususnya di BATUMARMAR, PONCOKUSUMO, WARU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 16:00 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-03T12:50:00+07:00",
-      "effective": "2026-12-03T13:00:00+07:00",
-      "expires": "2026-12-03T16:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "ddf6cce95ae570ae": {
       "key": "ddf6cce95ae570ae",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-03T15:10:00+08:00",
@@ -20968,7 +20968,7 @@
     "Kalimantan Utara": "2026-12-03T07:05:20.010062+00:00",
     "Bengkulu": "2026-12-03T07:11:42.705083+00:00",
     "Sumatera Barat": "2026-12-03T07:08:12.079695+00:00",
-    "Jawa Timur": "2026-12-03T06:36:18.984023+00:00",
+    "Jawa Timur": "2026-12-03T07:42:26.412961+00:00",
     "Aceh": "2026-12-03T06:35:04.147906+00:00",
     "Papua": "2026-12-03T05:49:44.050874+00:00",
     "Papua Barat": "2026-12-01T11:48:21.823643+00:00",
@@ -45772,19 +45772,35 @@
     "23a2526939f52982ed09": {
       "post_id": 12232,
       "media_id": 11584,
-      "last_wp_digest": "b64667c04200fc3448fd69b94793f0633a8ea140e56da65524f50fbf7c42731a",
+      "last_wp_digest": "50ab0662aec95df2618ac1b0e3f8796e1a70c2e4ffac067e13c6d1bdc63b86e8",
       "yoast_meta_digest": "5f80c6cfd1b8f30a4037e809f60b796ac3684ca954d82ea5d4e454a0751959f7",
       "status": "publish",
-      "last_payload_digest": "53ef5174e3115c9728531403a315283e2cdee2b3d35e087263203d2da6b7cd81",
+      "last_payload_digest": "0836926796f3c4686d3cca2d375a5d5c9a224d174aebcf5cff314e1b1402d842",
       "link": "https://dataloka.id/berita/12232/peringatan-dini-cuaca-jawa-timur-3-desember-2026-siang/",
       "published_at": "2026-12-03T06:36:15",
-      "modified_at": "2026-12-03T06:36:15",
+      "modified_at": "2026-12-03T07:42:22",
       "marker_key": "23a2526939f52982ed09",
       "region": "Jawa Timur",
       "day": "2026-12-03",
       "period": "Siang",
-      "latest_key": "a1caf0420acfe2e9",
+      "latest_key": "504e9d3d8cdc0d2b",
       "entries": [
+        {
+          "key": "504e9d3d8cdc0d2b",
+          "identifier": "2.49.0.1.360.0.2026.12.03.06.35.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261203002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 03 December 2026, 13:00 WIB di sebagian wilayah Jawa Timur, khususnya di BATUMARMAR, PONCOKUSUMO, WARU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 03 December 2026, 16:00 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-03T12:50:00+07:00",
+          "effective": "2026-12-03T13:00:00+07:00",
+          "expires": "2026-12-03T16:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "a1caf0420acfe2e9",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-03T12:50:00+07:00",
@@ -46551,16 +46567,16 @@
     }
   },
   "draft_intents": {
-    "23a2526939f52982ed09": [
+    "c53314eb18ff2d658470": [
       {
-        "digest": "50ab0662aec95df2618ac1b0e3f8796e1a70c2e4ffac067e13c6d1bdc63b86e8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Siang (3 Desember 2026)",
+        "digest": "5804d41fd48539fbcd0011583b408f965fd9bbdcf3a8f4ea219da8941c7919a2",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Sore (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 3 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 3 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.30 WITA."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -46689,10 +46705,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 27,
-    "updated": 10
+    "updated": 11
   },
-  "last_publication_at": "2026-12-03T07:42:08.362837+00:00",
-  "last_publication_post_id": 12300,
+  "last_publication_at": "2026-12-03T07:42:26.412934+00:00",
+  "last_publication_post_id": 12232,
   "last_publish_cycle_at": "2026-12-03T07:33:00.782600+00:00",
   "last_publish_cycle": {
     "processed": 4,
