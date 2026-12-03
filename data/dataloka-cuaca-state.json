@@ -18512,7 +18512,41 @@
       "marker_key": "285b1885ab2e851a1cf5"
     }
   },
-  "pending": {},
+  "pending": {
+    "0f24f1eb1d86474a": {
+      "key": "0f24f1eb1d86474a",
+      "identifier": "2.49.0.1.360.0.2026.12.03.18.13.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261203006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 00:10 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, BATANG KAPAS, GUNUNG TALANG, IV JURAI, KOTO TANGAH, KUBUNG, LUBUK KILANGAN, PAUH, SANGIR, SANGIR BALAI JANGGO, SANGIR BATANG HARI, SANGIR JUJUAN, SUNGAIBEREMAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 02:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-03T23:58:00+07:00",
+      "effective": "2026-12-04T00:10:00+07:00",
+      "expires": "2026-12-04T02:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a4dedfd214cb1e32": {
+      "key": "a4dedfd214cb1e32",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-04T00:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bojonegoro: Kepohbaru. Potensi perluasan wilayah: Kabupaten Mojokerto: Kemlagi, Jetis, Dawarblandong, Kabupaten Jombang: Plandaan, Kabuh, Ngusikan, Kabupaten Bojonegoro: Sugihwaras, Kedungadem, Baureno, Kanor, Sumberejo, Balen, Kapas, Sukosewu, Kabupaten Tuban: Soko, Rengel, Semanding, Plumpang, Palang, Widang, Grabagan, Kabupaten Lamongan: Sukorame, Bluluk, Modo, Ngimbang, Babat, Kedungpring, Brondong, Laren, Sekaran, Maduran, Sambeng, Sugio, Pucuk, Paciran, Solokuro, Mantup, Sukodadi, Karanggeneng, Kembangbahu, Kalitengah, Turi, Lamongan, Tikung, Karangbinangun, Deket, Glagah, Sarirejo, Kabupaten Gresik: Dukun, Balongpanggang, Panceng, Benjeng, Duduksampeyan, Wringinanom, Ujungpangkah, Sidayu, Manyar, Bungah, Kebomas, Gresik, Kabupaten Bangkalan: Bangkalan, Burneh, Arosbaya, Geger, Klampis, Sepulu, Tanjung Bumi, Kokop, Kabupaten Sampang: Banyuates, Sokobanah, Ketapang, Kabupaten Pamekasan: Waru, Batumarmar, Pasean, Kabupaten Sumenep: Pasongsongan, Kota Mojokerto: Kranggan.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-04T00:45:00+07:00",
+      "effective": "2026-12-04T01:15:00+07:00",
+      "expires": "2026-12-04T04:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -23538,7 +23572,8 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203005_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
   ],
   "last_checked_at": "2026-12-03T17:56:32.925025+00:00",
   "last_served": {
@@ -52854,13 +52889,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T18:16:15.310310+00:00",
+  "website_checked_at": "2026-12-03T18:26:16.237194+00:00",
   "website_active_count": 10,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261203005_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
   ],
-  "last_collection_attempt_at": "2026-12-03T18:16:27.398093+00:00",
-  "last_collection_at": "2026-12-03T18:16:27.398093+00:00",
+  "last_collection_attempt_at": "2026-12-03T18:26:28.592230+00:00",
+  "last_collection_at": "2026-12-03T18:26:28.592230+00:00",
   "runner_id": "47148479369",
   "active_province_count": 11,
   "status_updates": {
