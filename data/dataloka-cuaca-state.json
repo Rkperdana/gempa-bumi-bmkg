@@ -15409,26 +15409,22 @@
       "status": "publish",
       "last_payload_digest": "cbdd60dff1ff674cb26f9086e1d3c6056c9700cd667d7a914db4a0dd690caeb8",
       "marker_key": "920e4c33549110d775be"
+    },
+    "6c2a34681d8a3428": {
+      "fingerprint": "d64c990f6996ea5d573729687b7739efc9ccc017b9d3878eceb3a11d456f367e",
+      "editorial_version": 5,
+      "province_period_key": "423a47746d7fbe7c8f59",
+      "expires": "2026-12-03T15:30:00+08:00",
+      "post_id": 12195,
+      "media_id": 11584,
+      "last_wp_digest": "f851605c7525243ecaa141a8f7b02faeddf5948aad840dcbab61c5bd269cbf4f",
+      "yoast_meta_digest": "81d62ada9986a73ac4e66c1c34d0111721d1d7d77b246709fea766dd65d65611",
+      "status": "publish",
+      "last_payload_digest": "0c45cedf5dcf25ccafe950a8e918d23ff4a1760c8c903406d8a6b613751d5893",
+      "marker_key": "423a47746d7fbe7c8f59"
     }
   },
   "pending": {
-    "6c2a34681d8a3428": {
-      "key": "6c2a34681d8a3428",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-03T13:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gowa: Tompobullu, Tombolopao, Bontolempangang, Kabupaten Sinjai: Sinjai Selatan, Kabupaten Bone: Bontocani, Ulaweng, Kabupaten Soppeng: Marioriawa, Donri Donri, Kabupaten Luwu: Walenrang Utara. Potensi perluasan wilayah: Kabupaten Wajo: Danau Tempe, Kabupaten Bantaeng: Uluere, Kabupaten Jeneponto: Bangkala, Kelara, Bangkala Barat, Bontoramba, Rumbia, Kabupaten Takalar: Polombangkeng Selatan, Polombangkeng Utara, Kabupaten Gowa: Tinggimoncong, Parangloe, Bungaya, Biringbulu, Manuju, Parigi, Kabupaten Sinjai: Sinjai Barat, Sinjai Tengah, Bulupoddo, Sinjai Borong, Kabupaten Bone: Kahu, Libureng, Ponre, Lappariaja, Lamuru, Tellulimpoe, Bengo, Kabupaten Maros: Camba, Bantimurung, Malllawa, Tanralili, Simbang, Cenrana, Tompobulu, Kabupaten Pangkajene Dan Kepulauan: Balocci, Bungoro, Labakkang, Marang, Segeri, Minasa Tene, Mandalle, Tondong Tallasa, Kabupaten Barru: Tanete Riaja, Tanete Rilau, Barru, Soppeng Riaja, Mallusetasi, Pujananting, Balusu, Kabupaten Soppeng: Marioriwawo, Liliraja, Lalabata, Kabupaten Sidenreng Rappang: Panca Lautan, Kabupaten Luwu: Walenrang Barat, Kabupaten Luwu Utara: Masamba, Sabbang, Rongkong, Baebunta, Kabupaten Luwu Timur: Mangkutana, Tomoni.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-03T13:00:00+08:00",
-      "effective": "2026-12-03T13:30:00+08:00",
-      "expires": "2026-12-03T15:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "f57163806b14a10b": {
       "key": "f57163806b14a10b",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-03T13:00:00+08:00",
@@ -20106,7 +20102,7 @@
     "Kalimantan Timur": "2026-12-03T05:21:23.818501+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-03T03:13:04.616803+00:00",
-    "Sulawesi Selatan": "2026-12-02T16:52:33.419775+00:00",
+    "Sulawesi Selatan": "2026-12-03T05:31:53.815797+00:00",
     "Jakarta": "2026-12-01T09:59:50.100199+00:00",
     "Banten": "2026-12-03T02:13:38.786929+00:00",
     "Jawa Barat": "2026-12-02T13:22:44.569621+00:00",
@@ -44086,19 +44082,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "423a47746d7fbe7c8f59": {
+      "post_id": 12195,
+      "media_id": 11584,
+      "last_wp_digest": "f851605c7525243ecaa141a8f7b02faeddf5948aad840dcbab61c5bd269cbf4f",
+      "yoast_meta_digest": "81d62ada9986a73ac4e66c1c34d0111721d1d7d77b246709fea766dd65d65611",
+      "status": "publish",
+      "last_payload_digest": "0c45cedf5dcf25ccafe950a8e918d23ff4a1760c8c903406d8a6b613751d5893",
+      "marker_key": "423a47746d7fbe7c8f59",
+      "region": "Sulawesi Selatan",
+      "day": "2026-12-03",
+      "period": "Siang",
+      "latest_key": "6c2a34681d8a3428",
+      "entries": [
+        {
+          "key": "6c2a34681d8a3428",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-03T13:00:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gowa: Tompobullu, Tombolopao, Bontolempangang, Kabupaten Sinjai: Sinjai Selatan, Kabupaten Bone: Bontocani, Ulaweng, Kabupaten Soppeng: Marioriawa, Donri Donri, Kabupaten Luwu: Walenrang Utara. Potensi perluasan wilayah: Kabupaten Wajo: Danau Tempe, Kabupaten Bantaeng: Uluere, Kabupaten Jeneponto: Bangkala, Kelara, Bangkala Barat, Bontoramba, Rumbia, Kabupaten Takalar: Polombangkeng Selatan, Polombangkeng Utara, Kabupaten Gowa: Tinggimoncong, Parangloe, Bungaya, Biringbulu, Manuju, Parigi, Kabupaten Sinjai: Sinjai Barat, Sinjai Tengah, Bulupoddo, Sinjai Borong, Kabupaten Bone: Kahu, Libureng, Ponre, Lappariaja, Lamuru, Tellulimpoe, Bengo, Kabupaten Maros: Camba, Bantimurung, Malllawa, Tanralili, Simbang, Cenrana, Tompobulu, Kabupaten Pangkajene Dan Kepulauan: Balocci, Bungoro, Labakkang, Marang, Segeri, Minasa Tene, Mandalle, Tondong Tallasa, Kabupaten Barru: Tanete Riaja, Tanete Rilau, Barru, Soppeng Riaja, Mallusetasi, Pujananting, Balusu, Kabupaten Soppeng: Marioriwawo, Liliraja, Lalabata, Kabupaten Sidenreng Rappang: Panca Lautan, Kabupaten Luwu: Walenrang Barat, Kabupaten Luwu Utara: Masamba, Sabbang, Rongkong, Baebunta, Kabupaten Luwu Timur: Mangkutana, Tomoni.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-03T13:00:00+08:00",
+          "effective": "2026-12-03T13:30:00+08:00",
+          "expires": "2026-12-03T15:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "423a47746d7fbe7c8f59": [
+    "839c34fa106cc9c0ce1f": [
       {
-        "digest": "f851605c7525243ecaa141a8f7b02faeddf5948aad840dcbab61c5bd269cbf4f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Siang (3 Desember 2026)",
+        "digest": "a3807126eeae1c9b4cbfe89f9d9bf36315a50bd8b07f2c52f5fee9199e0f482c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Siang (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 3 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 3 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 3 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.30 WIB."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   }
