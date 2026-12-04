@@ -22622,26 +22622,25 @@
       "published_at": "2026-12-04T10:08:03",
       "modified_at": "2026-12-04T15:37:24",
       "marker_key": "accf3197e66dcfdb86c2"
-    }
-  },
-  "pending": {
+    },
     "a0de405350a85f42": {
-      "key": "a0de405350a85f42",
-      "identifier": "2.49.0.1.360.0.2026.12.04.14.35.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 21:30 WIB di sebagian wilayah Jawa Timur, khususnya di BULAK, DRIYOREJO, GENTENG, GUBENG, KRIAN, MENGANTI, MULYOREJO, RUNGKUT, SAWAHAN, SRESEH, SUKOLILO, SUKOMANUNGGAL, TAMBAKSARI, TEGALSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 23:30 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-04T21:00:00+07:00",
-      "effective": "2026-12-04T21:30:00+07:00",
+      "fingerprint": "9303eab1f10574c731150abf7d7bd80b38f700a2c07e2526bd06b4f50224e6f1",
+      "editorial_version": 5,
+      "province_period_key": "bdb679a82257ceb97e18",
       "expires": "2026-12-04T23:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 13257,
+      "media_id": 11587,
+      "last_wp_digest": "71482afdc3ff84a5f7fa3c8bf5f1e16b64ab1646847739c411cb305ab4320ef5",
+      "yoast_meta_digest": "98cfb6c4801b1fd02421c53315dce2e8b1b3d50dd99505874d6c0be546df3a86",
+      "status": "publish",
+      "last_payload_digest": "30783876c92438f5d4f80622fdbacaab8ed1666ebc77bf39d0bf40aed022901c",
+      "link": "https://dataloka.id/berita/13257/peringatan-dini-cuaca-jawa-timur-4-desember-2026-malam/",
+      "published_at": "2026-12-04T11:15:49",
+      "modified_at": "2026-12-04T15:47:11",
+      "marker_key": "bdb679a82257ceb97e18"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28166,7 +28165,7 @@
     "Kalimantan Utara": "2026-12-04T07:09:29.334951+00:00",
     "Bengkulu": "2026-12-04T13:28:08.381742+00:00",
     "Sumatera Barat": "2026-12-04T11:47:16.869630+00:00",
-    "Jawa Timur": "2026-12-04T14:37:55.593681+00:00",
+    "Jawa Timur": "2026-12-04T15:47:16.370119+00:00",
     "Aceh": "2026-12-04T13:47:17.286865+00:00",
     "Papua": "2026-12-04T07:54:27.217380+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
@@ -63763,18 +63762,18 @@
     "bdb679a82257ceb97e18": {
       "post_id": 13257,
       "media_id": 11587,
-      "last_wp_digest": "b920b33060813d5e1251933c4799ffa1994f206089e2119c5a65e6c7b4a52d62",
-      "yoast_meta_digest": "cd96f5d375c98373e5fe78759e5771c72b1231b6b385b39e6c361c83a35868a0",
+      "last_wp_digest": "71482afdc3ff84a5f7fa3c8bf5f1e16b64ab1646847739c411cb305ab4320ef5",
+      "yoast_meta_digest": "98cfb6c4801b1fd02421c53315dce2e8b1b3d50dd99505874d6c0be546df3a86",
       "status": "publish",
-      "last_payload_digest": "446be8e7f866f0ba3c7a6c0c5510600af4622ad522ab26f37c393d4a721b109e",
+      "last_payload_digest": "30783876c92438f5d4f80622fdbacaab8ed1666ebc77bf39d0bf40aed022901c",
       "link": "https://dataloka.id/berita/13257/peringatan-dini-cuaca-jawa-timur-4-desember-2026-malam/",
       "published_at": "2026-12-04T11:15:49",
-      "modified_at": "2026-12-04T14:37:50",
+      "modified_at": "2026-12-04T15:47:11",
       "marker_key": "bdb679a82257ceb97e18",
       "region": "Jawa Timur",
       "day": "2026-12-04",
       "period": "Malam",
-      "latest_key": "5d3e3d5825fd54fb",
+      "latest_key": "a0de405350a85f42",
       "entries": [
         {
           "key": "ea08d393dc7271dd",
@@ -63843,6 +63842,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "a0de405350a85f42",
+          "identifier": "2.49.0.1.360.0.2026.12.04.14.35.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 21:30 WIB di sebagian wilayah Jawa Timur, khususnya di BULAK, DRIYOREJO, GENTENG, GUBENG, KRIAN, MENGANTI, MULYOREJO, RUNGKUT, SAWAHAN, SRESEH, SUKOLILO, SUKOMANUNGGAL, TAMBAKSARI, TEGALSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 23:30 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-04T21:00:00+07:00",
+          "effective": "2026-12-04T21:30:00+07:00",
+          "expires": "2026-12-04T23:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -64042,20 +64057,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "bdb679a82257ceb97e18": [
-      {
-        "digest": "71482afdc3ff84a5f7fa3c8bf5f1e16b64ab1646847739c411cb305ab4320ef5",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Timur, Malam (4 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 4 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 4 Desember 2026 malam. Sebanyak 14 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 23.30 WIB."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-04T15:46:28.585796+00:00",
   "website_active_count": 16,
   "source_errors": [
@@ -64072,8 +64074,6 @@
   "runner_id": "47328110172",
   "active_province_count": 18,
   "status_updates": {
-    "86b41b86a65382da4f53": "berakhir",
-    "f3ba038e4c7500992f7d": "berakhir",
     "d66cdfcb1b5e7a56b727": "berakhir",
     "10e0f786af32d3d78b29": "berakhir",
     "6996eb4a305aaec537d0": "berakhir",
@@ -64090,13 +64090,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 180,
-    "updated": 257
+    "updated": 258
   },
-  "last_publication_at": "2026-12-04T15:37:29.190129+00:00",
-  "last_publication_post_id": 13180,
-  "last_publish_cycle_at": "2026-12-04T15:37:29.116352+00:00",
+  "last_publication_at": "2026-12-04T15:47:16.370092+00:00",
+  "last_publication_post_id": 13257,
+  "last_publish_cycle_at": "2026-12-04T15:47:16.481284+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
