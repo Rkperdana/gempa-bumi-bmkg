@@ -16,6 +16,14 @@
       "yoast_meta_digest": "b3c9bda14225c21aa1226de09b1f37bd79772ec92b3cf44257240f0e230b5e4b",
       "status": "draft",
       "last_payload_digest": "331bbe68a60284d6e35b83373fc35bb4b483c85c51409c2898e9c5081a415abd"
+    },
+    "2026-12-03": {
+      "post_id": 12840,
+      "media_id": 12839,
+      "last_wp_digest": "b564d57e0465ef31d761c5ce25841e8bef9211221951839c0abfa738ef1b6f0b",
+      "yoast_meta_digest": "d92f9d2dc82834b9e97d088d2da2e76096d4b7fedf4daec4aa49ba4d717c09cd",
+      "status": "draft",
+      "last_payload_digest": "94fd85be437dac95da54c138357b7be7f4f4430b4d31198a15a69c4a9ecbf058"
     }
   },
   "events": [
@@ -421,25 +429,6 @@
       }
     },
     {
-      "key": "f515d6cf5bf45b",
-      "data": {
-        "key": "f515d6cf5bf45b",
-        "datetime": "2026-11-19T01:34:48Z",
-        "magnitude": 5.4,
-        "depth_km": 12.0,
-        "lat": 0.47,
-        "lon": 96.56,
-        "region": "114 km BaratDaya NIASBARAT-SUMUT",
-        "potential": "Tidak berpotensi tsunami",
-        "felt_info": "II Nias Selatan",
-        "felt": true,
-        "sources": [
-          "gempadirasakan.json",
-          "gempaterkini.json"
-        ]
-      }
-    },
-    {
       "key": "f1d95b30cd8356",
       "data": {
         "key": "f1d95b30cd8356",
@@ -682,7 +671,39 @@
           "gempaterkini.json"
         ]
       }
+    },
+    {
+      "key": "f6bf29b7dd5a0a",
+      "data": {
+        "key": "f6bf29b7dd5a0a",
+        "datetime": "2026-12-03T11:32:10Z",
+        "magnitude": 5.5,
+        "depth_km": 10.0,
+        "lat": -8.37,
+        "lon": 121.4,
+        "region": "35 km TimurLaut MBAY-NAGEKEO-NTT",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
+        "felt": true,
+        "sources": [
+          "gempadirasakan.json",
+          "gempaterkini.json"
+        ]
+      },
+      "published_versions": {
+        "32581179c8ba162d:publish": {
+          "post_id": 12837,
+          "status": "publish",
+          "media_id": 12836
+        }
+      },
+      "post_id": 12837,
+      "media_id": 12836,
+      "last_wp_digest": "72311155cb3fae22147ef2c14e61228ad083b6139c310bff74f2a9ddceed6556",
+      "yoast_meta_digest": "648c18937c28038cc0681b7a13149b22c9ad79c7749294af901cb7d7d86e56fb",
+      "status": "publish",
+      "last_payload_digest": "91ebc74348b1f065c5c0fdec027a5633b1a27596e86f4b57a52a29fccb30de92"
     }
   ],
-  "last_checked_at": "2026-12-03T10:01:55.786980Z"
+  "last_checked_at": "2026-12-04T02:00:49.587636Z"
 }
