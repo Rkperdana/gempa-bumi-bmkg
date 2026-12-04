@@ -19120,7 +19120,40 @@
       "marker_key": "f6a80b55b1a466679eb0"
     }
   },
-  "pending": {},
+  "pending": {
+    "adc1e4b531318352": {
+      "key": "adc1e4b531318352",
+      "identifier": "2.49.0.1.360.0.2026.12.04.01.16.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 08:30 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SUGIHAN, BABAT SUPAT, BANYUASIN I, BANYUASIN II, BAYUNG LENCIR, BETUNG, GELUMBANG, INDRALAYA, INDRALAYA UTARA, KALIDONI, KELEKAR, LAIS, LALAN, LUBUK KELIAT, NIBUNG, PANGKALAN LAMPAM, PAYARAMAN, RAMBUTAN, SAKO, SEMATANG BORANG, TALANG KELAPA, TANJUNG BATU, TANJUNG LAGO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 10:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-04T08:00:00+07:00",
+      "effective": "2026-12-04T08:30:00+07:00",
+      "expires": "2026-12-04T10:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9f414ad0e10136e6": {
+      "key": "9f414ad0e10136e6",
+      "identifier": "2.49.0.1.360.0.2026.12.04.01.15.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261204001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 07:38 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, ALAM BARAJO, BAHAR SELATAN, BAHAR UTARA, BAJUBANG, BATANG ASAI, BATANG ASAM, BATHIN VIII, BATIN XXIV, BERBAK, BETARA, CERMIN NAN GEDANG, DANAU SIPIN, DANAU TELUK, GERAGAI, JAMBI SELATAN, JAMBI TIMUR, JANGKAT, JANGKAT TIMUR, JELUTUNG, KOTA BARU, KUALA JAMBI, KUMPEH, KUMPEH ULU, LIMUN, MANDIANGIN, MARO SEBO, MARO SEBO ILIR, MENDAHARA, MERLUNG, MERSAM, MESTONG, MUARA BULIAN, MUARA PAPALIK, MUARA SABAK BARAT, MUARA SIAU, MUARA TEMBESI, PAAL MERAH, PASAR JAMBI, PAUH, PELAWAN, PELAYANGAN, PEMAYUNG, RENAH MENDALUH, SADU, SAROLANGUN, SEKERNAN, SINGKUT, SUNGAI BAHAR, SUNGAI GELAM, TAMAN RAJO, TEBING TINGGI, TELANAIPURA, TIANG PUMPUNG, TUNGKAL ULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 09:38 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-04T07:28:00+07:00",
+      "effective": "2026-12-04T07:38:00+07:00",
+      "expires": "2026-12-04T09:38:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24243,9 +24276,17 @@
       "region": "Papua Barat",
       "expires": "2026-12-04T10:30:00+09:00",
       "reason": "expired"
+    },
+    "08536008e4bee579": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-04T08:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+  ],
   "last_checked_at": "2026-12-04T01:57:45.792077+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -54485,12 +54526,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T01:57:35.499090+00:00",
+  "website_checked_at": "2026-12-04T01:58:16.822472+00:00",
   "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-04T01:57:45.792077+00:00",
-  "last_collection_at": "2026-12-04T01:57:45.792077+00:00",
-  "runner_id": "47203203115",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
+  "last_collection_attempt_at": "2026-12-04T01:58:26.042571+00:00",
+  "last_collection_at": "2026-12-04T01:58:26.042571+00:00",
+  "runner_id": "47247865215",
   "active_province_count": 8,
   "status_updates": {},
   "publish_failures": 0,
