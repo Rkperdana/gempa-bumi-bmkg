@@ -22368,7 +22368,25 @@
       "marker_key": "429b00c994ad11f2b542"
     }
   },
-  "pending": {},
+  "pending": {
+    "eaf257adcae9fa7c": {
+      "key": "eaf257adcae9fa7c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-04T21:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lebak: Muncang, Leuwidamar, Bojongmanik, Sobang, Cirinten. Potensi perluasan wilayah: Kabupaten Pandeglang: Munjul, Bojong, Picung, Saketi, Cipeucang, Mandalawangi, Cimanuk, Kaduhejo, Banjar, Pandeglang, Cadasari, Karang Tanjung, Mekarjaya, Sindangresmi, Koroncong, Majasari, Kabupaten Lebak: Panggarangan, Cipanas, Gunungkencana, Banjarsari, Cileles, Cimarga, Sajira, Maja, Rangkasbitung, Warunggunung, Cijaku, Cikulur, Cibadak, Cibeber, Curug Bitung, Kalanganyar, Lebakgedong, Cigemlong, Kabupaten Serang: Petir, Tunjung Teja, Pamarayan, Kopo, Jawilan.",
+      "region": "Banten",
+      "issued": "2026-12-04T21:10:00+07:00",
+      "effective": "2026-12-04T21:20:00+07:00",
+      "expires": "2026-12-04T23:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -27864,7 +27882,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T14:16:38.056174+00:00",
+  "last_checked_at": "2026-12-04T14:26:39.014414+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T12:57:40.070287+00:00",
@@ -63474,20 +63492,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T14:16:21.024140+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-04T14:26:19.907698+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T14:16:38.056174+00:00",
-  "last_collection_at": "2026-12-04T14:16:38.056174+00:00",
+  "last_collection_attempt_at": "2026-12-04T14:26:39.014414+00:00",
+  "last_collection_at": "2026-12-04T14:26:39.014414+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 16,
+  "active_province_count": 17,
   "status_updates": {
     "a2060c4289ff675640b7": "berakhir",
     "388db31c8368a8ffc7a6": "berakhir",
