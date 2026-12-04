@@ -20224,7 +20224,41 @@
       "marker_key": "a07789fc66bcf5af37f2"
     }
   },
-  "pending": {},
+  "pending": {
+    "27d410f586c6509d": {
+      "key": "27d410f586c6509d",
+      "identifier": "2.49.0.1.360.0.2026.12.04.05.52.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 13:00 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di ALAS, ASAKOTA, BATU LANTEH, BAYAN, KAYANGAN, LENANGGUAR, MARONGE, MOYO HILIR, MOYO HULU, MPUNDA, PAJO, PEKAT, RABA, SETELUK, SOROMANDI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 15:00 WITA.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-04T12:50:00+08:00",
+      "effective": "2026-12-04T13:00:00+08:00",
+      "expires": "2026-12-04T15:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7c628f0f21842385": {
+      "key": "7c628f0f21842385",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-04T14:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Jorong, Pelaihari, Bati Bati, Kintap, Tambang Ulang, Batu Ampar, Bajuin, Kabupaten Kotabaru: Kelumpang Hulu, Pamukan Utara, Hampang, Sungaidurian, Kabupaten Banjar: Karang Intan, Pengaron, Sungai Pinang, Aranio, Paramasan, Kabupaten Tapin: Piani, Kabupaten Hulu Sungai Selatan: Loksado, Kabupaten Hulu Sungai Tengah: Hantakan, Batang Alai Timur, Kabupaten Balangan: Tebing Tinggi. Potensi perluasan wilayah: Kabupaten Tanah Laut: Kurau, Bumi Makmur, Kabupaten Kotabaru: Kelumpang Selatan, Kelumpang Hilir, Pamukan Barat, Kabupaten Banjar: Martapura, Astambul, Simpang Empat, Mataraman, Sambung Makmur, Telaga Bauntung, Kabupaten Tapin: Bungur, Lokpaikat, Hatungun, Kabupaten Hulu Sungai Selatan: Padang Batung, Telaga Langsat, Kabupaten Hulu Sungai Tengah: Haruyan, Batu Benawa, Batang Alai Selatan, Limpasu, Kabupaten Tabalong: Muara Uya, Jaro, Kabupaten Tanah Bumbu: Satui, Kusan Hulu, Simpang Empat, Mantewe, Kuranji, Kabupaten Balangan: Halong, Awayan, Batu Mandi, Kota Banjarbaru: Landasan Ulin, Cempaka, Banjarbaru Utara, Banjarbaru Selatan, Liang Anggang.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-04T14:00:00+08:00",
+      "effective": "2026-12-04T14:10:00+08:00",
+      "expires": "2026-12-04T16:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25410,7 +25444,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T06:09:04.109472+00:00",
+  "last_checked_at": "2026-12-04T06:19:04.083056+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T05:29:40.201818+00:00",
@@ -57449,7 +57483,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T06:08:40.612572+00:00",
+  "website_checked_at": "2026-12-04T06:18:39.625793+00:00",
   "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204002_alert.xml",
@@ -57462,8 +57496,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T06:09:04.109472+00:00",
-  "last_collection_at": "2026-12-04T06:09:04.109472+00:00",
+  "last_collection_attempt_at": "2026-12-04T06:19:04.083056+00:00",
+  "last_collection_at": "2026-12-04T06:19:04.083056+00:00",
   "runner_id": "47247865215",
   "active_province_count": 22,
   "status_updates": {
