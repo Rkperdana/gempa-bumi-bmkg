@@ -20352,7 +20352,59 @@
       "marker_key": "918b9ac9fcc375080f34"
     }
   },
-  "pending": {},
+  "pending": {
+    "8ee1227a8203346d": {
+      "key": "8ee1227a8203346d",
+      "identifier": "2.49.0.1.360.0.2026.12.04.05.16.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 12:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di CENGAL, JARAI, KARANG JAYA, KIKIM SELATAN, KOTA AGUNG, LEMPUING, LEMPUING JAYA, LINTANG KANAN, LUBUK LINGGAU BARAT I, LUBUK LINGGAU SELATAN I, LUBUK LINGGAU UTARA I, MESUJI, MESUJI MAKMUR, MESUJI RAYA, MUARA BELITI, MUARA KELINGI, MUARA PINANG, MUARAPAYANG, MULAK ULU, PAJAR BULAN, PASEMAH AIR KERUH, PEDAMARAN, PEDAMARAN TIMUR, PENDOPO, SALING, SELANGIT, SEMENDAWAI TIMUR, SEMENDE DARAT TENGAH, SIKAP DALAM, STL ULU TERAWAS, SUKA KARYA, SUKAMERINDU, SUNGAI MENANG, TALANG PADANG, TANJUNG SAKTI PUMI, TANJUNGSAKTI PUMU, TEBING TINGGI, TIANG PUMPUNG KEPUNGUT, TUAH NEGERI, TULUNG SELAPAN, ULU MUSI, ULU RAWAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 14:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-04T11:30:00+07:00",
+      "effective": "2026-12-04T12:00:00+07:00",
+      "expires": "2026-12-04T14:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T12:00:00+07:00"
+    },
+    "aad08c5cb4e9ddba": {
+      "key": "aad08c5cb4e9ddba",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-04T15:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Animha, Ngguti, Ilwayab, Kaptel, Tubang, Kimaam, Kabupaten Asmat: Pulau Tiga. Potensi perluasan wilayah: Kabupaten Merauke: Jagebob, Muting, Kurik, Tabonji, Okaba, Kabupaten Asmat: Sawa Erma, Unir Sirau, Kabupaten Mappi: Yakomi, Edera.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-04T15:30:00+09:00",
+      "effective": "2026-12-04T15:45:00+09:00",
+      "expires": "2026-12-04T19:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "b7bfeb76894daa98": {
+      "key": "b7bfeb76894daa98",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-04T14:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Telaga Biru, Kabupaten Boalemo: Botumoita, Kabupaten Bone Bolango: Bulango Utara, Bulango Ulu, Pinogu, Kabupaten Pahuwato: Popayato, Popayato Barat. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Batudaa, Asparaga, Talaga Jaya, Kabupaten Boalemo: Wonosari, Dulupi, Tilamuta, Mananggu, Kabupaten Bone Bolango: Tapa, Suwawa Timur, Kabupaten Pahuwato: Lemito, Patilanggio, Taluditi, Dengilo, Buntulia, Wanggarasi, Popayato Timur, Kabupaten Gorontalo Utara: Sumalata, Tolinggula, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-04T14:30:00+08:00",
+      "effective": "2026-12-04T14:45:00+08:00",
+      "expires": "2026-12-04T16:45:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25547,10 +25599,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204002_alert.xml"
-  ],
-  "last_checked_at": "2026-12-04T06:28:58.940841+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-04T06:49:07.527725+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T05:29:40.201818+00:00",
@@ -57805,21 +57855,23 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T06:38:32.823518+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-04T06:48:38.867927+00:00",
+  "website_active_count": 25,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T06:38:59.634815+00:00",
-  "last_collection_at": "2026-12-04T06:38:59.634815+00:00",
+  "last_collection_attempt_at": "2026-12-04T06:49:07.527725+00:00",
+  "last_collection_at": "2026-12-04T06:49:07.527725+00:00",
   "runner_id": "47247865215",
-  "active_province_count": 24,
+  "active_province_count": 26,
   "status_updates": {
     "918b9ac9fcc375080f34": "berakhir"
   },
