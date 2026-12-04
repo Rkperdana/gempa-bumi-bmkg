@@ -19982,26 +19982,25 @@
       "published_at": "2026-12-04T05:09:45",
       "modified_at": "2026-12-04T05:31:00",
       "marker_key": "ddc4441630c5cfb17d53"
-    }
-  },
-  "pending": {
+    },
     "63f2f548169aad34": {
-      "key": "63f2f548169aad34",
-      "identifier": "2.49.0.1.360.0.2026.12.04.04.53.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 13:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di DETUKELI, ENDE TENGAH, ENDE UTARA, LEPEMBUSU KELISOKE, NANGAPANDA, NDONA, WEWARIA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 16:00 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-04T12:30:00+08:00",
-      "effective": "2026-12-04T13:00:00+08:00",
+      "fingerprint": "83cf1422ddab6132d84f39ac29b5879522894fec27d6c259e52901ab1f9382d3",
+      "editorial_version": 5,
+      "province_period_key": "9fa066e94658172c9a78",
       "expires": "2026-12-04T16:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12969,
+      "media_id": 11587,
+      "last_wp_digest": "2f866247bd41d9cdbc50bd77578190687e309aaf6200bc19cbb353c886060030",
+      "yoast_meta_digest": "3fb802b9d6fd9260c7e687f7ea998bcfa469e39e0c77a721a8ed933606d58743",
+      "status": "publish",
+      "last_payload_digest": "380c520274292fed6807645e066035551ef3e8c1cab9181b995097b72ca1bba4",
+      "link": "https://dataloka.id/berita/12969/peringatan-dini-cuaca-nusa-tenggara-timur-4-desember-2026-siang/",
+      "published_at": "2026-12-04T05:14:47",
+      "modified_at": "2026-12-04T05:31:20",
+      "marker_key": "9fa066e94658172c9a78"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25213,7 +25212,7 @@
     "Maluku": "2026-12-04T03:30:22.674995+00:00",
     "Jambi": "2026-12-04T01:58:50.039971+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-04T05:14:50.413012+00:00",
+    "Nusa Tenggara Timur": "2026-12-04T05:31:23.658570+00:00",
     "Papua Selatan": "2026-12-04T00:38:36.759741+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T11:22:17.890420+00:00",
@@ -56752,18 +56751,18 @@
     "9fa066e94658172c9a78": {
       "post_id": 12969,
       "media_id": 11587,
-      "last_wp_digest": "c734d6e15de49e6d6afb1d0e0c74115b625c93a18db3449ea39d873fec4cf845",
-      "yoast_meta_digest": "0e036128e9c8427daaa33dc2f7b27fc3482270f50ffc314622524b6448d0cc16",
+      "last_wp_digest": "2f866247bd41d9cdbc50bd77578190687e309aaf6200bc19cbb353c886060030",
+      "yoast_meta_digest": "3fb802b9d6fd9260c7e687f7ea998bcfa469e39e0c77a721a8ed933606d58743",
       "status": "publish",
-      "last_payload_digest": "22be5964930af40fff918805959881348aeaed4a53c2d8a93c4b46f54fbc9af8",
+      "last_payload_digest": "380c520274292fed6807645e066035551ef3e8c1cab9181b995097b72ca1bba4",
       "link": "https://dataloka.id/berita/12969/peringatan-dini-cuaca-nusa-tenggara-timur-4-desember-2026-siang/",
       "published_at": "2026-12-04T05:14:47",
-      "modified_at": "2026-12-04T05:14:47",
+      "modified_at": "2026-12-04T05:31:20",
       "marker_key": "9fa066e94658172c9a78",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-04",
       "period": "Siang",
-      "latest_key": "157a3aa8d839354f",
+      "latest_key": "63f2f548169aad34",
       "entries": [
         {
           "key": "157a3aa8d839354f",
@@ -56781,6 +56780,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "63f2f548169aad34",
+          "identifier": "2.49.0.1.360.0.2026.12.04.04.53.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 13:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di DETUKELI, ENDE TENGAH, ENDE UTARA, LEPEMBUSU KELISOKE, NANGAPANDA, NDONA, WEWARIA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 16:00 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-04T12:30:00+08:00",
+          "effective": "2026-12-04T13:00:00+08:00",
+          "expires": "2026-12-04T16:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -56860,14 +56875,14 @@
     }
   },
   "draft_intents": {
-    "9fa066e94658172c9a78": [
+    "2eb6c84dbcb77d7506c1": [
       {
-        "digest": "2f866247bd41d9cdbc50bd77578190687e309aaf6200bc19cbb353c886060030",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Timur, Siang (4 Desember 2026)",
+        "digest": "4853078e88585c21d4a97a691e59bb89c2ccc7ac0f1219a180502daba0880e1a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Siang (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 4 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 4 Desember 2026 siang. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 4 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 4 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.25 WIT."
         },
         "media_id": 11587
       }
@@ -56890,13 +56905,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 112,
-    "updated": 160
+    "updated": 161
   },
-  "last_publication_at": "2026-12-04T05:31:06.569628+00:00",
-  "last_publication_post_id": 12956,
-  "last_publish_cycle_at": "2026-12-04T05:19:18.795968+00:00",
+  "last_publication_at": "2026-12-04T05:31:23.658546+00:00",
+  "last_publication_post_id": 12969,
+  "last_publish_cycle_at": "2026-12-04T05:31:23.750335+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 6,
     "pending": 0,
     "failures": []
   }
