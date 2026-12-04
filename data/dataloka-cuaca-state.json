@@ -63401,17 +63401,20 @@
     "252b0a0d84735c982e53": "berakhir",
     "bec8f8f358657368a18b": "berakhir"
   },
-  "publish_failures": 0,
+  "publish_failures": 1,
   "publication_totals": {
     "created": 180,
     "updated": 237
   },
   "last_publication_at": "2026-12-04T13:47:17.476979+00:00",
   "last_publication_post_id": 13259,
-  "last_publish_cycle_at": "2026-12-04T13:47:17.401652+00:00",
+  "last_publish_cycle_at": "2026-12-04T13:57:35.313926+00:00",
   "last_publish_cycle": {
-    "processed": 1,
-    "pending": 0,
-    "failures": []
-  }
+    "processed": 0,
+    "pending": 1,
+    "failures": [
+      "f224b8dd9702fcbc"
+    ]
+  },
+  "publish_retry_at": "2026-12-04T13:58:35.255664+00:00"
 }
