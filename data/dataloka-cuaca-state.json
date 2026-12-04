@@ -19200,7 +19200,41 @@
       "marker_key": "21b522124a21855be893"
     }
   },
-  "pending": {},
+  "pending": {
+    "6fa97503c78226a9": {
+      "key": "6fa97503c78226a9",
+      "identifier": "2.49.0.1.360.0.2026.12.04.02.19.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 08:35 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, PARITTIGA, RIAU SILIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 10:35 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-04T08:25:00+07:00",
+      "effective": "2026-12-04T08:35:00+07:00",
+      "expires": "2026-12-04T10:35:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "8ad78f558c216772": {
+      "key": "8ad78f558c216772",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-04T10:16:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bima: Wawo, Langgudu. Potensi perluasan wilayah: Kabupaten Sumbawa: Empang, Tarano, Kabupaten Bima: Monta, Sape, Wera, Lambu, Kota Bima: Rasanae Timur.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-04T10:16:00+08:00",
+      "effective": "2026-12-04T10:20:00+08:00",
+      "expires": "2026-12-04T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24337,7 +24371,8 @@
   },
   "unread_urls": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
   "last_checked_at": "2026-12-04T01:57:45.792077+00:00",
   "last_served": {
@@ -54660,16 +54695,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T02:18:11.714422+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-04T02:28:11.830292+00:00",
+  "website_active_count": 9,
   "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
   ],
-  "last_collection_attempt_at": "2026-12-04T02:18:20.694010+00:00",
-  "last_collection_at": "2026-12-04T02:18:20.694010+00:00",
+  "last_collection_attempt_at": "2026-12-04T02:28:22.080191+00:00",
+  "last_collection_at": "2026-12-04T02:28:22.080191+00:00",
   "runner_id": "47247865215",
-  "active_province_count": 8,
+  "active_province_count": 9,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
