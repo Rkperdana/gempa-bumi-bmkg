@@ -20982,24 +20982,6 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-04T15:00:00+07:00"
-    },
-    "32010b5ee2f0bec2": {
-      "key": "32010b5ee2f0bec2",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-04T13:20:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Timur: Bukit Santuai, Kabupaten Seruyan: Seruyan Hilir. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Utara, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Telawang, Telaga Antang, Kabupaten Kapuas: Mantangai, Timpah, Kapuas Tengah, Kapuas Hulu, Pasak Talawang, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Gn. Bintang Awai, Kabupaten Barito Utara: Gunung Timang, Gunung Purei, Teweh Timur, Teweh Tengah, Kabupaten Katingan: Kamipang, Katingan Hilir, Marikit, Katingan Hulu, Mendawai, Katingan Kuala, Tasik Payawan, Petak Malai, Bukit Raya, Kabupaten Seruyan: Seruyan Tengah, Danau Sembuluh, Hanau, Seruyan Hulu, Seruyan Hilir Timur, Seruyan Raya, Danau Seluluk, Batu Ampar, Suling Tambun, Kabupaten Sukamara: Sukamara, Pantai Lunci, Kabupaten Lamandau: Lamandau, Delang, Bulik Timur, Menthobi Raya, Belantikan Raya, Batang Kawa, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Rungan, Mihing Raya, Damang Batu, Rungan Hulu, Rungan Barat, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Kuala, Kahayan Tengah, Banama Tingang, Kahayan Hilir, Maliku, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Tanah Siang, Laung Tuhup, Seribu Riam, Uut Murung, Kabupaten Barito Timur: Dusun Tengah, Raren Batuah, Kota Palangkaraya: Bukit Batu, Rakumpit.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-04T13:20:00+07:00",
-      "effective": "2026-12-04T13:30:00+07:00",
-      "expires": "2026-12-04T15:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-04T15:00:00+07:00"
     }
   },
   "skipped": {
@@ -26264,6 +26246,11 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-04T16:00:00+08:00",
       "reason": "expired"
+    },
+    "32010b5ee2f0bec2": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-04T15:30:00+07:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [
@@ -59251,6 +59238,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.30 WIB."
         },
         "media_id": 11584
+      }
+    ],
+    "8ce3f621ae76d94b0130": [
+      {
+        "digest": "26158633af0e22eac447915f45cd75240957dfa2b3673820bdfdaed9a8958e3b",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Sore (4 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 4 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.30 WIB."
+        },
+        "media_id": null
       }
     ]
   },
