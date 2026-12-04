@@ -27219,13 +27219,27 @@
       "region": "Papua Selatan",
       "expires": "2026-12-04T19:00:00+09:00",
       "reason": "expired"
+    },
+    "cf8fbd4665c66135": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-04T20:10:00+09:00",
+      "reason": "expired"
+    },
+    "7aeb58ce8fb464d1": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-04T18:15:00+07:00",
+      "reason": "expired"
+    },
+    "7d11877d175af442": {
+      "region": "Papua Barat",
+      "expires": "2026-12-04T20:14:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204005_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204006_alert.xml"
   ],
   "last_checked_at": "2026-12-04T10:44:07.948568+00:00",
   "last_served": {
@@ -62213,9 +62227,12 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T11:13:24.211055+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-04T11:23:30.300561+00:00",
+  "website_active_count": 17,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204005_alert.xml",
@@ -62227,16 +62244,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204011_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204006_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T11:13:47.487459+00:00",
-  "last_collection_at": "2026-12-04T11:13:47.487459+00:00",
+  "last_collection_attempt_at": "2026-12-04T11:23:50.742052+00:00",
+  "last_collection_at": "2026-12-04T11:23:50.742052+00:00",
   "runner_id": "47284495252",
-  "active_province_count": 19,
+  "active_province_count": 17,
   "status_updates": {
     "8fabf8a3806fa3f99888": "berakhir",
     "1926e1e84d47256bfc78": "berakhir",
@@ -62261,7 +62274,11 @@
     "dbc8ea2fe4ecf54cc99c": "berakhir",
     "252b0a0d84735c982e53": "berakhir",
     "5b378eba8a95bc501ba1": "berakhir",
-    "e6cf1df132ba1c72f4d5": "berakhir"
+    "e6cf1df132ba1c72f4d5": "berakhir",
+    "cf6bb06f18de7d68360f": "berakhir",
+    "765c2414ae304dac7324": "berakhir",
+    "472cb6afabf316106c93": "berakhir",
+    "d289829d04de21a50bbd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
