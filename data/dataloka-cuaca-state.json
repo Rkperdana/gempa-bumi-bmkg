@@ -22992,7 +22992,25 @@
       "marker_key": "10e0f786af32d3d78b29"
     }
   },
-  "pending": {},
+  "pending": {
+    "ad0b4aed25b0ab1c": {
+      "key": "ad0b4aed25b0ab1c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-05T03:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Barat: Arut Utara, Kabupaten Kotawaringin Timur: Antang Kalang, Tualan Hulu, Kabupaten Kapuas: Kapuas Tengah, Mandau Talawang, Kabupaten Barito Selatan: Dusun Utara, Kabupaten Barito Utara: Teweh Timur, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Kamipang, Katingan Tengah, Sanaman Mantikei, Tasik Payawan, Petak Malai, Kabupaten Seruyan: Seruyan Tengah, Kabupaten Gunung Mas: Damang Batu, Kabupaten Murung Raya: Murung, Tanah Siang, Laung Tuhup, Permata Intan, Sumber Barito, Barito Tuhup Raya, Tanah Siang Selatan, Sungai Babuat, Kota Palangkaraya: Jekan Raya, Rakumpit. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Pangkalan Lada, Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Mentaya Hulu, Parenggean, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Utara, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Cempaga Hulu, Bukit Santuai, Telaga Antang, Kabupaten Kapuas: Kapuas Barat, Kapuas Murung, Mantangai, Timpah, Kapuas Hulu, Pasak Talawang, Dadahup, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Karau Kuala, Gn. Bintang Awai, Dusun Selatan, Kabupaten Barito Utara: Montallat, Gunung Timang, Gunung Purei, Teweh Tengah, Kabupaten Katingan: Katingan Hilir, Tewang Sangalang Garing, Pulau Malan, Marikit, Katingan Hulu, Mendawai, Katingan Kuala, Bukit Raya, Kabupaten Seruyan: Seruyan Hilir, Seruyan Hulu, Seruyan Hilir Timur, Suling Tambun, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Pantai Lunci, Permata Kecubung, Kabupaten Lamandau: Lamandau, Delang, Bulik, Bulik Timur, Menthobi Raya, Sematu Jaya, Belantikan Raya, Batang Kawa, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Kahayan Hulu Utara, Rungan, Manuhing, Mihing Raya, Miri Manasa, Rungan Hulu, Mahuning Raya, Rungan Barat, Kabupaten Pulang Pisau: Kahayan Tengah, Banama Tingang, Kahayan Hilir, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Seribu Riam, Uut Murung, Kabupaten Barito Timur: Dusun Timur, Awang, Dusun Tengah, Pematang Karau, Raren Batuah, Paku, Karusen Janang, Kota Palangkaraya: Pahandut, Bukit Batu, Sabangau.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-05T03:30:00+07:00",
+      "effective": "2026-12-05T03:40:00+07:00",
+      "expires": "2026-12-05T05:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28640,10 +28658,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-05T03:20:00+07:00",
       "reason": "expired"
+    },
+    "a337426450d186ac": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-05T04:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T20:37:52.401696+00:00",
+  "last_checked_at": "2026-12-04T20:47:54.233481+00:00",
   "last_served": {
     "Bali": "2026-12-04T19:08:58.767778+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64973,13 +64996,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T20:37:45.434438+00:00",
-  "website_active_count": 5,
+  "website_checked_at": "2026-12-04T20:47:47.227796+00:00",
+  "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-04T20:37:52.401696+00:00",
-  "last_collection_at": "2026-12-04T20:37:52.401696+00:00",
+  "last_collection_attempt_at": "2026-12-04T20:47:54.233481+00:00",
+  "last_collection_at": "2026-12-04T20:47:54.233481+00:00",
   "runner_id": "47377999762",
-  "active_province_count": 5,
+  "active_province_count": 6,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
