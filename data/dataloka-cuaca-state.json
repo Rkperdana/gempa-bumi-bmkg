@@ -19888,7 +19888,25 @@
       "marker_key": "20791bce78a7b47307d1"
     }
   },
-  "pending": {},
+  "pending": {
+    "0d0c0ecad2f27b97": {
+      "key": "0d0c0ecad2f27b97",
+      "identifier": "2.49.0.1.360.0.2026.12.04.04.21.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261204001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 10:40 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN TIMUR, SENAYANG, SINGKEP, SINGKEP BARAT, SINGKEP SELATAN, TANJUNG PINANG KOTA, TELOK SEBONG, TELUK BINTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 12:30 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-04T10:30:00+07:00",
+      "effective": "2026-12-04T10:40:00+07:00",
+      "expires": "2026-12-04T12:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T12:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25059,7 +25077,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T05:08:49.470460+00:00",
+  "last_checked_at": "2026-12-04T05:18:45.469053+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -56620,16 +56638,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T05:08:28.192655+00:00",
-  "website_active_count": 19,
+  "website_checked_at": "2026-12-04T05:18:25.341624+00:00",
+  "website_active_count": 18,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T05:08:49.470460+00:00",
-  "last_collection_at": "2026-12-04T05:08:49.470460+00:00",
+  "last_collection_attempt_at": "2026-12-04T05:18:45.469053+00:00",
+  "last_collection_at": "2026-12-04T05:18:45.469053+00:00",
   "runner_id": "47247865215",
   "active_province_count": 19,
   "status_updates": {
