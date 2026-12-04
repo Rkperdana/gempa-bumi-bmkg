@@ -20862,6 +20862,22 @@
       "published_at": "2026-12-04T08:12:13",
       "modified_at": "2026-12-04T08:12:13",
       "marker_key": "f70c5a76a6194dacc847"
+    },
+    "6d368f36ef69623a": {
+      "fingerprint": "fcf9b103b3573c190630286ad5134f0c46e5043e38933ab72832e7cf257e9f43",
+      "editorial_version": 5,
+      "province_period_key": "18c83855182fecaec226",
+      "expires": "2026-12-04T16:30:00+07:00",
+      "post_id": 13097,
+      "media_id": 11584,
+      "last_wp_digest": "0c18c6a3b6da67c962c22c29e928565b6bffa155bea7dc9dae5123dc3450529c",
+      "yoast_meta_digest": "36c4ed1550e2f91a37221b0e0fddac3366372d63c28b122b881de50b42022807",
+      "status": "publish",
+      "last_payload_digest": "8dfb23b755f4bb4d9448d937a438b3d5bd5bccb63c0caa9a8695a44edb3a4f07",
+      "link": "https://dataloka.id/berita/13097/peringatan-dini-cuaca-kepulauan-riau-4-desember-2026-sore/",
+      "published_at": "2026-12-04T08:15:24",
+      "modified_at": "2026-12-04T08:15:24",
+      "marker_key": "18c83855182fecaec226"
     }
   },
   "pending": {
@@ -21023,24 +21039,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "6d368f36ef69623a": {
-      "key": "6d368f36ef69623a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-04T14:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lingga: Senayang. Potensi perluasan wilayah: Kabupaten Karimun: Moro, Meral, Tebing, Buru, Kundur Utara, Kundur Barat, Durai, Meral Barat, Ungar, Kota Batam: Galang.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-04T14:50:00+07:00",
-      "effective": "2026-12-04T15:00:00+07:00",
-      "expires": "2026-12-04T16:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-04T15:00:00+07:00"
     }
   },
   "skipped": {
@@ -26366,7 +26364,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-04T08:06:48.025692+00:00",
     "Kepulauan Bangka Belitung": "2026-12-04T06:11:09.997531+00:00",
-    "Kepulauan Riau": "2026-12-04T05:31:06.569650+00:00"
+    "Kepulauan Riau": "2026-12-04T08:15:32.126689+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -59478,6 +59476,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "18c83855182fecaec226": {
+      "post_id": 13097,
+      "media_id": 11584,
+      "last_wp_digest": "0c18c6a3b6da67c962c22c29e928565b6bffa155bea7dc9dae5123dc3450529c",
+      "yoast_meta_digest": "36c4ed1550e2f91a37221b0e0fddac3366372d63c28b122b881de50b42022807",
+      "status": "publish",
+      "last_payload_digest": "8dfb23b755f4bb4d9448d937a438b3d5bd5bccb63c0caa9a8695a44edb3a4f07",
+      "link": "https://dataloka.id/berita/13097/peringatan-dini-cuaca-kepulauan-riau-4-desember-2026-sore/",
+      "published_at": "2026-12-04T08:15:24",
+      "modified_at": "2026-12-04T08:15:24",
+      "marker_key": "18c83855182fecaec226",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-04",
+      "period": "Sore",
+      "latest_key": "6d368f36ef69623a",
+      "entries": [
+        {
+          "key": "6d368f36ef69623a",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-04T14:50:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lingga: Senayang. Potensi perluasan wilayah: Kabupaten Karimun: Moro, Meral, Tebing, Buru, Kundur Utara, Kundur Barat, Durai, Meral Barat, Ungar, Kota Batam: Galang.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-04T14:50:00+07:00",
+          "effective": "2026-12-04T15:00:00+07:00",
+          "expires": "2026-12-04T16:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-04T15:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -59493,16 +59528,16 @@
         "media_id": 11584
       }
     ],
-    "18c83855182fecaec226": [
+    "6996eb4a305aaec537d0": [
       {
-        "digest": "0c18c6a3b6da67c962c22c29e928565b6bffa155bea7dc9dae5123dc3450529c",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Sore (4 Desember 2026)",
+        "digest": "892e1ff70b31c75c2b2a2b31b05b06c1f360ee25fdb3d5ca7f65447cfe3c7c4a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Sore (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 4 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 4 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.55 WIB."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -59550,11 +59585,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 139,
+    "created": 140,
     "updated": 188
   },
-  "last_publication_at": "2026-12-04T08:12:26.057201+00:00",
-  "last_publication_post_id": 13095,
+  "last_publication_at": "2026-12-04T08:15:32.126659+00:00",
+  "last_publication_post_id": 13097,
   "last_publish_cycle_at": "2026-12-04T08:12:26.166286+00:00",
   "last_publish_cycle": {
     "processed": 6,
