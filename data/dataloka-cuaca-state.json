@@ -19328,7 +19328,24 @@
       "marker_key": "dfe5d14550e9da9e6527"
     }
   },
-  "pending": {},
+  "pending": {
+    "c2f4d2c04e282b1a": {
+      "key": "c2f4d2c04e282b1a",
+      "identifier": "2.49.0.1.360.0.2026.12.04.03.16.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 10:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, AIR SALEK, AIR SUGIHAN, BANYUASIN I, BANYUASIN II, BATANG HARI LEKO, BAYUNG LENCIR, CENGAL, KELUANG, LALAN, MAKARTI JAYA, MUARA PADANG, MUARA SUGIHAN, MUARA TELANG, NIBUNG, PAMPANGAN, PANGKALAN LAMPAM, PEDAMARAN TIMUR, PULAU RIMAU, RAMBUTAN, RAWAS ILIR, SUMBER MARGA TELANG, SUNGAI MENANG, TANJUNG LAGO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 12:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-04T09:30:00+07:00",
+      "effective": "2026-12-04T10:00:00+07:00",
+      "expires": "2026-12-04T12:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -54976,15 +54993,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T03:08:16.084144+00:00",
+  "website_checked_at": "2026-12-04T03:18:10.631779+00:00",
   "website_active_count": 7,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
   ],
-  "last_collection_attempt_at": "2026-12-04T03:08:24.149449+00:00",
-  "last_collection_at": "2026-12-04T03:08:24.149449+00:00",
+  "last_collection_attempt_at": "2026-12-04T03:18:19.715188+00:00",
+  "last_collection_at": "2026-12-04T03:18:19.715188+00:00",
   "runner_id": "47247865215",
-  "active_province_count": 6,
+  "active_province_count": 7,
   "status_updates": {
     "cc42151814e8c4d32f13": "berakhir"
   },
