@@ -22560,7 +22560,41 @@
       "marker_key": "401b70b2c9c554aa7ac2"
     }
   },
-  "pending": {},
+  "pending": {
+    "ceb8970aa91c5825": {
+      "key": "ceb8970aa91c5825",
+      "identifier": "2.49.0.1.360.0.2026.12.04.14.73.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 21:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAEBUNTA, BELAWA, BONE BONE, BONGGAKARADENG, BURAU, DANAU TEMPE, LAMASI, LAMASI TIMUR, MALILI, MANGKUTANA, MAPPAK, MAPPEDECENG, MASAMBA, RAMPI, SABBANG, SIMBUANG, SUKAMAJU, SUPPA, TANASITOLO, TEMPE, TOMONI, WALENRANG, WALENRANG TIMUR, WALENRANG UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 23:30 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-04T21:10:00+08:00",
+      "effective": "2026-12-04T21:30:00+08:00",
+      "expires": "2026-12-04T23:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7daabb583f013256": {
+      "key": "7daabb583f013256",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-04T22:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Blora: Ngawen, Todanan, Japah, Kabupaten Rembang: Sumber, Kaliori, Kabupaten Pati: Winong, Pucakwangi, Jaken, Batangan, Juwana, Jakenan, Pati, Gabus, Margorejo, Tlogowungu, Wedarijaksa. Potensi perluasan wilayah: Kabupaten Sragen: Sukodono, Gesi, Tangen, Jenar, Kabupaten Grobogan: Toroh, Geyer, Pulokulon, Kradenan, Gabus, Ngaringan, Wirosari, Tawangharjo, Grobogan, Purwodadi, Brati, Kabupaten Blora: Jati, Randublatung, Jepon, Blora, Tunjungan, Banjarejo, Kunduran, Kabupaten Rembang: Bulu, Sulang, Rembang, Kabupaten Pati: Sukolilo, Kayen, Tambakromo, Gembong, Margoyoso, Trangkil, Kabupaten Kudus: Kaliwungu, Kota Kudus, Jati, Undaan, Mejobo, Jekulo, Bae, Gebog, Dawe, Kabupaten Jepara: Welahan, Mayong, Nalumsari, Kalinyamatan, Kabupaten Demak: Mranggen, Karangawen, Guntur, Sayung, Karangtengah, Wonosalam, Gajah, Karanganyar, Mijen, Demak, Bonang, Kabupaten Semarang: Ungaran Barat, Ungaran Timur, Kabupaten Kendal: Kaliwungu, Kaliwungu Selatan, Kota Semarang: Semarang Tengah, Semarang Utara, Semarang Timur, Gayamsari, Genuk, Pedurungan, Semarang Selatan, Candisari, Gajahmungkur, Tembalang, Banyumanik, Gunungpati, Semarang Barat, Mijen, Ngaliyan, Tugu.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-04T22:15:00+07:00",
+      "effective": "2026-12-04T22:25:00+07:00",
+      "expires": "2026-12-05T00:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28071,7 +28105,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204008_alert.xml"
   ],
   "last_checked_at": "2026-12-04T14:26:39.014414+00:00",
   "last_served": {
@@ -63889,19 +63923,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T15:16:25.896651+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-04T15:26:25.311785+00:00",
+  "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204013_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T15:16:45.263391+00:00",
-  "last_collection_at": "2026-12-04T15:16:45.263391+00:00",
+  "last_collection_attempt_at": "2026-12-04T15:26:44.313376+00:00",
+  "last_collection_at": "2026-12-04T15:26:44.313376+00:00",
   "runner_id": "47328110172",
   "active_province_count": 19,
   "status_updates": {
