@@ -21006,6 +21006,22 @@
       "published_at": "2026-12-04T08:29:26",
       "modified_at": "2026-12-04T08:29:26",
       "marker_key": "052cb7fac828801b7777"
+    },
+    "8e8017e638ae28a5": {
+      "fingerprint": "f0a76acf7083c5a8f5e07676461803e447f9335f7c6a17ea616b309f8cf8484f",
+      "editorial_version": 5,
+      "province_period_key": "765c2414ae304dac7324",
+      "expires": "2026-12-04T20:14:00+09:00",
+      "post_id": 13114,
+      "media_id": 11584,
+      "last_wp_digest": "c414286a3fdbc00bd82df7a725366072a4ddb182c4492abb57421ae88bebb195",
+      "yoast_meta_digest": "10d481a3e7a07a8d6d8baac555be99ec6851cf3f908ee0682a6d0a51b00ab14f",
+      "status": "publish",
+      "last_payload_digest": "4a9f9bdaeda46f1371013b711396b15e346ed8f9c03850207c99fff026929b3f",
+      "link": "https://dataloka.id/berita/13114/peringatan-dini-cuaca-papua-barat-4-desember-2026-sore/",
+      "published_at": "2026-12-04T08:30:45",
+      "modified_at": "2026-12-04T08:30:45",
+      "marker_key": "765c2414ae304dac7324"
     }
   },
   "pending": {
@@ -21021,23 +21037,6 @@
       "issued": "2026-12-04T16:00:00+08:00",
       "effective": "2026-12-04T16:10:00+08:00",
       "expires": "2026-12-04T18:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "8e8017e638ae28a5": {
-      "key": "8e8017e638ae28a5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-04T16:54:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas, Kabupaten Kaimana: Kaimana, Buruway, Teluk Etna, Yamor. Potensi perluasan wilayah: Kabupaten Fakfak: Kokas, Fak-Fak Tengah, Bomberay, Kramongmongga, Fakfak Timur Tengah, Arguni, Mbahamdandara, Kayauni, Tomage, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas, Kambrau, Teluk Arguni Bawah.",
-      "region": "Papua Barat",
-      "issued": "2026-12-04T16:54:00+09:00",
-      "effective": "2026-12-04T17:14:00+09:00",
-      "expires": "2026-12-04T20:14:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -26343,7 +26342,7 @@
     "Jawa Timur": "2026-12-04T08:28:01.918598+00:00",
     "Aceh": "2026-12-04T08:16:09.529156+00:00",
     "Papua": "2026-12-04T07:54:27.217380+00:00",
-    "Papua Barat": "2026-12-04T03:29:50.979534+00:00",
+    "Papua Barat": "2026-12-04T08:30:49.927660+00:00",
     "Riau": "2026-12-04T08:29:34.224128+00:00",
     "Sulawesi Tengah": "2026-12-04T05:02:02.756812+00:00",
     "Kalimantan Barat": "2026-12-04T08:21:43.922061+00:00",
@@ -59815,19 +59814,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "765c2414ae304dac7324": {
+      "post_id": 13114,
+      "media_id": 11584,
+      "last_wp_digest": "c414286a3fdbc00bd82df7a725366072a4ddb182c4492abb57421ae88bebb195",
+      "yoast_meta_digest": "10d481a3e7a07a8d6d8baac555be99ec6851cf3f908ee0682a6d0a51b00ab14f",
+      "status": "publish",
+      "last_payload_digest": "4a9f9bdaeda46f1371013b711396b15e346ed8f9c03850207c99fff026929b3f",
+      "link": "https://dataloka.id/berita/13114/peringatan-dini-cuaca-papua-barat-4-desember-2026-sore/",
+      "published_at": "2026-12-04T08:30:45",
+      "modified_at": "2026-12-04T08:30:45",
+      "marker_key": "765c2414ae304dac7324",
+      "region": "Papua Barat",
+      "day": "2026-12-04",
+      "period": "Sore",
+      "latest_key": "8e8017e638ae28a5",
+      "entries": [
+        {
+          "key": "8e8017e638ae28a5",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-04T16:54:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas, Kabupaten Kaimana: Kaimana, Buruway, Teluk Etna, Yamor. Potensi perluasan wilayah: Kabupaten Fakfak: Kokas, Fak-Fak Tengah, Bomberay, Kramongmongga, Fakfak Timur Tengah, Arguni, Mbahamdandara, Kayauni, Tomage, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas, Kambrau, Teluk Arguni Bawah.",
+          "region": "Papua Barat",
+          "issued": "2026-12-04T16:54:00+09:00",
+          "effective": "2026-12-04T17:14:00+09:00",
+          "expires": "2026-12-04T20:14:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "765c2414ae304dac7324": [
+    "fb5373f10658f2ac2ced": [
       {
-        "digest": "c414286a3fdbc00bd82df7a725366072a4ddb182c4492abb57421ae88bebb195",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Sore (4 Desember 2026)",
+        "digest": "58f6691570f4d3255a35b160c301def46ffce41e6948030856228b1a37c59bd0",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Sore (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 4 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 20.14 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 4 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 4 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.30 WITA."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -59877,11 +59912,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 148,
+    "created": 149,
     "updated": 188
   },
-  "last_publication_at": "2026-12-04T08:29:34.224103+00:00",
-  "last_publication_post_id": 13112,
+  "last_publication_at": "2026-12-04T08:30:49.927632+00:00",
+  "last_publication_post_id": 13114,
   "last_publish_cycle_at": "2026-12-04T08:21:44.025647+00:00",
   "last_publish_cycle": {
     "processed": 6,
