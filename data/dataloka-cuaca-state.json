@@ -21031,6 +21031,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "8e8017e638ae28a5": {
+      "key": "8e8017e638ae28a5",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-04T16:54:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas, Kabupaten Kaimana: Kaimana, Buruway, Teluk Etna, Yamor. Potensi perluasan wilayah: Kabupaten Fakfak: Kokas, Fak-Fak Tengah, Bomberay, Kramongmongga, Fakfak Timur Tengah, Arguni, Mbahamdandara, Kayauni, Tomage, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas, Kambrau, Teluk Arguni Bawah.",
+      "region": "Papua Barat",
+      "issued": "2026-12-04T16:54:00+09:00",
+      "effective": "2026-12-04T17:14:00+09:00",
+      "expires": "2026-12-04T20:14:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -26309,6 +26326,11 @@
     "7e23f6d56eee7e82": {
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-04T16:00:00+08:00",
+      "reason": "expired"
+    },
+    "e14a09b64fa00e4a": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-04T15:20:00+07:00",
       "reason": "expired"
     }
   },
@@ -59691,7 +59713,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T08:13:09.890518+00:00",
+  "website_checked_at": "2026-12-04T08:23:11.158887+00:00",
   "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204010_alert.xml",
@@ -59713,8 +59735,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T08:13:38.809271+00:00",
-  "last_collection_at": "2026-12-04T08:13:38.809271+00:00",
+  "last_collection_attempt_at": "2026-12-04T08:23:38.042215+00:00",
+  "last_collection_at": "2026-12-04T08:23:38.042215+00:00",
   "runner_id": "47284495252",
   "active_province_count": 24,
   "status_updates": {
@@ -59731,7 +59753,9 @@
     "9fa066e94658172c9a78": "berakhir",
     "de334e883f8ce9c2747c": "berakhir",
     "4371afb6c35c6ff449b8": "berakhir",
-    "1b41076b43092a5be8e3": "berakhir"
+    "1b41076b43092a5be8e3": "berakhir",
+    "c3a4008bfd267a232020": "berakhir",
+    "b16f03973f181b68ee02": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
