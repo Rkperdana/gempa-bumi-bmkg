@@ -22302,25 +22302,25 @@
       "published_at": "2026-12-04T11:16:40",
       "modified_at": "2026-12-04T13:47:12",
       "marker_key": "3a1a170e4fff6762daa0"
+    },
+    "04d2d5971002579f": {
+      "fingerprint": "ebc0db93ceedf2b46dc641d8d68d0d9b3f8ac60ad3e20dbf7bc0c35714e144e8",
+      "editorial_version": 5,
+      "province_period_key": "bdb679a82257ceb97e18",
+      "expires": "2026-12-04T21:30:00+07:00",
+      "post_id": 13257,
+      "media_id": 11587,
+      "last_wp_digest": "fd89405c889f37964ab69f5cee4f17b241be6a8f15b35a0b82d7d92e1d93f131",
+      "yoast_meta_digest": "504d18a362fdc95829f826bf703ed2ab398946e4602832399823a49e751af228",
+      "status": "publish",
+      "last_payload_digest": "096154d24b5c0a1ab2f9a5bcdab65373d9f61555ecda2ad8b5a06bc1bb630d4a",
+      "link": "https://dataloka.id/berita/13257/peringatan-dini-cuaca-jawa-timur-4-desember-2026-malam/",
+      "published_at": "2026-12-04T11:15:49",
+      "modified_at": "2026-12-04T14:07:10",
+      "marker_key": "bdb679a82257ceb97e18"
     }
   },
   "pending": {
-    "04d2d5971002579f": {
-      "key": "04d2d5971002579f",
-      "identifier": "2.49.0.1.360.0.2026.12.04.12.35.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 19:30 WIB di sebagian wilayah Jawa Timur, khususnya di KANOR, NGAWI, PARON, PITU, SEDATI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 21:30 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-04T19:00:00+07:00",
-      "effective": "2026-12-04T19:30:00+07:00",
-      "expires": "2026-12-04T21:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "fa434274c06cc766": {
       "key": "fa434274c06cc766",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-04T20:55:00+07:00",
@@ -27860,7 +27860,7 @@
     "Kalimantan Utara": "2026-12-04T07:09:29.334951+00:00",
     "Bengkulu": "2026-12-04T13:28:08.381742+00:00",
     "Sumatera Barat": "2026-12-04T11:47:16.869630+00:00",
-    "Jawa Timur": "2026-12-04T12:38:16.608157+00:00",
+    "Jawa Timur": "2026-12-04T14:07:19.227346+00:00",
     "Aceh": "2026-12-04T13:47:17.286865+00:00",
     "Papua": "2026-12-04T07:54:27.217380+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
@@ -63162,18 +63162,18 @@
     "bdb679a82257ceb97e18": {
       "post_id": 13257,
       "media_id": 11587,
-      "last_wp_digest": "5e956037f63bf04fb5f308d5a15c86c1a7d5b481cc1d9357338c504b14d27a31",
+      "last_wp_digest": "fd89405c889f37964ab69f5cee4f17b241be6a8f15b35a0b82d7d92e1d93f131",
       "yoast_meta_digest": "504d18a362fdc95829f826bf703ed2ab398946e4602832399823a49e751af228",
       "status": "publish",
-      "last_payload_digest": "324a7219c87fcbdb30f8e4a452b8cf3cc3ff0671ff0ecec95bd37be0f65003c0",
+      "last_payload_digest": "096154d24b5c0a1ab2f9a5bcdab65373d9f61555ecda2ad8b5a06bc1bb630d4a",
       "link": "https://dataloka.id/berita/13257/peringatan-dini-cuaca-jawa-timur-4-desember-2026-malam/",
       "published_at": "2026-12-04T11:15:49",
-      "modified_at": "2026-12-04T12:38:10",
+      "modified_at": "2026-12-04T14:07:10",
       "marker_key": "bdb679a82257ceb97e18",
       "region": "Jawa Timur",
       "day": "2026-12-04",
       "period": "Malam",
-      "latest_key": "2f87493a6036ff54",
+      "latest_key": "04d2d5971002579f",
       "entries": [
         {
           "key": "ea08d393dc7271dd",
@@ -63192,6 +63192,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-04T18:00:00+07:00"
+        },
+        {
+          "key": "04d2d5971002579f",
+          "identifier": "2.49.0.1.360.0.2026.12.04.12.35.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 19:30 WIB di sebagian wilayah Jawa Timur, khususnya di KANOR, NGAWI, PARON, PITU, SEDATI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 21:30 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-04T19:00:00+07:00",
+          "effective": "2026-12-04T19:30:00+07:00",
+          "expires": "2026-12-04T21:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "2f87493a6036ff54",
@@ -63403,18 +63419,16 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 4 Desember 2026 malam. Sebanyak 15 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.00 WIB."
         },
         "media_id": 11609
-      }
-    ],
-    "bdb679a82257ceb97e18": [
+      },
       {
-        "digest": "fd89405c889f37964ab69f5cee4f17b241be6a8f15b35a0b82d7d92e1d93f131",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (4 Desember 2026)",
+        "digest": "6c6210c5b5196f6de82bfb3e1e34fe9807703eb2a708176be7ab1ae58fae2b05",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Tengah, Malam (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 4 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 4 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Tengah 4 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 4 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -63461,13 +63475,13 @@
     "bec8f8f358657368a18b": "berakhir",
     "401b70b2c9c554aa7ac2": "berakhir"
   },
-  "publish_failures": 1,
+  "publish_failures": 0,
   "publication_totals": {
     "created": 180,
-    "updated": 237
+    "updated": 238
   },
-  "last_publication_at": "2026-12-04T13:47:17.476979+00:00",
-  "last_publication_post_id": 13259,
+  "last_publication_at": "2026-12-04T14:07:19.227309+00:00",
+  "last_publication_post_id": 13257,
   "last_publish_cycle_at": "2026-12-04T13:57:35.313926+00:00",
   "last_publish_cycle": {
     "processed": 0,
@@ -63475,6 +63489,5 @@
     "failures": [
       "f224b8dd9702fcbc"
     ]
-  },
-  "publish_retry_at": "2026-12-04T13:58:35.255664+00:00"
+  }
 }
