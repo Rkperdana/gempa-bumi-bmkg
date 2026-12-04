@@ -28584,10 +28584,20 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-05T03:15:00+08:00",
       "reason": "expired"
+    },
+    "1ca2ff8e0cd4f0d8": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-05T02:30:00+07:00",
+      "reason": "expired"
+    },
+    "196f2b95f5e8deb2": {
+      "region": "Lampung",
+      "expires": "2026-12-05T02:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T19:28:04.353414+00:00",
+  "last_checked_at": "2026-12-04T19:38:02.768142+00:00",
   "last_served": {
     "Bali": "2026-12-04T19:08:58.767778+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64895,17 +64905,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T19:27:51.302026+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-04T19:37:52.435109+00:00",
+  "website_active_count": 8,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261204008_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261204001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T19:28:04.353414+00:00",
-  "last_collection_at": "2026-12-04T19:28:04.353414+00:00",
+  "last_collection_attempt_at": "2026-12-04T19:38:02.768142+00:00",
+  "last_collection_at": "2026-12-04T19:38:02.768142+00:00",
   "runner_id": "47377999762",
-  "active_province_count": 10,
-  "status_updates": {},
+  "active_province_count": 8,
+  "status_updates": {
+    "55d1fd0c6420ea339b2d": "berakhir",
+    "86b41b86a65382da4f53": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 182,
