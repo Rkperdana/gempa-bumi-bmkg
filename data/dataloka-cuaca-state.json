@@ -22928,7 +22928,25 @@
       "marker_key": "accf3197e66dcfdb86c2"
     }
   },
-  "pending": {},
+  "pending": {
+    "016349d6ea19a71c": {
+      "key": "016349d6ea19a71c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-05T02:59:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Kuta Selatan. Potensi perluasan wilayah: Kabupaten Badung: Kuta, Kuta Utara, Kabupaten Gianyar: Sukawati, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
+      "region": "Bali",
+      "issued": "2026-12-05T02:59:00+08:00",
+      "effective": "2026-12-05T03:05:00+08:00",
+      "expires": "2026-12-05T05:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28534,7 +28552,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T18:58:04.364757+00:00",
+  "last_checked_at": "2026-12-04T19:08:00.379162+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64771,16 +64789,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T18:57:51.867508+00:00",
+  "website_checked_at": "2026-12-04T19:07:47.619346+00:00",
   "website_active_count": 10,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204011_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-04T18:58:04.364757+00:00",
-  "last_collection_at": "2026-12-04T18:58:04.364757+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-04T19:08:00.379162+00:00",
+  "last_collection_at": "2026-12-04T19:08:00.379162+00:00",
   "runner_id": "47377999762",
   "active_province_count": 10,
-  "status_updates": {},
+  "status_updates": {
+    "10e0f786af32d3d78b29": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 181,
