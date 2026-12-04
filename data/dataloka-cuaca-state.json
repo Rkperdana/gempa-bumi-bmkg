@@ -23118,6 +23118,22 @@
       "published_at": "2026-12-04T23:10:12",
       "modified_at": "2026-12-04T23:10:12",
       "marker_key": "dfafa95b6da74c562492"
+    },
+    "1490f10257c5ed29": {
+      "fingerprint": "69ed12c9b16f198066edeeb24451dc1bafa6bca8b4488c7bcc4f8ebf3bd1abf5",
+      "editorial_version": 5,
+      "province_period_key": "20bada25e738616e97f1",
+      "expires": "2026-12-05T06:30:00+07:00",
+      "post_id": 13540,
+      "media_id": 11609,
+      "last_wp_digest": "fdf0b70e6e97a4c5d7e389c8e2f59df21f70f9629170bf41e6ec1d7e21478bab",
+      "yoast_meta_digest": "0daf07cfbac278af7bf5706a026e4ea3db349e48ec9e652da65f3dcd9ee3125a",
+      "status": "publish",
+      "last_payload_digest": "a197f1b8727de3373ddfd36b9aba5afde5a3530ce702edddd51ef23c76028abb",
+      "link": "https://dataloka.id/berita/13540/peringatan-dini-cuaca-sumatera-barat-5-desember-2026-pagi/",
+      "published_at": "2026-12-04T23:10:53",
+      "modified_at": "2026-12-04T23:10:53",
+      "marker_key": "20bada25e738616e97f1"
     }
   },
   "pending": {
@@ -23133,24 +23149,6 @@
       "issued": "2026-12-05T04:50:00+07:00",
       "effective": "2026-12-05T05:00:00+07:00",
       "expires": "2026-12-05T08:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-05T06:00:00+07:00"
-    },
-    "1490f10257c5ed29": {
-      "key": "1490f10257c5ed29",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-05T04:30:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasaman: Tigo Nagari, Kabupaten Pasaman Barat: Pasaman, Kinali, Luhak Nan Duo, Sasak Ranah Pesisir. Potensi perluasan wilayah: Kabupaten Padang Pariaman: Lubuk Alung, Nan Sabaris, 2 X 11 Enam Lingkuang, Ulakan Tapakih, Sintuak Toboh Gadang, 2 X 11 Kayu Tanam, Enam Lingkung, Kabupaten Pasaman: Lubuk Sikaping, Kabupaten Pasaman Barat: Sungaiberemas, Lembah Melintang, Talamau, Gunungtuleh, Koto Balingka, Sungaiaur.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-05T04:30:00+07:00",
-      "effective": "2026-12-05T04:40:00+07:00",
-      "expires": "2026-12-05T06:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -28836,7 +28834,7 @@
     "Kep. Bangka Belitung": "2026-12-04T02:29:33.358985+00:00",
     "Kalimantan Utara": "2026-12-04T22:09:09.842308+00:00",
     "Bengkulu": "2026-12-04T20:08:28.104000+00:00",
-    "Sumatera Barat": "2026-12-04T21:48:56.557842+00:00",
+    "Sumatera Barat": "2026-12-04T23:10:56.316980+00:00",
     "Jawa Timur": "2026-12-04T16:07:15.657941+00:00",
     "Aceh": "2026-12-04T18:18:43.495230+00:00",
     "Papua": "2026-12-04T07:54:27.217380+00:00",
@@ -65371,19 +65369,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "20bada25e738616e97f1": {
+      "post_id": 13540,
+      "media_id": 11609,
+      "last_wp_digest": "fdf0b70e6e97a4c5d7e389c8e2f59df21f70f9629170bf41e6ec1d7e21478bab",
+      "yoast_meta_digest": "0daf07cfbac278af7bf5706a026e4ea3db349e48ec9e652da65f3dcd9ee3125a",
+      "status": "publish",
+      "last_payload_digest": "a197f1b8727de3373ddfd36b9aba5afde5a3530ce702edddd51ef23c76028abb",
+      "link": "https://dataloka.id/berita/13540/peringatan-dini-cuaca-sumatera-barat-5-desember-2026-pagi/",
+      "published_at": "2026-12-04T23:10:53",
+      "modified_at": "2026-12-04T23:10:53",
+      "marker_key": "20bada25e738616e97f1",
+      "region": "Sumatera Barat",
+      "day": "2026-12-05",
+      "period": "Pagi",
+      "latest_key": "1490f10257c5ed29",
+      "entries": [
+        {
+          "key": "1490f10257c5ed29",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-05T04:30:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sumatera Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasaman: Tigo Nagari, Kabupaten Pasaman Barat: Pasaman, Kinali, Luhak Nan Duo, Sasak Ranah Pesisir. Potensi perluasan wilayah: Kabupaten Padang Pariaman: Lubuk Alung, Nan Sabaris, 2 X 11 Enam Lingkuang, Ulakan Tapakih, Sintuak Toboh Gadang, 2 X 11 Kayu Tanam, Enam Lingkung, Kabupaten Pasaman: Lubuk Sikaping, Kabupaten Pasaman Barat: Sungaiberemas, Lembah Melintang, Talamau, Gunungtuleh, Koto Balingka, Sungaiaur.",
+          "region": "Sumatera Barat",
+          "issued": "2026-12-05T04:30:00+07:00",
+          "effective": "2026-12-05T04:40:00+07:00",
+          "expires": "2026-12-05T06:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-05T06:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "20bada25e738616e97f1": [
+    "ebbbe9b482d3b7fa6af6": [
       {
-        "digest": "fdf0b70e6e97a4c5d7e389c8e2f59df21f70f9629170bf41e6ec1d7e21478bab",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Barat, Pagi (5 Desember 2026)",
+        "digest": "2d3db9c44e8483d473cfc803d6409040a954688533f660269f2d17c8c2447c25",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Pagi (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 5 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 5 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 06.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 5 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 5 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.00 WIB."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -65399,11 +65434,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 186,
+    "created": 187,
     "updated": 282
   },
-  "last_publication_at": "2026-12-04T23:10:15.828950+00:00",
-  "last_publication_post_id": 13538,
+  "last_publication_at": "2026-12-04T23:10:56.316951+00:00",
+  "last_publication_post_id": 13540,
   "last_publish_cycle_at": "2026-12-04T22:58:28.103774+00:00",
   "last_publish_cycle": {
     "processed": 0,
