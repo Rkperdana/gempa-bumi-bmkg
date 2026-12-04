@@ -20704,7 +20704,25 @@
       "marker_key": "c09d8f27a3711259f613"
     }
   },
-  "pending": {},
+  "pending": {
+    "073cedd1082d6c11": {
+      "key": "073cedd1082d6c11",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-04T14:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ketapang: Kendawangan. Potensi perluasan wilayah: Kabupaten Sambas: Sambas, Sejangkung, Subah, Sajad, Kabupaten Mempawah: Siantan, Kabupaten Sanggau: Entikong, Kabupaten Ketapang: Matan Hilir Utara, Marau, Manis Mata, Sandai, Sungai Laur, Nanga Tayap, Matan Hilir Selatan, Tumbang Titi, Jelai Hulu, Delta Pawan, Muara Pawan, Benua Kayong, Hulu Sungai, Air Upas, Singkup, Pemahan, Sungai Melayu Rayak, Kabupaten Sintang: Serawai, Ambalau, Kabupaten Kapuas Hulu: Kalis, Kabupaten Bengkayang: Ledo, Seluas, Sanggau Ledo, Jagoi Babang, Suti Semarang, Siding, Tujuh Belas, Kabupaten Landak: Air Besar, Kabupaten Melawi: Belimbing, Ella Hilir, Menukung, Sayan, Tanah Pinoh, Sokan, Pinoh Selatan, Belimbing Hulu, Tanah Pinoh Barat, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Pulau Maya, Kabupaten Kubu Raya: Terentang, Teluk Pakedai, Sungai Kakap.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-04T14:30:00+07:00",
+      "effective": "2026-12-04T14:40:00+07:00",
+      "expires": "2026-12-04T17:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25947,9 +25965,16 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-04T15:30:00+08:00",
       "reason": "expired"
+    },
+    "23e645a54059881f": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-04T15:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204001_alert.xml"
+  ],
   "last_checked_at": "2026-12-04T07:33:20.690252+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -58797,19 +58822,32 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T07:32:52.458560+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-04T07:42:56.917901+00:00",
+  "website_active_count": 25,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204010_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CML20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T07:33:20.690252+00:00",
-  "last_collection_at": "2026-12-04T07:33:20.690252+00:00",
+  "last_collection_attempt_at": "2026-12-04T07:43:26.193250+00:00",
+  "last_collection_at": "2026-12-04T07:43:26.193250+00:00",
   "runner_id": "47284495252",
-  "active_province_count": 24,
+  "active_province_count": 25,
   "status_updates": {
     "c09d8f27a3711259f613": "berakhir",
     "32b71a037fbfe4917588": "berakhir",
