@@ -19264,7 +19264,41 @@
       "marker_key": "f6a80b55b1a466679eb0"
     }
   },
-  "pending": {},
+  "pending": {
+    "98798c08fcfa31ff": {
+      "key": "98798c08fcfa31ff",
+      "identifier": "2.49.0.1.360.0.2026.12.04.02.14.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261204001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 08:05 WIB di sebagian wilayah Riau, khususnya di BATANG CENAKU, BATANG GANGSAL, BATANG PERANAP, BUKIT BATU, CERENTI, HULU KUANTAN, INUMAN, KEMUNING, KUANTAN HILIR, KUANTAN HILIR SEBERANG, KUANTAN MUDIK, LIRIK, LUBUK BATU JAYA, PANGEAN, PANGKALAN KURAS, PASIR PENYU, PERANAP, PUCUK RANTAU, PULAUMERBAU, RAKIT KULIM, SIAK KECIL, SIBERIDA, SINGINGI, SUNGAI LALA, TAPUNG HULU, TEBING TINGGI BARAT, UKUI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 10:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-04T07:55:00+07:00",
+      "effective": "2026-12-04T08:05:00+07:00",
+      "expires": "2026-12-04T10:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "4209646bac3e1177": {
+      "key": "4209646bac3e1177",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-04T11:32:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Yapen Selatan, Yapen Barat, Angkaisera, Windesi, Anotaurei, Yawakukat, Kabupaten Biak Numfor: Numfor Barat, Numfor Timur, Bruyadori, Orkeri, Poiru. Potensi perluasan wilayah: Kabupaten Kepulauan Yapen: Kosiwo, Yapen Utara, Teluk Ampimoi, Kepulauan Ambai, Pulau Yerui, Kabupaten Biak Numfor: Biak Barat, Yendidori.",
+      "region": "Papua",
+      "issued": "2026-12-04T11:32:00+09:00",
+      "effective": "2026-12-04T11:50:00+09:00",
+      "expires": "2026-12-04T14:50:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24405,7 +24439,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
   ],
   "last_checked_at": "2026-12-04T01:57:45.792077+00:00",
   "last_served": {
@@ -54814,13 +54848,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T02:48:11.595360+00:00",
+  "website_checked_at": "2026-12-04T02:58:16.857880+00:00",
   "website_active_count": 7,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
   ],
-  "last_collection_attempt_at": "2026-12-04T02:48:20.505712+00:00",
-  "last_collection_at": "2026-12-04T02:48:20.505712+00:00",
+  "last_collection_attempt_at": "2026-12-04T02:58:24.913555+00:00",
+  "last_collection_at": "2026-12-04T02:58:24.913555+00:00",
   "runner_id": "47247865215",
   "active_province_count": 8,
   "status_updates": {},
