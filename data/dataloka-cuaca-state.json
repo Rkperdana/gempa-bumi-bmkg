@@ -19072,7 +19072,24 @@
       "marker_key": "dfe5d14550e9da9e6527"
     }
   },
-  "pending": {},
+  "pending": {
+    "08536008e4bee579": {
+      "key": "08536008e4bee579",
+      "identifier": "2.49.0.1.360.0.2026.12.04.01.16.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 07:10 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR KUMBANG, ALANG-ALANG LEBAR, BANYUASIN I, BANYUASIN II, BANYUASIN III, BAYUNG LENCIR, BUKIT KECIL, CAMBAI, GANDUS, GELUMBANG, ILIR BARAT I, ILIR BARAT II, ILIR TIMUR I, ILIR TIMUR II, KALIDONI, KEMUNING, LALAN, LEMBAK, MAKARTI JAYA, MUARA BELIDA, MUARA TELANG, PAMPANGAN, PANGKALAN LAMPAM, PULAU RIMAU, RAMBUTAN, RANTAU BAYUR, SAKO, SEMATANG BORANG, SEMBAWA, SUKARAMI, SUMBER MARGA TELANG, SUNGAI ROTAN, TALANG KELAPA, TANJUNG LAGO, TUNGKAL ILIR, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 08:30 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-04T06:40:00+07:00",
+      "effective": "2026-12-04T07:10:00+07:00",
+      "expires": "2026-12-04T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24185,10 +24202,15 @@
       "region": "Kep. Bangka Belitung",
       "expires": "2026-12-04T08:00:00+07:00",
       "reason": "expired"
+    },
+    "2503fb9b08819626": {
+      "region": "Bengkulu",
+      "expires": "2026-12-04T08:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T01:17:48.809399+00:00",
+  "last_checked_at": "2026-12-04T01:27:45.673504+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -54376,14 +54398,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T01:17:38.225267+00:00",
-  "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-04T01:17:48.809399+00:00",
-  "last_collection_at": "2026-12-04T01:17:48.809399+00:00",
+  "website_checked_at": "2026-12-04T01:27:37.340147+00:00",
+  "website_active_count": 7,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261204001_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-04T01:27:45.673504+00:00",
+  "last_collection_at": "2026-12-04T01:27:45.673504+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 9,
-  "status_updates": {},
+  "active_province_count": 8,
+  "status_updates": {
+    "21b522124a21855be893": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 85,
