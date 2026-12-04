@@ -19296,7 +19296,43 @@
       "marker_key": "0000627ee1b39f733361"
     }
   },
-  "pending": {},
+  "pending": {
+    "94e531ac2868cb7f": {
+      "key": "94e531ac2868cb7f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-04T11:32:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Yapen Selatan, Yapen Barat, Angkaisera, Windesi, Anotaurei, Yawakukat, Kabupaten Biak Numfor: Numfor Barat, Numfor Timur, Bruyadori, Orkeri, Poiru. Potensi perluasan wilayah: Kabupaten Kepulauan Yapen: Kosiwo, Yapen Utara, Teluk Ampimoi, Kepulauan Ambai, Pulau Yerui, Kabupaten Biak Numfor: Biak Barat, Yendidori.",
+      "region": "Papua",
+      "issued": "2026-12-04T11:32:00+09:00",
+      "effective": "2026-12-04T11:50:00+09:00",
+      "expires": "2026-12-04T14:50:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-04T12:00:00+09:00"
+    },
+    "2f96a59477a74987": {
+      "key": "2f96a59477a74987",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-04T09:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indragiri Hulu: Kelayang, Peranap, Siberida, Batang Cenaku, Batang Gangsal, Rakit Kulim, Batang Peranap, Kabupaten Bengkalis: Bukit Batu, Rupat, Siak Kecil, Pinggir, Kabupaten Indragiri Hilir: Reteh, Mandah, Keritang, Gaung, Kemuning, Kabupaten Pelalawan: Ukui, Kuala Kampar, Kabupaten Siak: Siak, Sungai Apit, Tualang, Sungai Mandau, Dayun, Pusako, Kabupaten Kuantan Singingi: Cerenti, Inuman, Kuantan Hilir Seberang, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Merbau, Pulaumerbau, Tebing Tinggi Timur, Kota Dumai: Bukit Kapur. Potensi perluasan wilayah: Kabupaten Kampar: Siak Hulu, Kabupaten Indragiri Hulu: Rengat, Rengat Barat, Pasir Penyu, Lirik, Kuala Cenaku, Sungai Lala, Lubuk Batu Jaya, Kabupaten Bengkalis: Bengkalis, Mandau, Rupat Utara, Pinggir, Kabupaten Indragiri Hilir: Enok, Kuala Indragiri, Tembilahan, Tempuling, Gaung Anak Serka, Kateman, Tanah Merah, Batang Tuaka, Tembilahan Hulu, Pelangiran, Teluk Belengkong, Pulau Burung, Concong, Kempas, Sungai Batang, Kabupaten Pelalawan: Pangkalan Kerinci, Pangkalan Kuras, Pangkalan Lesung, Langgam, Pelalawan, Kerumutan, Bunut, Teluk Meranti, Bandar Sei Kijang, Bandar Petalangan, Kabupaten Rokan Hilir: Tanah Putih, Sinaboi, Tanah Putih Tanjung Melawan, Rantau Kopar, Kabupaten Siak: Minas, Kerinci Kanan, Bunga Raya, Koto Gasib, Kandis, Lubuk Dalam, Sabak Auh, Mempura, Kabupaten Kuantan Singingi: Kuantan Mudik, Kuantan Tengah, Kuantan Hilir, Benai, Gunungtoar, Pangean, Pucuk Rantau, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Rangsang, Tasik Putri Puyu, Rangsang Pesisir, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Bukit Raya, Marpoyan Damai, Tenayan Raya, Rumbai Pesisir, Kota Dumai: Dumai Barat, Dumai Timur, Sungai Sembilan, Medang Kampai, Dumai Kota, Dumai Selatan.",
+      "region": "Riau",
+      "issued": "2026-12-04T09:55:00+07:00",
+      "effective": "2026-12-04T10:05:00+07:00",
+      "expires": "2026-12-04T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24434,10 +24470,20 @@
       "region": "Jambi",
       "expires": "2026-12-04T09:38:00+07:00",
       "reason": "expired"
+    },
+    "d0122062b31f5cd3": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-04T10:00:00+07:00",
+      "reason": "expired"
+    },
+    "88ecfd0576049c9a": {
+      "region": "Papua Selatan",
+      "expires": "2026-12-04T12:00:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
   ],
   "last_checked_at": "2026-12-04T01:57:45.792077+00:00",
   "last_served": {
@@ -54879,16 +54925,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T02:58:16.857880+00:00",
+  "website_checked_at": "2026-12-04T03:08:16.084144+00:00",
   "website_active_count": 7,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
   ],
-  "last_collection_attempt_at": "2026-12-04T02:58:24.913555+00:00",
-  "last_collection_at": "2026-12-04T02:58:24.913555+00:00",
+  "last_collection_attempt_at": "2026-12-04T03:08:24.149449+00:00",
+  "last_collection_at": "2026-12-04T03:08:24.149449+00:00",
   "runner_id": "47247865215",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 6,
+  "status_updates": {
+    "dfe5d14550e9da9e6527": "berakhir",
+    "8b47223ea3ad86574953": "berakhir",
+    "cc42151814e8c4d32f13": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 86,
