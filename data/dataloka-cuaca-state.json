@@ -27013,7 +27013,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204003_alert.xml"
+  ],
   "last_checked_at": "2026-12-04T10:44:07.948568+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -61518,11 +61520,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T10:43:40.707066+00:00",
+  "website_checked_at": "2026-12-04T10:53:35.861448+00:00",
   "website_active_count": 24,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204011_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204008_alert.xml",
@@ -61530,8 +61542,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T10:44:07.948568+00:00",
-  "last_collection_at": "2026-12-04T10:44:07.948568+00:00",
+  "last_collection_attempt_at": "2026-12-04T10:54:04.065897+00:00",
+  "last_collection_at": "2026-12-04T10:54:04.065897+00:00",
   "runner_id": "47284495252",
   "active_province_count": 24,
   "status_updates": {
