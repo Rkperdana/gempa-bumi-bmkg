@@ -21968,7 +21968,42 @@
       "marker_key": "47b19ef5cfe7e3d13a61"
     }
   },
-  "pending": {},
+  "pending": {
+    "a8e064a501d38755": {
+      "key": "a8e064a501d38755",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-04T19:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Tengah: Praya, Jonggat, Pujut, Praya Barat, Praya Timur, Janapria, Praya Tengah, Praya Barat Daya, Kabupaten Lombok Timur: Aikmel, Kabupaten Sumbawa: Tarano, Orong Telu, Kabupaten Bima: Langgudu, Parado, Kabupaten Sumbawa Barat: Brang Rea. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Narmada, Sekotong, Labuapi, Gunungsari, Lingsar, Lembar, Batu Layar, Kuripan, Kabupaten Lombok Tengah: Batukliang, Pringgarata, Kopang, Batukliang Utara, Kabupaten Lombok Timur: Keruak, Sakra, Terara, Sikur, Masbagik, Sukamulia, Selong, Pringgabaya, Montong Gading, Pringgasela, Suralaga, Wanasaba, Sembalun, Suwela, Labuhan Haji, Sakra Timur, Sakra Barat, Jerowaru, Kabupaten Sumbawa: Lunyuk, Alas, Batu Lanteh, Ropang, Plampang, Empang, Labangka, Lenangguar, Kabupaten Dompu: Hu'U, Manggalewa, Kabupaten Bima: Monta, Madapangga, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Sekongkang, Brang Ene, Maluk, Kabupaten Lombok Utara: Tanjung, Gangga, Kayangan, Pemenang, Kota Mataram: Ampenan, Mataram, Cakranegara, Sekarbela, Selaparang, Sandubaya.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-04T19:45:00+08:00",
+      "effective": "2026-12-04T19:50:00+08:00",
+      "expires": "2026-12-04T22:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "81793ca30cf110ca": {
+      "key": "81793ca30cf110ca",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-04T18:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boyolali: Wonosegoro, Juwangi, Kabupaten Sragen: Tangen, Jenar, Kabupaten Grobogan: Kedungjati, Karangrayung, Penawangan, Toroh, Geyer, Pulokulon, Kradenan, Gabus, Kabupaten Blora: Jati, Kunduran, Kabupaten Semarang: Bancak. Potensi perluasan wilayah: Perairan: Waduk Kedungombo, Kabupaten Boyolali: Kemusu, Kabupaten Karanganyar: Jatiyoso, Jumapolo, Jumantono, Matesih, Tawangmangu, Ngargoyoso, Karangpandan, Kerjo, Kabupaten Sragen: Sambungmacan, Ngrampal, Sumberlawang, Mondokan, Sukodono, Gesi, Kabupaten Grobogan: Ngaringan, Wirosari, Tawangharjo, Grobogan, Purwodadi, Brati, Godong, Gubug, Tanggungharjo, Kabupaten Blora: Randublatung, Kradenan, Ngawen, Kabupaten Semarang: Suruh, Pabelan, Bringin.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-04T18:40:00+07:00",
+      "effective": "2026-12-04T18:50:00+07:00",
+      "expires": "2026-12-04T21:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -27389,7 +27424,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T11:46:52.297642+00:00",
+  "last_checked_at": "2026-12-04T11:57:01.559617+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T11:10:27.844617+00:00",
@@ -62521,25 +62556,24 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T11:46:30.880181+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-04T11:56:39.556961+00:00",
+  "website_active_count": 19,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T11:46:52.297642+00:00",
-  "last_collection_at": "2026-12-04T11:46:52.297642+00:00",
+  "last_collection_attempt_at": "2026-12-04T11:57:01.559617+00:00",
+  "last_collection_at": "2026-12-04T11:57:01.559617+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 17,
+  "active_province_count": 19,
   "status_updates": {
     "4b346bcc00a8b384b830": "berakhir",
     "6bcfe5db9017352df873": "berakhir",
