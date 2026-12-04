@@ -22354,6 +22354,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "9195d1bce52b613f": {
+      "key": "9195d1bce52b613f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-04T21:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Cibinong, Gunung Putri, Sukaraja, Jonggol, Cileungsi, Cariu, Bojong Gede, Ciawi, Cisarua, Megamendung, Cijeruk, Ciomas, Dramaga, Tamansari, Klapanunggal, Tanjungsari, Tenjolaya, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Depok: Pancoran Mas, Sukmajaya, Beji, Cipayung, Cilodong, Tapos. Potensi perluasan wilayah: Kota Jakarta Selatan: Jagakarsa, Kota Jakarta Timur: Pasar Rebo, Ciracas, Cipayung, Kabupaten Bogor: Citeureup, Babakan Madang, Sukamakmur, Parung, Gunung Sindur, Kemang, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Rumpin, Jasinga, Parung Panjang, Nanggung, Cigudeg, Tenjo, Caringin, Ciseeng, Ranca Bungur, Sukajaya, Tajurhalang, Cigombong, Leuwisadeng, Kabupaten Bekasi: Setu, Cibarusah, Kota Bekasi: Jati Sempurna, Kota Depok: Cimanggis, Sawangan, Limo, Cinere, Bojongsari, Kabupaten Tangerang: Cisauk, Kota Tangerang Selatan: Serpong, Ciputat, Pamulang, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-04T21:05:00+07:00",
+      "effective": "2026-12-04T21:15:00+07:00",
+      "expires": "2026-12-04T23:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -27851,7 +27868,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T14:06:47.458206+00:00",
+  "last_checked_at": "2026-12-04T14:16:38.056174+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T12:57:40.070287+00:00",
@@ -63432,19 +63449,20 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-04T14:06:30.462757+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-04T14:16:21.024140+00:00",
+  "website_active_count": 15,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T14:06:47.458206+00:00",
-  "last_collection_at": "2026-12-04T14:06:47.458206+00:00",
+  "last_collection_attempt_at": "2026-12-04T14:16:38.056174+00:00",
+  "last_collection_at": "2026-12-04T14:16:38.056174+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {
     "d18e6e197c14c0be8dda": "berakhir",
     "accf3197e66dcfdb86c2": "berakhir",
