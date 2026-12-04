@@ -22592,7 +22592,42 @@
       "marker_key": "2c0c77e131adb35d5881"
     }
   },
-  "pending": {},
+  "pending": {
+    "44663883559d75e4": {
+      "key": "44663883559d75e4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-04T23:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pinrang: Patampanua, Batu Lappa, Kabupaten Enrekang: Enrekang, Anggeraja, Cendana, Kabupaten Luwu: Basse Sangtempe, Latimojong, Basse Sangtempe Utara, Kabupaten Luwu Utara: Bone Bone, Masamba, Sabbang, Rongkong, Sukamaju, Seko, Rampi, Mappedeceng, Baebunta, Tana Lili, Kabupaten Luwu Timur: Mangkutana, Nuha, Malili, Angkona, Wotu, Burau, Tomoni, Tomoni Timur, Kalaena, Wasuponda, Kota Palopo: Wara Barat, Mungkajang. Potensi perluasan wilayah: Kabupaten Sidenreng Rappang: Baranti, Kulo, Kabupaten Pinrang: Matirro Sompe, Suppa, Mattiro Bulu, Watang Sawito, Duampanua, Lembang, Cempa, Tiroang, Lansirang, Paleteang, Kabupaten Enrekang: Maiwa, Baraka, Alla, Bungin, Curio, Malua, Buntu Batu, Masalle, Baroko, Kabupaten Luwu: Suli, Bajo, Bua Ponrang, Walenrang, Bua, Lamasi, Ponrang, Kamanre, Walenrang Barat, Walenrang Utara, Walenrang Timur, Lamasi Timur, Suli Barat, Bajo Barat, Ponrang Selatan, Kabupaten Tana Toraja: Bonggakaradeng, Makale, Simbuang, Mengkendek, Sangalla, Gandangbatu Sillanan, Rembon, Makale Utara, Mappak, Makale Selatan, Sangalla Selatan, Sangalla Utara, Rano, Kabupaten Luwu Utara: Malangke, Malangke Barat, Kabupaten Luwu Timur: Towuti, Kabupaten Toraja Utara: Sesean, Nanggala, Buntao, Sa'Dan, Sanggalangi, Balusu, Tallunglipu, Buntu Pepasan, Baruppu, Kesu, Tondon, Bangkelekila, Rantebua, Kota Palopo: Wara, Wara Utara, Wara Selatan, Telluwanua, Wara Timur, Sendana, Bara.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-04T23:10:00+08:00",
+      "effective": "2026-12-04T23:30:00+08:00",
+      "expires": "2026-12-05T02:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "4a4938e4d7ea7b33": {
+      "key": "4a4938e4d7ea7b33",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-04T23:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Konawe: Soropia, Kabupaten Konawe Kepulauan: Wawonii Timur Laut, Kabupaten Muna Barat: Tiworo Utara. Potensi perluasan wilayah: Kabupaten Konawe: Kapoiala, Lalonggasumeeto, Kabupaten Konawe Kepulauan: Wawonii Utara, Wawonii Timur, Kota Kendari: Mandonga, Kendari, Poasia, Kendari Barat, Abeli, Nambo.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-04T23:10:00+08:00",
+      "effective": "2026-12-04T23:30:00+08:00",
+      "expires": "2026-12-05T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28102,10 +28137,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204008_alert.xml"
-  ],
-  "last_checked_at": "2026-12-04T14:26:39.014414+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-04T15:36:45.790621+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T12:57:40.070287+00:00",
@@ -63955,19 +63988,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T15:26:25.311785+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-04T15:36:24.353164+00:00",
+  "website_active_count": 18,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204013_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T15:26:44.313376+00:00",
-  "last_collection_at": "2026-12-04T15:26:44.313376+00:00",
+  "last_collection_attempt_at": "2026-12-04T15:36:45.790621+00:00",
+  "last_collection_at": "2026-12-04T15:36:45.790621+00:00",
   "runner_id": "47328110172",
   "active_province_count": 19,
   "status_updates": {
@@ -63984,7 +64016,8 @@
     "bec8f8f358657368a18b": "berakhir",
     "401b70b2c9c554aa7ac2": "berakhir",
     "bdb679a82257ceb97e18": "berakhir",
-    "e6cf1df132ba1c72f4d5": "berakhir"
+    "e6cf1df132ba1c72f4d5": "berakhir",
+    "accf3197e66dcfdb86c2": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
