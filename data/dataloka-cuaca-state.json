@@ -23056,7 +23056,26 @@
       "marker_key": "388db31c8368a8ffc7a6"
     }
   },
-  "pending": {},
+  "pending": {
+    "ad75ce392a42f0aa": {
+      "key": "ad75ce392a42f0aa",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-05T05:55:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Peso, Kabupaten Malinau: Pujungan, Kota Tarakan: Tarakan Tengah, Tarakan Timur. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Timur, Tanjung Selor, Tanjung Palas Tengah, Kabupaten Malinau: Kayan Hilir, Malinau Selatan Hulu, Kabupaten Nunukan: Tulin Onsoi, Lumbis Ogong, Kota Tarakan: Tarakan Barat, Tarakan Utara.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-05T05:55:00+08:00",
+      "effective": "2026-12-05T06:00:00+08:00",
+      "expires": "2026-12-05T08:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-05T06:00:00+08:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28722,7 +28741,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T21:58:24.001860+00:00",
+  "last_checked_at": "2026-12-04T22:08:23.309350+00:00",
   "last_served": {
     "Bali": "2026-12-04T19:08:58.767778+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -65118,14 +65137,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T21:58:15.887151+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-04T22:08:14.970363+00:00",
+  "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-04T21:58:24.001860+00:00",
-  "last_collection_at": "2026-12-04T21:58:24.001860+00:00",
+  "last_collection_attempt_at": "2026-12-04T22:08:23.309350+00:00",
+  "last_collection_at": "2026-12-04T22:08:23.309350+00:00",
   "runner_id": "47428870287",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 6,
+  "status_updates": {
+    "d66cdfcb1b5e7a56b727": "berakhir",
+    "3a1a170e4fff6762daa0": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 182,
