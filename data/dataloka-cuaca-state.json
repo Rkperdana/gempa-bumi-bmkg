@@ -19040,7 +19040,42 @@
       "marker_key": "a7b9e22b8e028ffea629"
     }
   },
-  "pending": {},
+  "pending": {
+    "19c81f797cc02c09": {
+      "key": "19c81f797cc02c09",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-04T09:55:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kota Jayapura: Jayapura Selatan, Abepura, Heram. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani Timur.",
+      "region": "Papua",
+      "issued": "2026-12-04T09:55:00+09:00",
+      "effective": "2026-12-04T10:00:00+09:00",
+      "expires": "2026-12-04T12:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "336fa8377379f611": {
+      "key": "336fa8377379f611",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-04T07:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Tapung Hulu, Kabupaten Indragiri Hulu: Pasir Penyu, Peranap, Siberida, Batang Cenaku, Batang Gangsal, Lirik, Sungai Lala, Lubuk Batu Jaya, Rakit Kulim, Batang Peranap, Kabupaten Bengkalis: Bukit Batu, Siak Kecil, Kabupaten Indragiri Hilir: Kemuning, Kabupaten Pelalawan: Ukui, Pangkalan Kuras, Kabupaten Kuantan Singingi: Kuantan Mudik, Singingi, Kuantan Hilir, Cerenti, Pangean, Inuman, Hulu Kuantan, Kuantan Hilir Seberang, Pucuk Rantau, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Pulaumerbau. Potensi perluasan wilayah: Kabupaten Kampar: Kampar, Tapung, Tapung Hilir, Rumbio Jaya, Bangkinang, Kampar Timur, Kampar Utara, Kabupaten Indragiri Hulu: Rengat, Rengat Barat, Kelayang, Kuala Cenaku, Kabupaten Bengkalis: Rupat, Rupat Utara, Kabupaten Indragiri Hilir: Reteh, Enok, Tempuling, Gaung Anak Serka, Keritang, Tanah Merah, Batang Tuaka, Gaung, Tembilahan Hulu, Kempas, Sungai Batang, Kabupaten Pelalawan: Pangkalan Lesung, Langgam, Kerumutan, Bunut, Teluk Meranti, Kuala Kampar, Bandar Petalangan, Kabupaten Rokan Hilir: Sinaboi, Kabupaten Siak: Siak, Sungai Apit, Sungai Mandau, Dayun, Bunga Raya, Koto Gasib, Sabak Auh, Mempura, Pusako, Kabupaten Kuantan Singingi: Kuantan Tengah, Benai, Gunungtoar, Singingi Hilir, Logas Tanah Darat, Sentajo Raya, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Rangsang, Tebing Tinggi Timur, Rangsang Pesisir, Kota Dumai: Sungai Sembilan.",
+      "region": "Riau",
+      "issued": "2026-12-04T07:55:00+07:00",
+      "effective": "2026-12-04T08:05:00+07:00",
+      "expires": "2026-12-04T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24148,10 +24183,15 @@
       "region": "Jambi",
       "expires": "2026-12-04T07:38:00+07:00",
       "reason": "expired"
+    },
+    "6df8b52752939f88": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-12-04T08:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T00:57:48.357063+00:00",
+  "last_checked_at": "2026-12-04T01:07:49.290282+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -54286,16 +54326,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T00:57:39.115717+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-04T01:07:38.937258+00:00",
+  "website_active_count": 9,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261204001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T00:57:48.357063+00:00",
-  "last_collection_at": "2026-12-04T00:57:48.357063+00:00",
+  "last_collection_attempt_at": "2026-12-04T01:07:49.290282+00:00",
+  "last_collection_at": "2026-12-04T01:07:49.290282+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "f6a80b55b1a466679eb0": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 84,
