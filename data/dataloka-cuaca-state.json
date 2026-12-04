@@ -18976,7 +18976,25 @@
       "marker_key": "a1b168cacae6f286834e"
     }
   },
-  "pending": {},
+  "pending": {
+    "05c64aeca95569f8": {
+      "key": "05c64aeca95569f8",
+      "identifier": "2.49.0.1.360.0.2026.12.03.23.16.010",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261203010_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 05:30 WIB di sebagian wilayah Sumatera Selatan, khususnya di ABAB, BABAT SUPAT, BANYUASIN II, BANYUASIN III, BAYUNG LENCIR, BELIDA DARAT, BELITANG II, BELITANG III, BETUNG, KELEKAR, KELUANG, LALAN, LEMBAK, LUBUK LINGGAU BARAT I, LUBUK LINGGAU UTARA I, MESUJI MAKMUR, PAYARAMAN, PENUKAL, PRABUMULIH BARAT, PULAU RIMAU, RAMBANG DANGKU, RAMBANG KUANG, RANTAU BAYUR, SELANGIT, SUAK TAPEH, SUMBER MARGA TELANG, SUNGAI LILIN, TANAH ABANG, TANJUNG LAGO, TIANG PUMPUNG KEPUNGUT, TUNGKAL ILIR, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 07:30 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-04T05:00:00+07:00",
+      "effective": "2026-12-04T05:30:00+07:00",
+      "expires": "2026-12-04T07:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T06:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24064,10 +24082,25 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-04T06:30:00+07:00",
       "reason": "expired"
+    },
+    "78f202a924a15c14": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-04T08:00:00+08:00",
+      "reason": "expired"
+    },
+    "b4bc5dafd48c11e1": {
+      "region": "Riau",
+      "expires": "2026-12-04T07:00:00+07:00",
+      "reason": "expired"
+    },
+    "390359b27be25fa6": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-04T08:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-03T23:57:52.252472+00:00",
+  "last_checked_at": "2026-12-04T00:07:48.615139+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -54107,14 +54140,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-03T23:57:40.427260+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-04T00:07:41.598668+00:00",
+  "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-03T23:57:52.252472+00:00",
-  "last_collection_at": "2026-12-03T23:57:52.252472+00:00",
+  "last_collection_attempt_at": "2026-12-04T00:07:48.615139+00:00",
+  "last_collection_at": "2026-12-04T00:07:48.615139+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 10,
-  "status_updates": {},
+  "active_province_count": 7,
+  "status_updates": {
+    "21a4efe7fa19d6ae90ae": "berakhir",
+    "b9fb4d054536b1ae1735": "berakhir",
+    "1d67bbdca398e1058556": "berakhir",
+    "282caffdcbf0091ad756": "berakhir",
+    "10d73a3ead7852d36f73": "berakhir",
+    "dfe5d14550e9da9e6527": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 83,
