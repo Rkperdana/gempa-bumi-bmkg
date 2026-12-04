@@ -19568,7 +19568,25 @@
       "marker_key": "a1b168cacae6f286834e"
     }
   },
-  "pending": {},
+  "pending": {
+    "860dce9ba7e4d4b3": {
+      "key": "860dce9ba7e4d4b3",
+      "identifier": "2.49.0.1.360.0.2026.12.04.03.91.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261204002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 11:50 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, BRUYADORI, NUMFOR BARAT, NUMFOR TIMUR, ORKERI, POIRU, WINDESI, YAPEN BARAT, YAPEN SELATAN, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 14:50 WIT.",
+      "region": "Papua",
+      "issued": "2026-12-04T11:32:00+09:00",
+      "effective": "2026-12-04T11:50:00+09:00",
+      "expires": "2026-12-04T14:50:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T12:00:00+09:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24729,7 +24747,9 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91"
   ],
   "last_checked_at": "2026-12-04T01:57:45.792077+00:00",
   "last_served": {
@@ -55695,13 +55715,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T04:08:16.078564+00:00",
+  "website_checked_at": "2026-12-04T04:18:20.941062+00:00",
   "website_active_count": 14,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204001_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
   ],
-  "last_collection_attempt_at": "2026-12-04T04:08:32.669718+00:00",
-  "last_collection_at": "2026-12-04T04:08:32.669718+00:00",
+  "last_collection_attempt_at": "2026-12-04T04:18:38.129467+00:00",
+  "last_collection_at": "2026-12-04T04:18:38.129467+00:00",
   "runner_id": "47247865215",
   "active_province_count": 14,
   "status_updates": {},
