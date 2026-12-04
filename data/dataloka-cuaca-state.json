@@ -21376,7 +21376,42 @@
       "marker_key": "c571f62f0ab94f34e9d1"
     }
   },
-  "pending": {},
+  "pending": {
+    "3487b808035b3bc7": {
+      "key": "3487b808035b3bc7",
+      "identifier": "2.49.0.1.360.0.2026.12.04.07.18.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 14:30 WIB di sebagian wilayah Lampung, khususnya di BANDAR NEGERI SEMUONG, BANDAR NEGERI SUOH, BANJAR AGUNG, BANJAR MARGO, BATU BRAK, BENGKUNAT, BENGKUNAT BELIMBING, GEDUNG MENENG, KARYA PENGGAWA, KRUI SELATAN, LEMONG, LUMBOK SEMINUNG, MESUJI TIMUR, NEGARA BATIN, NGAMBUR, PESISIR SELATAN, PESISIR TENGAH, PESISIR UTARA, PURBOLINGGO, PUTRA RUMBIA, RUMBIA, SEPUTIH BANYAK, SUKADANA, TAMAN NASIONAL WAY KAMBAS, WAWAY KARYA, WAY BUNGUR, WAY KENANGA, WAY KRUI, WAY SERDANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 17:30 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-04T14:00:00+07:00",
+      "effective": "2026-12-04T14:30:00+07:00",
+      "expires": "2026-12-04T17:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T15:00:00+07:00"
+    },
+    "39951a888e49dcd8": {
+      "key": "39951a888e49dcd8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-04T16:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Cibinong, Sukaraja, Bojong Gede, Jasinga, Ciomas, Kota Bogor: Bogor Barat, Tanah Sareal. Potensi perluasan wilayah: Kabupaten Bogor: Gunung Putri, Citeureup, Babakan Madang, Sukamakmur, Parung, Gunung Sindur, Kemang, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Rumpin, Parung Panjang, Nanggung, Cigudeg, Tenjo, Ciawi, Cisarua, Megamendung, Caringin, Cijeruk, Dramaga, Tamansari, Klapanunggal, Ciseeng, Ranca Bungur, Sukajaya, Tajurhalang, Cigombong, Leuwisadeng, Tenjolaya, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Utara, Kota Depok: Pancoran Mas, Sawangan, Sukmajaya, Cipayung, Cilodong, Tapos, Bojongsari.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-04T16:35:00+07:00",
+      "effective": "2026-12-04T16:45:00+07:00",
+      "expires": "2026-12-04T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -26689,11 +26724,25 @@
       "region": "Papua",
       "expires": "2026-12-04T18:00:00+09:00",
       "reason": "expired"
+    },
+    "25aaae9f21568f2c": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-04T16:30:00+07:00",
+      "reason": "expired"
+    },
+    "864a71f52aa03edb": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-04T16:51:00+07:00",
+      "reason": "expired"
+    },
+    "29a8fa79c418945d": {
+      "region": "Maluku",
+      "expires": "2026-12-04T18:50:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261204003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204002_alert.xml"
   ],
   "last_checked_at": "2026-12-04T07:33:20.690252+00:00",
   "last_served": {
@@ -60741,22 +60790,28 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T09:43:41.357026+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-04T09:53:40.732854+00:00",
+  "website_active_count": 24,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204011_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204008_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261204003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T09:44:10.406573+00:00",
-  "last_collection_at": "2026-12-04T09:44:10.406573+00:00",
+  "last_collection_attempt_at": "2026-12-04T09:54:09.024892+00:00",
+  "last_collection_at": "2026-12-04T09:54:09.024892+00:00",
   "runner_id": "47284495252",
-  "active_province_count": 26,
+  "active_province_count": 25,
   "status_updates": {
     "89a5b6953122ea202744": "berakhir",
     "14d3489af0317262d645": "berakhir",
@@ -60773,7 +60828,11 @@
     "7ce1e5ed628eb3b4ccf0": "berakhir",
     "fe51b8486b9660866711": "berakhir",
     "18c83855182fecaec226": "berakhir",
-    "790aceb8db895bede17a": "berakhir"
+    "790aceb8db895bede17a": "berakhir",
+    "8fabf8a3806fa3f99888": "berakhir",
+    "1926e1e84d47256bfc78": "berakhir",
+    "f70c5a76a6194dacc847": "berakhir",
+    "99c08681699d56cb2d76": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
