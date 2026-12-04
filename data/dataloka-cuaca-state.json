@@ -22816,7 +22816,25 @@
       "marker_key": "86b41b86a65382da4f53"
     }
   },
-  "pending": {},
+  "pending": {
+    "bc089d8927b523b2": {
+      "key": "bc089d8927b523b2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-05T00:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sanggau: Kapuas, Parindu, Meliau, Kabupaten Ketapang: Simpang Dua, Kabupaten Landak: Air Besar, Kabupaten Sekadau: Nanga Taman. Potensi perluasan wilayah: Kabupaten Sambas: Pemangkat, Selakau, Jawai Selatan, Salatiga, Kabupaten Mempawah: Siantan, Segedong, Kabupaten Sanggau: Mukok, Noyan, Jangkang, Bonti, Beduai, Sekayam, Kembayan, Tayan Hulu, Tayan Hilir, Balai, Toba, Entikong, Kabupaten Ketapang: Matan Hilir Utara, Sandai, Sungai Laur, Simpang Hulu, Nanga Tayap, Matan Hilir Selatan, Delta Pawan, Muara Pawan, Benua Kayong, Hulu Sungai, Kabupaten Sintang: Sepauk, Kabupaten Bengkayang: Capkala, Siding, Sungai Raya Kepulauan, Tujuh Belas, Kabupaten Landak: Ngabang, Kuala Behe, Sebangki, Jelimpo, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Nanga Mahap, Belitang Hilir, Kabupaten Melawi: Ella Hilir, Sayan, Tanah Pinoh, Sokan, Pinoh Selatan, Tanah Pinoh Barat, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Teluk Batang, Pulau Maya, Seponti, Kabupaten Kubu Raya: Sungai Raya, Kuala Mandor B, Sungai Ambawang, Terentang, Batu Ampar, Kubu, Rasau Jaya, Teluk Pakedai, Sungai Kakap, Kota Pontianak: Pontianak Selatan, Pontianak Timur, Pontianak Barat, Pontianak Utara, Pontianak Kota, Pontianak Tenggara, Kota Singkawang: Singkawang Tengah, Singkawang Barat, Singkawang Timur, Singkawang Utara, Singkawang Selatan.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-05T00:05:00+07:00",
+      "effective": "2026-12-05T00:30:00+07:00",
+      "expires": "2026-12-05T02:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28389,10 +28407,20 @@
       "region": "Lampung",
       "expires": "2026-12-05T00:00:00+07:00",
       "reason": "expired"
+    },
+    "62c446469eff343c": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-05T00:30:00+07:00",
+      "reason": "expired"
+    },
+    "354e7e46a1ecd24f": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-05T01:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T17:28:09.347560+00:00",
+  "last_checked_at": "2026-12-04T17:38:09.601594+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64503,16 +64531,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T17:27:53.582398+00:00",
-  "website_active_count": 13,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204003_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-04T17:28:09.347560+00:00",
-  "last_collection_at": "2026-12-04T17:28:09.347560+00:00",
+  "website_checked_at": "2026-12-04T17:37:54.075496+00:00",
+  "website_active_count": 12,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-04T17:38:09.601594+00:00",
+  "last_collection_at": "2026-12-04T17:38:09.601594+00:00",
   "runner_id": "47377999762",
-  "active_province_count": 13,
+  "active_province_count": 12,
   "status_updates": {
     "1c54419e07eabd044b57": "berakhir",
     "a2060c4289ff675640b7": "berakhir",
@@ -64520,7 +64545,9 @@
     "55d1fd0c6420ea339b2d": "berakhir",
     "401b70b2c9c554aa7ac2": "berakhir",
     "86b41b86a65382da4f53": "berakhir",
-    "f3ba038e4c7500992f7d": "berakhir"
+    "f3ba038e4c7500992f7d": "berakhir",
+    "8276ca2a25c61827fa80": "berakhir",
+    "2c0c77e131adb35d5881": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
