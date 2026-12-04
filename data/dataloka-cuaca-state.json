@@ -19008,7 +19008,42 @@
       "marker_key": "8b47223ea3ad86574953"
     }
   },
-  "pending": {},
+  "pending": {
+    "64ec9d5b6a9925d1": {
+      "key": "64ec9d5b6a9925d1",
+      "identifier": "2.49.0.1.360.0.2026.12.04.00.15.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 05:38 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, ALAM BARAJO, BAHAR SELATAN, BAHAR UTARA, BAJUBANG, BANGKO, BANGKO BARAT, BATANG ASAI, BATANG ASAM, BATANG MASUMAI, BATHIN VIII, BATIN XXIV, BETARA, GERAGAI, JAMBI LUAR KOTA, KUALA JAMBI, MANDIANGIN, MARGO TABIR, MARO SEBO ILIR, MARO SEBO ULU, MERLUNG, MERSAM, MESTONG, MUARA BULIAN, MUARA PAPALIK, MUARA SIAU, MUARA TABIR, MUARA TEMBESI, NALO TATAN, PAMENANG, PAMENANG BARAT, PAMENANG SELATAN, PAUH, PELAWAN, PEMAYUNG, RENAH MENDALUH, RENAH PAMENANG, RENAH PEMBARAP, SADU, SEKERNAN, SUMAY, SUNGAI BAHAR, TABIR, TABIR ILIR, TABIR LINTAS, TABIR SELATAN, TABIR TIMUR, TEBO ILIR, TEBO TENGAH, TENGAH ILIR, TIANG PUMPUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 07:38 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-04T05:28:00+07:00",
+      "effective": "2026-12-04T05:38:00+07:00",
+      "expires": "2026-12-04T07:38:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-04T06:00:00+07:00"
+    },
+    "ccdf7a2a8f58141b": {
+      "key": "ccdf7a2a8f58141b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-04T09:17:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boven Digoel: Subur, Kouh, Arimop, Iniyandit, Kawagit, Ninati, Sesnuk, Kombay, Mindiptana, Firiwage, Ki, Kombut, Kabupaten Asmat: Sawa Erma, Suru-Suru, Kabupaten Mappi: Bamgi, Syahcame. Potensi perluasan wilayah: Kabupaten Boven Digoel: Mandobo, Waropko, Jair, Ambatkwi, Manggelum, Kabupaten Asmat: Unir Sirau, Pulau Tiga, Kabupaten Mappi: Venaha, Yakomi.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-04T09:17:00+09:00",
+      "effective": "2026-12-04T09:30:00+09:00",
+      "expires": "2026-12-04T12:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24114,7 +24149,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T00:27:42.312672+00:00",
+  "last_checked_at": "2026-12-04T00:37:43.307819+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
@@ -54194,14 +54229,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T00:27:33.144204+00:00",
+  "website_checked_at": "2026-12-04T00:37:33.467415+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-04T00:27:42.312672+00:00",
-  "last_collection_at": "2026-12-04T00:27:42.312672+00:00",
+  "last_collection_attempt_at": "2026-12-04T00:37:43.307819+00:00",
+  "last_collection_at": "2026-12-04T00:37:43.307819+00:00",
   "runner_id": "47203203115",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 8,
+  "status_updates": {
+    "b89d738079d28db2d53d": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 83,
