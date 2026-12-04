@@ -22801,21 +22801,22 @@
     }
   },
   "pending": {
-    "ef538fbe76862dc7": {
-      "key": "ef538fbe76862dc7",
-      "identifier": "2.49.0.1.360.0.2026.12.04.15.18.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Lampung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 21:45 WIB di sebagian wilayah Lampung, khususnya di ABUNG SEMULI, BENGKUNAT, BENGKUNAT BELIMBING, BULOK, BUMI WARAS, CUKUH BALAK, ENGGAL, GADING REJO, GEDONG TATAAN, KASUI, KEDAMAIAN, KEMILING, KLUMBAYAN, KLUMBAYAN BARAT, KOTA AGUNG TIMUR, LIMAU, MERBAU MATARAM, NATAR, NEGERI KATON, PANJANG, PARDASUKA, PEMATANG SAWA, PRINGSEWU, REBANG TANGKAS, SEMAKA, SEPUTIH AGUNG, SUKABUMI, SUKOHARJO, TANJUNG BINTANG, TANJUNGKARANG BARAT, TANJUNGKARANG PUSAT, TANJUNGKARANG TIMUR, TELUK PANDAN, TELUKBETUNG BARAT, TELUKBETUNG SELATAN, TELUKBETUNG TIMUR, TELUKBETUNG UTARA, TERBANGGI BESAR, TERUSAN NUNYAI, WAY HALIM, WAY KHILAU, WAY PANGUBUAN, WAY RATAI, WONOSOBO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 00:00 WIB.",
+    "4f69bdd6bc5c7f9d": {
+      "key": "4f69bdd6bc5c7f9d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-04T23:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Selatan: Merbau Mataram, Kabupaten Lampung Tengah: Kalirejo, Kabupaten Tanggamus: Cukuh Balak, Pematang Sawa, Limau, Klumbayan Barat, Kabupaten Pesawaran: Way Khilau, Kabupaten Pesisir Barat: Bengkunat Belimbing, Kota Bandar Lampung: Panjang, Telukbetung Selatan, Telukbetung Utara, Bumi Waras. Potensi perluasan wilayah: Kabupaten Lampung Selatan: Tanjung Bintang, Kalianda, Penengahan, Raja Basa, Kabupaten Lampung Tengah: Bangun Rejo, Padang Ratu, Pubian, Sendang Agung, Kabupaten Tanggamus: Kota Agung, Wonosobo, Pugung, Semaka, Klumbayan, Kota Agung Barat, Kota Agung Timur, Gisting, Bandar Negeri Semuong, Bulok, Kabupaten Pesawaran: Tegineneng, Way Lima, Padang Cermin, Punduh Pidada, Kedondong, Marga Punduh, Teluk Pandan, Way Ratai, Kabupaten Pringsewu: Pardasuka, Adiluwih, Kabupaten Tulang Bawang Barat: Tulang Bawang Tengah, Tumijajar, Tulang Bawang Udik, Kabupaten Pesisir Barat: Pesisir Selatan, Krui Selatan, Ngambur, Bengkunat, Kota Bandar Lampung: Sukarame, Tanjungkarang Barat, Tanjungkarang Timur, Tanjungkarang Pusat, Telukbetung Barat, Sukabumi, Kemiling, Enggal, Kedamaian, Telukbetung Timur.",
       "region": "Lampung",
-      "issued": "2026-12-04T21:35:00+07:00",
-      "effective": "2026-12-04T21:45:00+07:00",
-      "expires": "2026-12-05T00:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "issued": "2026-12-04T23:55:00+07:00",
+      "effective": "2026-12-05T00:05:00+07:00",
+      "expires": "2026-12-05T02:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -28385,12 +28386,15 @@
       "region": "Jakarta",
       "expires": "2026-12-04T23:30:00+07:00",
       "reason": "expired"
+    },
+    "ef538fbe76862dc7": {
+      "region": "Lampung",
+      "expires": "2026-12-05T00:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
-  ],
-  "last_checked_at": "2026-12-04T16:48:21.966586+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-04T17:08:10.012198+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64484,19 +64488,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T16:58:02.701942+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-04T17:07:54.264168+00:00",
+  "website_active_count": 13,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204010_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T16:58:19.514512+00:00",
-  "last_collection_at": "2026-12-04T16:58:19.514512+00:00",
+  "last_collection_attempt_at": "2026-12-04T17:08:10.012198+00:00",
+  "last_collection_at": "2026-12-04T17:08:10.012198+00:00",
   "runner_id": "47377999762",
-  "active_province_count": 14,
+  "active_province_count": 13,
   "status_updates": {
     "47b19ef5cfe7e3d13a61": "berakhir",
     "10e0f786af32d3d78b29": "berakhir",
@@ -64504,7 +64510,9 @@
     "a2060c4289ff675640b7": "berakhir",
     "429b00c994ad11f2b542": "berakhir",
     "55d1fd0c6420ea339b2d": "berakhir",
-    "401b70b2c9c554aa7ac2": "berakhir"
+    "401b70b2c9c554aa7ac2": "berakhir",
+    "86b41b86a65382da4f53": "berakhir",
+    "f3ba038e4c7500992f7d": "berakhir"
   },
   "publish_failures": 1,
   "publication_totals": {
