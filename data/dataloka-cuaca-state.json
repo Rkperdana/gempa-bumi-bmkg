@@ -19198,6 +19198,22 @@
       "published_at": "2026-12-03T23:38:46",
       "modified_at": "2026-12-04T02:09:20",
       "marker_key": "21b522124a21855be893"
+    },
+    "8ad78f558c216772": {
+      "fingerprint": "81061728d2eaec31f9930489ad863f717378a9a29b5e9591b842de50f54aa786",
+      "editorial_version": 5,
+      "province_period_key": "c3586116cb84934cea2e",
+      "expires": "2026-12-04T12:00:00+08:00",
+      "post_id": 12846,
+      "media_id": 11584,
+      "last_wp_digest": "80927a63d8093a1eaea467cd1ee5e192653ca1de2a6cd191195b2b33f64805dd",
+      "yoast_meta_digest": "dd31d8de259568d82c5574f735d5246dfce52c3d4b6d72f7b966a24066e711ee",
+      "status": "publish",
+      "last_payload_digest": "3caa66fbe9bd31ad821f05dc345168029982ee4d0d55be94fd3928b7e1007e20",
+      "link": "https://dataloka.id/berita/12846/peringatan-dini-cuaca-nusa-tenggara-barat-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T02:29:10",
+      "modified_at": "2026-12-04T02:29:10",
+      "marker_key": "c3586116cb84934cea2e"
     }
   },
   "pending": {
@@ -19216,23 +19232,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "8ad78f558c216772": {
-      "key": "8ad78f558c216772",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-04T10:16:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bima: Wawo, Langgudu. Potensi perluasan wilayah: Kabupaten Sumbawa: Empang, Tarano, Kabupaten Bima: Monta, Sape, Wera, Lambu, Kota Bima: Rasanae Timur.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-04T10:16:00+08:00",
-      "effective": "2026-12-04T10:20:00+08:00",
-      "expires": "2026-12-04T12:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -24390,7 +24389,7 @@
     "Riau": "2026-12-04T01:09:03.191752+00:00",
     "Sulawesi Tengah": "2026-12-03T17:07:35.330383+00:00",
     "Kalimantan Barat": "2026-12-03T15:05:35.961697+00:00",
-    "Nusa Tenggara Barat": "2026-12-03T10:05:33.077063+00:00",
+    "Nusa Tenggara Barat": "2026-12-04T02:29:16.772725+00:00",
     "Kalimantan Tengah": "2026-12-03T17:17:49.956510+00:00",
     "Sulawesi Utara": "2026-12-03T10:02:03.222016+00:00",
     "Jawa Tengah": "2026-12-03T14:15:36.907184+00:00",
@@ -54692,19 +54691,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c3586116cb84934cea2e": {
+      "post_id": 12846,
+      "media_id": 11584,
+      "last_wp_digest": "80927a63d8093a1eaea467cd1ee5e192653ca1de2a6cd191195b2b33f64805dd",
+      "yoast_meta_digest": "dd31d8de259568d82c5574f735d5246dfce52c3d4b6d72f7b966a24066e711ee",
+      "status": "publish",
+      "last_payload_digest": "3caa66fbe9bd31ad821f05dc345168029982ee4d0d55be94fd3928b7e1007e20",
+      "link": "https://dataloka.id/berita/12846/peringatan-dini-cuaca-nusa-tenggara-barat-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T02:29:10",
+      "modified_at": "2026-12-04T02:29:10",
+      "marker_key": "c3586116cb84934cea2e",
+      "region": "Nusa Tenggara Barat",
+      "day": "2026-12-04",
+      "period": "Pagi",
+      "latest_key": "8ad78f558c216772",
+      "entries": [
+        {
+          "key": "8ad78f558c216772",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-04T10:16:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bima: Wawo, Langgudu. Potensi perluasan wilayah: Kabupaten Sumbawa: Empang, Tarano, Kabupaten Bima: Monta, Sape, Wera, Lambu, Kota Bima: Rasanae Timur.",
+          "region": "Nusa Tenggara Barat",
+          "issued": "2026-12-04T10:16:00+08:00",
+          "effective": "2026-12-04T10:20:00+08:00",
+          "expires": "2026-12-04T12:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "c3586116cb84934cea2e": [
+    "f6a80b55b1a466679eb0": [
       {
-        "digest": "80927a63d8093a1eaea467cd1ee5e192653ca1de2a6cd191195b2b33f64805dd",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Pagi (4 Desember 2026)",
+        "digest": "19b082fb14d1147e796b876e643d11d8d1baf771cd51f2048cc00c330b4b9536",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 4 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 4 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 4 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 4 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.35 WIB."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -54722,11 +54757,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 85,
+    "created": 86,
     "updated": 138
   },
-  "last_publication_at": "2026-12-04T02:09:24.951668+00:00",
-  "last_publication_post_id": 12799,
+  "last_publication_at": "2026-12-04T02:29:16.772698+00:00",
+  "last_publication_post_id": 12846,
   "last_publish_cycle_at": "2026-12-04T02:18:23.387642+00:00",
   "last_publish_cycle": {
     "processed": 0,
