@@ -21454,6 +21454,22 @@
       "published_at": "2026-12-04T10:06:30",
       "modified_at": "2026-12-04T10:06:30",
       "marker_key": "252b0a0d84735c982e53"
+    },
+    "4e6d2043fe7ce83a": {
+      "fingerprint": "75ad83a90bb8bdabf1e38d063f04c67bcf82f1df6289932093b973d9175cb51a",
+      "editorial_version": 5,
+      "province_period_key": "5b378eba8a95bc501ba1",
+      "expires": "2026-12-04T19:00:00+08:00",
+      "post_id": 13178,
+      "media_id": 11609,
+      "last_wp_digest": "9092d04066f6393c38f2f215cc598c6f59b01037a67424ffd69b9999a08f839c",
+      "yoast_meta_digest": "7479fc64a6bde9ea26c5ed77fa07f9475db5d2f07ca18d5897d0877bf236e118",
+      "status": "publish",
+      "last_payload_digest": "8da65848fac06c613c54323b5d6fa9fcc998a2748f822e1c760b88305d2111b2",
+      "link": "https://dataloka.id/berita/13178/peringatan-dini-cuaca-gorontalo-4-desember-2026-malam/",
+      "published_at": "2026-12-04T10:07:13",
+      "modified_at": "2026-12-04T10:07:13",
+      "marker_key": "5b378eba8a95bc501ba1"
     }
   },
   "pending": {
@@ -21505,24 +21521,6 @@
       "issued": "2026-12-04T17:00:00+08:00",
       "effective": "2026-12-04T17:30:00+08:00",
       "expires": "2026-12-04T19:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-04T18:00:00+08:00"
-    },
-    "4e6d2043fe7ce83a": {
-      "key": "4e6d2043fe7ce83a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-04T16:40:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Lemito, Patilanggio, Taluditi, Wanggarasi. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Telaga Biru, Tolangohula, Kabupaten Boalemo: Wonosari, Dulupi, Tilamuta, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bulango Utara, Suwawa Timur, Bulawa, Pinogu, Kabupaten Pahuwato: Dengilo, Buntulia, Popayato Barat, Kabupaten Gorontalo Utara: Tolinggula, Sumalata Timur.",
-      "region": "Gorontalo",
-      "issued": "2026-12-04T16:40:00+08:00",
-      "effective": "2026-12-04T17:00:00+08:00",
-      "expires": "2026-12-04T19:00:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -26935,7 +26933,7 @@
     "Kalimantan Selatan": "2026-12-04T07:18:26.340033+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-04T09:25:28.318713+00:00",
-    "Gorontalo": "2026-12-04T09:07:10.018942+00:00",
+    "Gorontalo": "2026-12-04T10:07:25.111433+00:00",
     "Sulawesi Tenggara": "2026-12-04T10:05:51.427569+00:00",
     "Kalimantan Timur": "2026-12-04T10:06:34.919057+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
@@ -61102,19 +61100,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5b378eba8a95bc501ba1": {
+      "post_id": 13178,
+      "media_id": 11609,
+      "last_wp_digest": "9092d04066f6393c38f2f215cc598c6f59b01037a67424ffd69b9999a08f839c",
+      "yoast_meta_digest": "7479fc64a6bde9ea26c5ed77fa07f9475db5d2f07ca18d5897d0877bf236e118",
+      "status": "publish",
+      "last_payload_digest": "8da65848fac06c613c54323b5d6fa9fcc998a2748f822e1c760b88305d2111b2",
+      "link": "https://dataloka.id/berita/13178/peringatan-dini-cuaca-gorontalo-4-desember-2026-malam/",
+      "published_at": "2026-12-04T10:07:13",
+      "modified_at": "2026-12-04T10:07:13",
+      "marker_key": "5b378eba8a95bc501ba1",
+      "region": "Gorontalo",
+      "day": "2026-12-04",
+      "period": "Malam",
+      "latest_key": "4e6d2043fe7ce83a",
+      "entries": [
+        {
+          "key": "4e6d2043fe7ce83a",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-04T16:40:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Gorontalo",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Lemito, Patilanggio, Taluditi, Wanggarasi. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Telaga Biru, Tolangohula, Kabupaten Boalemo: Wonosari, Dulupi, Tilamuta, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bulango Utara, Suwawa Timur, Bulawa, Pinogu, Kabupaten Pahuwato: Dengilo, Buntulia, Popayato Barat, Kabupaten Gorontalo Utara: Tolinggula, Sumalata Timur.",
+          "region": "Gorontalo",
+          "issued": "2026-12-04T16:40:00+08:00",
+          "effective": "2026-12-04T17:00:00+08:00",
+          "expires": "2026-12-04T19:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-04T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5b378eba8a95bc501ba1": [
+    "accf3197e66dcfdb86c2": [
       {
-        "digest": "9092d04066f6393c38f2f215cc598c6f59b01037a67424ffd69b9999a08f839c",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Malam (4 Desember 2026)",
+        "digest": "1cf9da43e1e0047bf6d5ad3130d572f4ec61805c7bd42a671617406d432648e4",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 4 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 4 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 4 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 4 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.30 WITA."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -61169,11 +61204,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 159,
+    "created": 160,
     "updated": 205
   },
-  "last_publication_at": "2026-12-04T10:06:34.919027+00:00",
-  "last_publication_post_id": 13176,
+  "last_publication_at": "2026-12-04T10:07:25.111397+00:00",
+  "last_publication_post_id": 13178,
   "last_publish_cycle_at": "2026-12-04T09:55:15.283939+00:00",
   "last_publish_cycle": {
     "processed": 2,
