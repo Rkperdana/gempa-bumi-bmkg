@@ -22016,7 +22016,25 @@
       "marker_key": "429b00c994ad11f2b542"
     }
   },
-  "pending": {},
+  "pending": {
+    "382fa4f0908c850a": {
+      "key": "382fa4f0908c850a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-04T19:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Kupang Timur, Amarasi, Amarasi Barat, Amarasi Selatan, Amarasi Timur, Taebenu, Amabi Oefeto, Kabupaten Timor Tengah Selatan: Amanuban Timur, Amanuban Tengah, Amanuban Selatan, Amanatun Selatan, Amanatun Utara, Ki'E, Kuanfatu, Boking, Toianas, Nunkolo, Kolbano, Kualin, Kok Baun, Noebana, Fautmolo, Fatukopa, Kabupaten Timor Tengah Utara: Biboki Selatan, Insana, Noemuti Timur, Bikomi Selatan, Biboki Tan Pah, Kabupaten Belu: Raimanuk, Nanaet Duabesi, Kabupaten Rote Ndao: Lobalain, Rote Tengah, Landu Leko, Kabupaten Malaka: Malaka Tengah, Malaka Barat, Weliman, Rinhat, Io Kufeu, Sasitamean, Laenmanen, Malaka Timur, Kobalima Timur, Kobalima, Botin Leobele. Potensi perluasan wilayah: Kabupaten Kupang: Semau, Kupang Barat, Sulamu, Kupang Tengah, Fatuleu, Takari, Amfoang Selatan, Amfoang Utara, Nekamese, Amabi Oefeto Timur, Amfoang Barat Daya, Amfoang Barat Laut, Semau Selatan, Fatuleu Barat, Fatuleu Tengah, Kabupaten Timor Tengah Selatan: Kota Soe, Mollo Selatan, Amanuban Barat, Polen, Batu Putih, Oenino, Mollo Barat, Noebeba, Kuatnana, Kabupaten Timor Tengah Utara: Miomafo Timur, Noemuti, Kota Kefamenanu, Biboki Utara, Biboki Anleu, Insana Utara, Miomaffo Tengah, Musi, Bikomi Tengah, Bikomi Utara, Naibenu, Insana Fafinesu, Insana Barat, Insana Tengah, Biboki Moenleu, Biboki Feotleu, Kabupaten Belu: Lamaknen, Tasifetotimur, Raihat, Tasifeto Barat, Kakuluk Mesak, Kota Atambua, Lasiolat, Lamaknen Selatan, Atambua Barat, Atambua Selatan, Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat Laut, Pantai Baru, Rote Timur, Rote Barat, Rote Selatan, Kota Kupang: Alak, Maulafa, Kelapa Lima, Oebobo, Kota Raja, Kota Lama.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-04T19:40:00+08:00",
+      "effective": "2026-12-04T20:10:00+08:00",
+      "expires": "2026-12-04T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -27447,7 +27465,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T12:06:58.744142+00:00",
+  "last_checked_at": "2026-12-04T12:16:58.665178+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T11:10:27.844617+00:00",
@@ -62632,8 +62650,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T12:06:36.301771+00:00",
-  "website_active_count": 19,
+  "website_checked_at": "2026-12-04T12:16:35.295635+00:00",
+  "website_active_count": 20,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204005_alert.xml",
@@ -62641,15 +62659,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T12:06:58.744142+00:00",
-  "last_collection_at": "2026-12-04T12:06:58.744142+00:00",
+  "last_collection_attempt_at": "2026-12-04T12:16:58.665178+00:00",
+  "last_collection_at": "2026-12-04T12:16:58.665178+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 19,
+  "active_province_count": 20,
   "status_updates": {
     "c987a154d78638ee0435": "berakhir",
     "c09d8f27a3711259f613": "berakhir",
