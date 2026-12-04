@@ -22480,7 +22480,25 @@
       "marker_key": "86b41b86a65382da4f53"
     }
   },
-  "pending": {},
+  "pending": {
+    "1e0b9d76268884f2": {
+      "key": "1e0b9d76268884f2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-04T21:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Nagrak, Caringin, Sukabumi, Sukaraja, Cireunghas, Sukalarang, Tegal Buleud, Ciambar, Kabupaten Cianjur: Warungkondang, Cibeber, Cugenang, Campaka, Gekbrong, Kabupaten Bandung: Cilengkrang, Kabupaten Sumedang: Rancakalong, Sumedang Selatan, Sumedang Utara, Tanjungkerta, Tanjungmedar, Kabupaten Subang: Cisalak, Jalancagak, Tanjungsiang, Kasomalang, Ciater, Kabupaten Karawang: Tegalwaru, Kota Sukabumi: Cikole, Kota Bandung: Ujung Berung, Panyileukan, Cinambo. Potensi perluasan wilayah: Kabupaten Sukabumi: Parungkuda, Bojonggenteng, Parakansalak, Cicurug, Cidahu, Kalapanunggal, Kabandungan, Cibitung, Gunung Guruh, Cisaat, Kadudampit, Kebonpedes, Nyalindung, Gegerbitung, Kabupaten Cianjur: Cianjur, Cilaku, Ciranjang, Bojongpicung, Karangtengah, Mande, Sukaluyu, Pacet, Cikalongkulon, Sukaresmi, Sukanagara, Pagelaran, Campakamulya, Cipanas, Kabupaten Bandung: Cileunyi, Cimenyan, Bojongsoang, Dayeuhkolot, Cicalengka, Nagreg, Cikancung, Rancaekek, Ciparay, Baleendah, Majalaya, Solokanjeruk, Paseh, Kabupaten Garut: Bl. Limbangan, Selaawi, Kabupaten Sumedang: Darmaraja, Cibugel, Cisitu, Situraja, Conggeang, Paseh, Surian, Buahdua, Tanjungsari, Sukasari, Pamulihan, Cimanggung, Jatinangor, Ganeas, Cimalaka, Cisarua, Tomo, Jatigede, Kabupaten Subang: Sagalaherang, Subang, Cibogo, Cijambe, Serangpanjang, Dawuan, Kabupaten Purwakarta: Jatiluhur, Plered, Sukatani, Maniis, Tegalwaru, Sukasari, Kabupaten Karawang: Pangkalan, Telukjambe Timur, Ciampel, Telukjambe Barat, Kabupaten Bandung Barat: Lembang, Rongga, Gununghalu, Kota Sukabumi: Gunung Puyuh, Citamiang, Warudoyong, Baros, Lembursitu, Cibeureum, Kota Bandung: Sukasari, Coblong, Bojongloa Kaler, Andir, Cicendo, Sukajadi, Cidadap, Bandung Wetan, Astana Anyar, Regol, Batununggal, Lengkong, Cibeunying Kidul, Kiaracondong, Bojongloa Kidul, Cibeunying Kaler, Sumur Bandung, Antapani, Bandung Kidul, Buahbatu, Rancasari, Arcamanik, Cibiru, Gedebage, Mandalajati.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-04T21:35:00+07:00",
+      "effective": "2026-12-04T21:45:00+07:00",
+      "expires": "2026-12-04T23:50:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -27983,13 +28001,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-04T23:40:00+09:00",
       "reason": "expired"
+    },
+    "c84e3d2fc704654f": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-04T23:40:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204005_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204005_alert.xml"
   ],
   "last_checked_at": "2026-12-04T14:26:39.014414+00:00",
   "last_served": {
@@ -63721,25 +63741,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T14:46:25.913228+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-04T14:56:27.479153+00:00",
+  "website_active_count": 17,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204013_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T14:47:14.844219+00:00",
-  "last_collection_at": "2026-12-04T14:47:14.844219+00:00",
+  "last_collection_attempt_at": "2026-12-04T14:56:47.545954+00:00",
+  "last_collection_at": "2026-12-04T14:56:47.545954+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 17,
+  "active_province_count": 18,
   "status_updates": {
     "de334e883f8ce9c2747c": "berakhir",
     "4b346bcc00a8b384b830": "berakhir",
