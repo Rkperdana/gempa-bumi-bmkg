@@ -22912,7 +22912,25 @@
       "marker_key": "3a1a170e4fff6762daa0"
     }
   },
-  "pending": {},
+  "pending": {
+    "4321df077e9ecd3c": {
+      "key": "4321df077e9ecd3c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-05T02:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Luwu: Walenrang, Bua, Walenrang Barat, Walenrang Utara, Basse Sangtempe Utara, Kabupaten Luwu Utara: Bone Bone, Masamba, Sabbang, Baebunta, Kabupaten Luwu Timur: Mangkutana, Tomoni, Kabupaten Toraja Utara: Nanggala, Balusu, Rantebua, Kota Palopo: Wara Barat, Sendana, Mungkajang, Bara. Potensi perluasan wilayah: Kabupaten Bone: Sibulue, Barebbo, Cina, Palakka, Awangpone, Tellu Siattinge, Dua Boccoe, Cenrana, Tanete Riattang, Tanete Riattang Barat, Tanete Riattang Timur, Kabupaten Wajo: Takkalalla, Sajoanging, Majauleng, Maniangpajo, Pitumpanua, Bola, Penrang, Gilireng, Keera, Kabupaten Sidenreng Rappang: Pitu Raise, Kabupaten Enrekang: Baraka, Bungin, Curio, Malua, Buntu Batu, Kabupaten Luwu: Basse Sangtempe, Larompong, Suli, Bajo, Bua Ponrang, Belopa, Lamasi, Larompong Selatan, Ponrang, Latimojong, Kamanre, Belopa Utara, Walenrang Timur, Lamasi Timur, Suli Barat, Bajo Barat, Ponrang Selatan, Kabupaten Tana Toraja: Saluputi, Makale, Rantetayo, Mengkendek, Sangalla, Gandangbatu Sillanan, Rembon, Makale Utara, Makale Selatan, Sangalla Selatan, Sangalla Utara, Kurra, Kabupaten Luwu Utara: Malangke, Rongkong, Sukamaju, Seko, Malangke Barat, Rampi, Mappedeceng, Tana Lili, Kabupaten Luwu Timur: Wotu, Burau, Tomoni Timur, Kalaena, Kabupaten Toraja Utara: Rantepao, Sesean, Rindingallo, Buntao, Sa'Dan, Sanggalangi, Sopai, Tikala, Tallunglipu, Dende' Piongan Napo, Buntu Pepasan, Baruppu, Kesu, Tondon, Bangkelekila, Sesean Suloara, Kapala Pitu, Awan Rante Karua, Kota Palopo: Wara, Wara Utara, Wara Selatan, Telluwanua, Wara Timur.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-05T02:10:00+08:00",
+      "effective": "2026-12-05T02:30:00+08:00",
+      "expires": "2026-12-05T04:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28508,7 +28526,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T18:28:04.151140+00:00",
+  "last_checked_at": "2026-12-04T18:38:05.593041+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T16:07:50.937029+00:00",
@@ -64727,18 +64745,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T18:27:51.656847+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-04T18:37:51.991503+00:00",
+  "website_active_count": 11,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261204007_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204011_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T18:28:04.151140+00:00",
-  "last_collection_at": "2026-12-04T18:28:04.151140+00:00",
+  "last_collection_attempt_at": "2026-12-04T18:38:05.593041+00:00",
+  "last_collection_at": "2026-12-04T18:38:05.593041+00:00",
   "runner_id": "47377999762",
   "active_province_count": 11,
-  "status_updates": {},
+  "status_updates": {
+    "accf3197e66dcfdb86c2": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 181,
