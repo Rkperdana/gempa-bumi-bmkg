@@ -20128,7 +20128,25 @@
       "marker_key": "a07789fc66bcf5af37f2"
     }
   },
-  "pending": {},
+  "pending": {
+    "02b78b69642d8896": {
+      "key": "02b78b69642d8896",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-04T13:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Barat, Tanjung Palas Utara, Peso Hilir, Bunyu, Kabupaten Nunukan: Tulin Onsoi, Kabupaten Tana Tidung: Tana Lia. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Peso, Kabupaten Nunukan: Sei Menggaris.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-04T13:30:00+08:00",
+      "effective": "2026-12-04T13:40:00+08:00",
+      "expires": "2026-12-04T15:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -25301,9 +25319,21 @@
       "region": "Papua Barat",
       "expires": "2026-12-04T14:25:00+09:00",
       "reason": "expired"
+    },
+    "7ff8e1244f5f3d4a": {
+      "region": "Papua",
+      "expires": "2026-12-04T14:50:00+09:00",
+      "reason": "expired"
+    },
+    "dfdb8a22dbeee072": {
+      "region": "Papua Barat",
+      "expires": "2026-12-04T14:25:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204002_alert.xml"
+  ],
   "last_checked_at": "2026-12-04T05:48:54.208599+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -57178,22 +57208,28 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T05:48:29.188151+00:00",
+  "website_checked_at": "2026-12-04T05:58:39.750067+00:00",
   "website_active_count": 21,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261204002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T05:48:54.208599+00:00",
-  "last_collection_at": "2026-12-04T05:48:54.208599+00:00",
+  "last_collection_attempt_at": "2026-12-04T05:59:04.249026+00:00",
+  "last_collection_at": "2026-12-04T05:59:04.249026+00:00",
   "runner_id": "47247865215",
   "active_province_count": 22,
-  "status_updates": {},
+  "status_updates": {
+    "0000627ee1b39f733361": "berakhir",
+    "385a0c6984e147708198": "berakhir",
+    "4a22f5cd840c912bcdb6": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 114,
