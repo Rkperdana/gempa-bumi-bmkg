@@ -22800,7 +22800,24 @@
       "marker_key": "08d64179dca6b2d2b0fb"
     }
   },
-  "pending": {},
+  "pending": {
+    "ef538fbe76862dc7": {
+      "key": "ef538fbe76862dc7",
+      "identifier": "2.49.0.1.360.0.2026.12.04.15.18.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 21:45 WIB di sebagian wilayah Lampung, khususnya di ABUNG SEMULI, BENGKUNAT, BENGKUNAT BELIMBING, BULOK, BUMI WARAS, CUKUH BALAK, ENGGAL, GADING REJO, GEDONG TATAAN, KASUI, KEDAMAIAN, KEMILING, KLUMBAYAN, KLUMBAYAN BARAT, KOTA AGUNG TIMUR, LIMAU, MERBAU MATARAM, NATAR, NEGERI KATON, PANJANG, PARDASUKA, PEMATANG SAWA, PRINGSEWU, REBANG TANGKAS, SEMAKA, SEPUTIH AGUNG, SUKABUMI, SUKOHARJO, TANJUNG BINTANG, TANJUNGKARANG BARAT, TANJUNGKARANG PUSAT, TANJUNGKARANG TIMUR, TELUK PANDAN, TELUKBETUNG BARAT, TELUKBETUNG SELATAN, TELUKBETUNG TIMUR, TELUKBETUNG UTARA, TERBANGGI BESAR, TERUSAN NUNYAI, WAY HALIM, WAY KHILAU, WAY PANGUBUAN, WAY RATAI, WONOSOBO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 00:00 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-04T21:35:00+07:00",
+      "effective": "2026-12-04T21:45:00+07:00",
+      "expires": "2026-12-05T00:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -28370,7 +28387,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
   "last_checked_at": "2026-12-04T16:48:21.966586+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
@@ -64465,16 +64484,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T16:48:05.729075+00:00",
+  "website_checked_at": "2026-12-04T16:58:02.701942+00:00",
   "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204010_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261204002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
   ],
-  "last_collection_attempt_at": "2026-12-04T16:48:21.966586+00:00",
-  "last_collection_at": "2026-12-04T16:48:21.966586+00:00",
+  "last_collection_attempt_at": "2026-12-04T16:58:19.514512+00:00",
+  "last_collection_at": "2026-12-04T16:58:19.514512+00:00",
   "runner_id": "47377999762",
   "active_province_count": 14,
   "status_updates": {
