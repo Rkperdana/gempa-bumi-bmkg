@@ -22304,7 +22304,24 @@
       "marker_key": "3a1a170e4fff6762daa0"
     }
   },
-  "pending": {},
+  "pending": {
+    "f224b8dd9702fcbc": {
+      "key": "f224b8dd9702fcbc",
+      "identifier": "2.49.0.1.360.0.2026.12.04.11.33.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 18:50 WIB di sebagian wilayah Jawa Tengah, khususnya di BANCAK, GABUS, GEYER, JATI, JENAR, JUWANGI, KARANGRAYUNG, KEDUNGJATI, KRADENAN, KUNDURAN, PENAWANGAN, PULOKULON, TANGEN, TOROH, WONOSEGORO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 21:00 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-04T18:40:00+07:00",
+      "effective": "2026-12-04T18:50:00+07:00",
+      "expires": "2026-12-04T21:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -27772,10 +27789,15 @@
       "region": "Kep. Bangka Belitung",
       "expires": "2026-12-04T20:30:00+07:00",
       "reason": "expired"
+    },
+    "1a1b07c600cad664": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-04T21:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-04T13:46:50.775875+00:00",
+  "last_checked_at": "2026-12-04T13:56:50.690412+00:00",
   "last_served": {
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-04T12:57:40.070287+00:00",
@@ -63317,23 +63339,24 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T13:46:30.677850+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-04T13:56:31.553014+00:00",
+  "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261204008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261204007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261204006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T13:46:50.775875+00:00",
-  "last_collection_at": "2026-12-04T13:46:50.775875+00:00",
+  "last_collection_attempt_at": "2026-12-04T13:56:50.690412+00:00",
+  "last_collection_at": "2026-12-04T13:56:50.690412+00:00",
   "runner_id": "47328110172",
   "active_province_count": 18,
   "status_updates": {
