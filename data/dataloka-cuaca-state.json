@@ -19342,6 +19342,22 @@
       "published_at": "2026-12-03T23:16:55",
       "modified_at": "2026-12-04T03:18:40",
       "marker_key": "8b47223ea3ad86574953"
+    },
+    "75ed1bdec5e6dae9": {
+      "fingerprint": "4a3e1aacf2f6849b2d898d008b62470e49615710e684f959e5f583914b572933",
+      "editorial_version": 5,
+      "province_period_key": "4e3dcaabf25cd22e0804",
+      "expires": "2026-12-04T13:00:00+08:00",
+      "post_id": 12863,
+      "media_id": 11609,
+      "last_wp_digest": "063494ecc43ec37df22cdcdda862d90919d3bf4bb0b9d5cf499774238d16f6e7",
+      "yoast_meta_digest": "a53d4d9f12ad07fc7b484f43541b811bda87a9c8cd2dd87517b300189eb94403",
+      "status": "publish",
+      "last_payload_digest": "767dca9117ad3f93559b69adbe36ee84c7681fe88dfdaf3ec1dbc770158f1e63",
+      "link": "https://dataloka.id/berita/12863/peringatan-dini-cuaca-kalimantan-timur-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T03:29:05",
+      "modified_at": "2026-12-04T03:29:05",
+      "marker_key": "4e3dcaabf25cd22e0804"
     }
   },
   "pending": {
@@ -19374,23 +19390,6 @@
       "issued": "2026-12-04T12:10:00+09:00",
       "effective": "2026-12-04T12:25:00+09:00",
       "expires": "2026-12-04T14:25:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "75ed1bdec5e6dae9": {
-      "key": "75ed1bdec5e6dae9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-04T11:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Muara Samu, Kabupaten Penajam Paser Utara: Penajam, Waru, Kota Balikpapan: Balikpapan Tengah. Potensi perluasan wilayah: Kabupaten Paser: Tanjung Harapan, Paser Belengkong, Tanah Grogot, Kuaro, Long Ikis, Long Kali, Batu Engau, Kabupaten Penajam Paser Utara: Babulu, Sepaku, Kota Balikpapan: Balikpapan Barat, Balikpapan Utara, Balikpapan Selatan, Balikpapan Kota.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-04T11:10:00+08:00",
-      "effective": "2026-12-04T11:20:00+08:00",
-      "expires": "2026-12-04T13:00:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -24574,7 +24573,7 @@
     "Sumatera Selatan": "2026-12-04T03:18:44.287291+00:00",
     "Gorontalo": "2026-12-03T08:51:57.471877+00:00",
     "Sulawesi Tenggara": "2026-12-03T10:31:57.139599+00:00",
-    "Kalimantan Timur": "2026-12-03T17:17:31.588363+00:00",
+    "Kalimantan Timur": "2026-12-04T03:29:09.536808+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-03T11:06:34.149624+00:00",
     "Sulawesi Selatan": "2026-12-03T10:06:56.147977+00:00",
@@ -55057,19 +55056,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4e3dcaabf25cd22e0804": {
+      "post_id": 12863,
+      "media_id": 11609,
+      "last_wp_digest": "063494ecc43ec37df22cdcdda862d90919d3bf4bb0b9d5cf499774238d16f6e7",
+      "yoast_meta_digest": "a53d4d9f12ad07fc7b484f43541b811bda87a9c8cd2dd87517b300189eb94403",
+      "status": "publish",
+      "last_payload_digest": "767dca9117ad3f93559b69adbe36ee84c7681fe88dfdaf3ec1dbc770158f1e63",
+      "link": "https://dataloka.id/berita/12863/peringatan-dini-cuaca-kalimantan-timur-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T03:29:05",
+      "modified_at": "2026-12-04T03:29:05",
+      "marker_key": "4e3dcaabf25cd22e0804",
+      "region": "Kalimantan Timur",
+      "day": "2026-12-04",
+      "period": "Pagi",
+      "latest_key": "75ed1bdec5e6dae9",
+      "entries": [
+        {
+          "key": "75ed1bdec5e6dae9",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-04T11:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Muara Samu, Kabupaten Penajam Paser Utara: Penajam, Waru, Kota Balikpapan: Balikpapan Tengah. Potensi perluasan wilayah: Kabupaten Paser: Tanjung Harapan, Paser Belengkong, Tanah Grogot, Kuaro, Long Ikis, Long Kali, Batu Engau, Kabupaten Penajam Paser Utara: Babulu, Sepaku, Kota Balikpapan: Balikpapan Barat, Balikpapan Utara, Balikpapan Selatan, Balikpapan Kota.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-04T11:10:00+08:00",
+          "effective": "2026-12-04T11:20:00+08:00",
+          "expires": "2026-12-04T13:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "4e3dcaabf25cd22e0804": [
+    "2eb6c84dbcb77d7506c1": [
       {
-        "digest": "063494ecc43ec37df22cdcdda862d90919d3bf4bb0b9d5cf499774238d16f6e7",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Pagi (4 Desember 2026)",
+        "digest": "38e515b2f03c549eb69fb7f7630b93309bebc939ba8add0756f92b4df7284abd",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Siang (4 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 4 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 4 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 4 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 4 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.25 WIT."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -55085,11 +55120,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 87,
+    "created": 88,
     "updated": 145
   },
-  "last_publication_at": "2026-12-04T03:18:44.439032+00:00",
-  "last_publication_post_id": 12790,
+  "last_publication_at": "2026-12-04T03:29:09.536784+00:00",
+  "last_publication_post_id": 12863,
   "last_publish_cycle_at": "2026-12-04T03:18:44.380472+00:00",
   "last_publish_cycle": {
     "processed": 1,
