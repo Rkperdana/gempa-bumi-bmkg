@@ -19214,26 +19214,25 @@
       "published_at": "2026-12-04T02:29:10",
       "modified_at": "2026-12-04T02:29:10",
       "marker_key": "c3586116cb84934cea2e"
-    }
-  },
-  "pending": {
+    },
     "6fa97503c78226a9": {
-      "key": "6fa97503c78226a9",
-      "identifier": "2.49.0.1.360.0.2026.12.04.02.19.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 08:35 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, PARITTIGA, RIAU SILIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 10:35 WIB.",
-      "region": "Kep. Bangka Belitung",
-      "issued": "2026-12-04T08:25:00+07:00",
-      "effective": "2026-12-04T08:35:00+07:00",
+      "fingerprint": "a8902b185cc082f667d5a129200d84b7191d1b3bf370163f673fb641bc8ab27b",
+      "editorial_version": 5,
+      "province_period_key": "f6a80b55b1a466679eb0",
       "expires": "2026-12-04T10:35:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 12794,
+      "media_id": 11587,
+      "last_wp_digest": "19b082fb14d1147e796b876e643d11d8d1baf771cd51f2048cc00c330b4b9536",
+      "yoast_meta_digest": "2e304672c441076187d17cb200eb1c1270645fe8bdd701c2ee530f24fb01c27f",
+      "status": "publish",
+      "last_payload_digest": "9ea60c78f2db981798068cdc2e7d17b8843a82b51e87032f0387ba4d215c4ccc",
+      "link": "https://dataloka.id/berita/12794/peringatan-dini-cuaca-kep-bangka-belitung-4-desember-2026-pagi/",
+      "published_at": "2026-12-03T23:22:14",
+      "modified_at": "2026-12-04T02:29:29",
+      "marker_key": "f6a80b55b1a466679eb0"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24378,7 +24377,7 @@
     "Bali": "2026-12-02T07:06:15.595623+00:00",
     "Sumatera Utara": "2026-12-03T23:24:46.398774+00:00",
     "Kep. Riau": "2026-12-03T05:49:24.885152+00:00",
-    "Kep. Bangka Belitung": "2026-12-03T11:55:19.739748+00:00",
+    "Kep. Bangka Belitung": "2026-12-04T02:29:33.358985+00:00",
     "Kalimantan Utara": "2026-12-03T22:09:22.889515+00:00",
     "Bengkulu": "2026-12-04T02:09:24.799913+00:00",
     "Sumatera Barat": "2026-12-04T02:09:07.790600+00:00",
@@ -54441,18 +54440,18 @@
     "f6a80b55b1a466679eb0": {
       "post_id": 12794,
       "media_id": 11587,
-      "last_wp_digest": "dc61012360910928894e29d3cbe3a40427080c2d69b4598dec72bc1cfab3ace8",
-      "yoast_meta_digest": "c74b41e30218bfde4dcc7eaa3792977bcc928fc740f4f4ab4f87d58fea3c44a1",
+      "last_wp_digest": "19b082fb14d1147e796b876e643d11d8d1baf771cd51f2048cc00c330b4b9536",
+      "yoast_meta_digest": "2e304672c441076187d17cb200eb1c1270645fe8bdd701c2ee530f24fb01c27f",
       "status": "publish",
-      "last_payload_digest": "42562b14f610d37b9f023796b0ebbd6f35275ea4924dc06779e04242e6a40ddf",
+      "last_payload_digest": "9ea60c78f2db981798068cdc2e7d17b8843a82b51e87032f0387ba4d215c4ccc",
       "link": "https://dataloka.id/berita/12794/peringatan-dini-cuaca-kep-bangka-belitung-4-desember-2026-pagi/",
       "published_at": "2026-12-03T23:22:14",
-      "modified_at": "2026-12-04T01:38:44",
+      "modified_at": "2026-12-04T02:29:29",
       "marker_key": "f6a80b55b1a466679eb0",
-      "region": "Kepulauan Bangka Belitung",
+      "region": "Kep. Bangka Belitung",
       "day": "2026-12-04",
       "period": "Pagi",
-      "latest_key": "4eded5be0951a921",
+      "latest_key": "6fa97503c78226a9",
       "entries": [
         {
           "key": "d0aee1b408c13d53",
@@ -54488,6 +54487,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "6fa97503c78226a9",
+          "identifier": "2.49.0.1.360.0.2026.12.04.02.19.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 08:35 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK, PARITTIGA, RIAU SILIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 10:35 WIB.",
+          "region": "Kep. Bangka Belitung",
+          "issued": "2026-12-04T08:25:00+07:00",
+          "effective": "2026-12-04T08:35:00+07:00",
+          "expires": "2026-12-04T10:35:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -54729,20 +54744,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "f6a80b55b1a466679eb0": [
-      {
-        "digest": "19b082fb14d1147e796b876e643d11d8d1baf771cd51f2048cc00c330b4b9536",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Pagi (4 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 4 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 4 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.35 WIB."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-04T02:28:11.830292+00:00",
   "website_active_count": 9,
   "source_errors": [
@@ -54758,13 +54760,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 86,
-    "updated": 138
+    "updated": 139
   },
-  "last_publication_at": "2026-12-04T02:29:16.772698+00:00",
-  "last_publication_post_id": 12846,
-  "last_publish_cycle_at": "2026-12-04T02:18:23.387642+00:00",
+  "last_publication_at": "2026-12-04T02:29:33.358960+00:00",
+  "last_publication_post_id": 12794,
+  "last_publish_cycle_at": "2026-12-04T02:29:33.437932+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
