@@ -22128,7 +22128,25 @@
       "marker_key": "e82c05ea53f144308c5a"
     }
   },
-  "pending": {},
+  "pending": {
+    "75af97e99f77385f": {
+      "key": "75af97e99f77385f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-04T20:58:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Kotamobagu: Kotamobagu Timur. Potensi perluasan wilayah: Kabupaten Bolaang Mongondow: Dumoga Timur, Lolak, Bolaang, Lolayan, Passi Barat, Poigar, Passi Timur, Bolaang Timur, Bilalang, Dumoga, Kabupaten Minahasa Selatan: Modoinding, Sinonsayang, Tenga, Maesaan, Motoling Barat, Kabupaten Minahasa Utara: Wori, Likupang Barat, Kabupaten Bolaang Mongondow Timur: Tutuyan, Nuangan, Modayag, Modayag Barat, Motongkad, Mooat, Kabupaten Bolaang Mongondow Selatan: Pinolosian, Pinolosian Tengah, Pinolosian Timur, Kota Manado: Bunaken Kepulauan, Kota Kotamobagu: Kotamobagu Utara, Kotamobagu Selatan, Kotamobagu Barat.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-04T20:58:00+08:00",
+      "effective": "2026-12-04T21:05:00+08:00",
+      "expires": "2026-12-05T00:05:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -62901,25 +62919,23 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-04T12:56:31.161502+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-04T13:06:22.085923+00:00",
+  "website_active_count": 17,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261204003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261204003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261204009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261204005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261204004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261204012_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261204004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261204005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261204008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261204008_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261204007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-04T12:56:55.693746+00:00",
-  "last_collection_at": "2026-12-04T12:56:55.693746+00:00",
+  "last_collection_attempt_at": "2026-12-04T13:06:42.021206+00:00",
+  "last_collection_at": "2026-12-04T13:06:42.021206+00:00",
   "runner_id": "47328110172",
-  "active_province_count": 21,
+  "active_province_count": 17,
   "status_updates": {
     "5b378eba8a95bc501ba1": "berakhir",
     "e6cf1df132ba1c72f4d5": "berakhir",
@@ -62945,7 +62961,14 @@
     "b16f03973f181b68ee02": "berakhir",
     "6bcfe5db9017352df873": "berakhir",
     "e82c05ea53f144308c5a": "berakhir",
-    "55d1fd0c6420ea339b2d": "berakhir"
+    "55d1fd0c6420ea339b2d": "berakhir",
+    "d06736ab46dc3b4fd327": "berakhir",
+    "6046856f7adc25dfdd2a": "berakhir",
+    "d51e50a191a5963bb698": "berakhir",
+    "86b41b86a65382da4f53": "berakhir",
+    "f3ba038e4c7500992f7d": "berakhir",
+    "d66cdfcb1b5e7a56b727": "berakhir",
+    "10e0f786af32d3d78b29": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
