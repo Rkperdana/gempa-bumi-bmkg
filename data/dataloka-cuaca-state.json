@@ -19006,44 +19006,25 @@
       "published_at": "2026-12-03T23:16:55",
       "modified_at": "2026-12-04T00:18:02",
       "marker_key": "8b47223ea3ad86574953"
-    }
-  },
-  "pending": {
-    "64ec9d5b6a9925d1": {
-      "key": "64ec9d5b6a9925d1",
-      "identifier": "2.49.0.1.360.0.2026.12.04.00.15.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261203008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jambi",
-      "description": "Hujan lebat disertai petir akan terjadi pada 04 December 2026, 05:38 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, ALAM BARAJO, BAHAR SELATAN, BAHAR UTARA, BAJUBANG, BANGKO, BANGKO BARAT, BATANG ASAI, BATANG ASAM, BATANG MASUMAI, BATHIN VIII, BATIN XXIV, BETARA, GERAGAI, JAMBI LUAR KOTA, KUALA JAMBI, MANDIANGIN, MARGO TABIR, MARO SEBO ILIR, MARO SEBO ULU, MERLUNG, MERSAM, MESTONG, MUARA BULIAN, MUARA PAPALIK, MUARA SIAU, MUARA TABIR, MUARA TEMBESI, NALO TATAN, PAMENANG, PAMENANG BARAT, PAMENANG SELATAN, PAUH, PELAWAN, PEMAYUNG, RENAH MENDALUH, RENAH PAMENANG, RENAH PEMBARAP, SADU, SEKERNAN, SUMAY, SUNGAI BAHAR, TABIR, TABIR ILIR, TABIR LINTAS, TABIR SELATAN, TABIR TIMUR, TEBO ILIR, TEBO TENGAH, TENGAH ILIR, TIANG PUMPUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 04 December 2026, 07:38 WIB.",
-      "region": "Jambi",
-      "issued": "2026-12-04T05:28:00+07:00",
-      "effective": "2026-12-04T05:38:00+07:00",
-      "expires": "2026-12-04T07:38:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-04T06:00:00+07:00"
     },
     "ccdf7a2a8f58141b": {
-      "key": "ccdf7a2a8f58141b",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-04T09:17:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boven Digoel: Subur, Kouh, Arimop, Iniyandit, Kawagit, Ninati, Sesnuk, Kombay, Mindiptana, Firiwage, Ki, Kombut, Kabupaten Asmat: Sawa Erma, Suru-Suru, Kabupaten Mappi: Bamgi, Syahcame. Potensi perluasan wilayah: Kabupaten Boven Digoel: Mandobo, Waropko, Jair, Ambatkwi, Manggelum, Kabupaten Asmat: Unir Sirau, Pulau Tiga, Kabupaten Mappi: Venaha, Yakomi.",
-      "region": "Papua Selatan",
-      "issued": "2026-12-04T09:17:00+09:00",
-      "effective": "2026-12-04T09:30:00+09:00",
+      "fingerprint": "e9ae0e0686a31b66984017f0d8e81cc00e8205f3e11e9b415f6f7b1c8f22cf3e",
+      "editorial_version": 5,
+      "province_period_key": "cc42151814e8c4d32f13",
       "expires": "2026-12-04T12:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 12815,
+      "media_id": 11587,
+      "last_wp_digest": "70e4f07abb0699dedd13151a4e15fe5f4379a65215e3c24ccf6e506092dca008",
+      "yoast_meta_digest": "77de0064c41ec99cedf143a2215934bb89ac6059cbcaa0c856647b1ca41cf028",
+      "status": "publish",
+      "last_payload_digest": "08460f7839ff16cfe8f2477aba3c229d7383754836054a08c9e14972f58acd69",
+      "link": "https://dataloka.id/berita/12815/peringatan-dini-cuaca-papua-selatan-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T00:38:31",
+      "modified_at": "2026-12-04T00:38:31",
+      "marker_key": "cc42151814e8c4d32f13"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -24146,6 +24127,11 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-04T08:00:00+08:00",
       "reason": "expired"
+    },
+    "64ec9d5b6a9925d1": {
+      "region": "Jambi",
+      "expires": "2026-12-04T07:38:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
@@ -24186,7 +24172,7 @@
     "Jambi": "2026-12-03T23:20:10.053618+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-03T22:08:43.505321+00:00",
-    "Papua Selatan": "2026-12-03T15:05:12.168855+00:00",
+    "Papua Selatan": "2026-12-04T00:38:36.759741+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-03T11:22:17.890420+00:00",
     "Kepulauan Bangka Belitung": "2026-12-03T23:22:31.677731+00:00",
@@ -54226,19 +54212,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "cc42151814e8c4d32f13": {
+      "post_id": 12815,
+      "media_id": 11587,
+      "last_wp_digest": "70e4f07abb0699dedd13151a4e15fe5f4379a65215e3c24ccf6e506092dca008",
+      "yoast_meta_digest": "77de0064c41ec99cedf143a2215934bb89ac6059cbcaa0c856647b1ca41cf028",
+      "status": "publish",
+      "last_payload_digest": "08460f7839ff16cfe8f2477aba3c229d7383754836054a08c9e14972f58acd69",
+      "link": "https://dataloka.id/berita/12815/peringatan-dini-cuaca-papua-selatan-4-desember-2026-pagi/",
+      "published_at": "2026-12-04T00:38:31",
+      "modified_at": "2026-12-04T00:38:31",
+      "marker_key": "cc42151814e8c4d32f13",
+      "region": "Papua Selatan",
+      "day": "2026-12-04",
+      "period": "Pagi",
+      "latest_key": "ccdf7a2a8f58141b",
+      "entries": [
+        {
+          "key": "ccdf7a2a8f58141b",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-04T09:17:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boven Digoel: Subur, Kouh, Arimop, Iniyandit, Kawagit, Ninati, Sesnuk, Kombay, Mindiptana, Firiwage, Ki, Kombut, Kabupaten Asmat: Sawa Erma, Suru-Suru, Kabupaten Mappi: Bamgi, Syahcame. Potensi perluasan wilayah: Kabupaten Boven Digoel: Mandobo, Waropko, Jair, Ambatkwi, Manggelum, Kabupaten Asmat: Unir Sirau, Pulau Tiga, Kabupaten Mappi: Venaha, Yakomi.",
+          "region": "Papua Selatan",
+          "issued": "2026-12-04T09:17:00+09:00",
+          "effective": "2026-12-04T09:30:00+09:00",
+          "expires": "2026-12-04T12:00:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "cc42151814e8c4d32f13": [
+    "b89d738079d28db2d53d": [
       {
-        "digest": "70e4f07abb0699dedd13151a4e15fe5f4379a65215e3c24ccf6e506092dca008",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Selatan, Pagi (4 Desember 2026)",
+        "digest": "6b5eae2aaa9c9a37a5b04622e5a4f5af97d820d2bc4fa9f4ac6fb7c16384d40e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Malam (3 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Selatan 4 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Selatan 4 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 3 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 3 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 07.30 WIB."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -54254,14 +54276,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 83,
+    "created": 84,
     "updated": 128
   },
-  "last_publication_at": "2026-12-04T00:27:44.994363+00:00",
-  "last_publication_post_id": 12790,
-  "last_publish_cycle_at": "2026-12-04T00:27:44.930976+00:00",
+  "last_publication_at": "2026-12-04T00:38:36.759712+00:00",
+  "last_publication_post_id": 12815,
+  "last_publish_cycle_at": "2026-12-04T00:38:36.852574+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
