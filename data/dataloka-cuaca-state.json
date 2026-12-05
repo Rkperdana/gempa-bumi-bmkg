@@ -23646,6 +23646,22 @@
       "published_at": "2026-12-05T05:14:05",
       "modified_at": "2026-12-05T05:14:05",
       "marker_key": "21f0143f9b69e30f490c"
+    },
+    "7d36c05170f1824f": {
+      "fingerprint": "fb44d16898309cb1a087f06d6b4e1d42f466bc5d68d83d6a757bed2becfe8b6f",
+      "editorial_version": 5,
+      "province_period_key": "cfeb2086eb14ce29f1d7",
+      "expires": "2026-12-05T13:30:00+07:00",
+      "post_id": 13668,
+      "media_id": 11584,
+      "last_wp_digest": "5940e1d2287eb6c13db1c7cc79cc24dc88a52bcdd03347054779435ca919a417",
+      "yoast_meta_digest": "18ef972dff03241ca9d3f53e0cf9fffcbcf6926e43679f6c64c83418462ee3c4",
+      "status": "publish",
+      "last_payload_digest": "1faf0abb7d89d5791f356d3d0463ed194906ada7078dc961d3a929113f45543c",
+      "link": "https://dataloka.id/berita/13668/peringatan-dini-cuaca-kepulauan-riau-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:16:16",
+      "modified_at": "2026-12-05T05:16:16",
+      "marker_key": "cfeb2086eb14ce29f1d7"
     }
   },
   "pending": {
@@ -23699,24 +23715,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "7d36c05170f1824f": {
-      "key": "7d36c05170f1824f",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-05T11:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Gunung Kijang, Toapaya, Kota Batam: Bulang, Sei Beduk, Galang. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Bintan Utara, Teluk Bintan, Telok Sebong, Bintan Pesisir, Seri Kuala Lobam, Kota Batam: Sekupang, Nongsa, Batam Kota, Sagulung, Batu Aji, Kota Tanjungpinang: Tanjung Pinang Timur.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-05T11:50:00+07:00",
-      "effective": "2026-12-05T12:00:00+07:00",
-      "expires": "2026-12-05T13:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-05T12:00:00+07:00"
     },
     "86b72331d6de8bb9": {
       "key": "86b72331d6de8bb9",
@@ -29501,7 +29499,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-04T14:17:44.356925+00:00",
     "Kepulauan Bangka Belitung": "2026-12-05T04:42:19.109317+00:00",
-    "Kepulauan Riau": "2026-12-05T04:21:42.418068+00:00"
+    "Kepulauan Riau": "2026-12-05T05:16:33.738965+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -67000,19 +66998,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "cfeb2086eb14ce29f1d7": {
+      "post_id": 13668,
+      "media_id": 11584,
+      "last_wp_digest": "5940e1d2287eb6c13db1c7cc79cc24dc88a52bcdd03347054779435ca919a417",
+      "yoast_meta_digest": "18ef972dff03241ca9d3f53e0cf9fffcbcf6926e43679f6c64c83418462ee3c4",
+      "status": "publish",
+      "last_payload_digest": "1faf0abb7d89d5791f356d3d0463ed194906ada7078dc961d3a929113f45543c",
+      "link": "https://dataloka.id/berita/13668/peringatan-dini-cuaca-kepulauan-riau-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:16:16",
+      "modified_at": "2026-12-05T05:16:16",
+      "marker_key": "cfeb2086eb14ce29f1d7",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "7d36c05170f1824f",
+      "entries": [
+        {
+          "key": "7d36c05170f1824f",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-05T11:50:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Gunung Kijang, Toapaya, Kota Batam: Bulang, Sei Beduk, Galang. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Bintan Utara, Teluk Bintan, Telok Sebong, Bintan Pesisir, Seri Kuala Lobam, Kota Batam: Sekupang, Nongsa, Batam Kota, Sagulung, Batu Aji, Kota Tanjungpinang: Tanjung Pinang Timur.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-05T11:50:00+07:00",
+          "effective": "2026-12-05T12:00:00+07:00",
+          "expires": "2026-12-05T13:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-05T12:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "cfeb2086eb14ce29f1d7": [
+    "5e9dfcdad01a768db8f3": [
       {
-        "digest": "5940e1d2287eb6c13db1c7cc79cc24dc88a52bcdd03347054779435ca919a417",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Siang (5 Desember 2026)",
+        "digest": "d3d16877b00e55e5b2453c9402297043cf7a3d9f04f4798082b8a1f058f04650",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -67033,11 +67068,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 208,
+    "created": 209,
     "updated": 293
   },
-  "last_publication_at": "2026-12-05T05:14:22.309248+00:00",
-  "last_publication_post_id": 13666,
+  "last_publication_at": "2026-12-05T05:16:33.738935+00:00",
+  "last_publication_post_id": 13668,
   "last_publish_cycle_at": "2026-12-05T05:02:55.504981+00:00",
   "last_publish_cycle": {
     "processed": 2,
