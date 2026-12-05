@@ -24656,25 +24656,7 @@
       "marker_key": "7e702697ab3c382aee4b"
     }
   },
-  "pending": {
-    "dcf1f0f90f8d0e02": {
-      "key": "dcf1f0f90f8d0e02",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-05T15:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Kupang Timur, Sulamu, Amarasi, Fatuleu, Takari, Amfoang Selatan, Amarasi Selatan, Amarasi Timur, Amabi Oefeto Timur, Semau Selatan, Amabi Oefeto, Fatuleu Barat, Fatuleu Tengah, Amfoang Tengah, Kabupaten Timor Tengah Selatan: Mollo Selatan, Mollo Utara, Amanuban Selatan, Kuanfatu, Fatumnasi, Batu Putih, Kolbano, Mollo Barat, Noebeba, Tobu, Nunbena, Kabupaten Timor Tengah Utara: Miomafo Barat, Musi, Bikomi Nilulat, Kabupaten Alor: Pantar Tengah, Pantar Baru Laut, Kabupaten Flores Timur: Adonara Timur, Kabupaten Ende: Nangapanda, Pulau Ende, Ende, Ende Selatan, Ndona, Detusoko, Wolojita, Kelimutu, Ndona Timur, Ende Utara, Ende Tengah, Ende Timur, Kabupaten Lembata: Naga Wutung, Kabupaten Rote Ndao: Rote Barat Daya, Lobalain, Pantai Baru, Rote Timur, Rote Barat, Kabupaten Sabu Raijua: Sabu Barat, Kota Kupang: Alak, Maulafa. Potensi perluasan wilayah: Kabupaten Kupang: Semau, Kupang Barat, Kupang Tengah, Amfoang Utara, Nekamese, Amarasi Barat, Amfoang Barat Daya, Amfoang Barat Laut, Taebenu, Amfoang Timur, Kabupaten Timor Tengah Selatan: Kota Soe, Amanuban Timur, Amanuban Tengah, Amanuban Barat, Amanatun Selatan, Amanatun Utara, Ki'E, Polen, Boking, Toianas, Nunkolo, Oenino, Kot Olin, Kualin, Kok Baun, Noebana, Santian, Kuatnana, Fautmolo, Fatukopa, Mollo Tengah, Kabupaten Timor Tengah Utara: Biboki Selatan, Noemuti, Biboki Utara, Insana, Noemuti Timur, Miomaffo Tengah, Mutis, Bikomi Selatan, Insana Fafinesu, Insana Barat, Insana Tengah, Biboki Tan Pah, Kabupaten Belu: Tasifeto Barat, Raimanuk, Nanaet Duabesi, Kabupaten Alor: Pantar Barat, Pantar Timur, Kabupaten Flores Timur: Solor Timur, Adonara Barat, Wotan Ulumando, Kabupaten Sikka: Paga, Mego, Lela, Nita, Talibura, Waigete, Bola, Waiblama, Koting, Tana Wawo, Hewokloang, Doreng, Mapitara, Kabupaten Ende: Wolowaru, Lio Timur, Ndori, Kabupaten Lembata: Nubatukan, Wulandoni, Kabupaten Rote Ndao: Rote Barat Laut, Rote Tengah, Ndao Nuse, Landu Leko, Kabupaten Sabu Raijua: Sabu Tengah, Sabu Timur, Sabu Liae, Hawu Mehara, Kabupaten Malaka: Malaka Tengah, Malaka Barat, Wewiku, Weliman, Rinhat, Io Kufeu, Sasitamean, Laenmanen, Malaka Timur, Kobalima Timur, Kobalima, Botin Leobele, Kota Kupang: Kelapa Lima, Oebobo, Kota Raja, Kota Lama.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-05T15:30:00+08:00",
-      "effective": "2026-12-05T15:45:00+08:00",
-      "expires": "2026-12-05T18:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -30452,6 +30434,11 @@
       "region": "Aceh",
       "expires": "2026-12-05T14:30:00+07:00",
       "reason": "expired"
+    },
+    "dcf1f0f90f8d0e02": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-05T18:30:00+08:00",
+      "reason": "BMKG list and detail validity periods disagree"
     }
   },
   "unread_urls": [],
@@ -69674,9 +69661,9 @@
   },
   "last_publication_at": "2026-12-05T07:50:15.140366+00:00",
   "last_publication_post_id": 13717,
-  "last_publish_cycle_at": "2026-12-05T07:41:06.278741+00:00",
+  "last_publish_cycle_at": "2026-12-05T07:50:24.384846+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
