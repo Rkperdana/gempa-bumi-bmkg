@@ -27376,7 +27376,25 @@
       "marker_key": "d138a2de262645b37c07"
     }
   },
-  "pending": {},
+  "pending": {
+    "204b7fb8fcc9fa24": {
+      "key": "204b7fb8fcc9fa24",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-06T03:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Musi Rawas: Tugumulyo, Muara Beliti, Megang Sakti, Purwodadi, Bts. Ulu, Tuah Negeri, Kabupaten Musi Banyuasin: Batang Hari Leko, Kabupaten Musi Rawas Utara: Rawas Ilir. Potensi perluasan wilayah: Kabupaten Ogan Komering Ilir: Tulung Selapan, Cengal, Kabupaten Muara Enim: Benakat, Kabupaten Lahat: Kikim Barat, Kabupaten Musi Rawas: Muara Lakitan, Muara Kelingi, Jayaloka, Stl Ulu Terawas, Selangit, Tiang Pumpung Kepungut, Sumber Harta, Suka Karya, Kabupaten Musi Banyuasin: Sekayu, Sungai Keruh, Sanga Desa, Babat Toman, Plakat Tinggi, Lawang Wetan, Kabupaten Empat Lawang: Tebing Tinggi, Saling, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal Utara, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Karang Dapo, Karang Jaya, Ulu Rawas, Kota Lubuklinggau: Lubuk Linggau Timur I, Lubuk Linggau Barat I, Lubuk Linggau Selatan I, Lubuk Linggau Utara I, Lubuk Linggau Timur Ii, Lubuk Linggau Barat Ii, Lubuk Linggau Selatan Ii, Lubuk Linggau Utara Ii.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-06T03:50:00+07:00",
+      "effective": "2026-12-06T04:20:00+07:00",
+      "expires": "2026-12-06T06:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33609,10 +33627,15 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-06T04:00:00+07:00",
       "reason": "expired"
+    },
+    "3e9680ac48330589": {
+      "region": "Jambi",
+      "expires": "2026-12-06T04:15:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T21:13:36.706846+00:00",
+  "last_checked_at": "2026-12-05T21:23:39.607099+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T21:14:04.749782+00:00",
@@ -76652,14 +76675,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T21:13:27.408676+00:00",
+  "website_checked_at": "2026-12-05T21:23:30.449967+00:00",
   "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T21:13:36.706846+00:00",
-  "last_collection_at": "2026-12-05T21:13:36.706846+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205011_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205008_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-05T21:23:39.607099+00:00",
+  "last_collection_at": "2026-12-05T21:23:39.607099+00:00",
   "runner_id": "47545541885",
   "active_province_count": 8,
-  "status_updates": {},
+  "status_updates": {
+    "b308e7e5bf5531ad3075": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 283,
