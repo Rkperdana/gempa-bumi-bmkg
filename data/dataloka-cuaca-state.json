@@ -24158,25 +24158,25 @@
       "published_at": "2026-12-05T04:52:27",
       "modified_at": "2026-12-05T06:40:38",
       "marker_key": "52dfb151c6fc9ec3154c"
+    },
+    "3936731d8705b4ff": {
+      "fingerprint": "f84595e54d26f7fe8a0dcc872c672934e0e95c3843256ba524f2f8e5a19efb31",
+      "editorial_version": 5,
+      "province_period_key": "8051768f8d08ef35604a",
+      "expires": "2026-12-05T15:00:00+07:00",
+      "post_id": 13724,
+      "media_id": 11587,
+      "last_wp_digest": "f0f76065badb7c772d9bd3b96f5b7d5e9775ccc355bebd84cb70cc79d688113b",
+      "yoast_meta_digest": "cfd755c939fdf340f9b7f4248fde9fd0707a39cb2105255570264bde56aa33e2",
+      "status": "publish",
+      "last_payload_digest": "008e650bf492da6f1446f04cb0c5c71db9874df81505352a9595e380c14f9e07",
+      "link": "https://dataloka.id/berita/13724/peringatan-dini-cuaca-jakarta-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:50:25",
+      "modified_at": "2026-12-05T06:50:25",
+      "marker_key": "8051768f8d08ef35604a"
     }
   },
   "pending": {
-    "3936731d8705b4ff": {
-      "key": "3936731d8705b4ff",
-      "identifier": "2.49.0.1.360.0.2026.12.05.06.31.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:13 WIB di sebagian wilayah Jakarta, khususnya di JONGGOL, MEGAMENDUNG, SUKAMAKMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:00 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-05T13:03:00+07:00",
-      "effective": "2026-12-05T13:13:00+07:00",
-      "expires": "2026-12-05T15:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "c20fa8b2e72d8719": {
       "key": "c20fa8b2e72d8719",
       "identifier": "2.49.0.1.360.0.2026.12.05.06.71.002",
@@ -29990,7 +29990,7 @@
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-05T05:40:21.401938+00:00",
     "Sulawesi Selatan": "2026-12-05T04:53:43.410967+00:00",
-    "Jakarta": "2026-12-04T15:17:39.947778+00:00",
+    "Jakarta": "2026-12-05T06:50:30.045175+00:00",
     "Banten": "2026-12-04T14:27:07.422401+00:00",
     "Jawa Barat": "2026-12-04T19:28:56.301838+00:00",
     "Maluku Utara": "2026-12-05T06:10:20.094240+00:00",
@@ -68281,19 +68281,54 @@
         }
       ],
       "editorial_version": 5
+    },
+    "8051768f8d08ef35604a": {
+      "post_id": 13724,
+      "media_id": 11587,
+      "last_wp_digest": "f0f76065badb7c772d9bd3b96f5b7d5e9775ccc355bebd84cb70cc79d688113b",
+      "yoast_meta_digest": "cfd755c939fdf340f9b7f4248fde9fd0707a39cb2105255570264bde56aa33e2",
+      "status": "publish",
+      "last_payload_digest": "008e650bf492da6f1446f04cb0c5c71db9874df81505352a9595e380c14f9e07",
+      "link": "https://dataloka.id/berita/13724/peringatan-dini-cuaca-jakarta-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:50:25",
+      "modified_at": "2026-12-05T06:50:25",
+      "marker_key": "8051768f8d08ef35604a",
+      "region": "Jakarta",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "3936731d8705b4ff",
+      "entries": [
+        {
+          "key": "3936731d8705b4ff",
+          "identifier": "2.49.0.1.360.0.2026.12.05.06.31.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:13 WIB di sebagian wilayah Jakarta, khususnya di JONGGOL, MEGAMENDUNG, SUKAMAKMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:00 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-05T13:03:00+07:00",
+          "effective": "2026-12-05T13:13:00+07:00",
+          "expires": "2026-12-05T15:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "8051768f8d08ef35604a": [
+    "2cf9931a8d62f929757c": [
       {
-        "digest": "f0f76065badb7c772d9bd3b96f5b7d5e9775ccc355bebd84cb70cc79d688113b",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Siang (5 Desember 2026)",
+        "digest": "5ade7f1c59636e9bd0547cc519c3f68713fd47efbe3d4ccaf810944b60dbb400",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 5 Desember 2026 siang. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.00 WITA."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -68313,11 +68348,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 220,
+    "created": 221,
     "updated": 313
   },
-  "last_publication_at": "2026-12-05T06:40:42.313968+00:00",
-  "last_publication_post_id": 13657,
+  "last_publication_at": "2026-12-05T06:50:30.045131+00:00",
+  "last_publication_post_id": 13724,
   "last_publish_cycle_at": "2026-12-05T06:40:42.238636+00:00",
   "last_publish_cycle": {
     "processed": 3,
