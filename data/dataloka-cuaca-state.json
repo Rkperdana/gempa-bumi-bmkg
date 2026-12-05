@@ -27200,7 +27200,25 @@
       "marker_key": "632ff5776fc694890547"
     }
   },
-  "pending": {},
+  "pending": {
+    "cac6465636de6d5c": {
+      "key": "cac6465636de6d5c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-06T00:39:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muaro Jambi: Bahar Selatan, Kabupaten Tebo: Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Bangko, Tabir, Tabir Ulu, Tabir Selatan, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Tabir Ilir, Tabir Timur, Renah Pamenang, Margo Tabir, Tabir Lintas, Kabupaten Sarolangun: Pauh, Mandiangin, Air Hitam, Kabupaten Batanghari: Muara Tembesi, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Sungai Bahar, Bahar Utara, Kabupaten Bungo: Pelepat Ilir.",
+      "region": "Jambi",
+      "issued": "2026-12-06T00:39:00+07:00",
+      "effective": "2026-12-06T01:09:00+07:00",
+      "expires": "2026-12-06T04:15:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33390,10 +33408,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261205003_alert.xml"
-  ],
-  "last_checked_at": "2026-12-05T17:43:45.333942+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-05T18:13:44.503126+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -76184,16 +76200,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T18:03:34.194577+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-05T18:13:31.001942+00:00",
+  "website_active_count": 11,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205008_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T18:03:46.588388+00:00",
-  "last_collection_at": "2026-12-05T18:03:46.588388+00:00",
+  "last_collection_attempt_at": "2026-12-05T18:13:44.503126+00:00",
+  "last_collection_at": "2026-12-05T18:13:44.503126+00:00",
   "runner_id": "47545541885",
-  "active_province_count": 10,
+  "active_province_count": 11,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
