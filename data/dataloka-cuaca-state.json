@@ -23262,26 +23262,25 @@
       "published_at": "2026-12-04T22:09:05",
       "modified_at": "2026-12-05T02:39:04",
       "marker_key": "71fab662a3e8d51fce5c"
-    }
-  },
-  "pending": {
+    },
     "e044ec45b7fe1fa8": {
-      "key": "e044ec45b7fe1fa8",
-      "identifier": "2.49.0.1.360.0.2026.12.05.02.64.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 09:15 WITA di sebagian wilayah Kalimantan Timur, khususnya di ANGGANA, BONGAN, KENOHAN, LOA JANAN, LOA KULU, MUARA WIS, PALARAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 11:15 WITA.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-05T09:14:00+08:00",
-      "effective": "2026-12-05T09:15:00+08:00",
+      "fingerprint": "f968459ae917fac7ce3f7796cee04da17321f5d30471b8f46987d29c65845861",
+      "editorial_version": 5,
+      "province_period_key": "a983e96294b864d2c89f",
       "expires": "2026-12-05T11:15:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 13564,
+      "media_id": 11587,
+      "last_wp_digest": "9fa91d3d8fa8f4988cea6d77eb75f7979a650e2e0eb5535ab48dbf39707b6c00",
+      "yoast_meta_digest": "8d3dac86d26f4c4ed29733d0004f6d06109efd106e11704afee2f761cfc9f148",
+      "status": "publish",
+      "last_payload_digest": "048d78322c22ac9d5a2a65ea870d685043fb107915ea0059cef8d63a7ecf0b4b",
+      "link": "https://dataloka.id/berita/13564/peringatan-dini-cuaca-kalimantan-timur-5-desember-2026-pagi/",
+      "published_at": "2026-12-05T01:19:21",
+      "modified_at": "2026-12-05T02:59:08",
+      "marker_key": "a983e96294b864d2c89f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29007,7 +29006,7 @@
     "Sumatera Selatan": "2026-12-04T11:05:09.180079+00:00",
     "Gorontalo": "2026-12-04T10:07:25.111433+00:00",
     "Sulawesi Tenggara": "2026-12-04T15:37:10.672460+00:00",
-    "Kalimantan Timur": "2026-12-05T01:19:26.192228+00:00",
+    "Kalimantan Timur": "2026-12-05T02:59:16.934129+00:00",
     "Sulawesi Barat": "2026-12-02T07:36:01.464203+00:00",
     "Lampung": "2026-12-04T23:28:48.654906+00:00",
     "Sulawesi Selatan": "2026-12-04T18:38:39.999793+00:00",
@@ -65716,18 +65715,18 @@
     "a983e96294b864d2c89f": {
       "post_id": 13564,
       "media_id": 11587,
-      "last_wp_digest": "5231751c0d9ceb4c6544d10e809a428baeec980b6e0549985ca4d6fe7086da99",
-      "yoast_meta_digest": "d527119df10aa5913068307ce0efb0d846b13379aaec671fb4dbbaa64251eed8",
+      "last_wp_digest": "9fa91d3d8fa8f4988cea6d77eb75f7979a650e2e0eb5535ab48dbf39707b6c00",
+      "yoast_meta_digest": "8d3dac86d26f4c4ed29733d0004f6d06109efd106e11704afee2f761cfc9f148",
       "status": "publish",
-      "last_payload_digest": "cfc0005304a18943a678f8fb46e6eef0feff0ea9e47088fa0b4bc0628d752757",
+      "last_payload_digest": "048d78322c22ac9d5a2a65ea870d685043fb107915ea0059cef8d63a7ecf0b4b",
       "link": "https://dataloka.id/berita/13564/peringatan-dini-cuaca-kalimantan-timur-5-desember-2026-pagi/",
       "published_at": "2026-12-05T01:19:21",
-      "modified_at": "2026-12-05T01:19:21",
+      "modified_at": "2026-12-05T02:59:08",
       "marker_key": "a983e96294b864d2c89f",
       "region": "Kalimantan Timur",
       "day": "2026-12-05",
       "period": "Pagi",
-      "latest_key": "b310f9e2f9d4f825",
+      "latest_key": "e044ec45b7fe1fa8",
       "entries": [
         {
           "key": "b310f9e2f9d4f825",
@@ -65745,6 +65744,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "e044ec45b7fe1fa8",
+          "identifier": "2.49.0.1.360.0.2026.12.05.02.64.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 09:15 WITA di sebagian wilayah Kalimantan Timur, khususnya di ANGGANA, BONGAN, KENOHAN, LOA JANAN, LOA KULU, MUARA WIS, PALARAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 11:15 WITA.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-05T09:14:00+08:00",
+          "effective": "2026-12-05T09:15:00+08:00",
+          "expires": "2026-12-05T11:15:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -65786,20 +65801,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "a983e96294b864d2c89f": [
-      {
-        "digest": "9fa91d3d8fa8f4988cea6d77eb75f7979a650e2e0eb5535ab48dbf39707b6c00",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Timur, Pagi (5 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 5 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 5 Desember 2026 pagi. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.15 WITA."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T02:58:40.122176+00:00",
   "website_active_count": 3,
   "source_errors": [],
@@ -65811,13 +65813,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 191,
-    "updated": 286
+    "updated": 287
   },
-  "last_publication_at": "2026-12-05T02:39:08.816810+00:00",
-  "last_publication_post_id": 13446,
-  "last_publish_cycle_at": "2026-12-05T02:48:48.028829+00:00",
+  "last_publication_at": "2026-12-05T02:59:16.934102+00:00",
+  "last_publication_post_id": 13564,
+  "last_publish_cycle_at": "2026-12-05T02:59:17.046598+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
