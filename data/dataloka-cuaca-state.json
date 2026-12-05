@@ -30319,7 +30319,10 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205002_alert.xml"
+  ],
   "last_checked_at": "2026-12-05T07:19:01.464457+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
@@ -69365,16 +69368,25 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T07:18:32.500352+00:00",
+  "website_checked_at": "2026-12-05T07:28:36.478012+00:00",
   "website_active_count": 25,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261205004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261205001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261205003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261205001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T07:19:01.464457+00:00",
-  "last_collection_at": "2026-12-05T07:19:01.464457+00:00",
+  "last_collection_attempt_at": "2026-12-05T07:29:04.391720+00:00",
+  "last_collection_at": "2026-12-05T07:29:04.391720+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 27,
+  "active_province_count": 26,
   "status_updates": {
     "5489efe85c5d7f60d273": "berakhir"
   },
