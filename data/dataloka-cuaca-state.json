@@ -25376,7 +25376,25 @@
       "marker_key": "6a3c1b178cdadbf570f4"
     }
   },
-  "pending": {},
+  "pending": {
+    "af20394880feaec3": {
+      "key": "af20394880feaec3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-05T16:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pesisir Selatan: Iv Jurai, Sutera, Iv Nagari Bayang Utara, Kabupaten Solok: Lembah Gumanti, Gunung Talang, Bukit Sundi, Kubung, X Koto Singkarak, Hiliran Gumanti, Tigo Lurah, Danau Kembar, Kabupaten Sijunjung: Sumpur Kudus, Kabupaten Padang Pariaman: Sungai Garingging, Kabupaten Agam: Tanjung Raya, Matur, Palupuh, Pelembayan, Kabupaten Lima Puluh Kota: Payakumbuh, Luak, Pangkalan Koto Baru, Mungka, Kabupaten Pasaman: Lubuk Sikaping, Duo Koto, Tigo Nagari, Mapat Tunggul Selatan, Simpang Alahan Mati, Kabupaten Kepulauan Mentawai: Siberut Barat, Kabupaten Pasaman Barat: Talamau, Kota Solok: Tanjung Harapan, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Pesisir Selatan: Ranah Pesisir, Lengayang, Batang Kapas, Kabupaten Solok: Pantai Cermin, Payung Sekaki, Lembang Jaya, Ix Koto Sungai Lasi, X Koto Diatas, Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Lubuak Tarok, Kabupaten Tanah Datar: X Koto, Lintau Buo Utara, Kabupaten Padang Pariaman: V Koto Kampung Dalam, V Koto Timur, 2 X 11 Kayu Tanam, Patamuan, Kabupaten Agam: Malalak, Kabupaten Lima Puluh Kota: Suliki, Guguak, Harau, Kapur Ix, Gunuang Omeh, Lareh Sago Halaban, Situjuah Limo Nagari, Bukik Barisan, Akabiluru, Kabupaten Pasaman: Bonjol, Panti, Padang Gelugur, Kabupaten Kepulauan Mentawai: Siberut Utara, Siberut Tengah, Kota Solok: Lubuk Sikarah, Kota Payakumbuh: Lamposi Tigo Nagori.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-05T16:20:00+07:00",
+      "effective": "2026-12-05T16:30:00+07:00",
+      "expires": "2026-12-05T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -31234,11 +31252,25 @@
       "region": "Kep. Riau",
       "expires": "2026-12-05T16:00:00+07:00",
       "reason": "expired"
+    },
+    "fe8424504ab94c6a": {
+      "region": "Lampung",
+      "expires": "2026-12-05T16:30:00+07:00",
+      "reason": "expired"
+    },
+    "654246afca66b2ac": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-05T16:30:00+07:00",
+      "reason": "expired"
+    },
+    "dd76e702513c0f77": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-05T16:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205004_alert.xml"
   ],
   "last_checked_at": "2026-12-05T07:49:03.653363+00:00",
   "last_served": {
@@ -71554,8 +71586,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T09:28:32.004154+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-05T09:38:32.052274+00:00",
+  "website_active_count": 22,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261205002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205005_alert.xml",
@@ -71569,17 +71601,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261205001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205009_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T09:29:00.904359+00:00",
-  "last_collection_at": "2026-12-05T09:29:00.904359+00:00",
+  "last_collection_attempt_at": "2026-12-05T09:38:58.416062+00:00",
+  "last_collection_at": "2026-12-05T09:38:58.416062+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 25,
+  "active_province_count": 22,
   "status_updates": {
     "5dfb830780f9d6a6b10b": "berakhir",
     "d68d0f074eecc9abee9d": "berakhir",
@@ -71597,7 +71625,17 @@
     "61b0849b7d1175528902": "berakhir",
     "f84e5556ef9a3612fce0": "berakhir",
     "78b24a59325a4c9ab654": "berakhir",
-    "48cce6fdd10bb7e66ed0": "berakhir"
+    "48cce6fdd10bb7e66ed0": "berakhir",
+    "52dfb151c6fc9ec3154c": "berakhir",
+    "830e4d8762720e2c336e": "berakhir",
+    "5e9dfcdad01a768db8f3": "berakhir",
+    "41cc580e656d04c570c6": "berakhir",
+    "dd34f1eb8ebf27c5d1fe": "berakhir",
+    "916ffaff436b757858ba": "berakhir",
+    "ce5efa5b77859dd07f29": "berakhir",
+    "821119d1eb63d4ca165d": "berakhir",
+    "56f172eba2633465076e": "berakhir",
+    "f461a9008bbce8ddb36b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
