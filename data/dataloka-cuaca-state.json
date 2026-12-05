@@ -23296,24 +23296,7 @@
       "marker_key": "a983e96294b864d2c89f"
     }
   },
-  "pending": {
-    "88a55e1f97383626": {
-      "key": "88a55e1f97383626",
-      "identifier": "2.49.0.1.360.0.2026.12.05.03.62.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261205001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 08:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ANTANG KALANG, ARUT UTARA, BALAI RIAM, BELANTIKAN RAYA, BUKIT SANTUAI, BULIK TIMUR, CEMPAGA, CEMPAGA HULU, DANAU SELULUK, DUSUN HILIR, DUSUN SELATAN, JENAMAS, KAMIPANG, KAPUAS HULU, KAPUAS TENGAH, KATINGAN HILIR, KATINGAN HULU, KATINGAN TENGAH, KOTA BESI, KURUN, LAHEI BARAT, MAHUNING RAYA, MARIKIT, MENTAWA BARU KETAPANG, MENTAYA HILIR SELATAN, MENTAYA HILIR UTARA, MENTAYA HULU, PARENGGEAN, PASAK TALAWANG, PERMATA KECUBUNG, PETAK MALAI, PULAU HANAUT, PULAU MALAN, RUNGAN, SANAMAN MANTIKEI, SEMATU JAYA, SERANAU, SERUYAN HILIR TIMUR, SERUYAN TENGAH, TASIK PAYAWAN, TELAGA ANTANG, TELUK SAMPIT, TEWEH TENGAH, TIMPAH, TUALAN HULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 10:30 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-05T08:05:00+07:00",
-      "effective": "2026-12-05T08:15:00+07:00",
-      "expires": "2026-12-05T10:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29011,6 +28994,11 @@
       "region": "Lampung",
       "expires": "2026-12-05T08:30:00+07:00",
       "reason": "expired"
+    },
+    "88a55e1f97383626": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-05T10:30:00+07:00",
+      "reason": "BMKG revised or expired this alert"
     }
   },
   "unread_urls": [],
@@ -65880,7 +65868,7 @@
   },
   "last_publication_at": "2026-12-05T03:09:12.316390+00:00",
   "last_publication_post_id": 13564,
-  "last_publish_cycle_at": "2026-12-05T03:18:48.542655+00:00",
+  "last_publish_cycle_at": "2026-12-05T03:30:08.920558+00:00",
   "last_publish_cycle": {
     "processed": 0,
     "pending": 0,
