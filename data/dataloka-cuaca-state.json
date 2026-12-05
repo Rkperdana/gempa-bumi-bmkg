@@ -27486,27 +27486,25 @@
       "published_at": "2026-12-05T11:13:48",
       "modified_at": "2026-12-05T22:35:29",
       "marker_key": "743d01becc2366d30442"
-    }
-  },
-  "pending": {
+    },
     "386037042db013a0": {
-      "key": "386037042db013a0",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-06T06:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boalemo: Dulupi, Tilamuta. Potensi perluasan wilayah: Kabupaten Boalemo: Wonosari, Mananggu, Botumoita, Kabupaten Pahuwato: Lemito, Marisa, Paguat, Dengilo, Buntulia, Wanggarasi.",
-      "region": "Gorontalo",
-      "issued": "2026-12-06T06:20:00+08:00",
-      "effective": "2026-12-06T06:40:00+08:00",
+      "fingerprint": "dabbdc20ac4641cf0137c633929b61e441922b10f936f500c2aae357f052964d",
+      "editorial_version": 5,
+      "province_period_key": "f58fe3ea517f1dd98fee",
       "expires": "2026-12-06T08:40:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 14231,
+      "media_id": 11584,
+      "last_wp_digest": "06047e52611e8b61deb100db4fe6bc0a566e14905d415604a247061af4b3ebc3",
+      "yoast_meta_digest": "773d01c42fd4128d26fb4589a65154c4d009fc2c52e5afef13ae5b7384aa8fab",
+      "status": "publish",
+      "last_payload_digest": "2766d807ed0d026be3b652aafb7937cdd6d31a4f8824021e1e43df1fa1ae4458",
+      "link": "https://dataloka.id/berita/14231/peringatan-dini-cuaca-gorontalo-6-desember-2026-pagi/",
+      "published_at": "2026-12-05T22:35:00",
+      "modified_at": "2026-12-05T22:44:41",
+      "marker_key": "f58fe3ea517f1dd98fee"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33780,7 +33778,7 @@
     "Kalimantan Selatan": "2026-12-05T07:11:09.650812+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-05T21:24:07.478896+00:00",
-    "Gorontalo": "2026-12-05T22:35:04.799832+00:00",
+    "Gorontalo": "2026-12-05T22:44:45.468007+00:00",
     "Sulawesi Tenggara": "2026-12-05T12:33:00.475409+00:00",
     "Kalimantan Timur": "2026-12-05T12:43:59.546172+00:00",
     "Sulawesi Barat": "2026-12-05T14:42:58.180921+00:00",
@@ -76962,18 +76960,18 @@
     "f58fe3ea517f1dd98fee": {
       "post_id": 14231,
       "media_id": 11584,
-      "last_wp_digest": "7595a663afd6f5e5fae6655e44851239d29ef4ec3d51532100ee339a8c945d98",
-      "yoast_meta_digest": "38d421dd54643fd006e987923d34cb50942a12762c38016629dba175929a8d28",
+      "last_wp_digest": "06047e52611e8b61deb100db4fe6bc0a566e14905d415604a247061af4b3ebc3",
+      "yoast_meta_digest": "773d01c42fd4128d26fb4589a65154c4d009fc2c52e5afef13ae5b7384aa8fab",
       "status": "publish",
-      "last_payload_digest": "d41f696fa7a271adbe80c00a623015e7a4ed824ea942b45bdf9f04ce0f04ee3c",
+      "last_payload_digest": "2766d807ed0d026be3b652aafb7937cdd6d31a4f8824021e1e43df1fa1ae4458",
       "link": "https://dataloka.id/berita/14231/peringatan-dini-cuaca-gorontalo-6-desember-2026-pagi/",
       "published_at": "2026-12-05T22:35:00",
-      "modified_at": "2026-12-05T22:35:00",
+      "modified_at": "2026-12-05T22:44:41",
       "marker_key": "f58fe3ea517f1dd98fee",
       "region": "Gorontalo",
       "day": "2026-12-06",
       "period": "Pagi",
-      "latest_key": "0e207def6cb48108",
+      "latest_key": "386037042db013a0",
       "entries": [
         {
           "key": "0e207def6cb48108",
@@ -76991,25 +76989,29 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-06T06:00:00+08:00"
+        },
+        {
+          "key": "386037042db013a0",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-06T06:20:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Gorontalo",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boalemo: Dulupi, Tilamuta. Potensi perluasan wilayah: Kabupaten Boalemo: Wonosari, Mananggu, Botumoita, Kabupaten Pahuwato: Lemito, Marisa, Paguat, Dengilo, Buntulia, Wanggarasi.",
+          "region": "Gorontalo",
+          "issued": "2026-12-06T06:20:00+08:00",
+          "effective": "2026-12-06T06:40:00+08:00",
+          "expires": "2026-12-06T08:40:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "f58fe3ea517f1dd98fee": [
-      {
-        "digest": "06047e52611e8b61deb100db4fe6bc0a566e14905d415604a247061af4b3ebc3",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Pagi (6 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 6 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.40 WITA."
-        },
-        "media_id": 11584
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T22:44:08.222328+00:00",
   "website_active_count": 9,
   "source_errors": [
@@ -77024,13 +77026,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 287,
-    "updated": 454
+    "updated": 455
   },
-  "last_publication_at": "2026-12-05T22:35:32.580208+00:00",
-  "last_publication_post_id": 13914,
-  "last_publish_cycle_at": "2026-12-05T22:35:32.706041+00:00",
+  "last_publication_at": "2026-12-05T22:44:45.467982+00:00",
+  "last_publication_post_id": 14231,
+  "last_publish_cycle_at": "2026-12-05T22:44:45.586788+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
