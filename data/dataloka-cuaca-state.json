@@ -27184,7 +27184,25 @@
       "marker_key": "632ff5776fc694890547"
     }
   },
-  "pending": {},
+  "pending": {
+    "6940c136841ac62f": {
+      "key": "6940c136841ac62f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-06T00:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muara Enim: Belimbing, Kabupaten Musi Rawas: Muara Lakitan, Bts. Ulu, Kabupaten Musi Banyuasin: Batang Hari Leko, Bayung Lencir, Kota Prabumulih: Prabumulih Barat, Prabumulih Timur, Cambai. Potensi perluasan wilayah: Kabupaten Muara Enim: Tanjung Agung, Muara Enim, Rambang Dangku, Gunung Megang, Gelumbang, Lawang Kidul, Semende Darat Laut, Ujan Mas, Lubai, Rambang, Sungai Rotan, Lembak, Benakat, Kelekar, Belida Darat, Lubai Ulu, Kabupaten Lahat: Pulaupinang, Merapi Barat, Lahat, Pajar Bulan, Mulak Ulu, Kikim Selatan, Kikim Timur, Kikim Tengah, Kikim Barat, Pseksu, Gumay Talang, Pagar Gunung, Merapi Timur, Gumay Ulu, Merapi Selatan, Tanjungtebat, Kabupaten Musi Rawas: Tugumulyo, Muara Kelingi, Jayaloka, Muara Beliti, Stl Ulu Terawas, Selangit, Megang Sakti, Purwodadi, Tiang Pumpung Kepungut, Sumber Harta, Tuah Negeri, Suka Karya, Kabupaten Musi Banyuasin: Sekayu, Lais, Sungai Keruh, Sanga Desa, Babat Toman, Sungai Lilin, Keluang, Plakat Tinggi, Tungkal Jaya, Lawang Wetan, Kabupaten Banyuasin: Rantau Bayur, Kabupaten Ogan Ilir: Rambang Kuang, Lubuk Keliat, Payaraman, Kabupaten Empat Lawang: Tebing Tinggi, Saling, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal Utara, Penukal, Abab, Tanah Abang, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Rawas Ilir, Karang Dapo, Karang Jaya, Kota Lubuklinggau: Lubuk Linggau Timur I, Lubuk Linggau Barat I, Lubuk Linggau Selatan I, Lubuk Linggau Utara I, Lubuk Linggau Timur Ii, Lubuk Linggau Barat Ii, Lubuk Linggau Selatan Ii, Lubuk Linggau Utara Ii, Kota Prabumulih: Rambang Kpk Tengah, Prabumulih Utara, Prabumulih Selatan.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-06T00:30:00+07:00",
+      "effective": "2026-12-06T01:00:00+07:00",
+      "expires": "2026-12-06T03:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33367,10 +33385,15 @@
       "region": "Jakarta",
       "expires": "2026-12-06T00:30:00+07:00",
       "reason": "expired"
+    },
+    "fa269b86ea8fccae": {
+      "region": "Jakarta",
+      "expires": "2026-12-06T00:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261205003_alert.xml"
   ],
   "last_checked_at": "2026-12-05T17:43:45.333942+00:00",
   "last_served": {
@@ -76146,13 +76169,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T17:53:31.390882+00:00",
+  "website_checked_at": "2026-12-05T18:03:34.194577+00:00",
   "website_active_count": 10,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261205003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T17:53:43.743740+00:00",
-  "last_collection_at": "2026-12-05T17:53:43.743740+00:00",
+  "last_collection_attempt_at": "2026-12-05T18:03:46.588388+00:00",
+  "last_collection_at": "2026-12-05T18:03:46.588388+00:00",
   "runner_id": "47545541885",
   "active_province_count": 10,
   "status_updates": {},
