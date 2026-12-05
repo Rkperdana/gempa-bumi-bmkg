@@ -26432,7 +26432,42 @@
       "marker_key": "1857882d0ae378367838"
     }
   },
-  "pending": {},
+  "pending": {
+    "5242756a92e40bfe": {
+      "key": "5242756a92e40bfe",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-05T19:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kuok, Kampar Kiri, Kampar Kiri Hulu, Tapung Hulu, Salo, Koto Kampar Hulu, Kabupaten Indragiri Hilir: Enok, Kuala Indragiri, Tembilahan, Tanah Merah, Batang Tuaka, Kabupaten Rokan Hulu: Ujung Batu, Rokan Iv Koto, Rambah, Tambusai, Kunto Darussalam, Rambah Samo, Rambah Hilir, Tambusai Utara, Tandun, Kabun, Pagaran Tapah Darussalam, Kepenuhan Hulu, Kabupaten Kuantan Singingi: Singingi, Singingi Hilir. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Tambang, Siak Hulu, Kampar Kiri Hilir, Tapung, Tapung Hilir, Rumbio Jaya, Bangkinang, Perhentian Raja, Kampar Timur, Kampar Utara, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Bengkalis: Mandau, Kabupaten Indragiri Hilir: Reteh, Tempuling, Gaung Anak Serka, Keritang, Gaung, Tembilahan Hulu, Concong, Kempas, Sungai Batang, Kabupaten Rokan Hulu: Kepenuhan, Bangun Purba, Bonai Darussalam, Pendalian Iv Koto, Kabupaten Rokan Hilir: Tanah Putih, Bagan Sinembah, Pujud, Bangko Pusako, Rantau Kopar, Kabupaten Siak: Minas, Kandis, Kabupaten Kuantan Singingi: Kuantan Mudik, Kuantan Tengah, Benai, Gunungtoar, Pangean, Logas Tanah Darat, Hulu Kuantan, Sentajo Raya, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Rumbai, Bukit Raya, Tampan, Marpoyan Damai, Tenayan Raya, Payung Sekaki, Rumbai Pesisir.",
+      "region": "Riau",
+      "issued": "2026-12-05T19:55:00+07:00",
+      "effective": "2026-12-05T20:05:00+07:00",
+      "expires": "2026-12-05T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "77e1d1c93093d08b": {
+      "key": "77e1d1c93093d08b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-05T19:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Utara: Ulok Kupai, Marga Sakti Sebelat, Kabupaten Mukomuko: Malin Deman, Kabupaten Lebong: Pinang Belapis. Potensi perluasan wilayah: Kabupaten Bengkulu Utara: Giri Mulya, Ketahun, Napal Putih, Putri Hijau, Pinang Raya, Kabupaten Mukomuko: Pondok Suguh, Ipuh, Air Rami, Teramang Jaya, Selagan Raya, Penarik, V Koto, Sungai Rumbai, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Sakti, Pelabai, Amen, Uram Jaya.",
+      "region": "Bengkulu",
+      "issued": "2026-12-05T19:50:00+07:00",
+      "effective": "2026-12-05T20:00:00+07:00",
+      "expires": "2026-12-05T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32419,8 +32454,7 @@
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -74361,8 +74395,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T13:02:13.989633+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-05T13:12:14.404953+00:00",
+  "website_active_count": 22,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205006_alert.xml",
@@ -74370,13 +74404,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T13:02:40.521412+00:00",
-  "last_collection_at": "2026-12-05T13:02:40.521412+00:00",
+  "last_collection_attempt_at": "2026-12-05T13:12:40.056812+00:00",
+  "last_collection_at": "2026-12-05T13:12:40.056812+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 21,
+  "active_province_count": 23,
   "status_updates": {
     "9c9dde45066856b16f9b": "berakhir",
     "5e17fd86a5357456c5fe": "berakhir",
