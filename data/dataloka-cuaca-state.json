@@ -25296,7 +25296,42 @@
       "marker_key": "9f271869e607db1e2b6e"
     }
   },
-  "pending": {},
+  "pending": {
+    "d509aefd959aaab6": {
+      "key": "d509aefd959aaab6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T15:59:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Tanjung Pandan, Kabupaten Bangka Tengah: Koba. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Mendo Barat, Bakam, Riau Silip, Puding Besar, Kabupaten Belitung: Membalong, Selat Nasik, Sijuk, Badau, Kabupaten Bangka Selatan: Toboali, Air Gegas, Simpang Rimba, Payung, Pulaubesar, Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis, Namang, Lubuk Besar, Kabupaten Bangka Barat: Kelapa, Tempilang, Kabupaten Belitung Timur: Dendang.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-05T15:59:00+07:00",
+      "effective": "2026-12-05T16:10:00+07:00",
+      "expires": "2026-12-05T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "be0b08e137a3fa45": {
+      "key": "be0b08e137a3fa45",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-05T15:56:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Tenggara: Bambel, Lawe Sumur, Kabupaten Aceh Besar: Indrapuri, Montasik, Kabupaten Bireuen: Jeunieb, Pandrah, Simpang Mamplam, Kabupaten Gayo Lues: Pantan Cuaca, Kabupaten Aceh Jaya: Krueng Sabee, Kota Subulussalam: Penanggalan. Potensi perluasan wilayah: Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Babussalam, Badar, Babul Makmur, Darul Hasanah, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Tanoh Alas, Leuser, Kabupaten Aceh Tengah: Linge, Kabupaten Aceh Besar: Lhoong, Lhoknga, Sukamakmur, Darul Imarah, Peukan Bada, Ingin Jaya, Kota Cot Glie, Kuta Malaka, Simpang Tiga, Darul Kamal, Leupung, Blang Bintang, Kabupaten Aceh Singkil: Simpang Kanan, Gunung Meriah, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kabupaten Bireuen: Samalanga, Peudada, Jeumpa, Peusangan, Juli, Jangka, Peulimbang, Kota Juang, Kuala, Peusangan Selatan, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Rikit Gaib, Terangun, Pining, Blangpegayon, Puteri Betung, Dabun Gelang, Blangjerango, Teripe Jaya, Kabupaten Aceh Jaya: Setia Bhakti, Sampoiniet, Jaya, Indra Jaya, Darul Hikmah, Kabupaten Pidie Jaya: Meureudu, Ulim, Jangka Buaya, Bandar Dua, Meurah Dua, Bandar Baru, Panteraja, Trienggadeng, Kota Subulussalam: Simpang Kiri, Rundeng, Sultan Daulat, Longkib.",
+      "region": "Aceh",
+      "issued": "2026-12-05T15:56:00+07:00",
+      "effective": "2026-12-05T16:06:00+07:00",
+      "expires": "2026-12-05T19:27:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -31139,10 +31174,24 @@
       "region": "Kep. Riau",
       "expires": "2026-12-05T16:00:00+07:00",
       "reason": "expired"
+    },
+    "6e5e00bdb0b0247a": {
+      "region": "Bali",
+      "expires": "2026-12-05T17:00:00+08:00",
+      "reason": "expired"
+    },
+    "6218d8bfbae6bf88": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-05T17:00:00+08:00",
+      "reason": "expired"
+    },
+    "040a44d14d9034d4": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-05T16:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205004_alert.xml"
   ],
   "last_checked_at": "2026-12-05T07:49:03.653363+00:00",
@@ -71373,8 +71422,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T09:08:42.902941+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-05T09:18:36.239215+00:00",
+  "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205004_alert.xml",
@@ -71384,8 +71433,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T09:09:09.986434+00:00",
-  "last_collection_at": "2026-12-05T09:09:09.986434+00:00",
+  "last_collection_attempt_at": "2026-12-05T09:19:04.100706+00:00",
+  "last_collection_at": "2026-12-05T09:19:04.100706+00:00",
   "runner_id": "47493316523",
   "active_province_count": 25,
   "status_updates": {
@@ -71407,7 +71456,9 @@
     "20b699dd31c0c17a21bc": "berakhir",
     "0ab7a67bd6aa9b4437f6": "berakhir",
     "61b0849b7d1175528902": "berakhir",
-    "f84e5556ef9a3612fce0": "berakhir"
+    "f84e5556ef9a3612fce0": "berakhir",
+    "78b24a59325a4c9ab654": "berakhir",
+    "48cce6fdd10bb7e66ed0": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
