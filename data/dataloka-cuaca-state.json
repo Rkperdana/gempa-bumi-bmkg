@@ -24014,6 +24014,22 @@
       "published_at": "2026-12-05T04:44:20",
       "modified_at": "2026-12-05T06:10:33",
       "marker_key": "4a464c2aca3bd9490015"
+    },
+    "216379eaccbea157": {
+      "fingerprint": "321fd2bfed0e199aa2a448832beeaf62c16903c9b62821619a9dbdb30a6b1dbe",
+      "editorial_version": 5,
+      "province_period_key": "1f4691693afe443f39c8",
+      "expires": "2026-12-05T15:00:00+07:00",
+      "post_id": 13709,
+      "media_id": 13708,
+      "last_wp_digest": "bbd72632b3c27769e5ba22cd8bccd8ac9f9aed0fdfd56ffc567b1c339de212ea",
+      "yoast_meta_digest": "ec3b5dba2caf89555929f92c4c4f9fa5c61e9efbf9691198dcd0f515363f68fa",
+      "status": "publish",
+      "last_payload_digest": "1c4f84a4392c0c77351e30ceaaaac4689ac08e89903327ed52083573a1a2acf6",
+      "link": "https://dataloka.id/berita/13709/peringatan-dini-cuaca-jabodetabek-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:20:24",
+      "modified_at": "2026-12-05T06:20:24",
+      "marker_key": "1f4691693afe443f39c8"
     }
   },
   "pending": {
@@ -24046,23 +24062,6 @@
       "issued": "2026-12-05T13:30:00+08:00",
       "effective": "2026-12-05T13:50:00+08:00",
       "expires": "2026-12-05T16:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "216379eaccbea157": {
-      "key": "216379eaccbea157",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-05T13:03:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Jonggol, Sukamakmur, Megamendung. Potensi perluasan wilayah: Kota Jakarta Timur: Kramatjati, Makasar, Kabupaten Bogor: Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Cileungsi, Ciawi, Cisarua, Klapanunggal, Kabupaten Bekasi: Tambun Selatan, Cibitung, Cikarang Barat, Setu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Timur, Bekasi Barat, Bekasi Selatan, Rawa Lumbu, Bantar Gebang, Pondok Gede, Jatiasih, Mustika Jaya.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-05T13:03:00+07:00",
-      "effective": "2026-12-05T13:13:00+07:00",
-      "expires": "2026-12-05T15:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -29865,7 +29864,7 @@
     "Nusa Tenggara Timur": "2026-12-05T06:10:36.768358+00:00",
     "Papua Selatan": "2026-12-04T09:06:03.340738+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
-    "Jabodetabek": "2026-12-04T14:17:44.356925+00:00",
+    "Jabodetabek": "2026-12-05T06:20:29.862428+00:00",
     "Kepulauan Bangka Belitung": "2026-12-05T06:00:08.838039+00:00",
     "Kepulauan Riau": "2026-12-05T05:16:33.738965+00:00"
   },
@@ -67935,19 +67934,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "1f4691693afe443f39c8": {
+      "post_id": 13709,
+      "media_id": 13708,
+      "last_wp_digest": "bbd72632b3c27769e5ba22cd8bccd8ac9f9aed0fdfd56ffc567b1c339de212ea",
+      "yoast_meta_digest": "ec3b5dba2caf89555929f92c4c4f9fa5c61e9efbf9691198dcd0f515363f68fa",
+      "status": "publish",
+      "last_payload_digest": "1c4f84a4392c0c77351e30ceaaaac4689ac08e89903327ed52083573a1a2acf6",
+      "link": "https://dataloka.id/berita/13709/peringatan-dini-cuaca-jabodetabek-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:20:24",
+      "modified_at": "2026-12-05T06:20:24",
+      "marker_key": "1f4691693afe443f39c8",
+      "region": "Jabodetabek",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "216379eaccbea157",
+      "entries": [
+        {
+          "key": "216379eaccbea157",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-05T13:03:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jabodetabek",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Jonggol, Sukamakmur, Megamendung. Potensi perluasan wilayah: Kota Jakarta Timur: Kramatjati, Makasar, Kabupaten Bogor: Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Cileungsi, Ciawi, Cisarua, Klapanunggal, Kabupaten Bekasi: Tambun Selatan, Cibitung, Cikarang Barat, Setu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Timur, Bekasi Barat, Bekasi Selatan, Rawa Lumbu, Bantar Gebang, Pondok Gede, Jatiasih, Mustika Jaya.",
+          "region": "Jabodetabek",
+          "issued": "2026-12-05T13:03:00+07:00",
+          "effective": "2026-12-05T13:13:00+07:00",
+          "expires": "2026-12-05T15:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "1f4691693afe443f39c8": [
+    "4a464c2aca3bd9490015": [
       {
-        "digest": "bbd72632b3c27769e5ba22cd8bccd8ac9f9aed0fdfd56ffc567b1c339de212ea",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Siang (5 Desember 2026)",
+        "digest": "c48f0fadf5a06c2a03fc5c82b1f69f9e92616a4ab1a18d7864e9aaf95c9f3288",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WITA."
         },
-        "media_id": 13708
+        "media_id": 11578
       }
     ]
   },
@@ -67967,11 +68002,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 217,
+    "created": 218,
     "updated": 307
   },
-  "last_publication_at": "2026-12-05T06:10:36.960564+00:00",
-  "last_publication_post_id": 13651,
+  "last_publication_at": "2026-12-05T06:20:29.862405+00:00",
+  "last_publication_post_id": 13709,
   "last_publish_cycle_at": "2026-12-05T06:10:36.885541+00:00",
   "last_publish_cycle": {
     "processed": 2,
