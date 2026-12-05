@@ -23952,7 +23952,41 @@
       "marker_key": "41cc580e656d04c570c6"
     }
   },
-  "pending": {},
+  "pending": {
+    "4eec2a44ee0d393a": {
+      "key": "4eec2a44ee0d393a",
+      "identifier": "2.49.0.1.360.0.2026.12.05.05.82.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:00 WIT di sebagian wilayah Maluku Utara, khususnya di JAILOLO, KAO TELUK, WASILE SELATAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:00 WIT.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-05T12:30:00+09:00",
+      "effective": "2026-12-05T13:00:00+09:00",
+      "expires": "2026-12-05T15:00:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a9c2e6bc46d06467": {
+      "key": "a9c2e6bc46d06467",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T12:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Tanjung Pandan, Membalong, Badau, Kabupaten Bangka Barat: Tempilang, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Simpang Renggiang. Potensi perluasan wilayah: Kabupaten Bangka: Sungailiat, Belinyu, Merawang, Mendo Barat, Pemali, Bakam, Riau Silip, Puding Besar, Kabupaten Belitung: Selat Nasik, Sijuk, Kabupaten Bangka Selatan: Kepulauan Pongok, Kabupaten Bangka Barat: Simpang Teritip, Kelapa, Kabupaten Belitung Timur: Manggar, Gantung, Damar, Simpang Pesak, Kota Pangkalpinang: Bukitintan, Taman Sari, Pangkal Balam, Rangkui, Gerunggang, Gabek, Girimaya.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-05T12:40:00+07:00",
+      "effective": "2026-12-05T12:50:00+07:00",
+      "expires": "2026-12-05T14:50:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29693,7 +29727,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T05:49:23.125774+00:00",
+  "last_checked_at": "2026-12-05T05:59:23.383137+00:00",
   "last_served": {
     "Bali": "2026-12-05T05:30:15.045120+00:00",
     "Sumatera Utara": "2026-12-05T01:49:25.054687+00:00",
@@ -67716,11 +67750,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T05:49:01.945536+00:00",
+  "website_checked_at": "2026-12-05T05:59:02.004185+00:00",
   "website_active_count": 18,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T05:49:23.125774+00:00",
-  "last_collection_at": "2026-12-05T05:49:23.125774+00:00",
+  "last_collection_attempt_at": "2026-12-05T05:59:23.383137+00:00",
+  "last_collection_at": "2026-12-05T05:59:23.383137+00:00",
   "runner_id": "47466722154",
   "active_province_count": 19,
   "status_updates": {
