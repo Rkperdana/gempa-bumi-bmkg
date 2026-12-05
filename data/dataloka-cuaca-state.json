@@ -27600,7 +27600,26 @@
       "marker_key": "a33bace8160440cb8092"
     }
   },
-  "pending": {},
+  "pending": {
+    "94d9dc92a3c71aec": {
+      "key": "94d9dc92a3c71aec",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-06T05:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Tulung Selapan, Kabupaten Musi Banyuasin: Batang Hari Leko. Potensi perluasan wilayah: Kabupaten Ogan Komering Ilir: Air Sugihan, Sungai Menang, Cengal, Pangkalan Lampam, Pedamaran Timur, Kabupaten Musi Banyuasin: Tungkal Jaya, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Rawas Ilir, Karang Dapo.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-06T05:50:00+07:00",
+      "effective": "2026-12-06T06:20:00+07:00",
+      "expires": "2026-12-06T08:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-06T06:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33866,7 +33885,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T23:14:14.744071+00:00",
+  "last_checked_at": "2026-12-05T23:24:14.808186+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T23:06:16.636663+00:00",
@@ -77309,14 +77328,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T23:14:07.719581+00:00",
-  "website_active_count": 6,
+  "website_checked_at": "2026-12-05T23:24:05.213017+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T23:14:14.744071+00:00",
-  "last_collection_at": "2026-12-05T23:14:14.744071+00:00",
+  "last_collection_attempt_at": "2026-12-05T23:24:14.808186+00:00",
+  "last_collection_at": "2026-12-05T23:24:14.808186+00:00",
   "runner_id": "47573749773",
   "active_province_count": 7,
-  "status_updates": {},
+  "status_updates": {
+    "632ff5776fc694890547": "berakhir",
+    "a33bace8160440cb8092": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 291,
