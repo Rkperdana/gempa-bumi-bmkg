@@ -25584,7 +25584,42 @@
       "marker_key": "405bffdb55ef10d8abb9"
     }
   },
-  "pending": {},
+  "pending": {
+    "38859183a576499c": {
+      "key": "38859183a576499c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-05T19:08:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Kabupaten Sarmi: Tor Atas, Pantai Timur. Potensi perluasan wilayah: Kabupaten Mamberamo Raya: Mamberamo Tengah, Mamberamo Hulu, Rufaer, Mamberamo Tengah Timur.",
+      "region": "Papua",
+      "issued": "2026-12-05T19:08:00+09:00",
+      "effective": "2026-12-05T19:09:00+09:00",
+      "expires": "2026-12-05T20:09:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "8cb394adc43d62d8": {
+      "key": "8cb394adc43d62d8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-05T18:05:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Muara Komam, Kabupaten Berau: Kelay, Sambaliung, Segah, Gunung Tabur, Tabalar, Kabupaten Kutai Barat: Long Iram, Damai, Linggang Bigung, Nyuatan, Tering, Kabupaten Kutai Timur: Muara Ancalong, Muara Wahau, Busang, Telen, Kongbeng, Kabupaten Mahakam Ulu: Long Bagun, Long Hubung, Laham, Long Pahangai. Potensi perluasan wilayah: Kabupaten Berau: Tanjung Redeb, Teluk Bayur, Kabupaten Kutai Timur: Karangan.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-05T18:05:00+08:00",
+      "effective": "2026-12-05T18:10:00+08:00",
+      "expires": "2026-12-05T20:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -31484,7 +31519,10 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205005_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
   "last_checked_at": "2026-12-05T10:09:00.062527+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
@@ -72186,26 +72224,25 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T10:08:38.192338+00:00",
-  "website_active_count": 19,
+  "website_checked_at": "2026-12-05T10:18:28.058782+00:00",
+  "website_active_count": 21,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261205002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261205001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205009_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
-  "last_collection_attempt_at": "2026-12-05T10:09:00.062527+00:00",
-  "last_collection_at": "2026-12-05T10:09:00.062527+00:00",
+  "last_collection_attempt_at": "2026-12-05T10:18:51.521779+00:00",
+  "last_collection_at": "2026-12-05T10:18:51.521779+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 20,
+  "active_province_count": 21,
   "status_updates": {
     "9f271869e607db1e2b6e": "berakhir",
     "260f8f98d6d2d57d33ff": "berakhir",
