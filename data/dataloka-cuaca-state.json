@@ -26880,7 +26880,41 @@
       "marker_key": "257967544faa93134998"
     }
   },
-  "pending": {},
+  "pending": {
+    "74d78cdfdcff67d9": {
+      "key": "74d78cdfdcff67d9",
+      "identifier": "2.49.0.1.360.0.2026.12.05.14.13.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261205005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 20:30 WIB di sebagian wilayah Sumatera Barat, khususnya di 2 X 11 KAYU TANAM, ASAM JUJUHAN, BARANGIN, BATIPUH, BONJOL, BUKIT SUNDI, DANAU KEMBAR, GUGUAK, GUNUANG OMEH, HARAU, HILIRAN GUMANTI, IV JURAI, IV NAGARI, IV NAGARI BAYANG UTARA, IX KOTO SUNGAI LASI, KAPUR IX, KOTO PARIK GADANG DIATEH, KOTO VII, KUPITAN, LAMPOSI TIGO NAGORI, LAREH SAGO HALABAN, LEMBAH GUMANTI, LEMBAH SEGAR, LEMBANG JAYA, LIMA KAUM, LINTAU BUO, LINTAU BUO UTARA, LUAK, LUBUAK TAROK, LUBUK SIKAPING, MALALAK, MAPAT TUNGGUL, MUNGKA, PADANG GANTING, PANGKALAN KOTO BARU, PANTAI CERMIN, PAUH DUO, PAYAKUMBUH, PAYAKUMBUH BARAT, PAYAKUMBUH SELATAN, PAYAKUMBUH TIMUR, PAYAKUMBUH UTARA, PAYUNG SEKAKI, RAMBATAN, RAO UTARA, SANGIR, SANGIR BALAI JANGGO, SANGIR BATANG HARI, SANGIR JUJUAN, SILUNGKANG, SITUJUAH LIMO NAGARI, SUMPUR KUDUS, SUNGAI PAGU, SUNGAYANG, TALAWI, TANJUNG EMAS, TANJUNG GADANG, TIGO LURAH, V KOTO TIMUR, X KOTO, X KOTO DIATAS, X KOTO SINGKARAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 22:30 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-05T20:15:00+07:00",
+      "effective": "2026-12-05T20:30:00+07:00",
+      "expires": "2026-12-05T22:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "c7f2a1e7af9acf0a": {
+      "key": "c7f2a1e7af9acf0a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T00:12:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Ebungfao, Airu, Kabupaten Keerom: Kaisenar. Potensi perluasan wilayah: Kabupaten Jayapura: Kemtuk, Kaureh, Waibu, Raveni Rara, Kabupaten Keerom: Senggi, Web, Towe.",
+      "region": "Papua",
+      "issued": "2026-12-06T00:12:00+09:00",
+      "effective": "2026-12-06T00:13:00+09:00",
+      "expires": "2026-12-06T01:15:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32958,10 +32992,15 @@
       "region": "Gorontalo",
       "expires": "2026-12-05T23:10:00+08:00",
       "reason": "expired"
+    },
+    "9347919cfbfde6ab": {
+      "region": "Gorontalo",
+      "expires": "2026-12-05T23:10:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T15:12:31.414532+00:00",
+  "last_checked_at": "2026-12-05T15:22:25.808322+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T13:37:31.155809+00:00",
@@ -75402,14 +75441,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T15:12:11.050090+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-05T15:22:06.741988+00:00",
+  "website_active_count": 16,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205007_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T15:12:31.414532+00:00",
-  "last_collection_at": "2026-12-05T15:12:31.414532+00:00",
+  "last_collection_attempt_at": "2026-12-05T15:22:25.808322+00:00",
+  "last_collection_at": "2026-12-05T15:22:25.808322+00:00",
   "runner_id": "47518318707",
   "active_province_count": 18,
   "status_updates": {
