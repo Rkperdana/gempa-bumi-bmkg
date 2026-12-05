@@ -33430,10 +33430,15 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-06T02:45:00+08:00",
       "reason": "expired"
+    },
+    "2f62bdd9bb2db2ad": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-06T03:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T18:53:42.843255+00:00",
+  "last_checked_at": "2026-12-05T19:03:42.573634+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -76259,14 +76264,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T18:53:32.565967+00:00",
-  "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T18:53:42.843255+00:00",
-  "last_collection_at": "2026-12-05T18:53:42.843255+00:00",
+  "website_checked_at": "2026-12-05T19:03:33.162352+00:00",
+  "website_active_count": 8,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205010_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-05T19:03:42.573634+00:00",
+  "last_collection_at": "2026-12-05T19:03:42.573634+00:00",
   "runner_id": "47545541885",
-  "active_province_count": 9,
-  "status_updates": {},
+  "active_province_count": 8,
+  "status_updates": {
+    "cafa07bf872b61db630c": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
