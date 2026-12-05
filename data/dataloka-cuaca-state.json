@@ -23870,6 +23870,22 @@
       "published_at": "2026-12-05T04:52:27",
       "modified_at": "2026-12-05T05:41:43",
       "marker_key": "52dfb151c6fc9ec3154c"
+    },
+    "fe487d3ff952efea": {
+      "fingerprint": "a18b00cc9484264bb8f3b680beede03072e0f7b84c38fba9d244dd50ea742de9",
+      "editorial_version": 5,
+      "province_period_key": "78b24a59325a4c9ab654",
+      "expires": "2026-12-05T14:30:00+07:00",
+      "post_id": 13691,
+      "media_id": 11578,
+      "last_wp_digest": "94ad9662dba355277f8ea40256d5748366fb9eeeb984dd084e0a541d19fdf4f2",
+      "yoast_meta_digest": "300b45a336a982aeefe6fbd70909a0238267975a630490dd903095de0f5c899c",
+      "status": "publish",
+      "last_payload_digest": "8f6fcb1d4280284813aaf92993a3af51f1cb7297094911babffb648af08da547",
+      "link": "https://dataloka.id/berita/13691/peringatan-dini-cuaca-aceh-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:50:13",
+      "modified_at": "2026-12-05T05:50:13",
+      "marker_key": "78b24a59325a4c9ab654"
     }
   },
   "pending": {
@@ -23919,23 +23935,6 @@
       "issued": "2026-12-05T13:36:00+08:00",
       "effective": "2026-12-05T13:45:00+08:00",
       "expires": "2026-12-05T17:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "fe487d3ff952efea": {
-      "key": "fe487d3ff952efea",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-05T12:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Besar: Lhoong, Indrapuri, Montasik, Blang Bintang. Potensi perluasan wilayah: Kabupaten Aceh Besar: Sukamakmur, Darul Imarah, Ingin Jaya, Kuta Baro, Kota Cot Glie, Kuta Malaka, Simpang Tiga, Darul Kamal, Krueng Barona Jaya, Leupung, Kabupaten Aceh Jaya: Sampoiniet, Jaya, Indra Jaya, Kota Banda Aceh: Lueng Bata, Ulee Kareng.",
-      "region": "Aceh",
-      "issued": "2026-12-05T12:15:00+07:00",
-      "effective": "2026-12-05T12:25:00+07:00",
-      "expires": "2026-12-05T14:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -29709,7 +29708,7 @@
     "Bengkulu": "2026-12-04T20:08:28.104000+00:00",
     "Sumatera Barat": "2026-12-05T05:41:04.838501+00:00",
     "Jawa Timur": "2026-12-05T05:30:55.457832+00:00",
-    "Aceh": "2026-12-04T18:18:43.495230+00:00",
+    "Aceh": "2026-12-05T05:50:19.552018+00:00",
     "Papua": "2026-12-04T07:54:27.217380+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
     "Riau": "2026-12-05T05:14:22.309271+00:00",
@@ -67594,19 +67593,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "78b24a59325a4c9ab654": {
+      "post_id": 13691,
+      "media_id": 11578,
+      "last_wp_digest": "94ad9662dba355277f8ea40256d5748366fb9eeeb984dd084e0a541d19fdf4f2",
+      "yoast_meta_digest": "300b45a336a982aeefe6fbd70909a0238267975a630490dd903095de0f5c899c",
+      "status": "publish",
+      "last_payload_digest": "8f6fcb1d4280284813aaf92993a3af51f1cb7297094911babffb648af08da547",
+      "link": "https://dataloka.id/berita/13691/peringatan-dini-cuaca-aceh-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:50:13",
+      "modified_at": "2026-12-05T05:50:13",
+      "marker_key": "78b24a59325a4c9ab654",
+      "region": "Aceh",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "fe487d3ff952efea",
+      "entries": [
+        {
+          "key": "fe487d3ff952efea",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-05T12:15:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Aceh",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Besar: Lhoong, Indrapuri, Montasik, Blang Bintang. Potensi perluasan wilayah: Kabupaten Aceh Besar: Sukamakmur, Darul Imarah, Ingin Jaya, Kuta Baro, Kota Cot Glie, Kuta Malaka, Simpang Tiga, Darul Kamal, Krueng Barona Jaya, Leupung, Kabupaten Aceh Jaya: Sampoiniet, Jaya, Indra Jaya, Kota Banda Aceh: Lueng Bata, Ulee Kareng.",
+          "region": "Aceh",
+          "issued": "2026-12-05T12:15:00+07:00",
+          "effective": "2026-12-05T12:25:00+07:00",
+          "expires": "2026-12-05T14:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "78b24a59325a4c9ab654": [
+    "eea96e7024aa539bf2d2": [
       {
-        "digest": "94ad9662dba355277f8ea40256d5748366fb9eeeb984dd084e0a541d19fdf4f2",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Siang (5 Desember 2026)",
+        "digest": "10111f0461457c0ad048300b7f67d93bf79dc7d360aa9d962c6bc2afb4559200",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.00 WITA."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   },
@@ -67624,11 +67659,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 214,
+    "created": 215,
     "updated": 301
   },
-  "last_publication_at": "2026-12-05T05:41:47.465232+00:00",
-  "last_publication_post_id": 13657,
+  "last_publication_at": "2026-12-05T05:50:19.551990+00:00",
+  "last_publication_post_id": 13691,
   "last_publish_cycle_at": "2026-12-05T05:41:47.386865+00:00",
   "last_publish_cycle": {
     "processed": 4,
