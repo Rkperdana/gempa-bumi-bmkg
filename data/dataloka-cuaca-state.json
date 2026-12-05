@@ -26080,7 +26080,25 @@
       "marker_key": "5e17fd86a5357456c5fe"
     }
   },
-  "pending": {},
+  "pending": {
+    "49c8b79e47bc114b": {
+      "key": "49c8b79e47bc114b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-05T19:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Tengah: Batukliang, Pringgarata, Kopang, Batukliang Utara, Kabupaten Lombok Timur: Masbagik, Montong Gading, Pringgasela, Kabupaten Sumbawa: Sumbawa, Labuhan Badas, Unter Iwes, Moyo Utara, Tarano, Kabupaten Sumbawa Barat: Sekongkang. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Narmada, Labuapi, Gunungsari, Lingsar, Kuripan, Kabupaten Lombok Tengah: Praya, Jonggat, Janapria, Praya Tengah, Kabupaten Lombok Timur: Sakra, Terara, Sikur, Sukamulia, Aikmel, Suralaga, Wanasaba, Kabupaten Sumbawa: Lunyuk, Alas, Utan, Batu Lanteh, Moyo Hilir, Moyo Hulu, Ropang, Lape, Plampang, Empang, Alas Barat, Labangka, Buer, Rhee, Maronge, Lopok, Lenangguar, Orong Telu, Lantung, Kabupaten Dompu: Dompu, Kempo, Hu'U, Kilo, Woja, Pekat, Manggalewa, Pajo, Kabupaten Bima: Donggo, Sanggar, Madapangga, Tambora, Soromandi, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Seteluk, Brang Rea, Poto Tano, Brang Ene, Maluk, Kota Mataram: Mataram, Cakranegara, Sandubaya.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-05T19:15:00+08:00",
+      "effective": "2026-12-05T19:20:00+08:00",
+      "expires": "2026-12-05T21:20:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32011,8 +32029,10 @@
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -73543,7 +73563,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T11:18:57.431719+00:00",
+  "website_checked_at": "2026-12-05T11:28:56.496451+00:00",
   "website_active_count": 23,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205004_alert.xml",
@@ -73562,12 +73582,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
-  "last_collection_attempt_at": "2026-12-05T11:19:23.739792+00:00",
-  "last_collection_at": "2026-12-05T11:19:23.739792+00:00",
+  "last_collection_attempt_at": "2026-12-05T11:29:23.232404+00:00",
+  "last_collection_at": "2026-12-05T11:29:23.232404+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 23,
+  "active_province_count": 22,
   "status_updates": {
     "41cc580e656d04c570c6": "berakhir",
     "dd34f1eb8ebf27c5d1fe": "berakhir",
