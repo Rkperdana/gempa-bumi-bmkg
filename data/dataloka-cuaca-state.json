@@ -23584,7 +23584,41 @@
       "marker_key": "a0bd286dcee3f81c3776"
     }
   },
-  "pending": {},
+  "pending": {
+    "0fa99c29b89462ed": {
+      "key": "0fa99c29b89462ed",
+      "identifier": "2.49.0.1.360.0.2026.12.05.04.21.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261205001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 11:10 WIB di sebagian wilayah Kep. Riau, khususnya di BULANG, MORO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 12:40 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-05T11:00:00+07:00",
+      "effective": "2026-12-05T11:10:00+07:00",
+      "expires": "2026-12-05T12:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "e52200d58d672b2b": {
+      "key": "e52200d58d672b2b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-05T12:37:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bone Bolango: Pinogu. Potensi perluasan wilayah: Kabupaten Gorontalo: Boliyohuto, Tolangohula, Mootilango, Asparaga, Kabupaten Boalemo: Paguyaman, Wonosari, Dulupi, Tilamuta, Mananggu, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bone, Bone Raya, Suwawa Timur, Bulawa, Kabupaten Pahuwato: Popayato, Lemito, Patilanggio, Taluditi, Dengilo, Buntulia, Wanggarasi, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Sumalata, Tolinggula, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-05T12:37:00+08:00",
+      "effective": "2026-12-05T12:49:00+08:00",
+      "expires": "2026-12-05T14:49:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29305,7 +29339,8 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205001_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
   ],
   "last_checked_at": "2026-12-05T04:39:09.157965+00:00",
   "last_served": {
@@ -66724,20 +66759,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T04:48:59.688925+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-05T04:59:00.550157+00:00",
+  "website_active_count": 15,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205001_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
   ],
-  "last_collection_attempt_at": "2026-12-05T04:49:15.121457+00:00",
-  "last_collection_at": "2026-12-05T04:49:15.121457+00:00",
+  "last_collection_attempt_at": "2026-12-05T04:59:17.443573+00:00",
+  "last_collection_at": "2026-12-05T04:59:17.443573+00:00",
   "runner_id": "47466722154",
-  "active_province_count": 13,
+  "active_province_count": 14,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
