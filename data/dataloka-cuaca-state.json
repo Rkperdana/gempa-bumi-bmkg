@@ -25198,44 +25198,25 @@
       "published_at": "2026-12-05T07:15:10",
       "modified_at": "2026-12-05T08:50:30",
       "marker_key": "aec7129ee82431fac392"
-    }
-  },
-  "pending": {
-    "ac2f2dfd4931f08f": {
-      "key": "ac2f2dfd4931f08f",
-      "identifier": "2.49.0.1.360.0.2026.12.05.07.17.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261205001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bengkulu",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:50 WIB di sebagian wilayah Bengkulu, khususnya di AIR NIPIS, PULAU ENGGANO, SELUMA UTARA, TOPOS, ULU MANNA, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 16:00 WIB.",
-      "region": "Bengkulu",
-      "issued": "2026-12-05T13:40:00+07:00",
-      "effective": "2026-12-05T13:50:00+07:00",
-      "expires": "2026-12-05T16:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-05T15:00:00+07:00"
     },
     "49647ce2e26b3e4a": {
-      "key": "49647ce2e26b3e4a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-05T15:44:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Nagrak, Cicurug, Caringin, Kebonpedes, Ciambar, Kabupaten Cianjur: Campaka, Campakamulya, Kabupaten Karawang: Pangkalan, Telukjambe Barat, Kabupaten Bandung Barat: Rongga, Gununghalu, Kota Sukabumi: Citamiang, Warudoyong, Baros, Lembursitu, Cibeureum. Potensi perluasan wilayah: Kabupaten Sukabumi: Cikembar, Cibadak, Parungkuda, Bojonggenteng, Parakansalak, Cidahu, Gunung Guruh, Cicantayan, Cisaat, Kadudampit, Sukabumi, Sukaraja, Cireunghas, Sukalarang, Nyalindung, Gegerbitung, Kabupaten Cianjur: Cianjur, Warungkondang, Cibeber, Cilaku, Bojongpicung, Karangtengah, Mande, Pacet, Cugenang, Cikalongkulon, Sukaresmi, Sukanagara, Takokak, Pagelaran, Gekbrong, Cipanas, Pasirkuda, Kabupaten Bandung: Rancabali, Kabupaten Purwakarta: Babakancikao, Sukasari, Kabupaten Karawang: Karawang Barat, Telukjambe Timur, Ciampel, Klari, Rawamerta, Majalaya, Karawang Timur, Tegalwaru, Purwasari, Kabupaten Bandung Barat: Cipongkor, Sindangkerta, Kota Sukabumi: Gunung Puyuh, Cikole.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-05T15:44:00+07:00",
-      "effective": "2026-12-05T15:55:00+07:00",
+      "fingerprint": "94146d32115a6e20c37017b8f859c8292b6134bce9e0bd56cc66494115561590",
+      "editorial_version": 5,
+      "province_period_key": "70b9a1297336260460cb",
       "expires": "2026-12-05T18:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 13831,
+      "media_id": 11609,
+      "last_wp_digest": "1edff267ef6243a349d10e1a20bb7d86d4cb0b1ea98ff81282bff79d2dccaabc",
+      "yoast_meta_digest": "41bcd59f4819d9791368b19d822fadb74b4a05ccfcad76e449057f29958a1126",
+      "status": "publish",
+      "last_payload_digest": "0dcae0039f21d725f777d38bb44baa70029088cc91de445efe6f2e761971e20e",
+      "link": "https://dataloka.id/berita/13831/peringatan-dini-cuaca-jawa-barat-5-desember-2026-sore/",
+      "published_at": "2026-12-05T08:59:56",
+      "modified_at": "2026-12-05T08:59:56",
+      "marker_key": "70b9a1297336260460cb"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -31053,6 +31034,11 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-05T16:40:00+08:00",
       "reason": "expired"
+    },
+    "ac2f2dfd4931f08f": {
+      "region": "Bengkulu",
+      "expires": "2026-12-05T16:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
@@ -31089,7 +31075,7 @@
     "Sulawesi Selatan": "2026-12-05T07:13:50.401263+00:00",
     "Jakarta": "2026-12-05T08:49:45.032018+00:00",
     "Banten": "2026-12-05T08:14:04.631831+00:00",
-    "Jawa Barat": "2026-12-04T19:28:56.301838+00:00",
+    "Jawa Barat": "2026-12-05T09:00:03.884674+00:00",
     "Maluku Utara": "2026-12-05T08:25:29.803281+00:00",
     "Maluku": "2026-12-04T09:05:11.137567+00:00",
     "Jambi": "2026-12-05T08:24:24.734757+00:00",
@@ -71139,19 +71125,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "70b9a1297336260460cb": {
+      "post_id": 13831,
+      "media_id": 11609,
+      "last_wp_digest": "1edff267ef6243a349d10e1a20bb7d86d4cb0b1ea98ff81282bff79d2dccaabc",
+      "yoast_meta_digest": "41bcd59f4819d9791368b19d822fadb74b4a05ccfcad76e449057f29958a1126",
+      "status": "publish",
+      "last_payload_digest": "0dcae0039f21d725f777d38bb44baa70029088cc91de445efe6f2e761971e20e",
+      "link": "https://dataloka.id/berita/13831/peringatan-dini-cuaca-jawa-barat-5-desember-2026-sore/",
+      "published_at": "2026-12-05T08:59:56",
+      "modified_at": "2026-12-05T08:59:56",
+      "marker_key": "70b9a1297336260460cb",
+      "region": "Jawa Barat",
+      "day": "2026-12-05",
+      "period": "Sore",
+      "latest_key": "49647ce2e26b3e4a",
+      "entries": [
+        {
+          "key": "49647ce2e26b3e4a",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-05T15:44:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Nagrak, Cicurug, Caringin, Kebonpedes, Ciambar, Kabupaten Cianjur: Campaka, Campakamulya, Kabupaten Karawang: Pangkalan, Telukjambe Barat, Kabupaten Bandung Barat: Rongga, Gununghalu, Kota Sukabumi: Citamiang, Warudoyong, Baros, Lembursitu, Cibeureum. Potensi perluasan wilayah: Kabupaten Sukabumi: Cikembar, Cibadak, Parungkuda, Bojonggenteng, Parakansalak, Cidahu, Gunung Guruh, Cicantayan, Cisaat, Kadudampit, Sukabumi, Sukaraja, Cireunghas, Sukalarang, Nyalindung, Gegerbitung, Kabupaten Cianjur: Cianjur, Warungkondang, Cibeber, Cilaku, Bojongpicung, Karangtengah, Mande, Pacet, Cugenang, Cikalongkulon, Sukaresmi, Sukanagara, Takokak, Pagelaran, Gekbrong, Cipanas, Pasirkuda, Kabupaten Bandung: Rancabali, Kabupaten Purwakarta: Babakancikao, Sukasari, Kabupaten Karawang: Karawang Barat, Telukjambe Timur, Ciampel, Klari, Rawamerta, Majalaya, Karawang Timur, Tegalwaru, Purwasari, Kabupaten Bandung Barat: Cipongkor, Sindangkerta, Kota Sukabumi: Gunung Puyuh, Cikole.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-05T15:44:00+07:00",
+          "effective": "2026-12-05T15:55:00+07:00",
+          "expires": "2026-12-05T18:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "70b9a1297336260460cb": [
+    "c2b00c28d7c286e5e60c": [
       {
-        "digest": "1edff267ef6243a349d10e1a20bb7d86d4cb0b1ea98ff81282bff79d2dccaabc",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Barat, Sore (5 Desember 2026)",
+        "digest": "44b6b797d06383c1a88e9edff1fee32c1deb7c6dab0f880b303c56384fa10882",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 5 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 5 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.30 WITA."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -71174,7 +71196,6 @@
   "runner_id": "47493316523",
   "active_province_count": 28,
   "status_updates": {
-    "812ffba03eb0a8ffa94c": "berakhir",
     "c2b00c28d7c286e5e60c": "berakhir",
     "dcf4cc03897dc24d8058": "berakhir",
     "8051768f8d08ef35604a": "berakhir",
@@ -71186,14 +71207,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 253,
+    "created": 254,
     "updated": 345
   },
-  "last_publication_at": "2026-12-05T08:50:35.052825+00:00",
-  "last_publication_post_id": 13749,
-  "last_publish_cycle_at": "2026-12-05T08:50:34.968853+00:00",
+  "last_publication_at": "2026-12-05T09:00:03.884643+00:00",
+  "last_publication_post_id": 13831,
+  "last_publish_cycle_at": "2026-12-05T09:00:04.008593+00:00",
   "last_publish_cycle": {
-    "processed": 5,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
