@@ -23984,7 +23984,42 @@
       "marker_key": "5e9dfcdad01a768db8f3"
     }
   },
-  "pending": {},
+  "pending": {
+    "b80afa60f410d039": {
+      "key": "b80afa60f410d039",
+      "identifier": "2.49.0.1.360.0.2026.12.05.05.53.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 12:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di MAPITARA, NANAET DUABESI, TALIBURA, WAIBLAMA, WAIGETE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:35 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-05T12:05:00+08:00",
+      "effective": "2026-12-05T12:35:00+08:00",
+      "expires": "2026-12-05T15:35:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "ee394ace8b80e6b3": {
+      "key": "ee394ace8b80e6b3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-05T14:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Barat: Ibu, Tabaru, Sahu Timur, Kabupaten Halmahera Selatan: Obi, Kabupaten Kepulauan Sula: Mangoli Barat, Mangoli Selatan, Mangoli Utara, Kabupaten Halmahera Timur: Wasile Selatan, Kabupaten Pulau Morotai: Morotai Selatan Barat, Kabupaten Pulau Taliabu: Taliabu Utara, Taliabu Selatan, Kota Tidore Kepulauan: Oba Tengah. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo, Loloda, Sahu, Jailolo Selatan, Ibu Selatan, Kabupaten Halmahera Tengah: Weda Utara, Weda Tengah, Kabupaten Halmahera Utara: Kao, Malifut, Tobelo Tengah, Tobelo Barat, Kao Utara, Kao Barat, Kao Teluk, Kabupaten Halmahera Selatan: Obi Selatan, Bacan Selatan, Bacan Timur Selatan, Obi Barat, Kabupaten Kepulauan Sula: Mangoli Tengah, Kabupaten Halmahera Timur: Wasile, Wasile Tengah, Wasile Timur, Kota Maba, Kabupaten Pulau Morotai: Morotai Selatan, Kabupaten Pulau Taliabu: Taliabu Barat, Taliabu Barat Laut, Lede, Taliabu Timur, Taliabu Timur Selatan, Tabona, Kota Ternate: Moti, Kota Tidore Kepulauan: Oba Utara.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-05T14:30:00+09:00",
+      "effective": "2026-12-05T15:00:00+09:00",
+      "expires": "2026-12-05T17:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-05T15:00:00+09:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29724,7 +29759,11 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
+  ],
   "last_checked_at": "2026-12-05T05:59:23.383137+00:00",
   "last_served": {
     "Bali": "2026-12-05T05:30:15.045120+00:00",
@@ -67782,14 +67821,27 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T05:59:02.004185+00:00",
-  "website_active_count": 18,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T05:59:23.383137+00:00",
-  "last_collection_at": "2026-12-05T05:59:23.383137+00:00",
+  "website_checked_at": "2026-12-05T06:09:00.609087+00:00",
+  "website_active_count": 17,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
+  ],
+  "last_collection_attempt_at": "2026-12-05T06:09:20.059881+00:00",
+  "last_collection_at": "2026-12-05T06:09:20.059881+00:00",
   "runner_id": "47466722154",
-  "active_province_count": 19,
-  "status_updates": {},
+  "active_province_count": 17,
+  "status_updates": {
+    "3c94083e0c53106f69d9": "berakhir",
+    "07e4b19e3e8b32dd1de7": "berakhir",
+    "c2b00c28d7c286e5e60c": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 216,
