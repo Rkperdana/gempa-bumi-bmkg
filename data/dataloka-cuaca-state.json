@@ -27198,27 +27198,25 @@
       "published_at": "2026-12-05T11:15:23",
       "modified_at": "2026-12-05T18:04:09",
       "marker_key": "632ff5776fc694890547"
-    }
-  },
-  "pending": {
+    },
     "cac6465636de6d5c": {
-      "key": "cac6465636de6d5c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-06T00:39:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jambi",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muaro Jambi: Bahar Selatan, Kabupaten Tebo: Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Bangko, Tabir, Tabir Ulu, Tabir Selatan, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Tabir Ilir, Tabir Timur, Renah Pamenang, Margo Tabir, Tabir Lintas, Kabupaten Sarolangun: Pauh, Mandiangin, Air Hitam, Kabupaten Batanghari: Muara Tembesi, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Sungai Bahar, Bahar Utara, Kabupaten Bungo: Pelepat Ilir.",
-      "region": "Jambi",
-      "issued": "2026-12-06T00:39:00+07:00",
-      "effective": "2026-12-06T01:09:00+07:00",
+      "fingerprint": "42e043bdcd307564ab7b2e0e720a5003b4ba03d52235098428f9238f11861056",
+      "editorial_version": 5,
+      "province_period_key": "b308e7e5bf5531ad3075",
       "expires": "2026-12-06T04:15:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 13905,
+      "media_id": 11584,
+      "last_wp_digest": "12a1b198c7bee3f01ab8838c1312e5809b3b48dda438d979bed3f8694f958bda",
+      "yoast_meta_digest": "43593d12d6ee5f354d1bd15caa148f4ed68b62cb8b58e151b66dda4f0f5fb18b",
+      "status": "publish",
+      "last_payload_digest": "5951f3f8fc91ed0e98385e3d345e17c2f6585f4b2e0bae1b189430967dcf6213",
+      "link": "https://dataloka.id/berita/13905/peringatan-dini-cuaca-jambi-5-desember-2026-malam/",
+      "published_at": "2026-12-05T11:10:35",
+      "modified_at": "2026-12-05T18:14:04",
+      "marker_key": "b308e7e5bf5531ad3075"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33443,7 +33441,7 @@
     "Jawa Barat": "2026-12-05T13:36:37.246375+00:00",
     "Maluku Utara": "2026-12-05T14:13:12.520107+00:00",
     "Maluku": "2026-12-04T09:05:11.137567+00:00",
-    "Jambi": "2026-12-05T13:43:53.965099+00:00",
+    "Jambi": "2026-12-05T18:14:10.771908+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-05T13:03:39.532509+00:00",
     "Papua Selatan": "2026-12-04T09:06:03.340738+00:00",
@@ -75089,18 +75087,18 @@
     "b308e7e5bf5531ad3075": {
       "post_id": 13905,
       "media_id": 11584,
-      "last_wp_digest": "65f9eca4fe23229dc4243bd383c2a7b1126fa70f5192c6b44e3cc45788974925",
-      "yoast_meta_digest": "b20db27c155a545a314710b08ee3927631c6d68cfd8ff95e2a480c5504bab13e",
+      "last_wp_digest": "12a1b198c7bee3f01ab8838c1312e5809b3b48dda438d979bed3f8694f958bda",
+      "yoast_meta_digest": "43593d12d6ee5f354d1bd15caa148f4ed68b62cb8b58e151b66dda4f0f5fb18b",
       "status": "publish",
-      "last_payload_digest": "5f623f57b88feb7dd4f4344cd525aafda3ea633f974fd1fd1c00a7dad2b8b937",
+      "last_payload_digest": "5951f3f8fc91ed0e98385e3d345e17c2f6585f4b2e0bae1b189430967dcf6213",
       "link": "https://dataloka.id/berita/13905/peringatan-dini-cuaca-jambi-5-desember-2026-malam/",
       "published_at": "2026-12-05T11:10:35",
-      "modified_at": "2026-12-05T17:02:58",
+      "modified_at": "2026-12-05T18:14:04",
       "marker_key": "b308e7e5bf5531ad3075",
       "region": "Jambi",
       "day": "2026-12-05",
       "period": "Malam",
-      "latest_key": "0b6779dcb5828e78",
+      "latest_key": "cac6465636de6d5c",
       "entries": [
         {
           "key": "d21ec2eb28908d0d",
@@ -75136,10 +75134,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "cac6465636de6d5c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-06T00:39:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jambi",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muaro Jambi: Bahar Selatan, Kabupaten Tebo: Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Bangko, Tabir, Tabir Ulu, Tabir Selatan, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Tabir Ilir, Tabir Timur, Renah Pamenang, Margo Tabir, Tabir Lintas, Kabupaten Sarolangun: Pauh, Mandiangin, Air Hitam, Kabupaten Batanghari: Muara Tembesi, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Sungai Bahar, Bahar Utara, Kabupaten Bungo: Pelepat Ilir.",
+          "region": "Jambi",
+          "issued": "2026-12-06T00:39:00+07:00",
+          "effective": "2026-12-06T01:09:00+07:00",
+          "expires": "2026-12-06T04:15:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "518f26b3ffce78f5e02a": {
       "post_id": 13907,
@@ -76199,20 +76213,7 @@
       "expiry_noted": "berakhir"
     }
   },
-  "draft_intents": {
-    "b308e7e5bf5531ad3075": [
-      {
-        "digest": "12a1b198c7bee3f01ab8838c1312e5809b3b48dda438d979bed3f8694f958bda",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Malam (5 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.15 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T18:13:31.001942+00:00",
   "website_active_count": 11,
   "source_errors": [
@@ -76226,11 +76227,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
-    "updated": 443
+    "updated": 444
   },
-  "last_publication_at": "2026-12-05T18:04:12.948504+00:00",
-  "last_publication_post_id": 13918,
-  "last_publish_cycle_at": "2026-12-05T18:04:13.105057+00:00",
+  "last_publication_at": "2026-12-05T18:14:10.771884+00:00",
+  "last_publication_post_id": 13905,
+  "last_publish_cycle_at": "2026-12-05T18:14:10.920911+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
