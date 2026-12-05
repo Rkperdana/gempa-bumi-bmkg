@@ -25200,7 +25200,42 @@
       "marker_key": "aec7129ee82431fac392"
     }
   },
-  "pending": {},
+  "pending": {
+    "ac2f2dfd4931f08f": {
+      "key": "ac2f2dfd4931f08f",
+      "identifier": "2.49.0.1.360.0.2026.12.05.07.17.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261205001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bengkulu",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:50 WIB di sebagian wilayah Bengkulu, khususnya di AIR NIPIS, PULAU ENGGANO, SELUMA UTARA, TOPOS, ULU MANNA, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 16:00 WIB.",
+      "region": "Bengkulu",
+      "issued": "2026-12-05T13:40:00+07:00",
+      "effective": "2026-12-05T13:50:00+07:00",
+      "expires": "2026-12-05T16:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T15:00:00+07:00"
+    },
+    "49647ce2e26b3e4a": {
+      "key": "49647ce2e26b3e4a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-05T15:44:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Nagrak, Cicurug, Caringin, Kebonpedes, Ciambar, Kabupaten Cianjur: Campaka, Campakamulya, Kabupaten Karawang: Pangkalan, Telukjambe Barat, Kabupaten Bandung Barat: Rongga, Gununghalu, Kota Sukabumi: Citamiang, Warudoyong, Baros, Lembursitu, Cibeureum. Potensi perluasan wilayah: Kabupaten Sukabumi: Cikembar, Cibadak, Parungkuda, Bojonggenteng, Parakansalak, Cidahu, Gunung Guruh, Cicantayan, Cisaat, Kadudampit, Sukabumi, Sukaraja, Cireunghas, Sukalarang, Nyalindung, Gegerbitung, Kabupaten Cianjur: Cianjur, Warungkondang, Cibeber, Cilaku, Bojongpicung, Karangtengah, Mande, Pacet, Cugenang, Cikalongkulon, Sukaresmi, Sukanagara, Takokak, Pagelaran, Gekbrong, Cipanas, Pasirkuda, Kabupaten Bandung: Rancabali, Kabupaten Purwakarta: Babakancikao, Sukasari, Kabupaten Karawang: Karawang Barat, Telukjambe Timur, Ciampel, Klari, Rawamerta, Majalaya, Karawang Timur, Tegalwaru, Purwasari, Kabupaten Bandung Barat: Cipongkor, Sindangkerta, Kota Sukabumi: Gunung Puyuh, Cikole.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-05T15:44:00+07:00",
+      "effective": "2026-12-05T15:55:00+07:00",
+      "expires": "2026-12-05T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -71107,7 +71142,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T08:48:36.615714+00:00",
+  "website_checked_at": "2026-12-05T08:58:36.930102+00:00",
   "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205003_alert.xml",
@@ -71121,10 +71156,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T08:49:05.544367+00:00",
-  "last_collection_at": "2026-12-05T08:49:05.544367+00:00",
+  "last_collection_attempt_at": "2026-12-05T08:59:05.859725+00:00",
+  "last_collection_at": "2026-12-05T08:59:05.859725+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 27,
+  "active_province_count": 28,
   "status_updates": {
     "812ffba03eb0a8ffa94c": "berakhir",
     "c2b00c28d7c286e5e60c": "berakhir",
