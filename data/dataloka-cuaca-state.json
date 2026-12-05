@@ -27457,6 +27457,40 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "edition_at": "2026-12-06T06:00:00+08:00"
+    },
+    "b9463eab8aa0741d": {
+      "key": "b9463eab8aa0741d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-06T05:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Selatan: Raja Basa, Kabupaten Tanggamus: Limau. Potensi perluasan wilayah: Kabupaten Lampung Selatan: Kalianda, Penengahan, Ketapang, Bakauheni, Kabupaten Tulang Bawang: Rawa Jitu Timur, Dente Teladas, Kabupaten Tanggamus: Kota Agung, Cukuh Balak, Pematang Sawa, Klumbayan, Kota Agung Timur, Gisting, Kabupaten Pesawaran: Punduh Pidada, Kabupaten Mesuji: Mesuji, Mesuji Timur, Rawa Jitu Utara, Kabupaten Pesisir Barat: Bengkunat Belimbing.",
+      "region": "Lampung",
+      "issued": "2026-12-06T05:00:00+07:00",
+      "effective": "2026-12-06T05:30:00+07:00",
+      "expires": "2026-12-06T07:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "5d548c0ef6692b27": {
+      "key": "5d548c0ef6692b27",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-06T04:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Tambak. Potensi perluasan wilayah: Kabupaten Gresik: Sangkapura.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-06T04:20:00+07:00",
+      "effective": "2026-12-06T05:20:00+07:00",
+      "expires": "2026-12-06T08:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -33708,11 +33742,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205007_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_checked_at": "2026-12-05T22:04:16.021759+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-05T22:34:16.356733+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T21:14:04.749782+00:00",
@@ -76884,16 +76915,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T22:24:05.786708+00:00",
-  "website_active_count": 7,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205007_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_collection_attempt_at": "2026-12-05T22:24:15.260840+00:00",
-  "last_collection_at": "2026-12-05T22:24:15.260840+00:00",
+  "website_checked_at": "2026-12-05T22:34:05.517480+00:00",
+  "website_active_count": 8,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-05T22:34:16.356733+00:00",
+  "last_collection_at": "2026-12-05T22:34:16.356733+00:00",
   "runner_id": "47573749773",
-  "active_province_count": 7,
+  "active_province_count": 9,
   "status_updates": {},
   "publish_failures": 1,
   "publication_totals": {
