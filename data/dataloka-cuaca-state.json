@@ -26622,25 +26622,25 @@
       "published_at": "2026-12-05T11:21:20",
       "modified_at": "2026-12-05T13:38:08",
       "marker_key": "b64f1136b9a6e9a4fea0"
+    },
+    "5a32f3b802b68776": {
+      "fingerprint": "8384e1f6936b610b110a16ffe6aac2f3f6c71ceacce5452fb696378cb052e82e",
+      "editorial_version": 5,
+      "province_period_key": "2e0e8678d5a57d8769b4",
+      "expires": "2026-12-05T23:15:00+09:00",
+      "post_id": 13834,
+      "media_id": 11584,
+      "last_wp_digest": "9a41d8fbbbbc248fa26c8413fdc4a175950525d6404b497751f1a0a59200040b",
+      "yoast_meta_digest": "e15d5f527742546ac8f23d91daa088d13410de6421ed962072226f3175490988",
+      "status": "publish",
+      "last_payload_digest": "b084792dc4448b92f0050145ef753a18b3d3aa6927ac7602062fd28c98873535",
+      "link": "https://dataloka.id/berita/13834/peringatan-dini-cuaca-maluku-utara-5-desember-2026-malam/",
+      "published_at": "2026-12-05T09:10:00",
+      "modified_at": "2026-12-05T13:43:04",
+      "marker_key": "2e0e8678d5a57d8769b4"
     }
   },
   "pending": {
-    "5a32f3b802b68776": {
-      "key": "5a32f3b802b68776",
-      "identifier": "2.49.0.1.360.0.2026.12.05.11.82.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 21:15 WIT di sebagian wilayah Maluku Utara, khususnya di JAILOLO, JAILOLO SELATAN, MALIFUT, OBA UTARA, PATANI TIMUR, PULAU GEBE, TALIABU BARAT LAUT, TIDORE UTARA, WEDA TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 23:15 WIT.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-05T20:42:00+09:00",
-      "effective": "2026-12-05T21:15:00+09:00",
-      "expires": "2026-12-05T23:15:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "0b6779dcb5828e78": {
       "key": "0b6779dcb5828e78",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-05T20:10:00+07:00",
@@ -32723,7 +32723,7 @@
     "Jakarta": "2026-12-05T13:33:50.975651+00:00",
     "Banten": "2026-12-05T12:10:25.836455+00:00",
     "Jawa Barat": "2026-12-05T13:36:37.246375+00:00",
-    "Maluku Utara": "2026-12-05T12:23:00.500422+00:00",
+    "Maluku Utara": "2026-12-05T13:43:08.701865+00:00",
     "Maluku": "2026-12-04T09:05:11.137567+00:00",
     "Jambi": "2026-12-05T11:10:39.989604+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
@@ -73238,18 +73238,18 @@
     "2e0e8678d5a57d8769b4": {
       "post_id": 13834,
       "media_id": 11584,
-      "last_wp_digest": "b57a4879c157a7bb4d1c05996d6fd6db57777905e197599ef8a95722f6565713",
+      "last_wp_digest": "9a41d8fbbbbc248fa26c8413fdc4a175950525d6404b497751f1a0a59200040b",
       "yoast_meta_digest": "e15d5f527742546ac8f23d91daa088d13410de6421ed962072226f3175490988",
       "status": "publish",
-      "last_payload_digest": "b620643619f726f3589978c37fd0df6d2a37f9a3372d472f8be28a53eec4dbde",
+      "last_payload_digest": "b084792dc4448b92f0050145ef753a18b3d3aa6927ac7602062fd28c98873535",
       "link": "https://dataloka.id/berita/13834/peringatan-dini-cuaca-maluku-utara-5-desember-2026-malam/",
       "published_at": "2026-12-05T09:10:00",
-      "modified_at": "2026-12-05T12:22:55",
+      "modified_at": "2026-12-05T13:43:04",
       "marker_key": "2e0e8678d5a57d8769b4",
       "region": "Maluku Utara",
       "day": "2026-12-05",
       "period": "Malam",
-      "latest_key": "fb1d8345f0ec906f",
+      "latest_key": "5a32f3b802b68776",
       "entries": [
         {
           "key": "8ee00473a27af4c8",
@@ -73297,6 +73297,22 @@
           "issued": "2026-12-05T19:16:00+09:00",
           "effective": "2026-12-05T19:50:00+09:00",
           "expires": "2026-12-05T21:50:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "5a32f3b802b68776",
+          "identifier": "2.49.0.1.360.0.2026.12.05.11.82.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 21:15 WIT di sebagian wilayah Maluku Utara, khususnya di JAILOLO, JAILOLO SELATAN, MALIFUT, OBA UTARA, PATANI TIMUR, PULAU GEBE, TALIABU BARAT LAUT, TIDORE UTARA, WEDA TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 23:15 WIT.",
+          "region": "Maluku Utara",
+          "issued": "2026-12-05T20:42:00+09:00",
+          "effective": "2026-12-05T21:15:00+09:00",
+          "expires": "2026-12-05T23:15:00+09:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -74853,16 +74869,16 @@
     }
   },
   "draft_intents": {
-    "2e0e8678d5a57d8769b4": [
+    "743d01becc2366d30442": [
       {
-        "digest": "9a41d8fbbbbc248fa26c8413fdc4a175950525d6404b497751f1a0a59200040b",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku Utara, Malam (5 Desember 2026)",
+        "digest": "5e75edc484b734942353fe8c400f96017352e3cd0613af28331d16bee8492b92",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.15 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 5 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.30 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -74916,10 +74932,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
-    "updated": 407
+    "updated": 408
   },
-  "last_publication_at": "2026-12-05T13:38:22.442367+00:00",
-  "last_publication_post_id": 13913,
+  "last_publication_at": "2026-12-05T13:43:08.701840+00:00",
+  "last_publication_post_id": 13834,
   "last_publish_cycle_at": "2026-12-05T13:38:22.364144+00:00",
   "last_publish_cycle": {
     "processed": 7,
