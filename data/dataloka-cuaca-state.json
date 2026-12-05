@@ -24094,44 +24094,25 @@
       "published_at": "2026-12-05T06:30:21",
       "modified_at": "2026-12-05T06:30:21",
       "marker_key": "dcf4cc03897dc24d8058"
-    }
-  },
-  "pending": {
-    "74f6624449a2f712": {
-      "key": "74f6624449a2f712",
-      "identifier": "2.49.0.1.360.0.2026.12.05.05.21.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261205002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 12:00 WIB di sebagian wilayah Kep. Riau, khususnya di BULANG, GALANG, GUNUNG KIJANG, SEI BEDUK, TOAPAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 13:30 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-05T11:50:00+07:00",
-      "effective": "2026-12-05T12:00:00+07:00",
-      "expires": "2026-12-05T13:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-05T12:00:00+07:00"
     },
     "dc0d29c8e0e0121b": {
-      "key": "dc0d29c8e0e0121b",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-05T13:10:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jepara: Mayong, Batealit, Bangsri, Kembang, Kabupaten Batang: Wonotunggal, Bandar, Blado, Reban, Limpung, Subah, Warungasem, Pecalungan, Kabupaten Pekalongan: Talun, Doro. Potensi perluasan wilayah: Kabupaten Banjarnegara: Pejawaran, Batur, Wanayasa, Kalibening, Pandanarum, Kabupaten Blora: Jiken, Bogorejo, Kabupaten Rembang: Sale, Sarang, Sedan, Kragan, Kabupaten Kudus: Gebog, Kabupaten Jepara: Kedung, Pecangaan, Welahan, Jepara, Mlonggo, Keling, Tahunan, Nalumsari, Kalinyamatan, Pakis Aji, Kabupaten Batang: Bawang, Tersono, Tulis, Batang, Kandeman, Banyuputih, Kabupaten Pekalongan: Kandangserang, Paninggaran, Lebakbarang, Petungkriyono, Karanganyar, Kajen, Wonopringgo, Kedungwuni, Buaran, Karangdadap, Kota Pekalongan: Pekalongan Barat, Pekalongan Timur, Pekalongan Selatan.",
-      "region": "Jawa Tengah",
-      "issued": "2026-12-05T13:10:00+07:00",
-      "effective": "2026-12-05T13:20:00+07:00",
+      "fingerprint": "34761adbe1ff957c8ee3d1723e84698be751bf3a138b82ca7267b76649cc776c",
+      "editorial_version": 5,
+      "province_period_key": "7e702697ab3c382aee4b",
       "expires": "2026-12-05T15:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 13717,
+      "media_id": 11578,
+      "last_wp_digest": "35097a91fa8b8219ade375b1acc8227cbedd0e4181bcd042044f379b35435a44",
+      "yoast_meta_digest": "7fb43adc7705bb5659b5a1860b3ef18f99aec4ceba35428c9a994b307c442995",
+      "status": "publish",
+      "last_payload_digest": "d8026c075fce247f07f061d2b00683f53c1d9d58b406bc36b2842cb3df91308b",
+      "link": "https://dataloka.id/berita/13717/peringatan-dini-cuaca-jawa-tengah-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:31:09",
+      "modified_at": "2026-12-05T06:31:09",
+      "marker_key": "7e702697ab3c382aee4b"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29869,6 +29850,11 @@
       "region": "Riau",
       "expires": "2026-12-05T12:30:00+07:00",
       "reason": "expired"
+    },
+    "74f6624449a2f712": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-05T13:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
@@ -29891,7 +29877,7 @@
     "Nusa Tenggara Barat": "2026-12-05T05:41:47.276091+00:00",
     "Kalimantan Tengah": "2026-12-05T05:31:13.518753+00:00",
     "Sulawesi Utara": "2026-12-05T04:45:25.719905+00:00",
-    "Jawa Tengah": "2026-12-04T15:27:26.615241+00:00",
+    "Jawa Tengah": "2026-12-05T06:31:13.626458+00:00",
     "Kalimantan Selatan": "2026-12-05T05:21:09.367264+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-05T06:30:26.738487+00:00",
@@ -68104,22 +68090,45 @@
         }
       ],
       "editorial_version": 5
+    },
+    "7e702697ab3c382aee4b": {
+      "post_id": 13717,
+      "media_id": 11578,
+      "last_wp_digest": "35097a91fa8b8219ade375b1acc8227cbedd0e4181bcd042044f379b35435a44",
+      "yoast_meta_digest": "7fb43adc7705bb5659b5a1860b3ef18f99aec4ceba35428c9a994b307c442995",
+      "status": "publish",
+      "last_payload_digest": "d8026c075fce247f07f061d2b00683f53c1d9d58b406bc36b2842cb3df91308b",
+      "link": "https://dataloka.id/berita/13717/peringatan-dini-cuaca-jawa-tengah-5-desember-2026-siang/",
+      "published_at": "2026-12-05T06:31:09",
+      "modified_at": "2026-12-05T06:31:09",
+      "marker_key": "7e702697ab3c382aee4b",
+      "region": "Jawa Tengah",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "dc0d29c8e0e0121b",
+      "entries": [
+        {
+          "key": "dc0d29c8e0e0121b",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-05T13:10:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jepara: Mayong, Batealit, Bangsri, Kembang, Kabupaten Batang: Wonotunggal, Bandar, Blado, Reban, Limpung, Subah, Warungasem, Pecalungan, Kabupaten Pekalongan: Talun, Doro. Potensi perluasan wilayah: Kabupaten Banjarnegara: Pejawaran, Batur, Wanayasa, Kalibening, Pandanarum, Kabupaten Blora: Jiken, Bogorejo, Kabupaten Rembang: Sale, Sarang, Sedan, Kragan, Kabupaten Kudus: Gebog, Kabupaten Jepara: Kedung, Pecangaan, Welahan, Jepara, Mlonggo, Keling, Tahunan, Nalumsari, Kalinyamatan, Pakis Aji, Kabupaten Batang: Bawang, Tersono, Tulis, Batang, Kandeman, Banyuputih, Kabupaten Pekalongan: Kandangserang, Paninggaran, Lebakbarang, Petungkriyono, Karanganyar, Kajen, Wonopringgo, Kedungwuni, Buaran, Karangdadap, Kota Pekalongan: Pekalongan Barat, Pekalongan Timur, Pekalongan Selatan.",
+          "region": "Jawa Tengah",
+          "issued": "2026-12-05T13:10:00+07:00",
+          "effective": "2026-12-05T13:20:00+07:00",
+          "expires": "2026-12-05T15:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "7e702697ab3c382aee4b": [
-      {
-        "digest": "35097a91fa8b8219ade375b1acc8227cbedd0e4181bcd042044f379b35435a44",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Tengah, Siang (5 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Tengah 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.30 WIB."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T06:28:58.510256+00:00",
   "website_active_count": 21,
   "source_errors": [
@@ -68134,14 +68143,14 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 219,
+    "created": 220,
     "updated": 310
   },
-  "last_publication_at": "2026-12-05T06:30:26.738464+00:00",
-  "last_publication_post_id": 13715,
-  "last_publish_cycle_at": "2026-12-05T06:21:23.092741+00:00",
+  "last_publication_at": "2026-12-05T06:31:13.626431+00:00",
+  "last_publication_post_id": 13717,
+  "last_publish_cycle_at": "2026-12-05T06:31:13.753099+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
