@@ -27152,7 +27152,25 @@
       "marker_key": "877d42ee16f389ff9209"
     }
   },
-  "pending": {},
+  "pending": {
+    "2a4ee5451672e53e": {
+      "key": "2a4ee5451672e53e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T02:38:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Barat, Kemtuk, Kemtuk Gresi, Kaureh, Ebungfao, Waibu, Airu, Kabupaten Sarmi: Tor Atas, Kabupaten Keerom: Skanto, Kabupaten Mamberamo Raya: Mamberamo Tengah. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani Timur, Depapre, Nimboran, Nimbokrang, Unurum Guay, Demta, Nambluong, Yapsi, Raveni Rara, Gresi Selatan, Yokari, Kabupaten Sarmi: Apawer Hulu, Sarmi Selatan, Sarmi Timur, Kabupaten Keerom: Arso, Senggi, Arso Barat, Kota Jayapura: Jayapura Utara, Jayapura Selatan, Abepura, Muara Tami, Heram.",
+      "region": "Papua",
+      "issued": "2026-12-06T02:38:00+09:00",
+      "effective": "2026-12-06T02:40:00+09:00",
+      "expires": "2026-12-06T04:40:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33338,7 +33356,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T17:33:42.536739+00:00",
+  "last_checked_at": "2026-12-05T17:43:45.333942+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -76079,16 +76097,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T17:33:31.198583+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-05T17:43:33.973731+00:00",
+  "website_active_count": 10,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261205007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205009_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T17:33:42.536739+00:00",
-  "last_collection_at": "2026-12-05T17:33:42.536739+00:00",
+  "last_collection_attempt_at": "2026-12-05T17:43:45.333942+00:00",
+  "last_collection_at": "2026-12-05T17:43:45.333942+00:00",
   "runner_id": "47545541885",
-  "active_province_count": 9,
+  "active_province_count": 10,
   "status_updates": {
     "5c187abdafd59c45823f": "berakhir"
   },
