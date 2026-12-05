@@ -25454,6 +25454,22 @@
       "published_at": "2026-12-05T10:09:49",
       "modified_at": "2026-12-05T10:09:49",
       "marker_key": "3d03dcd7d066379fb151"
+    },
+    "b951c12c92d655b6": {
+      "fingerprint": "9b5d772fe4c991f4ce5d743a073f71a6b4ffb3add1b39ce4f7dc984bf932bd0a",
+      "editorial_version": 5,
+      "province_period_key": "5e17fd86a5357456c5fe",
+      "expires": "2026-12-05T18:40:00+08:00",
+      "post_id": 13864,
+      "media_id": 11584,
+      "last_wp_digest": "4a81ecf8323b29cb9e55f2441dfbd02f88d0f2781aa7257d315397556a91065d",
+      "yoast_meta_digest": "83747d2adebc4516f3cafc3ab9ec70d1571d64679294fd9ae2e3038f23d8a985",
+      "status": "publish",
+      "last_payload_digest": "f26891eae1e60d83ead4c0a113bf235c53fac6c816b19386097b8c790a93ba7d",
+      "link": "https://dataloka.id/berita/13864/peringatan-dini-cuaca-kalimantan-utara-5-desember-2026-malam/",
+      "published_at": "2026-12-05T10:10:31",
+      "modified_at": "2026-12-05T10:10:31",
+      "marker_key": "5e17fd86a5357456c5fe"
     }
   },
   "pending": {
@@ -25557,24 +25573,6 @@
       "region": "Sulawesi Selatan",
       "issued": "2026-12-05T16:20:00+08:00",
       "effective": "2026-12-05T16:40:00+08:00",
-      "expires": "2026-12-05T18:40:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-05T18:00:00+08:00"
-    },
-    "b951c12c92d655b6": {
-      "key": "b951c12c92d655b6",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-05T16:08:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Selor, Peso, Kabupaten Malinau: Bahau Hulu, Malinau Selatan Hulu, Sungai Tubu, Kabupaten Nunukan: Krayan, Krayan Timur. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Barat, Peso Hilir, Kabupaten Malinau: Pujungan, Kayan Hilir.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-05T16:08:00+08:00",
-      "effective": "2026-12-05T16:20:00+08:00",
       "expires": "2026-12-05T18:40:00+08:00",
       "severity": null,
       "urgency": null,
@@ -31507,7 +31505,7 @@
     "Sumatera Utara": "2026-12-05T08:23:37.370448+00:00",
     "Kep. Riau": "2026-12-05T05:02:55.395884+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
-    "Kalimantan Utara": "2026-12-05T08:30:23.543677+00:00",
+    "Kalimantan Utara": "2026-12-05T10:10:36.255868+00:00",
     "Bengkulu": "2026-12-05T09:10:46.162097+00:00",
     "Sumatera Barat": "2026-12-05T09:39:28.235298+00:00",
     "Jawa Timur": "2026-12-05T09:51:14.816665+00:00",
@@ -71921,19 +71919,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5e17fd86a5357456c5fe": {
+      "post_id": 13864,
+      "media_id": 11584,
+      "last_wp_digest": "4a81ecf8323b29cb9e55f2441dfbd02f88d0f2781aa7257d315397556a91065d",
+      "yoast_meta_digest": "83747d2adebc4516f3cafc3ab9ec70d1571d64679294fd9ae2e3038f23d8a985",
+      "status": "publish",
+      "last_payload_digest": "f26891eae1e60d83ead4c0a113bf235c53fac6c816b19386097b8c790a93ba7d",
+      "link": "https://dataloka.id/berita/13864/peringatan-dini-cuaca-kalimantan-utara-5-desember-2026-malam/",
+      "published_at": "2026-12-05T10:10:31",
+      "modified_at": "2026-12-05T10:10:31",
+      "marker_key": "5e17fd86a5357456c5fe",
+      "region": "Kalimantan Utara",
+      "day": "2026-12-05",
+      "period": "Malam",
+      "latest_key": "b951c12c92d655b6",
+      "entries": [
+        {
+          "key": "b951c12c92d655b6",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-05T16:08:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Selor, Peso, Kabupaten Malinau: Bahau Hulu, Malinau Selatan Hulu, Sungai Tubu, Kabupaten Nunukan: Krayan, Krayan Timur. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Barat, Peso Hilir, Kabupaten Malinau: Pujungan, Kayan Hilir.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-05T16:08:00+08:00",
+          "effective": "2026-12-05T16:20:00+08:00",
+          "expires": "2026-12-05T18:40:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-05T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5e17fd86a5357456c5fe": [
+    "5a3ca6d9c09c2c3884e5": [
       {
-        "digest": "4a81ecf8323b29cb9e55f2441dfbd02f88d0f2781aa7257d315397556a91065d",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (5 Desember 2026)",
+        "digest": "bb5d9c7ca6e2ba48f38b0b51b4a5b0bff5632286fa1a5459652820c6a7d73195",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.40 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 5 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.40 WITA."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -71990,11 +72025,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 256,
+    "created": 257,
     "updated": 358
   },
-  "last_publication_at": "2026-12-05T10:09:54.384756+00:00",
-  "last_publication_post_id": 13862,
+  "last_publication_at": "2026-12-05T10:10:36.255841+00:00",
+  "last_publication_post_id": 13864,
   "last_publish_cycle_at": "2026-12-05T09:59:03.167443+00:00",
   "last_publish_cycle": {
     "processed": 0,
