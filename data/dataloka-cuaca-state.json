@@ -26912,7 +26912,25 @@
       "marker_key": "2ac0a334195b567aad5d"
     }
   },
-  "pending": {},
+  "pending": {
+    "5ec23cdb1e9d19c4": {
+      "key": "5ec23cdb1e9d19c4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-05T22:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Kamang Baru, Lubuak Tarok, Koto Vii, Sumpur Kudus, Kabupaten Tanah Datar: Lintau Buo, Sungayang, Lintau Buo Utara, Kabupaten Lima Puluh Kota: Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Kapur Ix, Lareh Sago Halaban, Situjuah Limo Nagari, Mungka, Bukik Barisan, Akabiluru, Kabupaten Pasaman: Mapat Tunggul Selatan, Kabupaten Dharmasraya: Koto Baru, Pulau Punjung, Sitiung, Sembilan Koto, Koto Besar, Kabupaten Solok Selatan: Sangir Batang Hari, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Lembah Gumanti, Payung Sekaki, Lembang Jaya, Gunung Talang, Bukit Sundi, Ix Koto Sungai Lasi, Kubung, X Koto Singkarak, X Koto Diatas, Junjung Sirih, Hiliran Gumanti, Tigo Lurah, Kabupaten Sijunjung: Kupitan, Kabupaten Tanah Datar: X Koto, Batipuh, Rambatan, Lima Kaum, Tanjung Emas, Sungai Tarab, Pariangan, Salimpauang, Padang Ganting, Tanjuang Baru, Batipuah Selatan, Kabupaten Agam: Matur, Iv Koto, Banuhampu, Ampek Angkek, Baso, Tilatang Kamang, Palupuh, Pelembayan, Sungai Pua, Candung, Kamang Magek, Kabupaten Lima Puluh Kota: Suliki, Gunuang Omeh, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Panti, Mapat Tunggul, Tigo Nagari, Rao, Simpang Alahan Mati, Padang Gelugur, Rao Utara, Rao Selatan, Kabupaten Solok Selatan: Koto Parik Gadang Diateh, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Sawahlunto: Lembah Segar, Barangin, Silungkang, Talawi, Kota Padang Panjang: Padang Panjang Timur, Padang Panjang Barat, Kota Bukittinggi: Guguak Panjang, Mandiangin K. Selayan, Aur Birugo Tigo Baleh.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-05T22:15:00+07:00",
+      "effective": "2026-12-05T22:30:00+07:00",
+      "expires": "2026-12-06T00:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32995,10 +33013,25 @@
       "region": "Gorontalo",
       "expires": "2026-12-05T23:10:00+08:00",
       "reason": "expired"
+    },
+    "2b21ad6ff33aa7ee": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-05T23:30:00+08:00",
+      "reason": "expired"
+    },
+    "c76b9e8f540a63ff": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-05T22:30:00+07:00",
+      "reason": "expired"
+    },
+    "af9c2ea0fe3176d0": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-05T23:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T15:22:25.808322+00:00",
+  "last_checked_at": "2026-12-05T15:32:25.135397+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T13:37:31.155809+00:00",
@@ -75474,16 +75507,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T15:22:06.741988+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-05T15:32:07.219726+00:00",
+  "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T15:22:25.808322+00:00",
-  "last_collection_at": "2026-12-05T15:22:25.808322+00:00",
+  "last_collection_attempt_at": "2026-12-05T15:32:25.135397+00:00",
+  "last_collection_at": "2026-12-05T15:32:25.135397+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 18,
+  "active_province_count": 15,
   "status_updates": {
     "8abfb5c7e1c90588c212": "berakhir",
     "d138a2de262645b37c07": "berakhir",
@@ -75495,7 +75528,10 @@
     "ea3509a75ad137d6c0f0": "berakhir",
     "3d03dcd7d066379fb151": "berakhir",
     "400172dee7ea27bd5a7b": "berakhir",
-    "bca01d9b498c87e07453": "berakhir"
+    "bca01d9b498c87e07453": "berakhir",
+    "1857882d0ae378367838": "berakhir",
+    "877d42ee16f389ff9209": "berakhir",
+    "94c31c71841788ab1ab4": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
