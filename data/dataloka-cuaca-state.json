@@ -33126,9 +33126,21 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-05T23:30:00+08:00",
       "reason": "expired"
+    },
+    "68dedb8176fd3808": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-05T23:10:00+07:00",
+      "reason": "expired"
+    },
+    "b410e06606ed156d": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-06T01:05:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
+  ],
   "last_checked_at": "2026-12-05T16:02:29.274285+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
@@ -75710,17 +75722,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T16:02:10.631675+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-05T16:11:59.390827+00:00",
+  "website_active_count": 13,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T16:02:29.274285+00:00",
-  "last_collection_at": "2026-12-05T16:02:29.274285+00:00",
+  "last_collection_attempt_at": "2026-12-05T16:12:15.111292+00:00",
+  "last_collection_at": "2026-12-05T16:12:15.111292+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 15,
+  "active_province_count": 13,
   "status_updates": {
     "3d03dcd7d066379fb151": "berakhir",
     "400172dee7ea27bd5a7b": "berakhir",
@@ -75728,7 +75739,9 @@
     "1857882d0ae378367838": "berakhir",
     "877d42ee16f389ff9209": "berakhir",
     "94c31c71841788ab1ab4": "berakhir",
-    "2a9912ab80410360cb1c": "berakhir"
+    "2a9912ab80410360cb1c": "berakhir",
+    "2e0e8678d5a57d8769b4": "berakhir",
+    "632ff5776fc694890547": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
