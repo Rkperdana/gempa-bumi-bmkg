@@ -27168,7 +27168,24 @@
       "marker_key": "2ac0a334195b567aad5d"
     }
   },
-  "pending": {},
+  "pending": {
+    "5300cf3bae9c8301": {
+      "key": "5300cf3bae9c8301",
+      "identifier": "2.49.0.1.360.0.2026.12.05.17.16.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:20 WIB di sebagian wilayah Sumatera Selatan, khususnya di BELIDA DARAT, BENAKAT, MUARA KELINGI, MUARA LAKITAN, PAYARAMAN, PLAKAT TINGGI, RAMBANG, RAMBANG DANGKU, RAMBANG KUANG, SUNGAI KERUH, TALANG UBI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 01:20 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-05T22:50:00+07:00",
+      "effective": "2026-12-05T23:20:00+07:00",
+      "expires": "2026-12-06T01:20:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33353,7 +33370,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
+  ],
   "last_checked_at": "2026-12-05T17:43:45.333942+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
@@ -76112,15 +76131,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T17:43:33.973731+00:00",
+  "website_checked_at": "2026-12-05T17:53:31.390882+00:00",
   "website_active_count": 10,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205009_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
   ],
-  "last_collection_attempt_at": "2026-12-05T17:43:45.333942+00:00",
-  "last_collection_at": "2026-12-05T17:43:45.333942+00:00",
+  "last_collection_attempt_at": "2026-12-05T17:53:43.743740+00:00",
+  "last_collection_at": "2026-12-05T17:53:43.743740+00:00",
   "runner_id": "47545541885",
   "active_province_count": 10,
   "status_updates": {},
