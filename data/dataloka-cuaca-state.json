@@ -33256,10 +33256,20 @@
       "region": "Jambi",
       "expires": "2026-12-05T23:45:00+07:00",
       "reason": "expired"
+    },
+    "021138301047bf72": {
+      "region": "Riau",
+      "expires": "2026-12-06T00:00:00+07:00",
+      "reason": "expired"
+    },
+    "85a60a03c8452bd1": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-06T01:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T16:52:16.006082+00:00",
+  "last_checked_at": "2026-12-05T17:02:14.012977+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -75929,17 +75939,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T16:52:03.395415+00:00",
-  "website_active_count": 10,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T16:52:16.006082+00:00",
-  "last_collection_at": "2026-12-05T16:52:16.006082+00:00",
+  "website_checked_at": "2026-12-05T17:02:03.722804+00:00",
+  "website_active_count": 8,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205008_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-05T17:02:14.012977+00:00",
+  "last_collection_at": "2026-12-05T17:02:14.012977+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 11,
+  "active_province_count": 9,
   "status_updates": {
     "743d01becc2366d30442": "berakhir",
     "b308e7e5bf5531ad3075": "berakhir",
-    "b64f1136b9a6e9a4fea0": "berakhir"
+    "b64f1136b9a6e9a4fea0": "berakhir",
+    "5a3ca6d9c09c2c3884e5": "berakhir",
+    "257967544faa93134998": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
