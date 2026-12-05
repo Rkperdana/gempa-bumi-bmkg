@@ -33690,7 +33690,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205007_alert.xml"
+  ],
   "last_checked_at": "2026-12-05T22:04:16.021759+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
@@ -76861,11 +76863,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T22:04:07.133014+00:00",
+  "website_checked_at": "2026-12-05T22:14:04.256622+00:00",
   "website_active_count": 6,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T22:04:16.021759+00:00",
-  "last_collection_at": "2026-12-05T22:04:16.021759+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205007_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-05T22:14:12.304962+00:00",
+  "last_collection_at": "2026-12-05T22:14:12.304962+00:00",
   "runner_id": "47573749773",
   "active_province_count": 6,
   "status_updates": {
