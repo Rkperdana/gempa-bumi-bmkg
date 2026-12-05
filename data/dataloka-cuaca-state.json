@@ -26286,27 +26286,25 @@
       "published_at": "2026-12-05T11:15:23",
       "modified_at": "2026-12-05T12:13:41",
       "marker_key": "632ff5776fc694890547"
-    }
-  },
-  "pending": {
+    },
     "22064b400cc3a279": {
-      "key": "22064b400cc3a279",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-05T19:50:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Lemito, Randangan, Patilanggio, Taluditi, Buntulia, Wanggarasi. Potensi perluasan wilayah: Kabupaten Bone Bolango: Bonepantai, Bulawa, Kabupaten Pahuwato: Popayato, Dengilo, Popayato Timur, Popayato Barat.",
-      "region": "Gorontalo",
-      "issued": "2026-12-05T19:50:00+08:00",
-      "effective": "2026-12-05T20:10:00+08:00",
+      "fingerprint": "0b57feb6351633ed433a33085e4cf4da5981c6c3a515210a886d6903ca18f959",
+      "editorial_version": 5,
+      "province_period_key": "bca01d9b498c87e07453",
       "expires": "2026-12-05T23:10:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 13876,
+      "media_id": 11587,
+      "last_wp_digest": "ba6da91b702c7a0a6afe88a775f5ea5eff376fe4e699b9bbc0de1c7b3051d859",
+      "yoast_meta_digest": "ba48180875045b5b0081ac3c0ee1626c168ee4b617b34b6abe57dfbc39ebb2f2",
+      "status": "publish",
+      "last_payload_digest": "9d682ad0000075ea8e567e3d5c4eab509717ad7ee502d01667649267a5e99294",
+      "link": "https://dataloka.id/berita/13876/peringatan-dini-cuaca-gorontalo-5-desember-2026-malam/",
+      "published_at": "2026-12-05T10:15:04",
+      "modified_at": "2026-12-05T12:14:06",
+      "marker_key": "bca01d9b498c87e07453"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32307,7 +32305,7 @@
     "Kalimantan Selatan": "2026-12-05T07:11:09.650812+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
     "Sumatera Selatan": "2026-12-05T12:13:48.217791+00:00",
-    "Gorontalo": "2026-12-05T12:00:24.570258+00:00",
+    "Gorontalo": "2026-12-05T12:14:11.841586+00:00",
     "Sulawesi Tenggara": "2026-12-05T10:39:58.553748+00:00",
     "Kalimantan Timur": "2026-12-05T10:20:40.522748+00:00",
     "Sulawesi Barat": "2026-12-05T10:13:38.915173+00:00",
@@ -73267,18 +73265,18 @@
     "bca01d9b498c87e07453": {
       "post_id": 13876,
       "media_id": 11587,
-      "last_wp_digest": "ea76248a16fdcf825125e5dc24fa0f66a1f916ca7f11a84fb39d77cb5a925ed9",
-      "yoast_meta_digest": "1d7a78f24066f80645526ffedd75021ba04a29ac7e925a44d5f26fedbdac1ce0",
+      "last_wp_digest": "ba6da91b702c7a0a6afe88a775f5ea5eff376fe4e699b9bbc0de1c7b3051d859",
+      "yoast_meta_digest": "ba48180875045b5b0081ac3c0ee1626c168ee4b617b34b6abe57dfbc39ebb2f2",
       "status": "publish",
-      "last_payload_digest": "6865f7ae1f3820fb38b418fd1739a372f4b764225fa95bb4c26964189689e5dc",
+      "last_payload_digest": "9d682ad0000075ea8e567e3d5c4eab509717ad7ee502d01667649267a5e99294",
       "link": "https://dataloka.id/berita/13876/peringatan-dini-cuaca-gorontalo-5-desember-2026-malam/",
       "published_at": "2026-12-05T10:15:04",
-      "modified_at": "2026-12-05T12:00:12",
+      "modified_at": "2026-12-05T12:14:06",
       "marker_key": "bca01d9b498c87e07453",
       "region": "Gorontalo",
       "day": "2026-12-05",
       "period": "Malam",
-      "latest_key": "b741380e3f9d30f8",
+      "latest_key": "22064b400cc3a279",
       "entries": [
         {
           "key": "b741380e3f9d30f8",
@@ -73314,6 +73312,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-05T18:00:00+08:00"
+        },
+        {
+          "key": "22064b400cc3a279",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-05T19:50:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Gorontalo",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Lemito, Randangan, Patilanggio, Taluditi, Buntulia, Wanggarasi. Potensi perluasan wilayah: Kabupaten Bone Bolango: Bonepantai, Bulawa, Kabupaten Pahuwato: Popayato, Dengilo, Popayato Timur, Popayato Barat.",
+          "region": "Gorontalo",
+          "issued": "2026-12-05T19:50:00+08:00",
+          "effective": "2026-12-05T20:10:00+08:00",
+          "expires": "2026-12-05T23:10:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -74042,16 +74057,16 @@
     }
   },
   "draft_intents": {
-    "bca01d9b498c87e07453": [
+    "2e648059c70d0ada3ff0": [
       {
-        "digest": "ba6da91b702c7a0a6afe88a775f5ea5eff376fe4e699b9bbc0de1c7b3051d859",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Malam (5 Desember 2026)",
+        "digest": "e97eb9abf71ffa257cee79e641aca673d0c004ffa403bfc1e8f5b52780eb81f8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Sore (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.10 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 5 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 5 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.00 WITA."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -74108,11 +74123,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 278,
-    "updated": 388
+    "updated": 389
   },
-  "last_publication_at": "2026-12-05T12:13:48.217766+00:00",
-  "last_publication_post_id": 13918,
-  "last_publish_cycle_at": "2026-12-05T12:10:42.907328+00:00",
+  "last_publication_at": "2026-12-05T12:14:11.841563+00:00",
+  "last_publication_post_id": 13876,
+  "last_publish_cycle_at": "2026-12-05T12:14:12.122022+00:00",
   "last_publish_cycle": {
     "processed": 4,
     "pending": 0,
