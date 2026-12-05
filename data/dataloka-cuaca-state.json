@@ -25040,7 +25040,42 @@
       "marker_key": "8ccf53bdd1a2b1491334"
     }
   },
-  "pending": {},
+  "pending": {
+    "6f90e1174d7b8121": {
+      "key": "6f90e1174d7b8121",
+      "identifier": "2.49.0.1.360.0.2026.12.05.07.72.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:45 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPIBABO, BALAESANG, BALAESANG TANJUNG, BANAWA SELATAN, BASIDONDO, BATUI, BOLANO LAMBUNU, BUALEMO, BUNTA, DAMPAL SELATAN, DANAU POSO, DONDO, KASIMBAR, KINTOM, LOBU, LORE SELATAN, LORE TENGAH, MARAWOLA BARAT, NUHON, ONGKA MALINO, PAGIMANA, PAMONA BARAT, PAMONA PUSELEMBA, PAMONA TIMUR, PAMONA UTARA, PINEMBANI, SIMPANG RAYA, SINDUE, SINDUE TOBATA, SINDUE TOMBUSABORA, SIRENJA, SOJOL, SOJOL UTARA, TINOMBO SELATAN, TOJO BARAT, TORIBULU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 17:00 WITA.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-05T13:36:00+08:00",
+      "effective": "2026-12-05T13:45:00+08:00",
+      "expires": "2026-12-05T17:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T15:00:00+08:00"
+    },
+    "055ec64d0dae2aff": {
+      "key": "055ec64d0dae2aff",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-05T16:08:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Selor, Peso, Kabupaten Malinau: Bahau Hulu, Malinau Selatan Hulu, Sungai Tubu, Kabupaten Nunukan: Krayan, Krayan Timur. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Barat, Peso Hilir, Kabupaten Malinau: Pujungan, Kayan Hilir.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-05T16:08:00+08:00",
+      "effective": "2026-12-05T16:20:00+08:00",
+      "expires": "2026-12-05T18:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -30851,7 +30886,9 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205003_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72"
   ],
   "last_checked_at": "2026-12-05T07:49:03.653363+00:00",
   "last_served": {
@@ -70764,17 +70801,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T08:18:38.115835+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-05T08:28:45.457091+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261205002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72"
   ],
-  "last_collection_attempt_at": "2026-12-05T08:19:05.981756+00:00",
-  "last_collection_at": "2026-12-05T08:19:05.981756+00:00",
+  "last_collection_attempt_at": "2026-12-05T08:29:14.994135+00:00",
+  "last_collection_at": "2026-12-05T08:29:14.994135+00:00",
   "runner_id": "47493316523",
   "active_province_count": 26,
   "status_updates": {
