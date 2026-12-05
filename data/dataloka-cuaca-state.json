@@ -27166,26 +27166,25 @@
       "published_at": "2026-12-05T10:19:45",
       "modified_at": "2026-12-05T17:44:05",
       "marker_key": "2ac0a334195b567aad5d"
-    }
-  },
-  "pending": {
+    },
     "5300cf3bae9c8301": {
-      "key": "5300cf3bae9c8301",
-      "identifier": "2.49.0.1.360.0.2026.12.05.17.16.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:20 WIB di sebagian wilayah Sumatera Selatan, khususnya di BELIDA DARAT, BENAKAT, MUARA KELINGI, MUARA LAKITAN, PAYARAMAN, PLAKAT TINGGI, RAMBANG, RAMBANG DANGKU, RAMBANG KUANG, SUNGAI KERUH, TALANG UBI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 01:20 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-05T22:50:00+07:00",
-      "effective": "2026-12-05T23:20:00+07:00",
+      "fingerprint": "487d7cacdceb4a8141c295cd0b674edd245d427279c0c5f13583b0a44729f758",
+      "editorial_version": 5,
+      "province_period_key": "632ff5776fc694890547",
       "expires": "2026-12-06T01:20:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 13918,
+      "media_id": 11584,
+      "last_wp_digest": "d703c15dea586783c1518379a1a14ed944a392a80c769b0d41aab6e2495fb42f",
+      "yoast_meta_digest": "b50afc0d3f9f424d9e4c059bfc9440d012abb1f8e45492ebe2f5127d23f26baa",
+      "status": "publish",
+      "last_payload_digest": "d26f29726ced9bb50976fce46153fbb7fee4e1c1698c7c209e316a42f597f32e",
+      "link": "https://dataloka.id/berita/13918/peringatan-dini-cuaca-sumatera-selatan-5-desember-2026-malam/",
+      "published_at": "2026-12-05T11:15:23",
+      "modified_at": "2026-12-05T17:53:58",
+      "marker_key": "632ff5776fc694890547"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33395,7 +33394,7 @@
     "Jawa Tengah": "2026-12-05T08:22:19.235280+00:00",
     "Kalimantan Selatan": "2026-12-05T07:11:09.650812+00:00",
     "DI Yogyakarta": "2026-12-01T12:01:05.782241+00:00",
-    "Sumatera Selatan": "2026-12-05T16:23:04.436385+00:00",
+    "Sumatera Selatan": "2026-12-05T17:54:00.950514+00:00",
     "Gorontalo": "2026-12-05T12:14:11.841586+00:00",
     "Sulawesi Tenggara": "2026-12-05T12:33:00.475409+00:00",
     "Kalimantan Timur": "2026-12-05T12:43:59.546172+00:00",
@@ -75533,18 +75532,18 @@
     "632ff5776fc694890547": {
       "post_id": 13918,
       "media_id": 11584,
-      "last_wp_digest": "87efb99fd55d36235f12887069c2b046ffdcbe786bf6136df7f37e382d4680ef",
+      "last_wp_digest": "d703c15dea586783c1518379a1a14ed944a392a80c769b0d41aab6e2495fb42f",
       "yoast_meta_digest": "b50afc0d3f9f424d9e4c059bfc9440d012abb1f8e45492ebe2f5127d23f26baa",
       "status": "publish",
-      "last_payload_digest": "2b964dff9bcfd8d64263885064ab075f332fe3be5756958ef5dbbd845da7aec3",
+      "last_payload_digest": "d26f29726ced9bb50976fce46153fbb7fee4e1c1698c7c209e316a42f597f32e",
       "link": "https://dataloka.id/berita/13918/peringatan-dini-cuaca-sumatera-selatan-5-desember-2026-malam/",
       "published_at": "2026-12-05T11:15:23",
-      "modified_at": "2026-12-05T16:22:59",
+      "modified_at": "2026-12-05T17:53:58",
       "marker_key": "632ff5776fc694890547",
       "region": "Sumatera Selatan",
       "day": "2026-12-05",
       "period": "Malam",
-      "latest_key": "bea8f6e64f17bdb0",
+      "latest_key": "5300cf3bae9c8301",
       "entries": [
         {
           "key": "373916c3c1a9933a",
@@ -75630,6 +75629,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "5300cf3bae9c8301",
+          "identifier": "2.49.0.1.360.0.2026.12.05.17.16.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 23:20 WIB di sebagian wilayah Sumatera Selatan, khususnya di BELIDA DARAT, BENAKAT, MUARA KELINGI, MUARA LAKITAN, PAYARAMAN, PLAKAT TINGGI, RAMBANG, RAMBANG DANGKU, RAMBANG KUANG, SUNGAI KERUH, TALANG UBI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 01:20 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-05T22:50:00+07:00",
+          "effective": "2026-12-05T23:20:00+07:00",
+          "expires": "2026-12-06T01:20:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "bea8f6e64f17bdb0",
@@ -76130,20 +76145,7 @@
       "expiry_noted": "berakhir"
     }
   },
-  "draft_intents": {
-    "632ff5776fc694890547": [
-      {
-        "digest": "d703c15dea586783c1518379a1a14ed944a392a80c769b0d41aab6e2495fb42f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Malam (5 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.20 WIB."
-        },
-        "media_id": 11584
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T17:53:31.390882+00:00",
   "website_active_count": 10,
   "source_errors": [
@@ -76157,11 +76159,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
-    "updated": 441
+    "updated": 442
   },
-  "last_publication_at": "2026-12-05T17:44:09.267591+00:00",
-  "last_publication_post_id": 13881,
-  "last_publish_cycle_at": "2026-12-05T17:44:09.181310+00:00",
+  "last_publication_at": "2026-12-05T17:54:00.950490+00:00",
+  "last_publication_post_id": 13918,
+  "last_publish_cycle_at": "2026-12-05T17:54:01.092418+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
