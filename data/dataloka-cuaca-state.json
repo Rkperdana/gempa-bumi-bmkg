@@ -26096,7 +26096,42 @@
       "marker_key": "488b4e5032f05b6b19fa"
     }
   },
-  "pending": {},
+  "pending": {
+    "740d257c1c0da13d": {
+      "key": "740d257c1c0da13d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T18:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Tengah: Sungai Selan. Potensi perluasan wilayah: Kabupaten Bangka: Mendo Barat, Kabupaten Bangka Selatan: Simpang Rimba, Payung, Kabupaten Bangka Tengah: Koba, Pangkalan Baru, Simpang Katis, Namang, Kota Pangkalpinang: Bukitintan, Taman Sari, Pangkal Balam, Rangkui, Gerunggang, Gabek, Girimaya.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-05T18:25:00+07:00",
+      "effective": "2026-12-05T18:30:00+07:00",
+      "expires": "2026-12-05T20:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "fb4188960f3c5c05": {
+      "key": "fb4188960f3c5c05",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-05T18:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pesisir Selatan: Iv Nagari Bayang Utara, Kabupaten Solok: Payung Sekaki, Bukit Sundi, Ix Koto Sungai Lasi, Kubung, Hiliran Gumanti, Kabupaten Tanah Datar: Lima Kaum, Tanjung Emas, Lintau Buo, Sungai Tarab, Tanjuang Baru, Lintau Buo Utara, Kabupaten Lima Puluh Kota: Luak, Pangkalan Koto Baru, Kapur Ix, Lareh Sago Halaban, Situjuah Limo Nagari, Mungka, Akabiluru, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Mapat Tunggul, Mapat Tunggul Selatan, Rao Utara, Kabupaten Dharmasraya: Asam Jujuhan, Kabupaten Solok Selatan: Sangir, Sungai Pagu, Koto Parik Gadang Diateh, Pauh Duo, Sangir Balai Janggo, Kabupaten Pasaman Barat: Ranah Batahan, Sungaiaur, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Payakumbuh: Payakumbuh Timur, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Pantai Cermin, Lembah Gumanti, Lembang Jaya, Gunung Talang, X Koto Singkarak, X Koto Diatas, Junjung Sirih, Tigo Lurah, Danau Kembar, Kabupaten Sijunjung: Sumpur Kudus, Kabupaten Tanah Datar: Batipuh, Rambatan, Sungayang, Pariangan, Salimpauang, Batipuah Selatan, Kabupaten Agam: Baso, Kabupaten Lima Puluh Kota: Guguak, Payakumbuh, Harau, Bukik Barisan, Kabupaten Pasaman: Panti, Duo Koto, Rao, Rao Selatan, Kabupaten Solok Selatan: Sangir Jujuan, Kabupaten Pasaman Barat: Lembah Melintang, Gunungtuleh, Koto Balingka, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Lamposi Tigo Nagori.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-05T18:20:00+07:00",
+      "effective": "2026-12-05T18:30:00+07:00",
+      "expires": "2026-12-05T20:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32024,13 +32059,25 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-05T19:30:00+08:00",
       "reason": "withdrawn"
+    },
+    "44510430ddca8ea2": {
+      "region": "Papua",
+      "expires": "2026-12-05T20:09:00+09:00",
+      "reason": "expired"
+    },
+    "2e492e6b9a6b2a0d": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-05T19:30:00+08:00",
+      "reason": "expired"
+    },
+    "25d4cfc143d641cc": {
+      "region": "Jambi",
+      "expires": "2026-12-05T18:38:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -73580,8 +73627,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T11:28:56.496451+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-05T11:38:57.970091+00:00",
+  "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205005_alert.xml",
@@ -73596,16 +73643,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T11:29:23.232404+00:00",
-  "last_collection_at": "2026-12-05T11:29:23.232404+00:00",
+  "last_collection_attempt_at": "2026-12-05T11:39:23.655727+00:00",
+  "last_collection_at": "2026-12-05T11:39:23.655727+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 22,
+  "active_province_count": 21,
   "status_updates": {
     "916ffaff436b757858ba": "berakhir",
     "ce5efa5b77859dd07f29": "berakhir",
@@ -73631,7 +73674,14 @@
     "5e17fd86a5357456c5fe": "berakhir",
     "5a3ca6d9c09c2c3884e5": "berakhir",
     "61b0849b7d1175528902": "berakhir",
-    "2ac0a334195b567aad5d": "berakhir"
+    "2ac0a334195b567aad5d": "berakhir",
+    "a553a73c8b51d90a10c1": "berakhir",
+    "aec7129ee82431fac392": "berakhir",
+    "9f271869e607db1e2b6e": "berakhir",
+    "716b1b2b0b47943b9b92": "berakhir",
+    "b58a37fb06657cb98da3": "berakhir",
+    "877d42ee16f389ff9209": "berakhir",
+    "b308e7e5bf5531ad3075": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
