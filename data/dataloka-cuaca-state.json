@@ -24160,7 +24160,57 @@
       "marker_key": "52dfb151c6fc9ec3154c"
     }
   },
-  "pending": {},
+  "pending": {
+    "3936731d8705b4ff": {
+      "key": "3936731d8705b4ff",
+      "identifier": "2.49.0.1.360.0.2026.12.05.06.31.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 13:13 WIB di sebagian wilayah Jakarta, khususnya di JONGGOL, MEGAMENDUNG, SUKAMAKMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:00 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-05T13:03:00+07:00",
+      "effective": "2026-12-05T13:13:00+07:00",
+      "expires": "2026-12-05T15:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "c20fa8b2e72d8719": {
+      "key": "c20fa8b2e72d8719",
+      "identifier": "2.49.0.1.360.0.2026.12.05.06.71.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261205002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 12:35 WITA di sebagian wilayah Sulawesi Utara, khususnya di KALONGAN, MANGANITU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 15:00 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-05T12:30:00+08:00",
+      "effective": "2026-12-05T12:35:00+08:00",
+      "expires": "2026-12-05T15:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "c78372d1ef48b71c": {
+      "key": "c78372d1ef48b71c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-05T14:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu, Pedongga, Bambaira, Kabupaten Mamuju: Kalumpang, Papalang, Sampaga, Tommo, Kabupaten Mamasa: Mambi, Aralle, Tabulahan, Sumarorong, Bambang, Buntumalangka, Mehalaan, Kabupaten Polewali Mandar: Tutar, Tapango, Mapilli, Matangnga, Luyo, Bulo, Kabupaten Mamuju Tengah: Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Dapurang, Bulu Taba, Tikke Raya, Sarjo, Lariang, Kabupaten Mamuju: Tapalang, Kalukku, Bonehau, Kabupaten Mamasa: Messawa, Balla, Rantebulahan Timur, Kabupaten Polewali Mandar: Tinambung, Campalagian, Wonomulyo, Polewali, Binuang, Limboro, Balanipa, Anreapi, Matakali, Allu, Kabupaten Majene: Banggae, Pamboang, Sendana, Malunda, Ulumanda, Tammerodo Sendana, Tubo Sendana, Banggae Timur, Kabupaten Mamuju Tengah: Tobadak, Pangale, Budong-Budong, Topoyo.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-05T14:30:00+08:00",
+      "effective": "2026-12-05T14:42:00+08:00",
+      "expires": "2026-12-05T17:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -29903,12 +29953,15 @@
       "region": "Kep. Riau",
       "expires": "2026-12-05T13:30:00+07:00",
       "reason": "expired"
+    },
+    "ec78bf5737444fe3": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-05T14:40:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205001_alert.xml"
-  ],
-  "last_checked_at": "2026-12-05T06:29:22.028253+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-05T06:49:32.047271+00:00",
   "last_served": {
     "Bali": "2026-12-05T05:30:15.045120+00:00",
     "Sumatera Utara": "2026-12-05T01:49:25.054687+00:00",
@@ -68231,24 +68284,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T06:39:10.312223+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-05T06:49:08.575529+00:00",
+  "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261205001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T06:39:36.404629+00:00",
-  "last_collection_at": "2026-12-05T06:39:36.404629+00:00",
+  "last_collection_attempt_at": "2026-12-05T06:49:32.047271+00:00",
+  "last_collection_at": "2026-12-05T06:49:32.047271+00:00",
   "runner_id": "47466722154",
   "active_province_count": 23,
   "status_updates": {
-    "cfeb2086eb14ce29f1d7": "berakhir"
+    "cfeb2086eb14ce29f1d7": "berakhir",
+    "a0bd286dcee3f81c3776": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
