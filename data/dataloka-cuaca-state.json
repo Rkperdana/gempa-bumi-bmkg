@@ -23662,6 +23662,22 @@
       "published_at": "2026-12-05T05:16:16",
       "modified_at": "2026-12-05T05:16:16",
       "marker_key": "cfeb2086eb14ce29f1d7"
+    },
+    "86b72331d6de8bb9": {
+      "fingerprint": "35d94d92c458bf54cb52d0f0fe6851ac162afdf629aac8663dabd72cf93f1732",
+      "editorial_version": 5,
+      "province_period_key": "5e9dfcdad01a768db8f3",
+      "expires": "2026-12-05T13:30:00+07:00",
+      "post_id": 13670,
+      "media_id": 11587,
+      "last_wp_digest": "d3d16877b00e55e5b2453c9402297043cf7a3d9f04f4798082b8a1f058f04650",
+      "yoast_meta_digest": "e8e8bec7b11fd243cdec7a99d630e0a77846f25d54ccc9f8ea0920a25f711c5f",
+      "status": "publish",
+      "last_payload_digest": "a7ba03121e92c88bf157a6bcbdaf3b530f0373540b525310baed56f5408bea8e",
+      "link": "https://dataloka.id/berita/13670/peringatan-dini-cuaca-kep-bangka-belitung-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:18:05",
+      "modified_at": "2026-12-05T05:18:05",
+      "marker_key": "5e9dfcdad01a768db8f3"
     }
   },
   "pending": {
@@ -23715,24 +23731,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "86b72331d6de8bb9": {
-      "key": "86b72331d6de8bb9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T11:20:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Sijuk, Kabupaten Belitung Timur: Manggar, Gantung, Simpang Renggiang. Potensi perluasan wilayah: Kabupaten Belitung: Badau, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Damar.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-05T11:20:00+07:00",
-      "effective": "2026-12-05T11:30:00+07:00",
-      "expires": "2026-12-05T13:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-05T12:00:00+07:00"
     }
   },
   "skipped": {
@@ -29498,7 +29496,7 @@
     "Papua Selatan": "2026-12-04T09:06:03.340738+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-04T14:17:44.356925+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-05T04:42:19.109317+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-05T05:18:12.540973+00:00",
     "Kepulauan Riau": "2026-12-05T05:16:33.738965+00:00"
   },
   "province_days": {
@@ -67035,22 +67033,46 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5e9dfcdad01a768db8f3": {
+      "post_id": 13670,
+      "media_id": 11587,
+      "last_wp_digest": "d3d16877b00e55e5b2453c9402297043cf7a3d9f04f4798082b8a1f058f04650",
+      "yoast_meta_digest": "e8e8bec7b11fd243cdec7a99d630e0a77846f25d54ccc9f8ea0920a25f711c5f",
+      "status": "publish",
+      "last_payload_digest": "a7ba03121e92c88bf157a6bcbdaf3b530f0373540b525310baed56f5408bea8e",
+      "link": "https://dataloka.id/berita/13670/peringatan-dini-cuaca-kep-bangka-belitung-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:18:05",
+      "modified_at": "2026-12-05T05:18:05",
+      "marker_key": "5e9dfcdad01a768db8f3",
+      "region": "Kepulauan Bangka Belitung",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "86b72331d6de8bb9",
+      "entries": [
+        {
+          "key": "86b72331d6de8bb9",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T11:20:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Sijuk, Kabupaten Belitung Timur: Manggar, Gantung, Simpang Renggiang. Potensi perluasan wilayah: Kabupaten Belitung: Badau, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Damar.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-05T11:20:00+07:00",
+          "effective": "2026-12-05T11:30:00+07:00",
+          "expires": "2026-12-05T13:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-05T12:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "5e9dfcdad01a768db8f3": [
-      {
-        "digest": "d3d16877b00e55e5b2453c9402297043cf7a3d9f04f4798082b8a1f058f04650",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Siang (5 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-05T05:08:51.549961+00:00",
   "website_active_count": 14,
   "source_errors": [
@@ -67068,15 +67090,15 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 209,
+    "created": 210,
     "updated": 293
   },
-  "last_publication_at": "2026-12-05T05:16:33.738935+00:00",
-  "last_publication_post_id": 13668,
-  "last_publish_cycle_at": "2026-12-05T05:02:55.504981+00:00",
+  "last_publication_at": "2026-12-05T05:18:12.540945+00:00",
+  "last_publication_post_id": 13670,
+  "last_publish_cycle_at": "2026-12-05T05:18:12.679404+00:00",
   "last_publish_cycle": {
-    "processed": 2,
-    "pending": 0,
+    "processed": 4,
+    "pending": 3,
     "failures": []
   }
 }
