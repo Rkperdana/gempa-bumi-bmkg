@@ -26542,25 +26542,25 @@
       "published_at": "2026-12-05T10:13:33",
       "modified_at": "2026-12-05T13:34:09",
       "marker_key": "b58a37fb06657cb98da3"
+    },
+    "dbfba65837206ec9": {
+      "fingerprint": "91c16dc2797ed090a454dc2d5334af26afad66c24a7b3eb887449f6bb570d4b0",
+      "editorial_version": 5,
+      "province_period_key": "743d01becc2366d30442",
+      "expires": "2026-12-05T22:20:00+07:00",
+      "post_id": 13914,
+      "media_id": 11578,
+      "last_wp_digest": "1385c485840539993bebc2994b592d0eb76377a53d59607edba19627b1cb48bf",
+      "yoast_meta_digest": "8c72ae7cefa6398d3836961cc82879818dc2f562b6744435e6c36534db70ebd2",
+      "status": "publish",
+      "last_payload_digest": "c94810ed1d718ba14ef206b450f4f47e3ad1c064f0f7b37a0a07f6d4c77dfdbe",
+      "link": "https://dataloka.id/berita/13914/peringatan-dini-cuaca-jawa-timur-5-desember-2026-malam/",
+      "published_at": "2026-12-05T11:13:48",
+      "modified_at": "2026-12-05T13:34:46",
+      "marker_key": "743d01becc2366d30442"
     }
   },
   "pending": {
-    "dbfba65837206ec9": {
-      "key": "dbfba65837206ec9",
-      "identifier": "2.49.0.1.360.0.2026.12.05.12.35.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 19:20 WIB di sebagian wilayah Jawa Timur, khususnya di KARTOHARJO, PAKAL, PONCOKUSUMO, RUNGKUT, SUKOLILO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 22:20 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-05T18:50:00+07:00",
-      "effective": "2026-12-05T19:20:00+07:00",
-      "expires": "2026-12-05T22:20:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "7e8a46941cf3c25e": {
       "key": "7e8a46941cf3c25e",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-05T20:20:00+07:00",
@@ -32647,7 +32647,7 @@
     "Kalimantan Utara": "2026-12-05T13:24:06.053324+00:00",
     "Bengkulu": "2026-12-05T13:13:12.530628+00:00",
     "Sumatera Barat": "2026-12-05T13:23:05.586635+00:00",
-    "Jawa Timur": "2026-12-05T12:23:20.876701+00:00",
+    "Jawa Timur": "2026-12-05T13:35:00.936537+00:00",
     "Aceh": "2026-12-05T11:21:28.607979+00:00",
     "Papua": "2026-12-05T12:10:04.486714+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
@@ -74214,18 +74214,18 @@
     "743d01becc2366d30442": {
       "post_id": 13914,
       "media_id": 11578,
-      "last_wp_digest": "cdacf763b3718ac8d8625124f8f1b57ba0d716861e2ef498c6e4f7b82b407c38",
-      "yoast_meta_digest": "73c204f8b3249a01c5dc35010f8650333aa4c6caca03f9a9d3759b5e70d125bf",
+      "last_wp_digest": "1385c485840539993bebc2994b592d0eb76377a53d59607edba19627b1cb48bf",
+      "yoast_meta_digest": "8c72ae7cefa6398d3836961cc82879818dc2f562b6744435e6c36534db70ebd2",
       "status": "publish",
-      "last_payload_digest": "caf861d134a9b5bb66a956533b5eae06c2eea9efce03cf05595617292a932440",
+      "last_payload_digest": "c94810ed1d718ba14ef206b450f4f47e3ad1c064f0f7b37a0a07f6d4c77dfdbe",
       "link": "https://dataloka.id/berita/13914/peringatan-dini-cuaca-jawa-timur-5-desember-2026-malam/",
       "published_at": "2026-12-05T11:13:48",
-      "modified_at": "2026-12-05T12:23:17",
+      "modified_at": "2026-12-05T13:34:46",
       "marker_key": "743d01becc2366d30442",
       "region": "Jawa Timur",
       "day": "2026-12-05",
       "period": "Malam",
-      "latest_key": "9a28744c6a6c702e",
+      "latest_key": "dbfba65837206ec9",
       "entries": [
         {
           "key": "6dd4d2a623ec58eb",
@@ -74261,6 +74261,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "dbfba65837206ec9",
+          "identifier": "2.49.0.1.360.0.2026.12.05.12.35.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 19:20 WIB di sebagian wilayah Jawa Timur, khususnya di KARTOHARJO, PAKAL, PONCOKUSUMO, RUNGKUT, SUKOLILO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 22:20 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-05T18:50:00+07:00",
+          "effective": "2026-12-05T19:20:00+07:00",
+          "expires": "2026-12-05T22:20:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -74715,16 +74731,16 @@
     }
   },
   "draft_intents": {
-    "743d01becc2366d30442": [
+    "877d42ee16f389ff9209": [
       {
-        "digest": "1385c485840539993bebc2994b592d0eb76377a53d59607edba19627b1cb48bf",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Timur, Malam (5 Desember 2026)",
+        "digest": "5148d0e64dc08daee23b72a3e4bf660c802f99932b7a69f32582dea04a3a5f23",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Barat, Malam (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 5 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 5 Desember 2026 malam. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.20 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 5 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 5 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.30 WIB."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -74777,10 +74793,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
-    "updated": 402
+    "updated": 403
   },
-  "last_publication_at": "2026-12-05T13:34:21.105416+00:00",
-  "last_publication_post_id": 13872,
+  "last_publication_at": "2026-12-05T13:35:00.936513+00:00",
+  "last_publication_post_id": 13914,
   "last_publish_cycle_at": "2026-12-05T13:24:06.273060+00:00",
   "last_publish_cycle": {
     "processed": 3,
