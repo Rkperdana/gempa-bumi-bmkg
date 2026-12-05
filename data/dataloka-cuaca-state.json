@@ -27488,7 +27488,25 @@
       "marker_key": "743d01becc2366d30442"
     }
   },
-  "pending": {},
+  "pending": {
+    "386037042db013a0": {
+      "key": "386037042db013a0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-06T06:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boalemo: Dulupi, Tilamuta. Potensi perluasan wilayah: Kabupaten Boalemo: Wonosari, Mananggu, Botumoita, Kabupaten Pahuwato: Lemito, Marisa, Paguat, Dengilo, Buntulia, Wanggarasi.",
+      "region": "Gorontalo",
+      "issued": "2026-12-06T06:20:00+08:00",
+      "effective": "2026-12-06T06:40:00+08:00",
+      "expires": "2026-12-06T08:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33739,7 +33757,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T22:34:16.356733+00:00",
+  "last_checked_at": "2026-12-05T22:44:19.905205+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T21:14:04.749782+00:00",
@@ -76979,11 +76997,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T22:34:05.517480+00:00",
-  "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T22:34:16.356733+00:00",
-  "last_collection_at": "2026-12-05T22:34:16.356733+00:00",
+  "website_checked_at": "2026-12-05T22:44:08.222328+00:00",
+  "website_active_count": 9,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205008_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205009_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-05T22:44:19.905205+00:00",
+  "last_collection_at": "2026-12-05T22:44:19.905205+00:00",
   "runner_id": "47573749773",
   "active_province_count": 9,
   "status_updates": {},
