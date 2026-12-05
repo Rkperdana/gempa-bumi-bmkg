@@ -26400,7 +26400,42 @@
       "marker_key": "5a3ca6d9c09c2c3884e5"
     }
   },
-  "pending": {},
+  "pending": {
+    "b9f93138cfd3e31b": {
+      "key": "b9f93138cfd3e31b",
+      "identifier": "2.49.0.1.360.0.2026.12.05.12.12.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 17:30 WIB di sebagian wilayah Sumatera Utara, khususnya di ADIAN KOTING, ANGKOLA BARAT, ANGKOLA SANGKUNUR, ANGKOLA SELATAN, BAHOROK, BARUSJAHE, BATANG ANGKOLA, BATANG NATAL, BATANG ONANG, BATANG SERANGAN, BATANG TORU, BERAMPU, BERASTAGI, BESITANG, BINJAI SELATAN, DOLAT RAYAT, DOLOK SANGGUL, DOLOK SILAU, GUNUNG MERIAH, GUNUNG SITEMBER, HARANGGAOL HORISON, HARIAN, HILIMEGAI, JUHAR, KABANJAHE, KERAJAAN, KOLANG, KUTABULUH, KUTALIMBARU, LAE PARIRA, LAUBALENG, LINGGA BAYU, LOLOMATUA, MANDUAMAS, MARANCAR, MARDINGDING, MERDEKA, MEREK, MUNTE, NAMAN TERAN, NATAL, ONAN GANJANG, ONOHAZUMBA, PAGARAN, PAGINDAR, PAHAE JAE, PAHAE JULU, PAKKAT, PAMATANG SILIMA HUTA, PANCUR BATU, PANGARIBUAN, PARBULUAN, PARLILITAN, PARMONANGAN, PAYUNG, PEGAGAN HILIR, PERGETTENG GETTENG SENGKUT, POLLUNG, PURBA, PURBA TUA, RAYA, RAYA KAHEAN, SALAK, SARUDIK, SEI BINGEI, SEI LEPAN, SIATAS BARITA, SIBABANGUN, SIBIRU-BIRU, SIBOLANGIT, SIBOLGA UTARA, SIBORONG-BORONG, SIDIKALANG, SIEMPAT NEMPU, SIEMPAT NEMPU HILIR, SIEMPAT NEMPU HULU, SIEMPAT RUBE, SIJAMAPOLANG, SILIMA PUNGGA PUNGGA, SILIMAKUTA, SILINDA, SILOU KAHEAN, SIMANGUMBAN, SIMPANG EMPAT, SIPAHUTAR, SIPOHOLON, SITAHUIS, SITELU TALI URANG JEHE, SITELU TALI URANG JULU, SITINJO, STM HILIR, STM HULU, SUMBUL, TANAH PINEM, TAPIAN NAULI, TARABINTANG, TARUTUNG, TIGABINANGA, TIGALINGGA, TIGANDERKET, TIGAPANAH, TINADA, TUKKA, ULUNOYO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 20:30 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-05T17:00:00+07:00",
+      "effective": "2026-12-05T17:30:00+07:00",
+      "expires": "2026-12-05T20:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T18:00:00+07:00"
+    },
+    "2b216231bbcd8388": {
+      "key": "2b216231bbcd8388",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-05T20:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ngada: Aimere, Golewa, Bajawa, Soa, Riung, Jerebuu, Riung Barat, Bajawa Utara, Wolomeze, Golewa Selatan, Golewa Barat, Inerie, Kabupaten Manggarai: Wae Rii, Ruteng, Satar Mese, Cibal, Langke Rembong, Satar Mese Barat, Rahong Utara, Lelak, Cibal Barat, Kabupaten Manggarai Timur: Borong, Poco Ranaka, Lamba Leda, Sambi Rampas, Elar, Kota Komba, Rana Mese, Poco Ranaka Timur, Elar Selatan. Potensi perluasan wilayah: Kabupaten Manggarai: Reok, Reok Barat.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-05T20:30:00+08:00",
+      "effective": "2026-12-05T21:00:00+08:00",
+      "expires": "2026-12-05T23:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32373,11 +32408,22 @@
       "region": "Sulawesi Barat",
       "expires": "2026-12-05T19:30:00+08:00",
       "reason": "expired"
+    },
+    "8e13b95ebfd32abf": {
+      "region": "Bengkulu",
+      "expires": "2026-12-05T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "ccfaaff89fb4c6b1": {
+      "region": "Riau",
+      "expires": "2026-12-05T20:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -74282,8 +74328,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T12:52:14.326511+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-05T13:02:13.989633+00:00",
+  "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205006_alert.xml",
@@ -74291,12 +74337,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205007_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
   ],
-  "last_collection_attempt_at": "2026-12-05T12:52:41.089221+00:00",
-  "last_collection_at": "2026-12-05T12:52:41.089221+00:00",
+  "last_collection_attempt_at": "2026-12-05T13:02:40.521412+00:00",
+  "last_collection_at": "2026-12-05T13:02:40.521412+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 23,
+  "active_province_count": 21,
   "status_updates": {
     "9b2540d6d1d014e6f51c": "berakhir",
     "5dfb830780f9d6a6b10b": "berakhir",
@@ -74320,7 +74367,11 @@
     "2a9912ab80410360cb1c": "berakhir",
     "6a3c1b178cdadbf570f4": "berakhir",
     "48cce6fdd10bb7e66ed0": "berakhir",
-    "8ccf53bdd1a2b1491334": "berakhir"
+    "8ccf53bdd1a2b1491334": "berakhir",
+    "20b699dd31c0c17a21bc": "berakhir",
+    "1857882d0ae378367838": "berakhir",
+    "4ae9f5c34e8eb222e456": "berakhir",
+    "257967544faa93134998": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
