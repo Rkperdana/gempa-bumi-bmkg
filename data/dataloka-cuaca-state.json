@@ -26128,7 +26128,25 @@
       "marker_key": "8abfb5c7e1c90588c212"
     }
   },
-  "pending": {},
+  "pending": {
+    "7f6fe29bc08eb780": {
+      "key": "7f6fe29bc08eb780",
+      "identifier": "2.49.0.1.360.0.2026.12.05.10.36.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261205002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Banten",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 16:20 WIB di sebagian wilayah Banten, khususnya di BANDUNG, BINUANG, CARENANG, CIKANDE, CIKEUSAL, CIPOCOK JAYA, CIRUAS, CURUG BITUNG, JAWILAN, KASEMEN, KIBIN, KOPO, KRAGILAN, LEBAK WANGI, MAJA, MUNCANG, PAMARAYAN, RANGKASBITUNG, SAJIRA, SERANG, TAKTAKAN, WALANTAKA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 19:00 WIB.",
+      "region": "Banten",
+      "issued": "2026-12-05T16:00:00+07:00",
+      "effective": "2026-12-05T16:20:00+07:00",
+      "expires": "2026-12-05T19:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T18:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32071,10 +32089,17 @@
       "region": "Jambi",
       "expires": "2026-12-05T18:38:00+07:00",
       "reason": "expired"
+    },
+    "e3e951911638180f": {
+      "region": "Jambi",
+      "expires": "2026-12-05T18:38:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -73660,8 +73685,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T11:38:57.970091+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-05T11:48:57.024890+00:00",
+  "website_active_count": 20,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205005_alert.xml",
@@ -73676,12 +73701,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
   ],
-  "last_collection_attempt_at": "2026-12-05T11:39:23.655727+00:00",
-  "last_collection_at": "2026-12-05T11:39:23.655727+00:00",
+  "last_collection_attempt_at": "2026-12-05T11:49:20.507554+00:00",
+  "last_collection_at": "2026-12-05T11:49:20.507554+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 21,
+  "active_province_count": 20,
   "status_updates": {
     "821119d1eb63d4ca165d": "berakhir",
     "56f172eba2633465076e": "berakhir",
