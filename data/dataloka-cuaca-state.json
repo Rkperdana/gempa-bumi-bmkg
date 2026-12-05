@@ -25616,7 +25616,42 @@
       "marker_key": "400172dee7ea27bd5a7b"
     }
   },
-  "pending": {},
+  "pending": {
+    "c7ad5299dea1767e": {
+      "key": "c7ad5299dea1767e",
+      "identifier": "2.49.0.1.360.0.2026.12.05.08.74.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 16:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AERE, ANDOOLO, ASINUA, BAITO, BATUPOARO, BAULA, BETOAMBARI, BONE, BUNGI, GU, KABANGKA, KABAWO, KAPONTORI, KOKALUKUNA, KOLAKA, KONTU KOWUNA, LADONGI, LAEYA, LAKUDO, LALEMBUU, LALOLAE, LAMBANDIA, LANTARI JAYA, LATAMBAGA, LATOMA, LEA-LEA, LOEA, MAGINTI, MAROBO, MATA USU, MAWASANGKA, MOWEWE, MURHUM, PALANGGA, PALANGGA SELATAN, PARIGI, POLEANG, POLEANG BARAT, POLEANG SELATAN, POLEANG TENGAH, POLEANG TIMUR, POLEANG UTARA, POLI POLIA, POLINGGONA, POMALAA, RAROWATU, RAROWATU UTARA, SAMATURU, SANGIA WAMBULU, SAWERIGADI, SORAWOLIO, TANGGETADA, TINANGGEA, TINONDO, TIRAWUTA, TIWORO KEPULAUAN, TIWORO SELATAN, TIWORO TENGAH, TOARI, TONGKUNO, TONTONUNU, UEESI, ULUIWOI, WADAGA, WATUBANGGA, WAWONII TENGGARA, WOLIO, WUNDULAKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 18:30 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-05T16:00:00+08:00",
+      "effective": "2026-12-05T16:30:00+08:00",
+      "expires": "2026-12-05T18:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T18:00:00+08:00"
+    },
+    "d32744c6da1d42cf": {
+      "key": "d32744c6da1d42cf",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-05T17:14:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Selatan: Payung, Kabupaten Bangka Tengah: Koba, Namang. Potensi perluasan wilayah: Kabupaten Belitung: Membalong, Selat Nasik, Badau, Kabupaten Bangka Selatan: Air Gegas, Simpang Rimba, Pulaubesar, Kabupaten Bangka Tengah: Pangkalan Baru, Sungai Selan, Simpang Katis, Kabupaten Belitung Timur: Dendang, Kota Pangkalpinang: Bukitintan, Rangkui, Girimaya.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-05T17:14:00+07:00",
+      "effective": "2026-12-05T17:20:00+07:00",
+      "expires": "2026-12-05T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -31514,11 +31549,15 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-05T18:00:00+08:00",
       "reason": "expired"
+    },
+    "87cf8579900e6e65": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-05T19:05:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205005_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205004_alert.xml"
   ],
   "last_checked_at": "2026-12-05T10:09:00.062527+00:00",
   "last_served": {
@@ -72294,9 +72333,12 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T10:18:28.058782+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-05T10:28:32.543905+00:00",
+  "website_active_count": 20,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261205005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261205003_alert.xml",
@@ -72306,13 +72348,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261205004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T10:18:51.521779+00:00",
-  "last_collection_at": "2026-12-05T10:18:51.521779+00:00",
+  "last_collection_attempt_at": "2026-12-05T10:28:56.835168+00:00",
+  "last_collection_at": "2026-12-05T10:28:56.835168+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 21,
+  "active_province_count": 22,
   "status_updates": {
     "ee6482e7fde965ab3e6a": "berakhir",
     "20b699dd31c0c17a21bc": "berakhir",
