@@ -26832,7 +26832,58 @@
       "marker_key": "5a3ca6d9c09c2c3884e5"
     }
   },
-  "pending": {},
+  "pending": {
+    "4337b1dd0c6848ab": {
+      "key": "4337b1dd0c6848ab",
+      "identifier": "2.49.0.1.360.0.2026.12.05.14.31.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 21:00 WIB di sebagian wilayah Jakarta, khususnya di CILEUNGSI, CINERE, CITEUREUP, JAGAKARSA, KARANG TENGAH, KELAPA DUA, KLAPANUNGGAL, PAGEDANGAN, PARUNG PANJANG, PASAR MINGGU, PINANG, SERPONG UTARA, SUKAMAKMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 22:50 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-05T20:50:00+07:00",
+      "effective": "2026-12-05T21:00:00+07:00",
+      "expires": "2026-12-05T22:50:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "e2d43cd575ba7d5a": {
+      "key": "e2d43cd575ba7d5a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-05T21:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Bangkinang Kota, Kampar, Xiii Koto Kampar, Kuok, Kampar Kiri, Kampar Kiri Hulu, Tapung Hulu, Salo, Rumbio Jaya, Bangkinang, Kampar Utara, Koto Kampar Hulu, Kabupaten Rokan Hulu: Ujung Batu, Rokan Iv Koto, Rambah, Tambusai, Kepenuhan, Kunto Darussalam, Rambah Samo, Rambah Hilir, Tambusai Utara, Bangun Purba, Tandun, Kabun, Bonai Darussalam, Pagaran Tapah Darussalam, Kepenuhan Hulu, Pendalian Iv Koto, Kabupaten Rokan Hilir: Pujud, Kabupaten Kuantan Singingi: Singingi Hilir. Potensi perluasan wilayah: Kabupaten Kampar: Tambang, Siak Hulu, Kampar Kiri Hilir, Tapung, Tapung Hilir, Perhentian Raja, Kampar Timur, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Bengkalis: Mandau, Pinggir, Kabupaten Rokan Hilir: Tanah Putih, Bagan Sinembah, Bangko Pusako, Rantau Kopar, Kabupaten Siak: Kandis, Kabupaten Kuantan Singingi: Kuantan Mudik, Singingi, Gunungtoar, Hulu Kuantan, Pucuk Rantau, Kota Pekanbaru: Rumbai, Tampan, Marpoyan Damai, Payung Sekaki.",
+      "region": "Riau",
+      "issued": "2026-12-05T21:50:00+07:00",
+      "effective": "2026-12-05T22:00:00+07:00",
+      "expires": "2026-12-06T00:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "fd4a162fc5821b6e": {
+      "key": "fd4a162fc5821b6e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-05T21:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tulang Bawang: Dente Teladas. Potensi perluasan wilayah: Kabupaten Tulang Bawang: Gedung Meneng, Rawa Jitu Selatan, Rawa Jitu Timur, Rawa Pitu, Gedung Aji Baru, Kabupaten Tanggamus: Kota Agung, Pugung, Kota Agung Barat, Kota Agung Timur, Gisting, Limau, Kabupaten Mesuji: Rawa Jitu Utara.",
+      "region": "Lampung",
+      "issued": "2026-12-05T21:30:00+07:00",
+      "effective": "2026-12-05T22:00:00+07:00",
+      "expires": "2026-12-06T00:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32890,12 +32941,20 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-05T22:30:00+08:00",
       "reason": "expired"
+    },
+    "6ca69f79b5754073": {
+      "region": "Bengkulu",
+      "expires": "2026-12-05T22:00:00+07:00",
+      "reason": "expired"
+    },
+    "3dd5d04243bc5221": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-05T22:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205007_alert.xml"
-  ],
-  "last_checked_at": "2026-12-05T13:52:46.750451+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-05T15:02:32.816561+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T13:37:31.155809+00:00",
@@ -75286,20 +75345,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T14:52:10.270409+00:00",
+  "website_checked_at": "2026-12-05T15:02:11.123454+00:00",
   "website_active_count": 18,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T14:52:31.938307+00:00",
-  "last_collection_at": "2026-12-05T14:52:31.938307+00:00",
+  "last_collection_attempt_at": "2026-12-05T15:02:32.816561+00:00",
+  "last_collection_at": "2026-12-05T15:02:32.816561+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 18,
+  "active_province_count": 19,
   "status_updates": {
     "1857882d0ae378367838": "berakhir",
     "4ae9f5c34e8eb222e456": "berakhir",
