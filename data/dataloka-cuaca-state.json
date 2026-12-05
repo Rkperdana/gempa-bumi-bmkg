@@ -27504,7 +27504,25 @@
       "marker_key": "f58fe3ea517f1dd98fee"
     }
   },
-  "pending": {},
+  "pending": {
+    "22843d0188481113": {
+      "key": "22843d0188481113",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T07:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Unurum Guay, Kabupaten Sarmi: Bonggo, Bonggo Timur, Kabupaten Keerom: Web, Towe, Yaffi, Kaisenar, Kota Jayapura: Jayapura Utara, Jayapura Selatan, Abepura, Muara Tami, Heram. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani Timur, Nimboran, Nimbokrang, Demta, Yapsi, Raveni Rara, Kabupaten Sarmi: Sarmi, Tor Atas, Pantai Timur, Sarmi Selatan, Sarmi Timur, Pantai Timur Bagian Barat, Kabupaten Keerom: Waris, Arso, Senggi, Skanto, Arso Timur, Arso Barat, Mannem.",
+      "region": "Papua",
+      "issued": "2026-12-06T07:30:00+09:00",
+      "effective": "2026-12-06T07:45:00+09:00",
+      "expires": "2026-12-06T09:45:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33752,10 +33770,15 @@
       "region": "Maluku",
       "expires": "2026-12-06T07:00:00+09:00",
       "reason": "expired"
+    },
+    "6e245d412fedc155": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-06T06:50:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T22:44:19.905205+00:00",
+  "last_checked_at": "2026-12-05T22:54:19.972622+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T21:14:04.749782+00:00",
@@ -77012,17 +77035,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T22:44:08.222328+00:00",
+  "website_checked_at": "2026-12-05T22:54:08.034935+00:00",
   "website_active_count": 9,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261205009_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-05T22:44:19.905205+00:00",
-  "last_collection_at": "2026-12-05T22:44:19.905205+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-05T22:54:19.972622+00:00",
+  "last_collection_at": "2026-12-05T22:54:19.972622+00:00",
   "runner_id": "47573749773",
   "active_province_count": 9,
-  "status_updates": {},
+  "status_updates": {
+    "5a3ca6d9c09c2c3884e5": "berakhir",
+    "4f4faab8102fadf23aaf": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 287,
