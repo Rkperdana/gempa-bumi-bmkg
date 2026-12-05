@@ -27264,7 +27264,42 @@
       "marker_key": "cafa07bf872b61db630c"
     }
   },
-  "pending": {},
+  "pending": {
+    "00e55f78450b33f1": {
+      "key": "00e55f78450b33f1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T04:59:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Demta, Kaureh, Kabupaten Sarmi: Bonggo, Bonggo Timur. Potensi perluasan wilayah: Kabupaten Jayapura: Unurum Guay, Yapsi, Kabupaten Sarmi: Sarmi, Tor Atas, Pantai Barat, Pantai Timur, Apawer Hulu, Sarmi Selatan, Sarmi Timur, Pantai Timur Bagian Barat, Kabupaten Keerom: Waris, Arso, Senggi, Web, Arso Timur, Towe, Mannem, Yaffi, Kaisenar, Kabupaten Mamberamo Raya: Mamberamo Tengah, Mamberamo Hulu, Rufaer, Kota Jayapura: Muara Tami.",
+      "region": "Papua",
+      "issued": "2026-12-06T04:59:00+09:00",
+      "effective": "2026-12-06T05:00:00+09:00",
+      "expires": "2026-12-06T07:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "d4eacf166240d574": {
+      "key": "d4eacf166240d574",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-06T04:45:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Salahutu, Leihitu, Kota Ambon: Nusaniwe, Sirimau, Baguala, Leitimur Selatan. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Saparua, Pulau Haruku, Nusa Laut, Leihitu Barat, Saparua Timur, Kota Ambon: Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-06T04:45:00+09:00",
+      "effective": "2026-12-06T04:58:00+09:00",
+      "expires": "2026-12-06T07:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33482,10 +33517,20 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-06T03:40:00+08:00",
       "reason": "expired"
+    },
+    "44ed651ab6eac928": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-06T03:00:00+07:00",
+      "reason": "expired"
+    },
+    "db0d9dc85bcdacc1": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-06T03:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T19:53:37.077554+00:00",
+  "last_checked_at": "2026-12-05T20:03:38.481499+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -76347,14 +76392,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T19:53:29.037925+00:00",
+  "website_checked_at": "2026-12-05T20:03:29.480499+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T19:53:37.077554+00:00",
-  "last_collection_at": "2026-12-05T19:53:37.077554+00:00",
+  "last_collection_attempt_at": "2026-12-05T20:03:38.481499+00:00",
+  "last_collection_at": "2026-12-05T20:03:38.481499+00:00",
   "runner_id": "47545541885",
   "active_province_count": 7,
-  "status_updates": {},
+  "status_updates": {
+    "632ff5776fc694890547": "berakhir",
+    "d138a2de262645b37c07": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 280,
