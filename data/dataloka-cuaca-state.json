@@ -26336,7 +26336,25 @@
       "marker_key": "743d01becc2366d30442"
     }
   },
-  "pending": {},
+  "pending": {
+    "cf7bc0d122ff664d": {
+      "key": "cf7bc0d122ff664d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-05T20:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wolo, Latambaga, Samaturu, Iwoimendaa, Kabupaten Konawe: Latoma, Kabupaten Bombana: Kabaena, Kabaena Timur, Kabaena Selatan, Kabaena Barat, Kabaena Utara, Kabaena Tengah, Kabupaten Kolaka Utara: Lasusua, Rante Angin, Kodeoha, Wawo, Lambai, Katoi, Kabupaten Kolaka Timur: Uluiwoi, Ueesi, Kabupaten Buton Tengah: Talaga Raya, Kabupaten Buton Selatan: Batauga, Sampolawa, Lapandewa, Siompu Barat, Siompu. Potensi perluasan wilayah: Kabupaten Kolaka: Wundulako, Kolaka, Kabupaten Konawe: Asinua, Kabupaten Muna: Napabalano, Lasalepa, Kabupaten Buton: Pasarwajo, Wabula, Kabupaten Kolaka Utara: Pakue, Ngapa, Watunohu, Pakue Tengah, Pakue Utara, Tiwu, Kabupaten Konawe Utara: Asera, Kabupaten Kolaka Timur: Mowewe, Tinondo, Kabupaten Muna Barat: Sawerigadi, Tiworo Utara, Tiworo Kepulauan, Kusambi, Napano Kusambi, Kabupaten Buton Selatan: Kadatua, Kota Bau Bau: Betoambari, Wolio, Sorawolio, Kokalukuna, Murhum, Batupoaro.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-05T20:00:00+08:00",
+      "effective": "2026-12-05T20:30:00+08:00",
+      "expires": "2026-12-05T22:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -74127,7 +74145,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T12:22:09.526253+00:00",
+  "website_checked_at": "2026-12-05T12:32:07.719403+00:00",
   "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205006_alert.xml",
@@ -74145,8 +74163,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261205010_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T12:22:34.909009+00:00",
-  "last_collection_at": "2026-12-05T12:22:34.909009+00:00",
+  "last_collection_attempt_at": "2026-12-05T12:32:32.913590+00:00",
+  "last_collection_at": "2026-12-05T12:32:32.913590+00:00",
   "runner_id": "47518318707",
   "active_province_count": 21,
   "status_updates": {
@@ -74176,7 +74194,9 @@
     "518f26b3ffce78f5e02a": "berakhir",
     "252805cfd20766537480": "berakhir",
     "2a9912ab80410360cb1c": "berakhir",
-    "6a3c1b178cdadbf570f4": "berakhir"
+    "6a3c1b178cdadbf570f4": "berakhir",
+    "48cce6fdd10bb7e66ed0": "berakhir",
+    "8ccf53bdd1a2b1491334": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
