@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "live",
   "data_origin": "api_feeds",
-  "checked_at": "2026-12-05T04:20:57.450687Z",
+  "checked_at": "2026-12-05T12:47:00.261610Z",
   "source": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)",
   "coverage_note": "Daftar kejadian dari tiga feed JSON resmi BMKG: gempa terbaru, gempa M5,0+, dan gempa dirasakan. Bukan daftar 200 gempa real-time, bukan seluruh gempa di dunia, serta bukan jumlah seluruh kejadian dalam suatu periode.",
   "sources": {
@@ -13,6 +13,31 @@
   "errors": [],
   "events": [
     {
+      "id": "62d0bfa17856ef",
+      "datetime": "2026-12-05T11:50:26Z",
+      "magnitude": 3.9,
+      "depth_km": 3.0,
+      "lat": -8.07,
+      "lon": 120.67,
+      "region": "Pusat gempa berada di laut 65 km utara Ruteng-Manggarai",
+      "felt": true,
+      "felt_info": "II Kab. Manggarai",
+      "tsunami": false,
+      "potential_text": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+      "significant": false,
+      "source_types": [
+        "felt",
+        "latest"
+      ],
+      "source_urls": [
+        "https://data.bmkg.go.id/DataMKG/TEWS/autogempa.json",
+        "https://data.bmkg.go.id/DataMKG/TEWS/gempadirasakan.json"
+      ],
+      "shakemap": "20261205185026.mmi.jpg",
+      "first_seen_at": "2026-12-05T12:47:00.261610Z",
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
+    },
+    {
       "id": "321f714aeb88f2",
       "datetime": "2026-12-04T10:07:59Z",
       "magnitude": 4.4,
@@ -21,7 +46,7 @@
       "lon": 101.96,
       "region": "Pusat gempa berada di laut 73 km barat Seluma",
       "felt": true,
-      "felt_info": "II - III Kota Bengkulu",
+      "felt_info": "II - III Kota Bengkulu, I-II Bengkulu Utara",
       "tsunami": false,
       "potential_text": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
       "significant": false,
@@ -35,7 +60,7 @@
       ],
       "shakemap": "20261204170759.mmi.jpg",
       "first_seen_at": "2026-12-04T15:44:22.423711Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "af9c45b4f275c2",
@@ -83,7 +108,7 @@
       ],
       "shakemap": "20261204091812.mmi.jpg",
       "first_seen_at": "2026-12-04T06:58:54.997037Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "7d499004de7d7f",
@@ -179,7 +204,7 @@
       ],
       "shakemap": "20261203053856.mmi.jpg",
       "first_seen_at": "2026-12-02T23:25:11.940472Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "cf9a4638fde353",
@@ -298,7 +323,7 @@
       ],
       "shakemap": "20261202044619.mmi.jpg",
       "first_seen_at": "2026-12-02T01:30:31.676277Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "cd078bbe97cb22",
@@ -323,7 +348,7 @@
       ],
       "shakemap": "20261201051801.mmi.jpg",
       "first_seen_at": "2026-12-01T09:42:34.526736Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "9a6d0eeb7990c2",
@@ -348,7 +373,7 @@
       ],
       "shakemap": "20261130192804.mmi.jpg",
       "first_seen_at": "2026-11-30T20:56:18.837643Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "c87543c3f4c26e",
@@ -373,7 +398,7 @@
       ],
       "shakemap": "20261130115930.mmi.jpg",
       "first_seen_at": "2026-11-30T07:58:43.132710Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "92c9c6d83275e7",
@@ -811,7 +836,7 @@
       ],
       "shakemap": "20261125190811.mmi.jpg",
       "first_seen_at": "2026-11-25T12:30:40.656926Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "da975dd99e9e18",
@@ -913,7 +938,7 @@
       ],
       "shakemap": "20261122145730.mmi.jpg",
       "first_seen_at": "2026-11-22T08:14:14.070396Z",
-      "last_updated_at": "2026-12-05T04:20:57.450687Z"
+      "last_updated_at": "2026-12-05T12:47:00.261610Z"
     },
     {
       "id": "0839128f05e273",
