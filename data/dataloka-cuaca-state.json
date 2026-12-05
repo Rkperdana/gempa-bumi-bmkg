@@ -26144,7 +26144,42 @@
       "marker_key": "518f26b3ffce78f5e02a"
     }
   },
-  "pending": {},
+  "pending": {
+    "b741380e3f9d30f8": {
+      "key": "b741380e3f9d30f8",
+      "identifier": "2.49.0.1.360.0.2026.12.05.10.75.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261205005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 18:01 WITA di sebagian wilayah Gorontalo, khususnya di DULUPI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 20:30 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-05T17:49:00+08:00",
+      "effective": "2026-12-05T18:01:00+08:00",
+      "expires": "2026-12-05T20:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T18:00:00+08:00"
+    },
+    "df19eda743b8f799": {
+      "key": "df19eda743b8f799",
+      "identifier": "2.49.0.1.360.0.2026.12.05.10.18.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 16:40 WIB di sebagian wilayah Lampung, khususnya di BANDAR MATARAM, BANDAR SURABAYA, BARADATU, BLAMBANGAN UMPU, BUMI NABUNG, GEDUNG MENENG, KASUI, KRUI SELATAN, MESUJI TIMUR, PANCA JAYA, PESISIR SELATAN, PESISIR TENGAH, RAWA PITU, SEKINCAU, SEPUTIH SURABAYA, SIMPANG PEMATANG, TANJUNG RAYA, WAY KRUI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 19:00 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-05T16:30:00+07:00",
+      "effective": "2026-12-05T16:40:00+07:00",
+      "expires": "2026-12-05T19:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-05T18:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32092,12 +32127,17 @@
       "region": "Jambi",
       "expires": "2026-12-05T18:38:00+07:00",
       "reason": "expired"
+    },
+    "22d11cd9f91fb1d8": {
+      "region": "Jambi",
+      "expires": "2026-12-05T18:38:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205003_alert.xml"
   ],
   "last_checked_at": "2026-12-05T10:48:57.110828+00:00",
   "last_served": {
@@ -73701,8 +73741,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T11:48:57.024890+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-05T11:58:56.246126+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261205005_alert.xml",
@@ -73717,13 +73757,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261205004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261205004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T11:49:20.507554+00:00",
-  "last_collection_at": "2026-12-05T11:49:20.507554+00:00",
+  "last_collection_attempt_at": "2026-12-05T11:59:14.572179+00:00",
+  "last_collection_at": "2026-12-05T11:59:14.572179+00:00",
   "runner_id": "47493316523",
-  "active_province_count": 20,
+  "active_province_count": 19,
   "status_updates": {
     "f461a9008bbce8ddb36b": "berakhir",
     "a4d0817e0fa8e3e346f1": "berakhir",
