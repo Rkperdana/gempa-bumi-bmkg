@@ -26784,7 +26784,24 @@
       "marker_key": "2ac0a334195b567aad5d"
     }
   },
-  "pending": {},
+  "pending": {
+    "7ccff5ccd024a747": {
+      "key": "7ccff5ccd024a747",
+      "identifier": "2.49.0.1.360.0.2026.12.05.12.73.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261205006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 20:40 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BARA, BOLA, CEMPA, CENRANA, DUA BOCCOE, DUAMPANUA, LANSIRANG, MASAMBA, MATIRRO SOMPE, MUNGKAJANG, RAMPI, RONGKONG, SABBANG, SEKO, TAKKALALLA, TELLU SIATTINGE, WARA BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 05 December 2026, 23:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-05T20:10:00+08:00",
+      "effective": "2026-12-05T20:40:00+08:00",
+      "expires": "2026-12-05T23:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -32821,6 +32838,21 @@
     "a05479898fe16979": {
       "region": "Sulawesi Utara",
       "expires": "2026-12-05T22:15:00+08:00",
+      "reason": "expired"
+    },
+    "34ac25f3b7b3fb7e": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-05T22:30:00+08:00",
+      "reason": "expired"
+    },
+    "7d1d93a9cb5137d5": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-05T22:15:00+08:00",
+      "reason": "expired"
+    },
+    "a1b344460a79096c": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-05T22:30:00+08:00",
       "reason": "expired"
     }
   },
@@ -75164,8 +75196,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T14:22:10.444910+00:00",
-  "website_active_count": 19,
+  "website_checked_at": "2026-12-05T14:32:11.089245+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261205006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261205006_alert.xml",
@@ -75183,10 +75215,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261205005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261205004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T14:22:32.960371+00:00",
-  "last_collection_at": "2026-12-05T14:22:32.960371+00:00",
+  "last_collection_attempt_at": "2026-12-05T14:32:29.182786+00:00",
+  "last_collection_at": "2026-12-05T14:32:29.182786+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 19,
+  "active_province_count": 17,
   "status_updates": {
     "252805cfd20766537480": "berakhir",
     "2a9912ab80410360cb1c": "berakhir",
@@ -75207,7 +75239,9 @@
     "2ac0a334195b567aad5d": "berakhir",
     "5c187abdafd59c45823f": "berakhir",
     "632ff5776fc694890547": "berakhir",
-    "ea3509a75ad137d6c0f0": "berakhir"
+    "ea3509a75ad137d6c0f0": "berakhir",
+    "3d03dcd7d066379fb151": "berakhir",
+    "400172dee7ea27bd5a7b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
