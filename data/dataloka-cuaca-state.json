@@ -27040,7 +27040,25 @@
       "marker_key": "632ff5776fc694890547"
     }
   },
-  "pending": {},
+  "pending": {
+    "5a1dcba3efab46fd": {
+      "key": "5a1dcba3efab46fd",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-05T23:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanggamus: Cukuh Balak. Potensi perluasan wilayah: Kabupaten Tulang Bawang: Gedung Meneng, Rawa Jitu Selatan, Rawa Jitu Timur, Dente Teladas, Kabupaten Tanggamus: Kota Agung, Wonosobo, Pugung, Semaka, Pematang Sawa, Klumbayan, Kota Agung Barat, Kota Agung Timur, Gisting, Limau, Klumbayan Barat, Kabupaten Pesawaran: Punduh Pidada, Way Khilau, Way Ratai, Kabupaten Pringsewu: Pardasuka, Kabupaten Mesuji: Rawa Jitu Utara, Kabupaten Pesisir Barat: Bengkunat Belimbing.",
+      "region": "Lampung",
+      "issued": "2026-12-05T23:00:00+07:00",
+      "effective": "2026-12-05T23:30:00+07:00",
+      "expires": "2026-12-06T01:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33178,11 +33196,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-06T01:05:00+09:00",
       "reason": "expired"
+    },
+    "5039ee1237a44984": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-05T23:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
   ],
   "last_checked_at": "2026-12-05T16:02:29.274285+00:00",
   "last_served": {
@@ -75802,7 +75824,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T16:22:03.415885+00:00",
+  "website_checked_at": "2026-12-05T16:32:03.878534+00:00",
   "website_active_count": 12,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205006_alert.xml",
@@ -75810,17 +75832,18 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-05T16:22:19.146817+00:00",
-  "last_collection_at": "2026-12-05T16:22:19.146817+00:00",
+  "last_collection_attempt_at": "2026-12-05T16:32:18.555781+00:00",
+  "last_collection_at": "2026-12-05T16:32:18.555781+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 13,
+  "active_province_count": 12,
   "status_updates": {
     "877d42ee16f389ff9209": "berakhir",
     "94c31c71841788ab1ab4": "berakhir",
     "2a9912ab80410360cb1c": "berakhir",
     "2e0e8678d5a57d8769b4": "berakhir",
     "632ff5776fc694890547": "berakhir",
-    "2ac0a334195b567aad5d": "berakhir"
+    "2ac0a334195b567aad5d": "berakhir",
+    "743d01becc2366d30442": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
