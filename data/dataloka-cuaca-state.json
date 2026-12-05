@@ -23742,6 +23742,22 @@
       "published_at": "2026-12-05T04:27:34",
       "modified_at": "2026-12-05T05:21:05",
       "marker_key": "9911efa3c57d3eebf5be"
+    },
+    "26d0392b59732d8d": {
+      "fingerprint": "303a853e9efa1626346f9a26a30c352b17549001ebe39c6c681b893303d2b3e7",
+      "editorial_version": 5,
+      "province_period_key": "5489efe85c5d7f60d273",
+      "expires": "2026-12-05T15:00:00+08:00",
+      "post_id": 13677,
+      "media_id": 11609,
+      "last_wp_digest": "88177d8fa01fbce523b470517a85da606df68725f18493a63159f8a81896423a",
+      "yoast_meta_digest": "46c6aca8e0930969b9aad5f0a5b68f9c6ea4dfc99c60aa48757f91057d73ee7d",
+      "status": "publish",
+      "last_payload_digest": "6fe0e5f2682aebcd15c45c1e0b1f83d87d848e8f6da8ed140d8bd8e610debef5",
+      "link": "https://dataloka.id/berita/13677/peringatan-dini-cuaca-bali-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:30:08",
+      "modified_at": "2026-12-05T05:30:08",
+      "marker_key": "5489efe85c5d7f60d273"
     }
   },
   "pending": {
@@ -23760,23 +23776,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "26d0392b59732d8d": {
-      "key": "26d0392b59732d8d",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-05T13:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Badung: Mengwi. Potensi perluasan wilayah: Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Kerambitan, Tabanan, Kediri, Marga, Penebel, Baturiti, Kabupaten Badung: Abiansemal, Petang, Kuta Utara, Kabupaten Gianyar: Ubud, Tegallalang, Payangan, Kota Denpasar: Denpasar Utara.",
-      "region": "Bali",
-      "issued": "2026-12-05T13:10:00+08:00",
-      "effective": "2026-12-05T13:20:00+08:00",
-      "expires": "2026-12-05T15:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     },
     "e4f0f425e2af699b": {
       "key": "e4f0f425e2af699b",
@@ -29548,7 +29547,7 @@
   ],
   "last_checked_at": "2026-12-05T05:19:08.607082+00:00",
   "last_served": {
-    "Bali": "2026-12-04T19:08:58.767778+00:00",
+    "Bali": "2026-12-05T05:30:15.045120+00:00",
     "Sumatera Utara": "2026-12-05T01:49:25.054687+00:00",
     "Kep. Riau": "2026-12-05T05:02:55.395884+00:00",
     "Kep. Bangka Belitung": "2026-12-04T02:29:33.358985+00:00",
@@ -67228,19 +67227,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5489efe85c5d7f60d273": {
+      "post_id": 13677,
+      "media_id": 11609,
+      "last_wp_digest": "88177d8fa01fbce523b470517a85da606df68725f18493a63159f8a81896423a",
+      "yoast_meta_digest": "46c6aca8e0930969b9aad5f0a5b68f9c6ea4dfc99c60aa48757f91057d73ee7d",
+      "status": "publish",
+      "last_payload_digest": "6fe0e5f2682aebcd15c45c1e0b1f83d87d848e8f6da8ed140d8bd8e610debef5",
+      "link": "https://dataloka.id/berita/13677/peringatan-dini-cuaca-bali-5-desember-2026-siang/",
+      "published_at": "2026-12-05T05:30:08",
+      "modified_at": "2026-12-05T05:30:08",
+      "marker_key": "5489efe85c5d7f60d273",
+      "region": "Bali",
+      "day": "2026-12-05",
+      "period": "Siang",
+      "latest_key": "26d0392b59732d8d",
+      "entries": [
+        {
+          "key": "26d0392b59732d8d",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-05T13:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Badung: Mengwi. Potensi perluasan wilayah: Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Kerambitan, Tabanan, Kediri, Marga, Penebel, Baturiti, Kabupaten Badung: Abiansemal, Petang, Kuta Utara, Kabupaten Gianyar: Ubud, Tegallalang, Payangan, Kota Denpasar: Denpasar Utara.",
+          "region": "Bali",
+          "issued": "2026-12-05T13:10:00+08:00",
+          "effective": "2026-12-05T13:20:00+08:00",
+          "expires": "2026-12-05T15:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5489efe85c5d7f60d273": [
+    "41cc580e656d04c570c6": [
       {
-        "digest": "88177d8fa01fbce523b470517a85da606df68725f18493a63159f8a81896423a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Siang (5 Desember 2026)",
+        "digest": "e8537bb03abe3b10455bd1a86d5f1ac9d2e4e99d82890ae89c80609fc9016c2e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Siang (5 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 5 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 5 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 5 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -67260,11 +67295,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 210,
+    "created": 211,
     "updated": 297
   },
-  "last_publication_at": "2026-12-05T05:21:09.596117+00:00",
-  "last_publication_post_id": 13642,
+  "last_publication_at": "2026-12-05T05:30:15.045095+00:00",
+  "last_publication_post_id": 13677,
   "last_publish_cycle_at": "2026-12-05T05:21:09.483322+00:00",
   "last_publish_cycle": {
     "processed": 4,
