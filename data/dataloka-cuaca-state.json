@@ -27056,7 +27056,41 @@
       "marker_key": "252805cfd20766537480"
     }
   },
-  "pending": {},
+  "pending": {
+    "19237f03e6f59f51": {
+      "key": "19237f03e6f59f51",
+      "identifier": "2.49.0.1.360.0.2026.12.05.16.31.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 05 December 2026, 22:50 WIB di sebagian wilayah Jakarta, khususnya di BATUCEPER, BENDA, CENGKARENG, CIBODAS, CIPONDOH, CURUG, GROGOL PETAMBURAN, JATIUWUNG, KALIDERES, KARAWACI, KEBON JERUK, KELAPA DUA, KEMBANGAN, LEGOK, NEGLASARI, PAGEDANGAN, PASAR KEMIS, PENJARINGAN, PERIUK, PINANG, SEPATAN, SEPATAN TIMUR, TAMBORA, TANGERANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 00:30 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-05T22:40:00+07:00",
+      "effective": "2026-12-05T22:50:00+07:00",
+      "expires": "2026-12-06T00:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "fdd6bf8be86244b7": {
+      "key": "fdd6bf8be86244b7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-06T00:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Tengah, Sekatak, Bunyu, Kabupaten Malinau: Mentarang, Malinau Kota, Malinau Utara, Malinau Barat, Mentarang Hulu, Malinau Selatan Hilir, Kabupaten Nunukan: Nunukan, Sembakung, Lumbis, Krayan, Sebuku, Krayan Selatan, Tulin Onsoi, Lumbis Ogong, Sembakung Atulai, Krayan Tengah, Krayan Timur, Krayan Barat, Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Tana Lia, Betayau, Muruk Rian, Kota Tarakan: Tarakan Barat, Tarakan Tengah, Tarakan Timur, Tarakan Utara. Potensi perluasan wilayah: Kabupaten Nunukan: Sebatik, Sebatik Barat, Nunukan Selatan, Sebatik Timur, Sebatik Tengah, Sei Menggaris.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-06T00:35:00+08:00",
+      "effective": "2026-12-06T00:40:00+08:00",
+      "expires": "2026-12-06T03:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33199,12 +33233,25 @@
       "region": "Jawa Timur",
       "expires": "2026-12-05T23:30:00+07:00",
       "reason": "expired"
+    },
+    "650bc3b1e1d18e3b": {
+      "region": "Papua",
+      "expires": "2026-12-06T01:15:00+09:00",
+      "reason": "expired"
+    },
+    "0a35086611a4a2db": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-06T01:05:00+09:00",
+      "reason": "expired"
+    },
+    "4e40b3973ce39d4a": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-05T23:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
-  ],
-  "last_checked_at": "2026-12-05T16:02:29.274285+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-05T16:42:19.058088+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T16:03:12.497853+00:00",
@@ -75840,18 +75887,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T16:32:03.878534+00:00",
+  "website_checked_at": "2026-12-05T16:42:04.398097+00:00",
   "website_active_count": 12,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261205006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261205007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261205009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261205008_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-05T16:32:18.555781+00:00",
-  "last_collection_at": "2026-12-05T16:32:18.555781+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-05T16:42:19.058088+00:00",
+  "last_collection_at": "2026-12-05T16:42:19.058088+00:00",
   "runner_id": "47518318707",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {
     "2a9912ab80410360cb1c": "berakhir",
     "2e0e8678d5a57d8769b4": "berakhir",
