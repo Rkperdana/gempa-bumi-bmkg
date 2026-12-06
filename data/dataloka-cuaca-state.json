@@ -31806,6 +31806,22 @@
       "published_at": "2026-12-06T23:09:21",
       "modified_at": "2026-12-06T23:09:21",
       "marker_key": "3733975f09a11dbb4b43"
+    },
+    "292aacbf9c968f05": {
+      "fingerprint": "8731dbde80a62f60fab883debf75aba24a2194285e94ea69b0f7805265387fc4",
+      "editorial_version": 5,
+      "province_period_key": "e605b2aaa0bbbcdfa862",
+      "expires": "2026-12-07T08:00:00+07:00",
+      "post_id": 15082,
+      "media_id": 11587,
+      "last_wp_digest": "4c31a596486c711667bb196af126ed18eb903c83b44c444fd947e702c6791fa5",
+      "yoast_meta_digest": "810b873e9ffdbf6c39bda6c314d8bcbdf8c3031c42d39f2ddeaab2a4fad7fb5a",
+      "status": "publish",
+      "last_payload_digest": "c2b87627db6c18e2bb54f12267ce2c6a3adbbda252ee7eb4231a7fe6b5692043",
+      "link": "https://dataloka.id/berita/15082/peringatan-dini-cuaca-jawa-barat-7-desember-2026-pagi/",
+      "published_at": "2026-12-06T23:11:05",
+      "modified_at": "2026-12-06T23:11:05",
+      "marker_key": "e605b2aaa0bbbcdfa862"
     }
   },
   "pending": {
@@ -31825,24 +31841,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "292aacbf9c968f05": {
-      "key": "292aacbf9c968f05",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-07T05:25:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indramayu: Widasari, Karangampel, Juntinyuat, Sliyeg, Balongan, Indramayu, Sindang, Cantigi, Lohbener, Arahan, Losarang, Pasekan, Kabupaten Karawang: Rengasdengklok, Kutawaluya, Batujaya, Tirtajaya, Cibuaya, Pakisjaya, Rawamerta, Jayakerta, Karawang Timur. Potensi perluasan wilayah: Kabupaten Cirebon: Kapetakan, Gegesik, Kabupaten Indramayu: Gabuswetan, Cikedung, Lelea, Bangodua, Kertasemaya, Krangkeng, Jatibarang, Kandanghaur, Bongas, Trisi, Kedokan Bunder, Tukdana, Patrol, Kabupaten Subang: Blanakan, Legonkulon, Sukasari, Kabupaten Karawang: Karawang Barat, Telukjambe Timur, Pedes, Cilamaya Wetan, Telagasari, Tempuran, Majalaya, Cilamaya Kulon, Telukjambe Barat, Cilebar.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-07T05:25:00+07:00",
-      "effective": "2026-12-07T05:40:00+07:00",
-      "expires": "2026-12-07T08:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-07T06:00:00+07:00"
     }
   },
   "skipped": {
@@ -38691,7 +38689,7 @@
     "Sulawesi Selatan": "2026-12-06T10:04:21.582040+00:00",
     "Jakarta": "2026-12-06T23:07:27.239053+00:00",
     "Banten": "2026-12-06T11:10:18.520655+00:00",
-    "Jawa Barat": "2026-12-06T22:45:26.951292+00:00",
+    "Jawa Barat": "2026-12-06T23:11:09.276924+00:00",
     "Maluku Utara": "2026-12-06T11:32:05.258316+00:00",
     "Maluku": "2026-12-06T22:56:16.523779+00:00",
     "Jambi": "2026-12-06T19:16:22.987707+00:00",
@@ -88748,19 +88746,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "e605b2aaa0bbbcdfa862": {
+      "post_id": 15082,
+      "media_id": 11587,
+      "last_wp_digest": "4c31a596486c711667bb196af126ed18eb903c83b44c444fd947e702c6791fa5",
+      "yoast_meta_digest": "810b873e9ffdbf6c39bda6c314d8bcbdf8c3031c42d39f2ddeaab2a4fad7fb5a",
+      "status": "publish",
+      "last_payload_digest": "c2b87627db6c18e2bb54f12267ce2c6a3adbbda252ee7eb4231a7fe6b5692043",
+      "link": "https://dataloka.id/berita/15082/peringatan-dini-cuaca-jawa-barat-7-desember-2026-pagi/",
+      "published_at": "2026-12-06T23:11:05",
+      "modified_at": "2026-12-06T23:11:05",
+      "marker_key": "e605b2aaa0bbbcdfa862",
+      "region": "Jawa Barat",
+      "day": "2026-12-07",
+      "period": "Pagi",
+      "latest_key": "292aacbf9c968f05",
+      "entries": [
+        {
+          "key": "292aacbf9c968f05",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-07T05:25:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indramayu: Widasari, Karangampel, Juntinyuat, Sliyeg, Balongan, Indramayu, Sindang, Cantigi, Lohbener, Arahan, Losarang, Pasekan, Kabupaten Karawang: Rengasdengklok, Kutawaluya, Batujaya, Tirtajaya, Cibuaya, Pakisjaya, Rawamerta, Jayakerta, Karawang Timur. Potensi perluasan wilayah: Kabupaten Cirebon: Kapetakan, Gegesik, Kabupaten Indramayu: Gabuswetan, Cikedung, Lelea, Bangodua, Kertasemaya, Krangkeng, Jatibarang, Kandanghaur, Bongas, Trisi, Kedokan Bunder, Tukdana, Patrol, Kabupaten Subang: Blanakan, Legonkulon, Sukasari, Kabupaten Karawang: Karawang Barat, Telukjambe Timur, Pedes, Cilamaya Wetan, Telagasari, Tempuran, Majalaya, Cilamaya Kulon, Telukjambe Barat, Cilebar.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-07T05:25:00+07:00",
+          "effective": "2026-12-07T05:40:00+07:00",
+          "expires": "2026-12-07T08:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-07T06:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "e605b2aaa0bbbcdfa862": [
+    "cf293a6b615ac697088b": [
       {
-        "digest": "4c31a596486c711667bb196af126ed18eb903c83b44c444fd947e702c6791fa5",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Barat, Pagi (7 Desember 2026)",
+        "digest": "3bab8210a4d8aa7eb89b9e6155958561d9e8ffe3738805851a3b4496b115f3c7",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku, Pagi (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 7 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku 7 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 11.00 WIT."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -88778,11 +88813,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 398,
+    "created": 399,
     "updated": 614
   },
-  "last_publication_at": "2026-12-06T23:09:33.610405+00:00",
-  "last_publication_post_id": 15080,
+  "last_publication_at": "2026-12-06T23:11:09.276898+00:00",
+  "last_publication_post_id": 15082,
   "last_publish_cycle_at": "2026-12-06T22:56:30.123759+00:00",
   "last_publish_cycle": {
     "processed": 3,
