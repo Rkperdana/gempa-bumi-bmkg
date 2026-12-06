@@ -38430,9 +38430,16 @@
       "region": "Papua Selatan",
       "expires": "2026-12-07T06:00:00+09:00",
       "reason": "expired"
+    },
+    "13840cee8c6d83c7": {
+      "region": "Jambi",
+      "expires": "2026-12-07T05:15:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
   "last_checked_at": "2026-12-06T22:14:25.238565+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -88199,14 +88206,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T22:14:15.633745+00:00",
+  "website_checked_at": "2026-12-06T22:14:54.043923+00:00",
   "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-06T22:14:25.238565+00:00",
-  "last_collection_at": "2026-12-06T22:14:25.238565+00:00",
-  "runner_id": "47678870030",
-  "active_province_count": 9,
-  "status_updates": {},
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
+  "last_collection_attempt_at": "2026-12-06T22:15:03.959783+00:00",
+  "last_collection_at": "2026-12-06T22:15:03.959783+00:00",
+  "runner_id": "47708872653",
+  "active_province_count": 8,
+  "status_updates": {
+    "c5050708f3811d48eda1": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 391,
