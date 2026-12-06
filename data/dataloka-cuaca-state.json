@@ -31088,7 +31088,25 @@
       "marker_key": "a6ab9911ff39ea8d0325"
     }
   },
-  "pending": {},
+  "pending": {
+    "b42993ad12bec390": {
+      "key": "b42993ad12bec390",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-06T22:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merangin: Tabir, Pamenang, Tabir Selatan, Tabir Ilir, Tabir Timur, Renah Pamenang, Margo Tabir, Kabupaten Sarolangun: Pelawan, Air Hitam, Bathin Viii, Cermin Nan Gedang, Kabupaten Batanghari: Pemayung, Maro Sebo Ulu, Kabupaten Muaro Jambi: Sekernan, Kabupaten Tanjung Jabung Barat: Merlung, Muara Papalik, Kabupaten Bungo: Pelepat Ilir, Batin Ii Babeko, Kabupaten Tebo: Rimbo Bujang, Vii Koto, Rimbo Ulu, Rimbo Ilir, Vii Koto Ilir, Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Bangko, Bangko Barat, Pamenang Barat, Pamenang Selatan, Tabir Lintas, Tiang Pumpung, Kabupaten Sarolangun: Batang Asai, Limun, Sarolangun, Pauh, Mandiangin, Kabupaten Batanghari: Mersam, Batin Xxiv, Bajubang, Kabupaten Muaro Jambi: Bahar Selatan, Kabupaten Tanjung Jabung Barat: Batang Asam, Renah Mendaluh, Kabupaten Bungo: Tanah Tumbuh, Pasar Muaro Bungo, Jujuhan, Tanah Sepenggal, Pelepat, Muko-Muko Bathin Vii, Bathin Iii, Bungo Dani, Rimbo Tengah, Bathin Ii Pelayang, Jujuhan Ilir, Tanah Sepenggal Lintas, Kabupaten Tebo: Tebo Tengah, Tebo Ilir, Tebo Ulu, Sumay, Tengah Ilir, Serai Serumpun.",
+      "region": "Jambi",
+      "issued": "2026-12-06T22:00:00+07:00",
+      "effective": "2026-12-06T22:30:00+07:00",
+      "expires": "2026-12-07T01:39:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37766,12 +37784,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-06T23:30:00+09:00",
       "reason": "expired"
+    },
+    "a4aeb2cebae8e0d2": {
+      "region": "Maluku",
+      "expires": "2026-12-07T00:30:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206004_alert.xml"
-  ],
-  "last_checked_at": "2026-12-06T15:13:14.376405+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T15:33:20.976667+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -86911,7 +86932,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T15:23:07.398814+00:00",
+  "website_checked_at": "2026-12-06T15:33:04.173850+00:00",
   "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206006_alert.xml",
@@ -86919,8 +86940,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261206002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T15:23:23.210262+00:00",
-  "last_collection_at": "2026-12-06T15:23:23.210262+00:00",
+  "last_collection_attempt_at": "2026-12-06T15:33:20.976667+00:00",
+  "last_collection_at": "2026-12-06T15:33:20.976667+00:00",
   "runner_id": "47649853045",
   "active_province_count": 14,
   "status_updates": {
@@ -86942,7 +86963,8 @@
     "6dc765696352bfe43466": "berakhir",
     "04ee1b02f69679f9f260": "berakhir",
     "7d9b146b21090306b502": "berakhir",
-    "a6ab9911ff39ea8d0325": "berakhir"
+    "a6ab9911ff39ea8d0325": "berakhir",
+    "a4fd4fd91db294d18594": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
