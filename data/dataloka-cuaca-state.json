@@ -30560,7 +30560,59 @@
       "marker_key": "a180e4e8451f7ad762e1"
     }
   },
-  "pending": {},
+  "pending": {
+    "d33ab04c5b068d1a": {
+      "key": "d33ab04c5b068d1a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-06T18:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Dramaga, Tamansari, Tenjolaya. Potensi perluasan wilayah: Kabupaten Bogor: Rumpin, Nanggung, Cijeruk, Ciomas, Cigombong, Leuwisadeng.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-06T18:30:00+07:00",
+      "effective": "2026-12-06T18:40:00+07:00",
+      "expires": "2026-12-06T20:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "03d256e0f80f5287": {
+      "key": "03d256e0f80f5287",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-06T18:29:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Timur: Serbajadi, Simpang Jernih, Kabupaten Gayo Lues: Pining, Dabun Gelang, Kabupaten Aceh Tamiang: Tamiang Hulu, Kota Subulussalam: Rundeng. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Selatan, Labuhan Haji, Meukek, Trumon, Labuhan Haji Timur, Labuhan Haji Barat, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Bambel, Babussalam, Badar, Babul Makmur, Darul Hasanah, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Lawe Sumur, Tanoh Alas, Leuser, Kabupaten Aceh Timur: Birem Bayeun, Rantau Selamat, Pante Bidari, Peunaron, Kabupaten Aceh Tengah: Linge, Bintang, Kabupaten Aceh Utara: Cot Girek, Langkahan, Kabupaten Aceh Barat Daya: Blang Pidie, Tangan-Tangan, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Rikit Gaib, Terangun, Blangpegayon, Puteri Betung, Blangjerango, Teripe Jaya, Pantan Cuaca, Kabupaten Bener Meriah: Syiah Utama, Kota Subulussalam: Sultan Daulat.",
+      "region": "Aceh",
+      "issued": "2026-12-06T18:29:00+07:00",
+      "effective": "2026-12-06T18:39:00+07:00",
+      "expires": "2026-12-06T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "f43ea71d79e9d8b0": {
+      "key": "f43ea71d79e9d8b0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-06T18:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Seruyan: Seruyan Hulu. Potensi perluasan wilayah: Kabupaten Barito Utara: Gunung Purei, Kabupaten Seruyan: Suling Tambun, Kabupaten Murung Raya: Seribu Riam, Uut Murung.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-06T18:20:00+07:00",
+      "effective": "2026-12-06T18:31:00+07:00",
+      "expires": "2026-12-06T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37071,7 +37123,8 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261206003_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
   "last_served": {
@@ -85581,9 +85634,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T11:31:17.464705+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-06T11:41:21.356238+00:00",
+  "website_active_count": 22,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261206002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206003_alert.xml",
@@ -85602,10 +85657,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T11:31:43.083597+00:00",
-  "last_collection_at": "2026-12-06T11:31:43.083597+00:00",
+  "last_collection_attempt_at": "2026-12-06T11:41:48.253680+00:00",
+  "last_collection_at": "2026-12-06T11:41:48.253680+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 21,
+  "active_province_count": 22,
   "status_updates": {
     "bb4914c12f8f59ce8ea0": "berakhir",
     "0a45c1b6e1a01b6fc7c5": "berakhir",
@@ -85639,7 +85694,9 @@
     "a4fd4fd91db294d18594": "berakhir",
     "6b670a16228142f54318": "berakhir",
     "2de7b08dbb1194de84d3": "berakhir",
-    "cca214493176c542bc3e": "berakhir"
+    "cca214493176c542bc3e": "berakhir",
+    "b92730289b34da2d22c1": "berakhir",
+    "a3798dcedde2948c1510": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
