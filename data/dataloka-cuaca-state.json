@@ -31072,7 +31072,25 @@
       "marker_key": "04ee1b02f69679f9f260"
     }
   },
-  "pending": {},
+  "pending": {
+    "91053741bd520f91": {
+      "key": "91053741bd520f91",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-06T22:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Mentarang, Malinau Selatan, Malinau Selatan Hulu, Sungai Tubu, Kabupaten Nunukan: Krayan Barat. Potensi perluasan wilayah: Kabupaten Bulungan: Peso, Kabupaten Malinau: Pujungan, Kayan Hilir.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-06T22:50:00+08:00",
+      "effective": "2026-12-06T23:00:00+08:00",
+      "expires": "2026-12-07T02:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37752,7 +37770,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206004_alert.xml"
+  ],
   "last_checked_at": "2026-12-06T15:13:14.376405+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -86874,13 +86894,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T15:12:58.641104+00:00",
-  "website_active_count": 13,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-06T15:13:14.376405+00:00",
-  "last_collection_at": "2026-12-06T15:13:14.376405+00:00",
+  "website_checked_at": "2026-12-06T15:23:07.398814+00:00",
+  "website_active_count": 14,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261206002_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-06T15:23:23.210262+00:00",
+  "last_collection_at": "2026-12-06T15:23:23.210262+00:00",
   "runner_id": "47649853045",
-  "active_province_count": 13,
+  "active_province_count": 14,
   "status_updates": {
     "de74190ea46ccc6bb727": "berakhir",
     "690de56f1b1f8977a915": "berakhir",
