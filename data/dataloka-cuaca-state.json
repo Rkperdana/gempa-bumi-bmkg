@@ -31488,7 +31488,25 @@
       "marker_key": "c5050708f3811d48eda1"
     }
   },
-  "pending": {},
+  "pending": {
+    "477740da4b55c46b": {
+      "key": "477740da4b55c46b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-07T04:45:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tenggara: Kei Kecil, Kei Besar, Kei Besar Selatan, Kei Besar Utara Timur, Kei Kecil Timur, Kei Kecil Barat, Manyeuw, Hoat Sorbay, Kei Besar Utara Barat, Kei Besar Selatan Barat, Kei Kecil Timur Selatan, Kabupaten Kepulauan Aru: Pulau-Pulau Aru, Aru Selatan, Aru Tengah, Aru Utara, Aru Utara Timur Batuley, Sir-Sir, Aru Tengah Timur, Aru Tengah Selatan, Aru Selatan Timur, Aru Selatan Utara, Kota Tual: Pulau Dullah Utara, Pulau Dullah Selatan, Tayando Tam. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Banda, Leihitu, Leihitu Barat, Kabupaten Buru: Namlea, Air Buaya, Waeapo, Waplau, Batabual, Lolong Guba, Waelata, Fena Leisela, Teluk Kaiely, Lilialy, Kabupaten Seram Bagian Timur: Bula, Seram Timur, Pulau Gorom, Wakate, Tutuk Tolu, Kilmury, Pulau Panjang, Teor, Gorom Timur, Kian Darat, Siritaun Wida Timur, Teluk Waru, Kabupaten Seram Bagian Barat: Huamual Belakang, Huamual, Kepulauan Manipa, Kabupaten Maluku Barat Daya: Damer, Pulau-Pulau Babar, Pulau-Pulau Babar Timur, Pulau Masela, Dawelor Dawera, Pulau Wetang, Kabupaten Buru Selatan: Namrole, Waesama, Fena Fafan, Ambalau, Kota Ambon: Nusaniwe, Leitimur Selatan, Kota Tual: Pulau-Pulau Kur, Kur Selatan.",
+      "region": "Maluku",
+      "issued": "2026-12-07T04:45:00+09:00",
+      "effective": "2026-12-07T05:00:00+09:00",
+      "expires": "2026-12-07T08:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -87825,15 +87843,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T19:54:18.000097+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-06T20:04:18.720192+00:00",
+  "website_active_count": 10,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-06T19:54:28.233083+00:00",
-  "last_collection_at": "2026-12-06T19:54:28.233083+00:00",
+  "last_collection_attempt_at": "2026-12-06T20:04:30.047214+00:00",
+  "last_collection_at": "2026-12-06T20:04:30.047214+00:00",
   "runner_id": "47678870030",
-  "active_province_count": 9,
+  "active_province_count": 10,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
