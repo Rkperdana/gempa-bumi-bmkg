@@ -28302,6 +28302,22 @@
       "published_at": "2026-12-06T05:10:20",
       "modified_at": "2026-12-06T05:28:02",
       "marker_key": "0a45c1b6e1a01b6fc7c5"
+    },
+    "942a355f02b376aa": {
+      "fingerprint": "4884dbd209d1d97dc4a7a0f0a43bd0337305b2b4316be4df88d43e4aafa25661",
+      "editorial_version": 5,
+      "province_period_key": "74018c76d42dc3767037",
+      "expires": "2026-12-06T15:00:00+07:00",
+      "post_id": 14416,
+      "media_id": 11587,
+      "last_wp_digest": "630ee2a8030965204eb635b7ee4e8d2e70592d8cf36ea1404a90b908eb3e6b62",
+      "yoast_meta_digest": "7eb397ca4ff2dfa41f85dc6f7b914f8f26a3d4916b3fbc5fc82173bfe830fd33",
+      "status": "publish",
+      "last_payload_digest": "755451acb3b1da80b518706d7838c2acfa19f3b45d42cc3a00a35ca954156764",
+      "link": "https://dataloka.id/berita/14416/peringatan-dini-cuaca-kep-bangka-belitung-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:35:47",
+      "modified_at": "2026-12-06T05:35:47",
+      "marker_key": "74018c76d42dc3767037"
     }
   },
   "pending": {
@@ -28350,23 +28366,6 @@
       "issued": "2026-12-06T12:20:00+07:00",
       "effective": "2026-12-06T12:30:00+07:00",
       "expires": "2026-12-06T14:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "942a355f02b376aa": {
-      "key": "942a355f02b376aa",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-06T12:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Badau. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Bakam, Riau Silip, Kabupaten Belitung: Tanjung Pandan, Membalong, Sijuk, Kabupaten Bangka Selatan: Toboali, Air Gegas, Payung, Tukak Sadai, Kabupaten Bangka Tengah: Koba, Sungai Selan, Lubuk Besar, Kabupaten Bangka Barat: Jebus, Kelapa, Tempilang, Parittiga, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Simpang Renggiang.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-06T12:15:00+07:00",
-      "effective": "2026-12-06T12:30:00+07:00",
-      "expires": "2026-12-06T15:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -34735,7 +34734,7 @@
     "Papua Selatan": "2026-12-04T09:06:03.340738+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-06T05:07:14.630944+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-05T11:40:07.277581+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-06T05:35:51.151152+00:00",
     "Kepulauan Riau": "2026-12-06T05:26:19.148218+00:00"
   },
   "province_days": {
@@ -79359,19 +79358,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "74018c76d42dc3767037": {
+      "post_id": 14416,
+      "media_id": 11587,
+      "last_wp_digest": "630ee2a8030965204eb635b7ee4e8d2e70592d8cf36ea1404a90b908eb3e6b62",
+      "yoast_meta_digest": "7eb397ca4ff2dfa41f85dc6f7b914f8f26a3d4916b3fbc5fc82173bfe830fd33",
+      "status": "publish",
+      "last_payload_digest": "755451acb3b1da80b518706d7838c2acfa19f3b45d42cc3a00a35ca954156764",
+      "link": "https://dataloka.id/berita/14416/peringatan-dini-cuaca-kep-bangka-belitung-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:35:47",
+      "modified_at": "2026-12-06T05:35:47",
+      "marker_key": "74018c76d42dc3767037",
+      "region": "Kepulauan Bangka Belitung",
+      "day": "2026-12-06",
+      "period": "Siang",
+      "latest_key": "942a355f02b376aa",
+      "entries": [
+        {
+          "key": "942a355f02b376aa",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-06T12:15:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Badau. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Bakam, Riau Silip, Kabupaten Belitung: Tanjung Pandan, Membalong, Sijuk, Kabupaten Bangka Selatan: Toboali, Air Gegas, Payung, Tukak Sadai, Kabupaten Bangka Tengah: Koba, Sungai Selan, Lubuk Besar, Kabupaten Bangka Barat: Jebus, Kelapa, Tempilang, Parittiga, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Simpang Renggiang.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-06T12:15:00+07:00",
+          "effective": "2026-12-06T12:30:00+07:00",
+          "expires": "2026-12-06T15:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "74018c76d42dc3767037": [
+    "e5bb18f8bb66639ae9ae": [
       {
-        "digest": "630ee2a8030965204eb635b7ee4e8d2e70592d8cf36ea1404a90b908eb3e6b62",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Siang (6 Desember 2026)",
+        "digest": "d38a29b467c55219d98eb4969b763a27499dc06899df72a51d2fa43419d4eb75",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Siang (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 6 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 6 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.50 WITA."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   },
@@ -79389,11 +79424,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 315,
+    "created": 316,
     "updated": 477
   },
-  "last_publication_at": "2026-12-06T05:28:16.393820+00:00",
-  "last_publication_post_id": 14404,
+  "last_publication_at": "2026-12-06T05:35:51.151125+00:00",
+  "last_publication_post_id": 14416,
   "last_publish_cycle_at": "2026-12-06T05:28:16.576192+00:00",
   "last_publish_cycle": {
     "processed": 4,
