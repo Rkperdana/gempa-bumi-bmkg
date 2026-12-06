@@ -30272,7 +30272,25 @@
       "marker_key": "a19806b09973c051e1e3"
     }
   },
-  "pending": {},
+  "pending": {
+    "d1a3cdf7d398f10e": {
+      "key": "d1a3cdf7d398f10e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-06T17:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Banjar, Kabupaten Lebak: Bayah, Cipanas, Muncang, Leuwidamar, Cimarga, Sajira, Cijaku, Cikulur, Cibeber, Curug Bitung, Cigemlong. Potensi perluasan wilayah: Kabupaten Pandeglang: Cikeusik, Munjul, Bojong, Picung, Cipeucang, Cimanuk, Kaduhejo, Pandeglang, Cadasari, Karang Tanjung, Mekarjaya, Sindangresmi, Koroncong, Majasari, Kabupaten Lebak: Malingping, Panggarangan, Bojongmanik, Gunungkencana, Banjarsari, Cileles, Maja, Rangkasbitung, Warunggunung, Cibadak, Cilograng, Wanasalam, Sobang, Kalanganyar, Lebakgedong, Cihara, Cirinten, Kabupaten Serang: Tunjung Teja.",
+      "region": "Banten",
+      "issued": "2026-12-06T17:35:00+07:00",
+      "effective": "2026-12-06T17:45:00+07:00",
+      "expires": "2026-12-06T20:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -36758,6 +36776,7 @@
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
@@ -84657,7 +84676,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T10:41:35.131300+00:00",
+  "website_checked_at": "2026-12-06T10:51:34.241422+00:00",
   "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206005_alert.xml",
@@ -84682,8 +84701,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261206004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T10:42:04.024143+00:00",
-  "last_collection_at": "2026-12-06T10:42:04.024143+00:00",
+  "last_collection_attempt_at": "2026-12-06T10:52:02.166335+00:00",
+  "last_collection_at": "2026-12-06T10:52:02.166335+00:00",
   "runner_id": "47623844436",
   "active_province_count": 25,
   "status_updates": {
