@@ -30592,7 +30592,25 @@
       "marker_key": "cca214493176c542bc3e"
     }
   },
-  "pending": {},
+  "pending": {
+    "03d256e0f80f5287": {
+      "key": "03d256e0f80f5287",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-06T18:29:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Timur: Serbajadi, Simpang Jernih, Kabupaten Gayo Lues: Pining, Dabun Gelang, Kabupaten Aceh Tamiang: Tamiang Hulu, Kota Subulussalam: Rundeng. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Selatan, Labuhan Haji, Meukek, Trumon, Labuhan Haji Timur, Labuhan Haji Barat, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Bambel, Babussalam, Badar, Babul Makmur, Darul Hasanah, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Lawe Sumur, Tanoh Alas, Leuser, Kabupaten Aceh Timur: Birem Bayeun, Rantau Selamat, Pante Bidari, Peunaron, Kabupaten Aceh Tengah: Linge, Bintang, Kabupaten Aceh Utara: Cot Girek, Langkahan, Kabupaten Aceh Barat Daya: Blang Pidie, Tangan-Tangan, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Rikit Gaib, Terangun, Blangpegayon, Puteri Betung, Blangjerango, Teripe Jaya, Pantan Cuaca, Kabupaten Aceh Tamiang: Tenggulun, Kabupaten Bener Meriah: Syiah Utama, Kota Subulussalam: Sultan Daulat.",
+      "region": "Aceh",
+      "issued": "2026-12-06T18:29:00+07:00",
+      "effective": "2026-12-06T18:39:00+07:00",
+      "expires": "2026-12-06T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37101,15 +37119,30 @@
       "expires": "2026-12-06T18:30:00+07:00",
       "reason": "expired"
     },
-    "03d256e0f80f5287": {
-      "region": "Aceh",
-      "expires": "2026-12-06T22:00:00+07:00",
-      "reason": "BMKG website bulletin changed"
+    "e102e167f627ef4d": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-06T18:32:00+07:00",
+      "reason": "expired"
+    },
+    "399c71ebb94e55a4": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-12-06T18:50:00+07:00",
+      "reason": "expired"
+    },
+    "583fee337c099ccf": {
+      "region": "Maluku",
+      "expires": "2026-12-06T20:25:00+09:00",
+      "reason": "expired"
+    },
+    "3ea552a8687cd061": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-06T18:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261206003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
   "last_served": {
@@ -85687,10 +85720,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-06T11:41:21.356238+00:00",
-  "website_active_count": 22,
+  "website_checked_at": "2026-12-06T11:51:23.174883+00:00",
+  "website_active_count": 21,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261206002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
@@ -85701,19 +85737,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261206007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T11:41:48.253680+00:00",
-  "last_collection_at": "2026-12-06T11:41:48.253680+00:00",
+  "last_collection_attempt_at": "2026-12-06T11:51:49.078077+00:00",
+  "last_collection_at": "2026-12-06T11:51:49.078077+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 22,
+  "active_province_count": 21,
   "status_updates": {
     "14d14e475de9df4ae698": "berakhir",
     "690de56f1b1f8977a915": "berakhir",
@@ -85747,7 +85776,9 @@
     "2de7b08dbb1194de84d3": "berakhir",
     "cca214493176c542bc3e": "berakhir",
     "b92730289b34da2d22c1": "berakhir",
-    "a3798dcedde2948c1510": "berakhir"
+    "a3798dcedde2948c1510": "berakhir",
+    "5167f25c0ac823eb8273": "berakhir",
+    "c22791bfbd28e32187d0": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
