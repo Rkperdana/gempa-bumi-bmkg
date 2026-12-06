@@ -30592,25 +30592,7 @@
       "marker_key": "cca214493176c542bc3e"
     }
   },
-  "pending": {
-    "03d256e0f80f5287": {
-      "key": "03d256e0f80f5287",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-06T18:29:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Timur: Serbajadi, Simpang Jernih, Kabupaten Gayo Lues: Pining, Dabun Gelang, Kabupaten Aceh Tamiang: Tamiang Hulu, Kota Subulussalam: Rundeng. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Selatan, Labuhan Haji, Meukek, Trumon, Labuhan Haji Timur, Labuhan Haji Barat, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Bambel, Babussalam, Badar, Babul Makmur, Darul Hasanah, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Lawe Sumur, Tanoh Alas, Leuser, Kabupaten Aceh Timur: Birem Bayeun, Rantau Selamat, Pante Bidari, Peunaron, Kabupaten Aceh Tengah: Linge, Bintang, Kabupaten Aceh Utara: Cot Girek, Langkahan, Kabupaten Aceh Barat Daya: Blang Pidie, Tangan-Tangan, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Rikit Gaib, Terangun, Blangpegayon, Puteri Betung, Blangjerango, Teripe Jaya, Pantan Cuaca, Kabupaten Bener Meriah: Syiah Utama, Kota Subulussalam: Sultan Daulat.",
-      "region": "Aceh",
-      "issued": "2026-12-06T18:29:00+07:00",
-      "effective": "2026-12-06T18:39:00+07:00",
-      "expires": "2026-12-06T22:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37118,6 +37100,11 @@
       "region": "Jawa Timur",
       "expires": "2026-12-06T18:30:00+07:00",
       "reason": "expired"
+    },
+    "03d256e0f80f5287": {
+      "region": "Aceh",
+      "expires": "2026-12-06T22:00:00+07:00",
+      "reason": "BMKG website bulletin changed"
     }
   },
   "unread_urls": [
@@ -85696,6 +85683,18 @@
         },
         "media_id": 11609
       }
+    ],
+    "bb4914c12f8f59ce8ea0": [
+      {
+        "digest": "9ba17c7b04e3a4c38b6e0b1590d856703487642119b2c4662ebad2fba0fdc227",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Siang (6 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 6 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.55 WIB."
+        },
+        "media_id": 11609
+      }
     ]
   },
   "website_checked_at": "2026-12-06T11:41:21.356238+00:00",
@@ -85769,9 +85768,9 @@
   },
   "last_publication_at": "2026-12-06T11:43:46.828670+00:00",
   "last_publication_post_id": 14663,
-  "last_publish_cycle_at": "2026-12-06T11:32:05.378308+00:00",
+  "last_publish_cycle_at": "2026-12-06T11:44:12.011611+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
