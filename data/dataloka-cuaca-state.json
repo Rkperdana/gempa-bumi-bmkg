@@ -31328,7 +31328,25 @@
       "marker_key": "6dc765696352bfe43466"
     }
   },
-  "pending": {},
+  "pending": {
+    "ef08eb2e99f54e39": {
+      "key": "ef08eb2e99f54e39",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-07T00:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kuok, Siak Hulu, Kampar Kiri, Salo, Koto Kampar Hulu, Kabupaten Indragiri Hulu: Batang Peranap, Kabupaten Pelalawan: Ukui, Pangkalan Kuras, Bunut, Bandar Petalangan, Kabupaten Rokan Hulu: Rokan Iv Koto, Tambusai, Kepenuhan, Kunto Darussalam, Rambah Samo, Tambusai Utara, Kabun, Bonai Darussalam, Pagaran Tapah Darussalam, Kepenuhan Hulu, Pendalian Iv Koto, Kabupaten Rokan Hilir: Kubu, Tanah Putih, Pasir Limau Kapas, Pujud, Bangko Pusako, Pekaitan, Kubu Babussalam, Kabupaten Siak: Siak, Koto Gasib, Kabupaten Kuantan Singingi: Kuantan Mudik, Singingi, Singingi Hilir, Pangean, Logas Tanah Darat, Hulu Kuantan, Sentajo Raya, Pucuk Rantau, Kota Pekanbaru: Tampan. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Tambang, Kampar Kiri Hilir, Kampar Kiri Hulu, Tapung, Tapung Hilir, Tapung Hulu, Rumbio Jaya, Bangkinang, Perhentian Raja, Kampar Timur, Kampar Utara, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Indragiri Hulu: Kelayang, Pasir Penyu, Peranap, Batang Cenaku, Batang Gangsal, Lirik, Sungai Lala, Lubuk Batu Jaya, Rakit Kulim, Kabupaten Bengkalis: Mandau, Siak Kecil, Pinggir, Bukit Batu, Kabupaten Pelalawan: Pangkalan Kerinci, Pangkalan Lesung, Langgam, Pelalawan, Kerumutan, Teluk Meranti, Bandar Sei Kijang, Kabupaten Rokan Hulu: Ujung Batu, Rambah, Rambah Hilir, Bangun Purba, Tandun, Kabupaten Rokan Hilir: Bangko, Rimba Melintang, Bagan Sinembah, Sinaboi, Tanah Putih Tanjung Melawan, Simpang Kanan, Batu Hampar, Rantau Kopar, Kabupaten Siak: Minas, Tualang, Sungai Mandau, Dayun, Kerinci Kanan, Bunga Raya, Kandis, Lubuk Dalam, Mempura, Pusako, Kabupaten Kuantan Singingi: Kuantan Tengah, Kuantan Hilir, Cerenti, Benai, Gunungtoar, Inuman, Kuantan Hilir Seberang, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Rumbai, Bukit Raya, Marpoyan Damai, Tenayan Raya, Payung Sekaki, Rumbai Pesisir, Kota Dumai: Dumai Barat, Dumai Timur, Bukit Kapur, Sungai Sembilan, Medang Kampai, Dumai Kota, Dumai Selatan.",
+      "region": "Riau",
+      "issued": "2026-12-07T00:30:00+07:00",
+      "effective": "2026-12-07T00:40:00+07:00",
+      "expires": "2026-12-07T03:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38054,7 +38072,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T17:34:39.246261+00:00",
+  "last_checked_at": "2026-12-06T17:44:38.224326+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -87458,16 +87476,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T17:34:22.444608+00:00",
+  "website_checked_at": "2026-12-06T17:44:21.220918+00:00",
   "website_active_count": 14,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206008_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-06T17:34:39.246261+00:00",
-  "last_collection_at": "2026-12-06T17:34:39.246261+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T17:44:38.224326+00:00",
+  "last_collection_at": "2026-12-06T17:44:38.224326+00:00",
   "runner_id": "47678870030",
   "active_province_count": 14,
   "status_updates": {},
