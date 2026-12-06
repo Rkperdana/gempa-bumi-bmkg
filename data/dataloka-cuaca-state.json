@@ -27934,6 +27934,22 @@
       "published_at": "2026-12-06T04:05:36",
       "modified_at": "2026-12-06T04:14:55",
       "marker_key": "35452284980dfe839117"
+    },
+    "34e7f66b81bdb5e1": {
+      "fingerprint": "7676e7d92eaa49b1fb29ec84fa0cf655a4e1d84db12b6146a7b1d8acafeefa89",
+      "editorial_version": 5,
+      "province_period_key": "3d08a5c49c2d3925a1fe",
+      "expires": "2026-12-06T14:00:00+07:00",
+      "post_id": 14376,
+      "media_id": 11609,
+      "last_wp_digest": "3a188a22779165d316645a0804541f242952775b8a1617e8cc590419abd1e5ba",
+      "yoast_meta_digest": "fff13507746a6712838c5ea66fea8f2bbfd3fef16db6f40b4403bbb367220ef7",
+      "status": "publish",
+      "last_payload_digest": "43afadd04f63c6c32790a0535e52ec58d0a6e851ceb83e4ebdeaad697694554e",
+      "link": "https://dataloka.id/berita/14376/peringatan-dini-cuaca-jabodetabek-6-desember-2026-pagi/",
+      "published_at": "2026-12-06T04:25:21",
+      "modified_at": "2026-12-06T04:25:21",
+      "marker_key": "3d08a5c49c2d3925a1fe"
     }
   },
   "pending": {
@@ -27970,23 +27986,6 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-06T12:00:00+08:00"
-    },
-    "34e7f66b81bdb5e1": {
-      "key": "34e7f66b81bdb5e1",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-06T11:12:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tangerang: Rajeg, Pasar Kemis, Sepatan, Pagedangan, Kelapa Dua, Kota Tangerang: Tangerang, Jatiuwung, Karawaci, Cibodas, Pinang. Potensi perluasan wilayah: Kabupaten Tangerang: Mauk, Kemiri, Sukadiri, Pakuhaji, Curug, Cikupa, Panongan, Legok, Cisauk, Sukamulya, Sindang Jaya, Sepatan Timur, Kota Tangerang: Batuceper, Benda, Cipondoh, Ciledug, Periuk, Neglasari, Karang Tengah, Kota Tangerang Selatan: Serpong, Serpong Utara, Pondok Aren.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-06T11:12:00+07:00",
-      "effective": "2026-12-06T11:22:00+07:00",
-      "expires": "2026-12-06T14:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -34328,7 +34327,7 @@
     "Nusa Tenggara Timur": "2026-12-06T04:09:04.642106+00:00",
     "Papua Selatan": "2026-12-04T09:06:03.340738+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
-    "Jabodetabek": "2026-12-05T16:02:48.961599+00:00",
+    "Jabodetabek": "2026-12-06T04:25:23.929903+00:00",
     "Kepulauan Bangka Belitung": "2026-12-05T11:40:07.277581+00:00",
     "Kepulauan Riau": "2026-12-05T08:12:41.782508+00:00"
   },
@@ -78251,19 +78250,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "3d08a5c49c2d3925a1fe": {
+      "post_id": 14376,
+      "media_id": 11609,
+      "last_wp_digest": "3a188a22779165d316645a0804541f242952775b8a1617e8cc590419abd1e5ba",
+      "yoast_meta_digest": "fff13507746a6712838c5ea66fea8f2bbfd3fef16db6f40b4403bbb367220ef7",
+      "status": "publish",
+      "last_payload_digest": "43afadd04f63c6c32790a0535e52ec58d0a6e851ceb83e4ebdeaad697694554e",
+      "link": "https://dataloka.id/berita/14376/peringatan-dini-cuaca-jabodetabek-6-desember-2026-pagi/",
+      "published_at": "2026-12-06T04:25:21",
+      "modified_at": "2026-12-06T04:25:21",
+      "marker_key": "3d08a5c49c2d3925a1fe",
+      "region": "Jabodetabek",
+      "day": "2026-12-06",
+      "period": "Pagi",
+      "latest_key": "34e7f66b81bdb5e1",
+      "entries": [
+        {
+          "key": "34e7f66b81bdb5e1",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-06T11:12:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jabodetabek",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tangerang: Rajeg, Pasar Kemis, Sepatan, Pagedangan, Kelapa Dua, Kota Tangerang: Tangerang, Jatiuwung, Karawaci, Cibodas, Pinang. Potensi perluasan wilayah: Kabupaten Tangerang: Mauk, Kemiri, Sukadiri, Pakuhaji, Curug, Cikupa, Panongan, Legok, Cisauk, Sukamulya, Sindang Jaya, Sepatan Timur, Kota Tangerang: Batuceper, Benda, Cipondoh, Ciledug, Periuk, Neglasari, Karang Tengah, Kota Tangerang Selatan: Serpong, Serpong Utara, Pondok Aren.",
+          "region": "Jabodetabek",
+          "issued": "2026-12-06T11:12:00+07:00",
+          "effective": "2026-12-06T11:22:00+07:00",
+          "expires": "2026-12-06T14:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "3d08a5c49c2d3925a1fe": [
+    "6d87aa7c25af0843dce7": [
       {
-        "digest": "3a188a22779165d316645a0804541f242952775b8a1617e8cc590419abd1e5ba",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Pagi (6 Desember 2026)",
+        "digest": "836c4ac7b5f0fe689c49f8e896e52af4d62bd846f69e7f6614984929e6027303",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Pagi (6 Desember 2026)",
         "yoast": {
           "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
           "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 6 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 6 Desember 2026 pagi. Sebanyak 10 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.00 WIB."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -78277,11 +78312,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 299,
+    "created": 300,
     "updated": 470
   },
-  "last_publication_at": "2026-12-06T04:14:58.251786+00:00",
-  "last_publication_post_id": 14366,
+  "last_publication_at": "2026-12-06T04:25:23.929872+00:00",
+  "last_publication_post_id": 14376,
   "last_publish_cycle_at": "2026-12-06T04:14:58.423119+00:00",
   "last_publish_cycle": {
     "processed": 1,
