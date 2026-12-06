@@ -30878,6 +30878,22 @@
       "published_at": "2026-12-06T11:05:31",
       "modified_at": "2026-12-06T14:04:16",
       "marker_key": "a83e6ee7ce2c33fbf45f"
+    },
+    "d9807b9a0f38a372": {
+      "fingerprint": "cf21bf4160f747abe1eb2a793db90ce5c51782ca657f5c6e6dc96b4670245c62",
+      "editorial_version": 5,
+      "province_period_key": "2de7b08dbb1194de84d3",
+      "expires": "2026-12-06T21:30:00+07:00",
+      "post_id": 14661,
+      "media_id": 11578,
+      "last_wp_digest": "df7fbe2222efd3b46547a158116dbb131d53684108e44e647851d1cde1cf7b44",
+      "yoast_meta_digest": "a81f1a714b3749bde78c3e97921fbd982cce9ca82bec51ab4954a3eaeb139b35",
+      "status": "publish",
+      "last_payload_digest": "26472e20ecab933f3ee879fea212adbfd42c0b35fe86d0cac1ec9a3591f9e0c9",
+      "link": "https://dataloka.id/berita/14661/peringatan-dini-cuaca-jawa-timur-6-desember-2026-malam/",
+      "published_at": "2026-12-06T11:02:49",
+      "modified_at": "2026-12-06T14:13:47",
+      "marker_key": "2de7b08dbb1194de84d3"
     }
   },
   "pending": {
@@ -30891,22 +30907,6 @@
       "region": "Riau",
       "issued": "2026-12-06T20:00:00+07:00",
       "effective": "2026-12-06T20:10:00+07:00",
-      "expires": "2026-12-06T21:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "d9807b9a0f38a372": {
-      "key": "d9807b9a0f38a372",
-      "identifier": "2.49.0.1.360.0.2026.12.06.13.35.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 19:20 WIB di sebagian wilayah Jawa Timur, khususnya di LEKOK, MARON, NGULING, PEJARAKAN, TONGAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 21:30 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-06T19:10:00+07:00",
-      "effective": "2026-12-06T19:20:00+07:00",
       "expires": "2026-12-06T21:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
@@ -37582,7 +37582,7 @@
     "Kalimantan Utara": "2026-12-06T12:44:36.291447+00:00",
     "Bengkulu": "2026-12-06T14:04:21.914145+00:00",
     "Sumatera Barat": "2026-12-06T12:44:59.351216+00:00",
-    "Jawa Timur": "2026-12-06T12:31:53.176199+00:00",
+    "Jawa Timur": "2026-12-06T14:13:52.519458+00:00",
     "Aceh": "2026-12-06T11:52:24.325120+00:00",
     "Papua": "2026-12-06T03:44:59.027728+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
@@ -85635,18 +85635,18 @@
     "2de7b08dbb1194de84d3": {
       "post_id": 14661,
       "media_id": 11578,
-      "last_wp_digest": "54d1298dfca8db7497f8be4f7f16710a022b478000d35b451790c316947695de",
+      "last_wp_digest": "df7fbe2222efd3b46547a158116dbb131d53684108e44e647851d1cde1cf7b44",
       "yoast_meta_digest": "a81f1a714b3749bde78c3e97921fbd982cce9ca82bec51ab4954a3eaeb139b35",
       "status": "publish",
-      "last_payload_digest": "c19dce090778ea28966df4a26b6a796141a4322c5b8b72cdd2b81de9fb29b8db",
+      "last_payload_digest": "26472e20ecab933f3ee879fea212adbfd42c0b35fe86d0cac1ec9a3591f9e0c9",
       "link": "https://dataloka.id/berita/14661/peringatan-dini-cuaca-jawa-timur-6-desember-2026-malam/",
       "published_at": "2026-12-06T11:02:49",
-      "modified_at": "2026-12-06T12:31:50",
+      "modified_at": "2026-12-06T14:13:47",
       "marker_key": "2de7b08dbb1194de84d3",
       "region": "Jawa Timur",
       "day": "2026-12-06",
       "period": "Malam",
-      "latest_key": "ff09097f7415ac01",
+      "latest_key": "d9807b9a0f38a372",
       "entries": [
         {
           "key": "366a4f5b202f5928",
@@ -85665,6 +85665,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-06T18:00:00+07:00"
+        },
+        {
+          "key": "d9807b9a0f38a372",
+          "identifier": "2.49.0.1.360.0.2026.12.06.13.35.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 19:20 WIB di sebagian wilayah Jawa Timur, khususnya di LEKOK, MARON, NGULING, PEJARAKAN, TONGAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 21:30 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-06T19:10:00+07:00",
+          "effective": "2026-12-06T19:20:00+07:00",
+          "expires": "2026-12-06T21:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "ff09097f7415ac01",
@@ -86481,16 +86497,16 @@
     }
   },
   "draft_intents": {
-    "2de7b08dbb1194de84d3": [
+    "187d1d8df0f0aab8cd49": [
       {
-        "digest": "df7fbe2222efd3b46547a158116dbb131d53684108e44e647851d1cde1cf7b44",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (6 Desember 2026)",
+        "digest": "d15109e417d210e475361218bc06f78d02eea8859ba7d9116f8ab54b009bd6c3",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Malam (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 6 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.30 WIB."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -86538,10 +86554,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
-    "updated": 564
+    "updated": 565
   },
-  "last_publication_at": "2026-12-06T14:04:22.160911+00:00",
-  "last_publication_post_id": 14669,
+  "last_publication_at": "2026-12-06T14:13:52.519434+00:00",
+  "last_publication_post_id": 14661,
   "last_publish_cycle_at": "2026-12-06T14:04:22.063567+00:00",
   "last_publish_cycle": {
     "processed": 2,
