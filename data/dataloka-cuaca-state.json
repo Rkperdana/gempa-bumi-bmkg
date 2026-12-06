@@ -31870,27 +31870,25 @@
       "published_at": "2026-12-06T23:06:21",
       "modified_at": "2026-12-06T23:56:00",
       "marker_key": "d03d1b32f7b99bd924bf"
-    }
-  },
-  "pending": {
+    },
     "7b86cd5d05a3489e": {
-      "key": "7b86cd5d05a3489e",
-      "identifier": "2.49.0.1.360.0.2026.12.06.23.35.011",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206011_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 05:40 WIB di sebagian wilayah Jawa Timur, khususnya di GAYAM, NONGGUNONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 07:40 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-07T05:30:00+07:00",
-      "effective": "2026-12-07T05:40:00+07:00",
+      "fingerprint": "0fb404463c2bf2b92710f0fb169578821f537cf61eb5a080ff253a9213d823ac",
+      "editorial_version": 5,
+      "province_period_key": "8fa921d7a07e5de6e183",
       "expires": "2026-12-07T07:40:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-07T06:00:00+07:00"
+      "post_id": 15078,
+      "media_id": 11578,
+      "last_wp_digest": "edd2066ffffc2e7da913f17e157ed24126c59d6bd95ef0791c241c9066542005",
+      "yoast_meta_digest": "4f40adc89f9ea03d05a35b054e7ff6d0d55a28b8048bd62ebcd5b344cbae1fc6",
+      "status": "publish",
+      "last_payload_digest": "55748f41b553712abdbc11b741aec2ff02ed7e286273ef42db62737896664dc4",
+      "link": "https://dataloka.id/berita/15078/peringatan-dini-cuaca-jawa-timur-7-desember-2026-pagi/",
+      "published_at": "2026-12-06T23:07:50",
+      "modified_at": "2026-12-06T23:56:25",
+      "marker_key": "8fa921d7a07e5de6e183"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38720,7 +38718,7 @@
     "Kalimantan Utara": "2026-12-06T18:05:24.398503+00:00",
     "Bengkulu": "2026-12-06T16:03:57.918726+00:00",
     "Sumatera Barat": "2026-12-06T23:46:13.428948+00:00",
-    "Jawa Timur": "2026-12-06T23:07:53.426832+00:00",
+    "Jawa Timur": "2026-12-06T23:56:29.112919+00:00",
     "Aceh": "2026-12-06T15:13:58.793457+00:00",
     "Papua": "2026-12-06T03:44:59.027728+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
@@ -88783,18 +88781,18 @@
     "8fa921d7a07e5de6e183": {
       "post_id": 15078,
       "media_id": 11578,
-      "last_wp_digest": "4165908cc35cb405156ddc63f42c8cebceec7cc05afaf75b7915af442f4b733f",
-      "yoast_meta_digest": "cce6a58b09d2709e1f8b33e2c1f24a68e839895299052353a4f3078278609416",
+      "last_wp_digest": "edd2066ffffc2e7da913f17e157ed24126c59d6bd95ef0791c241c9066542005",
+      "yoast_meta_digest": "4f40adc89f9ea03d05a35b054e7ff6d0d55a28b8048bd62ebcd5b344cbae1fc6",
       "status": "publish",
-      "last_payload_digest": "726f8762560e22b401e5eaa0f62653a727044c7cf0bbd72b0f5ceb34b835ef07",
+      "last_payload_digest": "55748f41b553712abdbc11b741aec2ff02ed7e286273ef42db62737896664dc4",
       "link": "https://dataloka.id/berita/15078/peringatan-dini-cuaca-jawa-timur-7-desember-2026-pagi/",
       "published_at": "2026-12-06T23:07:50",
-      "modified_at": "2026-12-06T23:07:50",
+      "modified_at": "2026-12-06T23:56:25",
       "marker_key": "8fa921d7a07e5de6e183",
       "region": "Jawa Timur",
       "day": "2026-12-07",
       "period": "Pagi",
-      "latest_key": "0b8bf5d35d34cbca",
+      "latest_key": "7b86cd5d05a3489e",
       "entries": [
         {
           "key": "0b8bf5d35d34cbca",
@@ -88812,6 +88810,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-07T06:00:00+07:00"
+        },
+        {
+          "key": "7b86cd5d05a3489e",
+          "identifier": "2.49.0.1.360.0.2026.12.06.23.35.011",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206011_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 05:40 WIB di sebagian wilayah Jawa Timur, khususnya di GAYAM, NONGGUNONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 07:40 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-07T05:30:00+07:00",
+          "effective": "2026-12-07T05:40:00+07:00",
+          "expires": "2026-12-07T07:40:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-07T06:00:00+07:00"
         }
       ],
@@ -88892,20 +88907,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "8fa921d7a07e5de6e183": [
-      {
-        "digest": "edd2066ffffc2e7da913f17e157ed24126c59d6bd95ef0791c241c9066542005",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Timur, Pagi (7 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 7 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 7 Desember 2026 pagi. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.40 WIB."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-06T23:54:55.052623+00:00",
   "website_active_count": 6,
   "source_errors": [],
@@ -88917,13 +88919,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 399,
-    "updated": 617
+    "updated": 618
   },
-  "last_publication_at": "2026-12-06T23:56:07.093513+00:00",
-  "last_publication_post_id": 15072,
-  "last_publish_cycle_at": "2026-12-06T23:46:13.598648+00:00",
+  "last_publication_at": "2026-12-06T23:56:29.112891+00:00",
+  "last_publication_post_id": 15078,
+  "last_publish_cycle_at": "2026-12-06T23:56:29.273812+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
