@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """One Dataloka Berita post for the current national nowcast edition (WIB)."""
 import datetime as dt
+import html
 import json
 import os
 import re
 
-from dataloka_cuaca_nasional import (NOWCAST_WEB, STATE, UTC, WIB,
-    WeatherWordPress, condition, cover, digest, eligible, fetch_web,
-    render, web_listing)
+from dataloka_cuaca_nasional import (CLIENT, NOWCAST_WEB, STATE, UTC, WIB,
+    WeatherWordPress, condition, cover, details, digest, eligible, fetch_web,
+    stamp, web_listing)
 from dataloka_wp_cuaca import MONTHS
 
 MARK = re.compile(r"\A<!-- dataloka-national-edition-v1:([0-9]+):([0-9a-f]{64}) -->\n")
@@ -28,17 +29,66 @@ def same_edition(now,slug):
         raise ValueError("Edition rolled across the WIB boundary; wait for the next run")
 
 
+START = "<!-- dataloka-weather-protected:start -->"
+END = "<!-- dataloka-weather-protected:end -->"
+
+
+def entry_card(row):
+    entry=row.get("entry")
+    region=html.escape(row["region"])
+    start,end=row["start"],row["end"]
+    label=html.escape(entry["event"]) if entry else "Buka rincian resmi BMKG"
+    local_edition=f' · Buletin {html.escape(row["period"])}' if row.get("period") else ""
+    expires=html.escape(stamp(end))
+    official=html.escape(row["official"],quote=True)
+    detail=(details(entry) if entry else
+        "<p>Rincian wilayah belum tercocokkan. Periksa tautan BMKG.</p>")
+    article_link=(f'<a href="{html.escape(row["link"],quote=True)}">Artikel provinsi Dataloka</a> · '
+                  if row.get("link") else "")
+    return (
+        f'<details data-until="{end.isoformat()}" style="margin:0 0 10px;padding:12px 14px;'
+        'border:1px solid #dce5ef;border-radius:10px;background:#fff;">'
+        '<summary style="cursor:pointer;line-height:1.5;color:#132856;">'
+        f'<strong style="font-size:1.05em;">{region}</strong>'
+        f'<span style="display:block;margin:2px 0 0;">{label}</span>'
+        f'<small style="display:block;color:#40546c;">Berlaku sampai {expires}{local_edition}</small>'
+        '</summary>'
+        f'<div style="padding-top:8px;line-height:1.6;"><p>Mulai: {html.escape(stamp(start))}.</p>'
+        f'{detail}<p>{article_link}<a href="{official}">Rincian resmi BMKG</a></p></div></details>')
+
+
 def markup(rows, missing, now, period):
-    body=render(rows,missing,now)
-    lead=(f'<p><strong>Dataloka.id</strong> · Edisi nasional {period} mengikuti WIB. '
-          'Label pada rincian daerah mengikuti waktu terbit buletin BMKG setempat. '
-          'Daftar ini mencatat wilayah yang masih berlaku saat pemeriksaan, termasuk buletin dari edisi sebelumnya yang belum berakhir.</p>')
-    body=body.replace('<strong>Dataloka.id</strong> · Peringatan','Peringatan',1)
-    # Old articles keep the source snapshot visible as an archive. The banner
-    # stops describing those rows as active once the snapshot is old.
-    body=body.replace('if(list)list.hidden=true; if(panel)panel.hidden=true;',
-                      'if(list)list.dataset.archived="1"; if(panel)panel.hidden=true;')
-    return lead+body
+    # Use the same block boundary as the city forecast renderer, so inline
+    # related-article insertion cannot split an alert card or its heading.
+    checked=html.escape(stamp(now.astimezone(WIB)))
+    lead=("Daftar ini mencatat peringatan jangka pendek yang masih berlaku saat diperiksa. "
+          "Edisi nasional mengikuti WIB; jam berlaku pada setiap wilayah mengikuti waktu setempat.")
+    parts=[START,
+           f'<div id="dataloka-nowcast-national" class="dataloka-weather-dashboard dataloka-no-related" '
+           f'data-checked="{now.isoformat()}" style="width:100%;max-width:850px;margin:0 auto;color:#132856;">',
+           f'<div style="padding:15px 16px;margin:0 0 18px;background:#edf5fc;border:1px solid #dce5ef;border-radius:12px;">'
+           f'<p style="margin:0 0 7px;"><strong>Dataloka.id · Edisi {period}</strong></p>'
+           f'<p data-summary="1" style="margin:0 0 7px;"><strong>{len(rows)} wilayah memiliki peringatan aktif saat diperiksa.</strong></p>'
+           f'<p style="margin:0;">Pembaruan: {checked}.</p></div>',
+           f'<p>{lead}</p>',
+           '<h2 style="margin-bottom:8px;">Peringatan menurut wilayah</h2>',
+           '<div data-list="1">',
+           '<div data-filter="1" hidden style="margin:12px 0;">'
+           '<label for="nowcast-search"><strong>Cari wilayah</strong></label><br>'
+           '<input type="search" id="nowcast-search" placeholder="Contoh: Bogor" '
+           'style="box-sizing:border-box;width:100%;max-width:440px;padding:10px 12px;"></div>',
+           '<p style="margin-top:0;">Ketuk nama wilayah untuk melihat kecamatan terdampak dan sumbernya.</p>']
+    if missing:
+        parts.append(f'<p><small>Rincian {missing} wilayah masih merujuk langsung ke BMKG.</small></p>')
+    parts.extend(entry_card(row) for row in sorted(rows,key=lambda r:r["region"].casefold()))
+    parts.extend(["</div>",
+          f'<p><strong>Sumber:</strong> <a href="{NOWCAST_WEB}">BMKG Nowcasting</a>. '
+          "Gambar utama berupa ilustrasi, bukan foto kejadian aktual.</p>",
+          '</div>',
+          CLIENT.replace('if(list)list.hidden=true; if(panel)panel.hidden=true;',
+                         'if(list)list.dataset.archived="1"; if(panel)panel.hidden=true;'),
+          END])
+    return "\n".join(parts)
 
 
 def owned(post,slug,title):

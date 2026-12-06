@@ -1,7 +1,7 @@
 import datetime as dt
 import unittest
 from unittest.mock import Mock,patch
-from dataloka_cuaca_nasional_edisi import edition,refresh,same_edition
+from dataloka_cuaca_nasional_edisi import edition,refresh,same_edition,markup
 
 class NationalEdition(unittest.TestCase):
     def test_wib_boundaries_and_night_date(self):
@@ -53,3 +53,17 @@ class NationalEdition(unittest.TestCase):
         creates=[c for c in wp.request.call_args_list if c.args==("POST","posts")]
         self.assertEqual(len(creates),1)
         self.assertIn("baru",post["content"]["raw"])
+
+    def test_mobile_cards_are_one_protected_content_block(self):
+        now=dt.datetime.fromisoformat("2026-12-06T13:10:00+07:00")
+        end=now+dt.timedelta(hours=1)
+        row=dict(region="Jawa Barat",start=now,end=end,period="Pagi",
+                 entry={"event":"Hujan dan Petir","description":"Kilat/petir. Wilayah yang berpotensi terdampak: Kabupaten Bandung: Soreang."},
+                 official="https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32")
+        body=markup([row],0,now,"Siang")
+        self.assertIn("dataloka-no-related",body)
+        self.assertIn("nowcast-search",body)
+        self.assertIn("Soreang",body)
+        self.assertIn("Buletin Pagi",body)
+        self.assertLess(body.index("dataloka-weather-protected:start"),body.index("<details"))
+        self.assertLess(body.index("</details>"),body.index("dataloka-weather-protected:end"))
