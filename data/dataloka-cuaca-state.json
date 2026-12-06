@@ -30624,7 +30624,24 @@
       "marker_key": "a83e6ee7ce2c33fbf45f"
     }
   },
-  "pending": {},
+  "pending": {
+    "48fa414e816e7a77": {
+      "key": "48fa414e816e7a77",
+      "identifier": "2.49.0.1.360.0.2026.12.06.10.72.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 18:36 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BALINGGI, BANAWA SELATAN, BAOLAN, DANAU POSO, DOLO SELATAN, GADUNG, GALANG, LAKEA, LAMPASIO, LEMBO RAYA, MOMUNU, OGODEIDE, PALELEH, PALELEH BARAT, PALOLO, PAMONA BARAT, PAMONA PUSELEMBA, PAMONA SELATAN, PAMONA TENGGARA, PAMONA TIMUR, TILOAN, TOLI-TOLI UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 20:30 WITA.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-06T18:24:00+08:00",
+      "effective": "2026-12-06T18:36:00+08:00",
+      "expires": "2026-12-06T20:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37180,6 +37197,7 @@
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
@@ -85781,9 +85799,10 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T12:01:25.059655+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-06T12:11:09.540298+00:00",
+  "website_active_count": 15,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261206002_alert.xml",
@@ -85793,10 +85812,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T12:01:44.893277+00:00",
-  "last_collection_at": "2026-12-06T12:01:44.893277+00:00",
+  "last_collection_attempt_at": "2026-12-06T12:11:26.476953+00:00",
+  "last_collection_at": "2026-12-06T12:11:26.476953+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "2fa7e7da47d44e5888af": "berakhir",
     "772b4e3db77cbfb5a77f": "berakhir",
