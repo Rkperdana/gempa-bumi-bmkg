@@ -28542,27 +28542,25 @@
       "published_at": "2026-12-06T05:08:53",
       "modified_at": "2026-12-06T06:06:38",
       "marker_key": "2638d47ec08b91543b7f"
-    }
-  },
-  "pending": {
+    },
     "8bbde914160e4692": {
-      "key": "8bbde914160e4692",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-06T12:54:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Kasihan, Kabupaten Sleman: Gamping, Mlati, Kota Yogyakarta: Tegalrejo. Potensi perluasan wilayah: Kabupaten Kulon Progo: Sentolo, Nanggulan, Kabupaten Bantul: Pajangan, Bantul, Jetis, Imogiri, Dlingo, Banguntapan, Pleret, Piyungan, Sewon, Sedayu, Kabupaten Sleman: Godean, Moyudan, Minggir, Seyegan, Depok, Berbah, Kota Yogyakarta: Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-06T12:54:00+07:00",
-      "effective": "2026-12-06T13:04:00+07:00",
+      "fingerprint": "e1038fa13e66ee6a943ddb328f206450e257ea22c8c2a800643e63ec82c9b679",
+      "editorial_version": 5,
+      "province_period_key": "f8f1a495c01fd277061a",
       "expires": "2026-12-06T14:40:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 14392,
+      "media_id": 11587,
+      "last_wp_digest": "e206402aa518f1e90166e1090adf47381530f255d9f386c4ac7e37b18a20aa1a",
+      "yoast_meta_digest": "195b7088b0e804cb92fa94e07824ad2973707d1c4393a00eca8fd853dd2b6850",
+      "status": "publish",
+      "last_payload_digest": "430271524816bcc90ef9cf83eef17b6acaf729e7c99c3fa02ca691cd81911848",
+      "link": "https://dataloka.id/berita/14392/peringatan-dini-cuaca-diy-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:05:35",
+      "modified_at": "2026-12-06T06:06:57",
+      "marker_key": "f8f1a495c01fd277061a"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34894,7 +34892,7 @@
     "Sulawesi Utara": "2026-12-06T05:57:22.488380+00:00",
     "Jawa Tengah": "2026-12-05T08:22:19.235280+00:00",
     "Kalimantan Selatan": "2026-12-05T07:11:09.650812+00:00",
-    "DI Yogyakarta": "2026-12-06T05:05:38.421893+00:00",
+    "DI Yogyakarta": "2026-12-06T06:07:01.580018+00:00",
     "Sumatera Selatan": "2026-12-05T23:24:44.907305+00:00",
     "Gorontalo": "2026-12-06T05:46:21.518834+00:00",
     "Sulawesi Tenggara": "2026-12-06T05:57:55.622319+00:00",
@@ -79224,18 +79222,18 @@
     "f8f1a495c01fd277061a": {
       "post_id": 14392,
       "media_id": 11587,
-      "last_wp_digest": "2e2d7f3380144e5cac5b085a77cbb48e402f71a9a003825909551fb8a1ac2aed",
-      "yoast_meta_digest": "57a15d1d18dedf98d521161a78af2bd67eb11202ffe5f84c6506fca04821ce35",
+      "last_wp_digest": "e206402aa518f1e90166e1090adf47381530f255d9f386c4ac7e37b18a20aa1a",
+      "yoast_meta_digest": "195b7088b0e804cb92fa94e07824ad2973707d1c4393a00eca8fd853dd2b6850",
       "status": "publish",
-      "last_payload_digest": "dd8c5edc91e44bd03b3f03548a3edc420d435a37feb3305ea510f1b400a3ae28",
+      "last_payload_digest": "430271524816bcc90ef9cf83eef17b6acaf729e7c99c3fa02ca691cd81911848",
       "link": "https://dataloka.id/berita/14392/peringatan-dini-cuaca-diy-6-desember-2026-siang/",
       "published_at": "2026-12-06T05:05:35",
-      "modified_at": "2026-12-06T05:05:35",
+      "modified_at": "2026-12-06T06:06:57",
       "marker_key": "f8f1a495c01fd277061a",
       "region": "DI Yogyakarta",
       "day": "2026-12-06",
       "period": "Siang",
-      "latest_key": "6148e321abe2570e",
+      "latest_key": "8bbde914160e4692",
       "entries": [
         {
           "key": "6148e321abe2570e",
@@ -79254,6 +79252,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-06T12:00:00+07:00"
+        },
+        {
+          "key": "8bbde914160e4692",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-06T12:54:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Kasihan, Kabupaten Sleman: Gamping, Mlati, Kota Yogyakarta: Tegalrejo. Potensi perluasan wilayah: Kabupaten Kulon Progo: Sentolo, Nanggulan, Kabupaten Bantul: Pajangan, Bantul, Jetis, Imogiri, Dlingo, Banguntapan, Pleret, Piyungan, Sewon, Sedayu, Kabupaten Sleman: Godean, Moyudan, Minggir, Seyegan, Depok, Berbah, Kota Yogyakarta: Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-06T12:54:00+07:00",
+          "effective": "2026-12-06T13:04:00+07:00",
+          "expires": "2026-12-06T14:40:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -79891,16 +79906,16 @@
     }
   },
   "draft_intents": {
-    "f8f1a495c01fd277061a": [
+    "959039e342631bf409b7": [
       {
-        "digest": "e206402aa518f1e90166e1090adf47381530f255d9f386c4ac7e37b18a20aa1a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Siang (6 Desember 2026)",
+        "digest": "60d3d4a53a775ca3fd67a5d4d72a34cdfc7b275c4b6177979c6142b155c9b16d",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Pagi (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 6 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.40 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 6 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.00 WITA."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   },
@@ -79921,13 +79936,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 320,
-    "updated": 487
+    "updated": 488
   },
-  "last_publication_at": "2026-12-06T06:06:41.588035+00:00",
-  "last_publication_post_id": 14400,
-  "last_publish_cycle_at": "2026-12-06T05:57:55.791589+00:00",
+  "last_publication_at": "2026-12-06T06:07:01.579988+00:00",
+  "last_publication_post_id": 14392,
+  "last_publish_cycle_at": "2026-12-06T06:07:01.753285+00:00",
   "last_publish_cycle": {
-    "processed": 5,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
