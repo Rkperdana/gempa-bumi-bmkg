@@ -30334,6 +30334,22 @@
       "published_at": "2026-12-06T11:04:10",
       "modified_at": "2026-12-06T11:04:10",
       "marker_key": "a3798dcedde2948c1510"
+    },
+    "2b525d0cb60d72fa": {
+      "fingerprint": "e3b883ec65152caed33f0e3bca7d089050fa2ea14f6df927d95aea5e73c317f9",
+      "editorial_version": 5,
+      "province_period_key": "c22791bfbd28e32187d0",
+      "expires": "2026-12-06T18:50:00+07:00",
+      "post_id": 14667,
+      "media_id": 11587,
+      "last_wp_digest": "3e18ecdffa05c3487dc54be9f365e2e06945500ceee9429fbb781632007116b5",
+      "yoast_meta_digest": "0761234532d906c31d083f49a7d91d2ba3d9cf06245408fe87d6cc34b749d318",
+      "status": "publish",
+      "last_payload_digest": "c159fdff25b38e289823588874c2c778b140b74a80ebe18c26cd69d2daba1e96",
+      "link": "https://dataloka.id/berita/14667/peringatan-dini-cuaca-kep-bangka-belitung-6-desember-2026-malam/",
+      "published_at": "2026-12-06T11:04:49",
+      "modified_at": "2026-12-06T11:04:49",
+      "marker_key": "c22791bfbd28e32187d0"
     }
   },
   "pending": {
@@ -30457,24 +30473,6 @@
       "issued": "2026-12-06T16:50:00+07:00",
       "effective": "2026-12-06T17:00:00+07:00",
       "expires": "2026-12-06T19:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-06T18:00:00+07:00"
-    },
-    "2b525d0cb60d72fa": {
-      "key": "2b525d0cb60d72fa",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-06T16:40:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Mendo Barat, Bakam, Puding Besar, Kabupaten Bangka Barat: Kelapa, Tempilang. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Jebus, Parittiga.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-06T16:40:00+07:00",
-      "effective": "2026-12-06T16:50:00+07:00",
-      "expires": "2026-12-06T18:50:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -37097,7 +37095,7 @@
     "Papua Selatan": "2026-12-06T10:23:02.029387+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-06T11:03:37.332037+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-06T09:52:27.918932+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-06T11:04:53.705936+00:00",
     "Kepulauan Riau": "2026-12-06T08:35:03.839461+00:00",
     "Papua Barat Daya": "2026-12-06T09:01:42.827191+00:00"
   },
@@ -85080,19 +85078,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c22791bfbd28e32187d0": {
+      "post_id": 14667,
+      "media_id": 11587,
+      "last_wp_digest": "3e18ecdffa05c3487dc54be9f365e2e06945500ceee9429fbb781632007116b5",
+      "yoast_meta_digest": "0761234532d906c31d083f49a7d91d2ba3d9cf06245408fe87d6cc34b749d318",
+      "status": "publish",
+      "last_payload_digest": "c159fdff25b38e289823588874c2c778b140b74a80ebe18c26cd69d2daba1e96",
+      "link": "https://dataloka.id/berita/14667/peringatan-dini-cuaca-kep-bangka-belitung-6-desember-2026-malam/",
+      "published_at": "2026-12-06T11:04:49",
+      "modified_at": "2026-12-06T11:04:49",
+      "marker_key": "c22791bfbd28e32187d0",
+      "region": "Kepulauan Bangka Belitung",
+      "day": "2026-12-06",
+      "period": "Malam",
+      "latest_key": "2b525d0cb60d72fa",
+      "entries": [
+        {
+          "key": "2b525d0cb60d72fa",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-06T16:40:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Mendo Barat, Bakam, Puding Besar, Kabupaten Bangka Barat: Kelapa, Tempilang. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Jebus, Parittiga.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-06T16:40:00+07:00",
+          "effective": "2026-12-06T16:50:00+07:00",
+          "expires": "2026-12-06T18:50:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-06T18:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "c22791bfbd28e32187d0": [
+    "a83e6ee7ce2c33fbf45f": [
       {
-        "digest": "3e18ecdffa05c3487dc54be9f365e2e06945500ceee9429fbb781632007116b5",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Malam (6 Desember 2026)",
+        "digest": "03107a6240171c1e99d4d0f0ce99f34f665da9433f8f9eee9a2b4c09fcf5b5f7",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Malam (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.50 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 6 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.00 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -85158,11 +85193,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 375,
+    "created": 376,
     "updated": 544
   },
-  "last_publication_at": "2026-12-06T11:04:14.272363+00:00",
-  "last_publication_post_id": 14665,
+  "last_publication_at": "2026-12-06T11:04:53.705909+00:00",
+  "last_publication_post_id": 14667,
   "last_publish_cycle_at": "2026-12-06T10:52:22.461637+00:00",
   "last_publish_cycle": {
     "processed": 1,
