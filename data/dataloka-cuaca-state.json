@@ -31472,7 +31472,25 @@
       "marker_key": "7f5e7bd4e2d0e002761c"
     }
   },
-  "pending": {},
+  "pending": {
+    "64050bcced576837": {
+      "key": "64050bcced576837",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-07T01:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merangin: Sungai Manau, Pangkalan Jambu, Tabir Barat, Kabupaten Sarolangun: Limun, Sarolangun, Pelawan, Bathin Viii, Singkut, Cermin Nan Gedang, Kabupaten Bungo: Pelepat, Muko-Muko Bathin Vii, Bungo Dani, Rimbo Tengah, Jujuhan Ilir, Kabupaten Tebo: Vii Koto, Rimbo Ulu. Potensi perluasan wilayah: Kabupaten Merangin: Muara Siau, Tabir, Tabir Ulu, Lembah Masurai, Bangko Barat, Nalo Tatan, Batang Masumai, Renah Pembarap, Jangkat Timur, Pamenang Selatan, Tabir Lintas, Tiang Pumpung, Kabupaten Sarolangun: Batang Asai, Mandiangin, Kabupaten Bungo: Tanah Tumbuh, Rantau Pandan, Jujuhan, Tanah Sepenggal, Pelepat Ilir, Batin Ii Babeko, Bathin Iii, Bathin Iii Ulu, Tanah Sepenggal Lintas, Kabupaten Tebo: Tebo Ulu, Rimbo Bujang, Vii Koto Ilir.",
+      "region": "Jambi",
+      "issued": "2026-12-07T01:40:00+07:00",
+      "effective": "2026-12-07T02:10:00+07:00",
+      "expires": "2026-12-07T05:15:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -87781,15 +87799,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T19:04:23.402146+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-06T19:14:17.776604+00:00",
+  "website_active_count": 11,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206005_alert.xml",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-06T19:04:35.737470+00:00",
-  "last_collection_at": "2026-12-06T19:04:35.737470+00:00",
+  "last_collection_attempt_at": "2026-12-06T19:14:30.254080+00:00",
+  "last_collection_at": "2026-12-06T19:14:30.254080+00:00",
   "runner_id": "47678870030",
-  "active_province_count": 10,
+  "active_province_count": 11,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
