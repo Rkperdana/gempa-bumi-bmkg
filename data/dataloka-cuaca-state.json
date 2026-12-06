@@ -31040,7 +31040,42 @@
       "marker_key": "6dc765696352bfe43466"
     }
   },
-  "pending": {},
+  "pending": {
+    "250106cd5c60b596": {
+      "key": "250106cd5c60b596",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-06T22:01:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Timur: Serbajadi, Kabupaten Aceh Tengah: Linge, Bintang, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Rikit Gaib, Pining, Blangpegayon, Puteri Betung, Dabun Gelang, Blangjerango, Teripe Jaya, Pantan Cuaca. Potensi perluasan wilayah: Kabupaten Aceh Tengah: Danau Laut Tawar, Silih Nara, Bebesen, Pegasing, Ketol, Kebayakan, Kute Panang, Celala, Laut Tawar, Atu Lintang, Jagong Jeget, Bies, Rusip Antara, Kabupaten Aceh Tenggara: Babussalam, Badar, Darul Hasanah, Ketambe, Deleng Pokhkisen, Kabupaten Aceh Timur: Birem Bayeun, Rantau Selamat, Rantau Peureulak, Pante Bidari, Indra Makmu, Simpang Jernih, Peunaron, Kabupaten Aceh Barat: Sungai Mas, Woyla, Pante Ceureumen, Woyla Barat, Woyla Timur, Kabupaten Aceh Utara: Lhoksukon, Matangkuli, Tanah Luas, Sawang, Cot Girek, Langkahan, Paya Bakong, Pirak Timur, Geuredong Pase, Nisam Antara, Kabupaten Aceh Singkil: Pulau Banyak, Singkil, Kuala Baru, Pulau Banyak Barat, Kabupaten Aceh Barat Daya: Blang Pidie, Kabupaten Gayo Lues: Terangun, Kabupaten Aceh Jaya: Teunom, Krueng Sabee, Setia Bhakti, Panga, Pasie Raya, Kabupaten Nagan Raya: Seunagan Timur, Beutong, Beutong Ateuh Banggalang, Kabupaten Aceh Tamiang: Manyak Payed, Bendahara, Karang Baru, Seruway, Kota Kualasinpang, Kejuruan Muda, Tamiang Hulu, Rantau, Banda Mulia, Bandar Pusaka, Tenggulun, Sekerak, Kabupaten Bener Meriah: Pintu Rime Gayo, Permata, Syiah Utama, Bandar, Bukit, Wih Pesam, Timang Gajah, Bener Kelipah, Mesidah, Gajah Putih, Kota Langsa: Langsa Timur, Langsa Lama, Langsa Baro.",
+      "region": "Aceh",
+      "issued": "2026-12-06T22:01:00+07:00",
+      "effective": "2026-12-06T22:11:00+07:00",
+      "expires": "2026-12-07T01:31:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "3fcbf283a3b4c755": {
+      "key": "3fcbf283a3b4c755",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-06T21:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pangandaran: Parigi, Cigugur. Potensi perluasan wilayah: Kabupaten Cianjur: Sindangbarang, Agrabinta, Kabupaten Tasikmalaya: Cikalong, Pancatengah, Cikatomas, Salopa, Kabupaten Ciamis: Banjarsari, Kabupaten Pangandaran: Cijulang, Cimerak, Langkaplancar, Kalipucang, Pangandaran, Sidamulih.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-06T21:55:00+07:00",
+      "effective": "2026-12-06T22:10:00+07:00",
+      "expires": "2026-12-06T23:59:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37721,7 +37756,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T15:03:24.097502+00:00",
+  "last_checked_at": "2026-12-06T15:13:14.376405+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -86806,13 +86841,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T15:03:11.598989+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-06T15:12:58.641104+00:00",
+  "website_active_count": 13,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-06T15:03:24.097502+00:00",
-  "last_collection_at": "2026-12-06T15:03:24.097502+00:00",
+  "last_collection_attempt_at": "2026-12-06T15:13:14.376405+00:00",
+  "last_collection_at": "2026-12-06T15:13:14.376405+00:00",
   "runner_id": "47649853045",
-  "active_province_count": 11,
+  "active_province_count": 13,
   "status_updates": {
     "c5050708f3811d48eda1": "berakhir",
     "961a9d1239fc3acbd55a": "berakhir",
