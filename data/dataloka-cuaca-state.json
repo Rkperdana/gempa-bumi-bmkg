@@ -31152,7 +31152,42 @@
       "marker_key": "187d1d8df0f0aab8cd49"
     }
   },
-  "pending": {},
+  "pending": {
+    "9dae104a41a01191": {
+      "key": "9dae104a41a01191",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-07T00:55:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Asmat: Der Koumur, Safan, Fayit, Pantai Kasuari, Kopay, Kabupaten Mappi: Mambioman Bapai, Haju, Minyamur. Potensi perluasan wilayah: Kabupaten Mappi: Obaa, Bamgi, Passue, Assue, Kabupaten Asmat: Atsj, Agats, Ayip, Betcbamu.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-07T00:55:00+09:00",
+      "effective": "2026-12-07T01:05:00+09:00",
+      "expires": "2026-12-07T06:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7f3fa2429d854f9c": {
+      "key": "7f3fa2429d854f9c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-06T23:59:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Kembang Janggut, Kabupaten Berau: Kelay, Segah, Kabupaten Kutai Barat: Long Iram, Barong Tongkok, Linggang Bigung, Nyuatan, Tering, Kabupaten Kutai Timur: Muara Ancalong, Muara Wahau, Kabupaten Mahakam Ulu: Long Bagun, Long Hubung, Laham, Long Pahangai. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Tabang, Kabupaten Kutai Barat: Melak, Damai, Mook Manaar Bulatn, Sekolaq Darat, Kabupaten Mahakam Ulu: Long Apari.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-06T23:59:00+08:00",
+      "effective": "2026-12-07T00:10:00+08:00",
+      "expires": "2026-12-07T02:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37858,7 +37893,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T16:03:16.996990+00:00",
+  "last_checked_at": "2026-12-06T16:13:16.569425+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -87072,13 +87107,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T16:03:03.316219+00:00",
-  "website_active_count": 11,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-06T16:03:16.996990+00:00",
-  "last_collection_at": "2026-12-06T16:03:16.996990+00:00",
+  "website_checked_at": "2026-12-06T16:13:00.821776+00:00",
+  "website_active_count": 13,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261206006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206006_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-06T16:13:16.569425+00:00",
+  "last_collection_at": "2026-12-06T16:13:16.569425+00:00",
   "runner_id": "47649853045",
-  "active_province_count": 11,
+  "active_province_count": 13,
   "status_updates": {
     "187d1d8df0f0aab8cd49": "berakhir",
     "e1b7f82d092e72b40c57": "berakhir",
