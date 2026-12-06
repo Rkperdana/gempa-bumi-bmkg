@@ -27646,27 +27646,25 @@
       "published_at": "2026-12-05T23:06:04",
       "modified_at": "2026-12-06T00:04:35",
       "marker_key": "92f42897c49d3a8ab952"
-    }
-  },
-  "pending": {
+    },
     "d0f416861efcbf77": {
-      "key": "d0f416861efcbf77",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T10:10:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Sarmi: Sarmi, Pantai Barat, Apawer Hulu, Sarmi Selatan, Pantai Timur Bagian Barat, Kabupaten Keerom: Arso, Senggi, Web, Skanto, Towe, Arso Barat, Yaffi, Kaisenar. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Sarmi Timur.",
-      "region": "Papua",
-      "issued": "2026-12-06T10:10:00+09:00",
-      "effective": "2026-12-06T10:20:00+09:00",
+      "fingerprint": "3b4462a1a473d7f9a8ed0477a8dd5d5beddc1dbe049c5b2e3a661988a85eb77f",
+      "editorial_version": 5,
+      "province_period_key": "5ae0c76780b8318e3598",
       "expires": "2026-12-06T12:40:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 14127,
+      "media_id": 11578,
+      "last_wp_digest": "78567059c1d6bc49fc9881fbdf94f08f088b7219313e512f0e081e458dcd6ac9",
+      "yoast_meta_digest": "641fde6dab3bf92484aae3cfb676deba3a698753fc2ed2fc3504729abb2d487f",
+      "status": "publish",
+      "last_payload_digest": "18ee8043c740e6594137a44bdae273ac51df412ebc98e534b6ac0b5f44f5416a",
+      "link": "https://dataloka.id/berita/14127/peringatan-dini-cuaca-papua-6-desember-2026-pagi/",
+      "published_at": "2026-12-05T21:05:15",
+      "modified_at": "2026-12-06T01:34:21",
+      "marker_key": "5ae0c76780b8318e3598"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33973,7 +33971,7 @@
     "Sumatera Barat": "2026-12-05T17:34:04.383762+00:00",
     "Jawa Timur": "2026-12-05T23:08:54.228620+00:00",
     "Aceh": "2026-12-05T13:38:22.251062+00:00",
-    "Papua": "2026-12-05T22:54:49.536422+00:00",
+    "Papua": "2026-12-06T01:34:25.267174+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
     "Riau": "2026-12-05T21:05:40.682405+00:00",
     "Sulawesi Tengah": "2026-12-05T22:06:49.361532+00:00",
@@ -77026,18 +77024,18 @@
     "5ae0c76780b8318e3598": {
       "post_id": 14127,
       "media_id": 11578,
-      "last_wp_digest": "93f2d9e26fd9d22cccf30a18bbfd25adb63a1be7226856e32a7263724edd3e27",
-      "yoast_meta_digest": "80c08fd818586af456679cae91e1c4c2d7edba2f46bb55b73306e0489737292a",
+      "last_wp_digest": "78567059c1d6bc49fc9881fbdf94f08f088b7219313e512f0e081e458dcd6ac9",
+      "yoast_meta_digest": "641fde6dab3bf92484aae3cfb676deba3a698753fc2ed2fc3504729abb2d487f",
       "status": "publish",
-      "last_payload_digest": "bb3f50f009fd3573f766c8b3120d224ae199235208865f8db873b1120976d7bf",
+      "last_payload_digest": "18ee8043c740e6594137a44bdae273ac51df412ebc98e534b6ac0b5f44f5416a",
       "link": "https://dataloka.id/berita/14127/peringatan-dini-cuaca-papua-6-desember-2026-pagi/",
       "published_at": "2026-12-05T21:05:15",
-      "modified_at": "2026-12-06T00:54:39",
+      "modified_at": "2026-12-06T01:34:21",
       "marker_key": "5ae0c76780b8318e3598",
       "region": "Papua",
       "day": "2026-12-06",
       "period": "Pagi",
-      "latest_key": "22843d0188481113",
+      "latest_key": "d0f416861efcbf77",
       "entries": [
         {
           "key": "5909ea8d394aadf6",
@@ -77073,10 +77071,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "d0f416861efcbf77",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T10:10:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Sarmi: Sarmi, Pantai Barat, Apawer Hulu, Sarmi Selatan, Pantai Timur Bagian Barat, Kabupaten Keerom: Arso, Senggi, Web, Skanto, Towe, Arso Barat, Yaffi, Kaisenar. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Sarmi Timur.",
+          "region": "Papua",
+          "issued": "2026-12-06T10:10:00+09:00",
+          "effective": "2026-12-06T10:20:00+09:00",
+          "expires": "2026-12-06T12:40:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "4f4faab8102fadf23aaf": {
       "post_id": 14173,
@@ -77467,14 +77481,14 @@
     }
   },
   "draft_intents": {
-    "5ae0c76780b8318e3598": [
+    "6a199305ed6fdbf8465b": [
       {
-        "digest": "78567059c1d6bc49fc9881fbdf94f08f088b7219313e512f0e081e458dcd6ac9",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Pagi (6 Desember 2026)",
+        "digest": "6bf616e1791156705f194f0f03648ee4e94528231f335096f36cc37127d10d25",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 6 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.40 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 6 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.20 WIB."
         },
         "media_id": 11578
       }
@@ -77493,13 +77507,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 291,
-    "updated": 460
+    "updated": 461
   },
-  "last_publication_at": "2026-12-06T01:24:06.600943+00:00",
-  "last_publication_post_id": 14241,
-  "last_publish_cycle_at": "2026-12-06T01:24:06.509353+00:00",
+  "last_publication_at": "2026-12-06T01:34:25.267148+00:00",
+  "last_publication_post_id": 14127,
+  "last_publish_cycle_at": "2026-12-06T01:34:25.395991+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
