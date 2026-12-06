@@ -27824,7 +27824,25 @@
       "marker_key": "f58fe3ea517f1dd98fee"
     }
   },
-  "pending": {},
+  "pending": {
+    "936f4973276b257d": {
+      "key": "936f4973276b257d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T12:20:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Waris, Arso, Senggi, Web, Arso Timur, Arso Barat, Mannem, Yaffi, Kaisenar, Kota Jayapura: Jayapura Selatan, Abepura, Muara Tami, Heram. Potensi perluasan wilayah: Kabupaten Keerom: Skanto.",
+      "region": "Papua",
+      "issued": "2026-12-06T12:20:00+09:00",
+      "effective": "2026-12-06T12:40:00+09:00",
+      "expires": "2026-12-06T14:40:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34119,10 +34137,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91"
-  ],
-  "last_checked_at": "2026-12-06T03:24:36.291156+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T03:44:39.668975+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-06T00:04:39.325639+00:00",
@@ -77888,16 +77904,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T03:34:31.373295+00:00",
+  "website_checked_at": "2026-12-06T03:44:32.662957+00:00",
   "website_active_count": 6,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91"
-  ],
-  "last_collection_attempt_at": "2026-12-06T03:34:39.135768+00:00",
-  "last_collection_at": "2026-12-06T03:34:39.135768+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T03:44:39.668975+00:00",
+  "last_collection_at": "2026-12-06T03:44:39.668975+00:00",
   "runner_id": "47599731380",
   "active_province_count": 6,
-  "status_updates": {},
+  "status_updates": {
+    "5ae0c76780b8318e3598": "berakhir",
+    "ed9f792c9efd6e45b486": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 295,
