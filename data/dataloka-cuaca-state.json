@@ -30534,6 +30534,23 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-06T18:00:00+07:00"
+    },
+    "f0f994ecdfe18d7e": {
+      "key": "f0f994ecdfe18d7e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-06T18:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Lape, Kabupaten Dompu: Manggalewa. Potensi perluasan wilayah: Kabupaten Sumbawa: Lunyuk, Alas, Utan, Batu Lanteh, Sumbawa, Moyo Hilir, Moyo Hulu, Plampang, Empang, Alas Barat, Labuhan Badas, Labangka, Buer, Rhee, Unter Iwes, Moyo Utara, Maronge, Tarano, Lopok, Orong Telu, Kabupaten Dompu: Dompu, Kempo, Hu'U, Kilo, Woja, Pekat, Pajo, Kabupaten Bima: Sanggar, Madapangga, Parado, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Seteluk, Sekongkang, Brang Rea, Poto Tano, Brang Ene.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-06T18:50:00+08:00",
+      "effective": "2026-12-06T19:00:00+08:00",
+      "expires": "2026-12-06T21:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -37036,8 +37053,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261206006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206003_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
   "last_served": {
@@ -85398,9 +85414,12 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T11:01:24.619563+00:00",
-  "website_active_count": 22,
+  "website_checked_at": "2026-12-06T11:11:16.693398+00:00",
+  "website_active_count": 23,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261206003_alert.xml",
@@ -85412,18 +85431,14 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261206007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261206006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T11:01:50.933963+00:00",
-  "last_collection_at": "2026-12-06T11:01:50.933963+00:00",
+  "last_collection_attempt_at": "2026-12-06T11:11:43.378628+00:00",
+  "last_collection_at": "2026-12-06T11:11:43.378628+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 22,
+  "active_province_count": 23,
   "status_updates": {
     "819216b527ca1deda34f": "berakhir",
     "d888a052a410f39ce4e3": "berakhir",
