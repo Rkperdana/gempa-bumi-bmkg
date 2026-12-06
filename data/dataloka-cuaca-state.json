@@ -31008,7 +31008,42 @@
       "marker_key": "b2b321525a98f681fb30"
     }
   },
-  "pending": {},
+  "pending": {
+    "47857111ca44af78": {
+      "key": "47857111ca44af78",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-06T22:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Lunyuk, Utan, Ropang, Lantung. Potensi perluasan wilayah: Kabupaten Lombok Timur: Keruak, Labuhan Haji, Sakra Timur, Sakra Barat, Jerowaru, Kabupaten Sumbawa: Alas, Batu Lanteh, Sumbawa, Moyo Hilir, Moyo Hulu, Lape, Plampang, Empang, Alas Barat, Labuhan Badas, Labangka, Buer, Rhee, Unter Iwes, Moyo Utara, Maronge, Lopok, Lenangguar, Orong Telu, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Seteluk, Sekongkang, Brang Rea, Poto Tano, Brang Ene, Maluk.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-06T22:50:00+08:00",
+      "effective": "2026-12-06T23:00:00+08:00",
+      "expires": "2026-12-07T02:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "3aa0c05389dbb071": {
+      "key": "3aa0c05389dbb071",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-06T21:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Semarang: Bergas, Pringapus, Ungaran Barat, Kabupaten Kendal: Singorojo, Limbangan, Boja, Kabupaten Batang: Gringsing, Subah, Tulis, Batang, Kandeman, Banyuputih, Kabupaten Pekalongan: Tirto, Wiradesa, Siwalan, Wonokerto, Kabupaten Pemalang: Ulujami, Kota Pekalongan: Pekalongan Barat, Pekalongan Timur, Pekalongan Utara. Potensi perluasan wilayah: Kabupaten Semarang: Waduk Rawa Pening, Tuntang, Banyubiru, Jambu, Sumowono, Ambarawa, Bawen, Ungaran Timur, Bandungan, Kabupaten Temanggung: Kaloran, Kandangan, Candiroto, Bejen, Gemawang, Kabupaten Kendal: Plantungan, Pageruyung, Sukorejo, Patean, Kaliwungu, Brangsong, Pegandon, Gemuh, Weleri, Cepiring, Patebon, Kendal, Rowosari, Kangkung, Ringinarum, Ngampel, Kaliwungu Selatan, Kabupaten Batang: Wonotunggal, Bandar, Blado, Reban, Bawang, Tersono, Limpung, Warungasem, Pecalungan, Kabupaten Pekalongan: Sragi, Bojong, Wonopringgo, Kedungwuni, Buaran, Karangdadap, Kabupaten Pemalang: Bodeh, Pemalang, Taman, Petarukan, Ampelgading, Comal, Kabupaten Tegal: Kramat, Suradadi, Warureja, Kota Salatiga: Sidorejo, Kota Semarang: Banyumanik, Gunungpati, Mijen, Kota Pekalongan: Pekalongan Selatan.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-06T21:50:00+07:00",
+      "effective": "2026-12-06T22:00:00+07:00",
+      "expires": "2026-12-07T00:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37666,10 +37701,30 @@
       "region": "Maluku Utara",
       "expires": "2026-12-06T23:30:00+09:00",
       "reason": "expired"
+    },
+    "1d6486cfd86eefba": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-06T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "d3dd541aa9d31f46": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-06T22:00:00+07:00",
+      "reason": "expired"
+    },
+    "b79e6104b4c6b5b6": {
+      "region": "Aceh",
+      "expires": "2026-12-06T22:00:00+07:00",
+      "reason": "expired"
+    },
+    "d3b52ce70a7368e4": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-06T23:30:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T14:53:24.102962+00:00",
+  "last_checked_at": "2026-12-06T15:03:24.097502+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -86720,16 +86775,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T14:53:08.389897+00:00",
-  "website_active_count": 13,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206004_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-06T14:53:24.102962+00:00",
-  "last_collection_at": "2026-12-06T14:53:24.102962+00:00",
+  "website_checked_at": "2026-12-06T15:03:11.598989+00:00",
+  "website_active_count": 11,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T15:03:24.097502+00:00",
+  "last_collection_at": "2026-12-06T15:03:24.097502+00:00",
   "runner_id": "47649853045",
-  "active_province_count": 14,
+  "active_province_count": 11,
   "status_updates": {
     "a83e6ee7ce2c33fbf45f": "berakhir",
     "e901021d44320fb3cc86": "berakhir",
@@ -86751,7 +86803,11 @@
     "d888a052a410f39ce4e3": "berakhir",
     "a180e4e8451f7ad762e1": "berakhir",
     "2d74a5dc879783313516": "berakhir",
-    "eb52e38e41315108d98e": "berakhir"
+    "eb52e38e41315108d98e": "berakhir",
+    "6dc765696352bfe43466": "berakhir",
+    "04ee1b02f69679f9f260": "berakhir",
+    "7d9b146b21090306b502": "berakhir",
+    "a6ab9911ff39ea8d0325": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
