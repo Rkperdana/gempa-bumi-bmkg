@@ -31374,27 +31374,25 @@
       "published_at": "2026-12-06T11:02:49",
       "modified_at": "2026-12-06T18:05:05",
       "marker_key": "2de7b08dbb1194de84d3"
-    }
-  },
-  "pending": {
+    },
     "d18dca65f46ddb26": {
-      "key": "d18dca65f46ddb26",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-07T01:50:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Bahau Hulu, Mentarang Hulu, Sungai Tubu, Kabupaten Nunukan: Lumbis. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Tengah, Peso Hilir, Sekatak, Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Betayau.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-07T01:50:00+08:00",
-      "effective": "2026-12-07T02:02:00+08:00",
+      "fingerprint": "64e29366223056b82c75e7fd5e6fabdd420fc4d9933da2304e27d296f3071893",
+      "editorial_version": 5,
+      "province_period_key": "a6ab9911ff39ea8d0325",
       "expires": "2026-12-07T05:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 14760,
+      "media_id": 11587,
+      "last_wp_digest": "8eda9f6b99f9a5ce4f2078264e95e63d188d17572ace79c6e9dc7d4214defacb",
+      "yoast_meta_digest": "a20f19d9ab28925415a0390ab31037e88bd528fdf7739e2e823c77c6a26e2b69",
+      "status": "publish",
+      "last_payload_digest": "bfc816781388271ed59ba30e3de31b9781784aa34ac7dd5a26d6970fa80a4a50",
+      "link": "https://dataloka.id/berita/14760/peringatan-dini-cuaca-kalimantan-utara-6-desember-2026-malam/",
+      "published_at": "2026-12-06T12:44:31",
+      "modified_at": "2026-12-06T18:05:20",
+      "marker_key": "a6ab9911ff39ea8d0325"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38133,7 +38131,7 @@
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
-    "Kalimantan Utara": "2026-12-06T17:55:07.555324+00:00",
+    "Kalimantan Utara": "2026-12-06T18:05:24.398503+00:00",
     "Bengkulu": "2026-12-06T16:03:57.918726+00:00",
     "Sumatera Barat": "2026-12-06T16:53:39.801769+00:00",
     "Jawa Timur": "2026-12-06T18:05:08.047492+00:00",
@@ -87512,18 +87510,18 @@
     "a6ab9911ff39ea8d0325": {
       "post_id": 14760,
       "media_id": 11587,
-      "last_wp_digest": "632c8927518223d058210d170f99607ff3a60a0556c44a327ee8d138724463fe",
-      "yoast_meta_digest": "f106b0cb56d83d3f42405039e66f5c1cb61bdcb4db37b197b082c6d0258cbc05",
+      "last_wp_digest": "8eda9f6b99f9a5ce4f2078264e95e63d188d17572ace79c6e9dc7d4214defacb",
+      "yoast_meta_digest": "a20f19d9ab28925415a0390ab31037e88bd528fdf7739e2e823c77c6a26e2b69",
       "status": "publish",
-      "last_payload_digest": "de0bcb1453df145707da663b9d71f01fb43ebab0d33fb6b02c8e2274e4f0bde1",
+      "last_payload_digest": "bfc816781388271ed59ba30e3de31b9781784aa34ac7dd5a26d6970fa80a4a50",
       "link": "https://dataloka.id/berita/14760/peringatan-dini-cuaca-kalimantan-utara-6-desember-2026-malam/",
       "published_at": "2026-12-06T12:44:31",
-      "modified_at": "2026-12-06T17:55:02",
+      "modified_at": "2026-12-06T18:05:20",
       "marker_key": "a6ab9911ff39ea8d0325",
       "region": "Kalimantan Utara",
       "day": "2026-12-06",
       "period": "Malam",
-      "latest_key": "3b66051c4d7ff264",
+      "latest_key": "d18dca65f46ddb26",
       "entries": [
         {
           "key": "94706bef65e1a8d9",
@@ -87574,22 +87572,39 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "d18dca65f46ddb26",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-07T01:50:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Bahau Hulu, Mentarang Hulu, Sungai Tubu, Kabupaten Nunukan: Lumbis. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Tengah, Peso Hilir, Sekatak, Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Betayau.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-07T01:50:00+08:00",
+          "effective": "2026-12-07T02:02:00+08:00",
+          "expires": "2026-12-07T05:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
     }
   },
   "draft_intents": {
-    "a6ab9911ff39ea8d0325": [
+    "a83e6ee7ce2c33fbf45f": [
       {
-        "digest": "8eda9f6b99f9a5ce4f2078264e95e63d188d17572ace79c6e9dc7d4214defacb",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (6 Desember 2026)",
+        "digest": "b043c13c31d5768c108c4a8ac5a5ebf4195cf8ea6f4326dcf99a8e113769707f",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Malam (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 6 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   },
@@ -87609,13 +87624,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
-    "updated": 595
+    "updated": 596
   },
-  "last_publication_at": "2026-12-06T18:05:08.047469+00:00",
-  "last_publication_post_id": 14661,
-  "last_publish_cycle_at": "2026-12-06T17:55:07.701617+00:00",
+  "last_publication_at": "2026-12-06T18:05:24.398480+00:00",
+  "last_publication_post_id": 14760,
+  "last_publish_cycle_at": "2026-12-06T18:05:24.545121+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
