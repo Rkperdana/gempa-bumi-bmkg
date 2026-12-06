@@ -30688,7 +30688,42 @@
       "marker_key": "7d9b146b21090306b502"
     }
   },
-  "pending": {},
+  "pending": {
+    "945bb595425e829a": {
+      "key": "945bb595425e829a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-06T21:15:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Amahai, Seram Utara, Tehoru, Seram Utara Barat, Teluk Elpaputih, Kabupaten Seram Bagian Barat: Elpaputih. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Teon Nila Serua, Saparua, Leihitu, Kota Masohi, Telutih, Seram Utara Timur Seti, Seram Utara Timur Kobi, Saparua Timur, Kabupaten Maluku Tenggara: Kei Besar, Kei Besar Selatan, Kei Besar Utara Timur, Kei Besar Utara Barat, Kei Besar Selatan Barat, Kabupaten Seram Bagian Timur: Bula, Werinama, Siwalalat, Bula Barat, Kabupaten Seram Bagian Barat: Kairatu, Taniwel, Huamual Belakang, Amalatu, Inamosol, Kairatu Barat, Huamual, Kepulauan Manipa, Taniwel Timur, Seram Barat, Kabupaten Kepulauan Aru: Pulau-Pulau Aru, Aru Utara, Aru Utara Timur Batuley, Sir-Sir, Kota Ambon: Sirimau, Baguala, Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-06T21:15:00+09:00",
+      "effective": "2026-12-06T21:30:00+09:00",
+      "expires": "2026-12-07T00:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ff09097f7415ac01": {
+      "key": "ff09097f7415ac01",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-06T19:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Probolinggo: Pejarakan, Maron, Tongas, Kabupaten Pasuruan: Nguling, Lekok. Potensi perluasan wilayah: Kabupaten Malang: Sumbermanjing Wetan, Dampit, Ampelgading, Poncokusumo, Wajak, Tumpang, Jabung, Tirtoyudo, Kabupaten Lumajang: Tempursari, Pronojiwo, Candipuro, Pasirian, Tempeh, Kunir, Tekung, Lumajang, Pasrujambe, Senduro, Gucialit, Padang, Sukodono, Kedungjajang, Jatiroto, Randuagung, Klakah, Ranuyoso, Sumbersuko, Kabupaten Situbondo: Banyuglugur, Kabupaten Probolinggo: Sukapura, Sumber, Kuripan, Bantaran, Leces, Banyuanyar, Tiris, Krucil, Gading, Pakuniran, Kotaanyar, Paiton, Besuk, Kraksaan, Krejengan, Gending, Dringu, Tegalsiwalan, Sumberasih, Wonomerto, Lumbang, Kabupaten Pasuruan: Tutur, Puspo, Lumbang, Pasrepan, Kejayan, Gondangwetan, Winongan, Grati, Rejoso, Tosari, Kota Probolinggo: Kademangan, Wonoasih, Mayangan, Kanigaran, Kedopak, Kota Pasuruan: Purworejo, Bugul Kidul.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-06T19:10:00+07:00",
+      "effective": "2026-12-06T19:20:00+07:00",
+      "expires": "2026-12-06T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37241,10 +37276,21 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-06T19:00:00+07:00",
       "reason": "expired"
+    },
+    "aafad120f47fae36": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-06T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "c6ab193f14520d8f": {
+      "region": "Lampung",
+      "expires": "2026-12-06T19:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206003_alert.xml"
   ],
   "last_checked_at": "2026-12-06T10:31:53.359427+00:00",
   "last_served": {
@@ -85916,22 +85962,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T12:21:09.368439+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-06T12:31:10.966450+00:00",
+  "website_active_count": 17,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T12:21:30.557669+00:00",
-  "last_collection_at": "2026-12-06T12:21:30.557669+00:00",
+  "last_collection_attempt_at": "2026-12-06T12:31:30.738698+00:00",
+  "last_collection_at": "2026-12-06T12:31:30.738698+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 18,
+  "active_province_count": 17,
   "status_updates": {
     "f390348cc48687bc2ba5": "berakhir",
     "728b6babd7d11cf324be": "berakhir",
@@ -85967,7 +86011,14 @@
     "39c22108cd2f5727a7e0": "berakhir",
     "a83e6ee7ce2c33fbf45f": "berakhir",
     "e901021d44320fb3cc86": "berakhir",
-    "c5050708f3811d48eda1": "berakhir"
+    "c5050708f3811d48eda1": "berakhir",
+    "961a9d1239fc3acbd55a": "berakhir",
+    "de74190ea46ccc6bb727": "berakhir",
+    "690de56f1b1f8977a915": "berakhir",
+    "10215bd8ee191ad1074b": "berakhir",
+    "858e8b91415d73238a62": "berakhir",
+    "4d302bd29b8618193e84": "berakhir",
+    "135bac23cf4898e898ec": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
