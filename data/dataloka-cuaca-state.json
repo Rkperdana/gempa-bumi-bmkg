@@ -27920,7 +27920,26 @@
       "marker_key": "4c1580938c46cdb248c6"
     }
   },
-  "pending": {},
+  "pending": {
+    "fd28068968f5140e": {
+      "key": "fd28068968f5140e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-06T11:58:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa: Sonder. Potensi perluasan wilayah: Kabupaten Bolaang Mongondow: Passi Timur, Kabupaten Minahasa: Remboken, Kawangkoan, Tombariri, Kawangkoan Utara, Kawangkoan Barat, Mandolang, Tombariri Timur, Kabupaten Minahasa Selatan: Modoinding, Ranoyapo, Motoling, Sinonsayang, Tenga, Amurang, Tumpaan, Tareran, Kumelembuai, Maesaan, Amurang Barat, Amurang Timur, Tatapaan, Motoling Barat, Motoling Timur, Suluun Tareran, Kabupaten Minahasa Utara: Wori, Likupang Barat, Likupang Timur, Kabupaten Kep. Siau Tagulandang Biaro: Biaro, Kabupaten Bolaang Mongondow Timur: Mooat, Kota Manado: Bunaken, Bunaken Kepulauan, Kota Tomohon: Tomohon Selatan, Tomohon Barat.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-06T11:58:00+08:00",
+      "effective": "2026-12-06T12:05:00+08:00",
+      "expires": "2026-12-06T14:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-06T12:00:00+08:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34220,10 +34239,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
-  ],
-  "last_checked_at": "2026-12-06T03:54:39.374852+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T04:14:37.740296+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-06T00:04:39.325639+00:00",
@@ -78170,13 +78187,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T04:04:34.107982+00:00",
+  "website_checked_at": "2026-12-06T04:14:29.767808+00:00",
   "website_active_count": 5,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
-  ],
-  "last_collection_attempt_at": "2026-12-06T04:04:40.573434+00:00",
-  "last_collection_at": "2026-12-06T04:04:40.573434+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T04:14:37.740296+00:00",
+  "last_collection_at": "2026-12-06T04:14:37.740296+00:00",
   "runner_id": "47599731380",
   "active_province_count": 6,
   "status_updates": {},
