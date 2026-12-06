@@ -28654,26 +28654,25 @@
       "published_at": "2026-12-06T06:36:20",
       "modified_at": "2026-12-06T06:36:20",
       "marker_key": "822b1a1c7b72bb3c2b5e"
-    }
-  },
-  "pending": {
+    },
     "231cd56fc782dd5c": {
-      "key": "231cd56fc782dd5c",
-      "identifier": "2.49.0.1.360.0.2026.12.06.06.72.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 13:20 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BALANTAK, BALANTAK SELATAN, BALANTAK UTARA, BATUI, BOLANO LAMBUNU, BUALEMO, BUKO, BUKO SELATAN, BULAGI, BULAGI SELATAN, BUNTA, DAMPAL SELATAN, DONDO, GUMBASA, KINTOM, KULAWI, LIANG, LINDU, LORE UTARA, MANTOH, MOUTONG, NOKILALAKI, PAGIMANA, PALOLO, PELING TENGAH, SIMPANG RAYA, TAOPA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 16:00 WITA.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-06T13:12:00+08:00",
-      "effective": "2026-12-06T13:20:00+08:00",
+      "fingerprint": "a00636b5d7bd3e50b6f6b35467e0652cd4737858a97467db6c1daf56adba3363",
+      "editorial_version": 5,
+      "province_period_key": "984f49aeed07c306dafe",
       "expires": "2026-12-06T16:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 14411,
+      "media_id": 11578,
+      "last_wp_digest": "f35f76c99cd50c5f2c045229181a66e042c2e7cf20a4e03a8c36abfa2e899d58",
+      "yoast_meta_digest": "4023d954209d7181e5b715fc1da2375762bf753c56a03a98a679d2d1b5201a48",
+      "status": "publish",
+      "last_payload_digest": "37064c8de312775c31897b293adad7290cd478a0ed23d4d1c38c9fe84866a48e",
+      "link": "https://dataloka.id/berita/14411/peringatan-dini-cuaca-sulawesi-tengah-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:26:46",
+      "modified_at": "2026-12-06T06:36:37",
+      "marker_key": "984f49aeed07c306dafe"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34998,7 +34997,7 @@
     "Papua": "2026-12-06T03:44:59.027728+00:00",
     "Papua Barat": "2026-12-04T09:06:41.533693+00:00",
     "Riau": "2026-12-06T05:45:49.362172+00:00",
-    "Sulawesi Tengah": "2026-12-06T05:26:52.438958+00:00",
+    "Sulawesi Tengah": "2026-12-06T06:36:45.787330+00:00",
     "Kalimantan Barat": "2026-12-04T23:10:15.828979+00:00",
     "Nusa Tenggara Barat": "2026-12-06T05:36:17.716127+00:00",
     "Kalimantan Tengah": "2026-12-05T08:17:17.787703+00:00",
@@ -79819,19 +79818,35 @@
     "984f49aeed07c306dafe": {
       "post_id": 14411,
       "media_id": 11578,
-      "last_wp_digest": "3beaab3a3ef234221219765475ad5004984f7fc1e74191c1de457532823f6189",
+      "last_wp_digest": "f35f76c99cd50c5f2c045229181a66e042c2e7cf20a4e03a8c36abfa2e899d58",
       "yoast_meta_digest": "4023d954209d7181e5b715fc1da2375762bf753c56a03a98a679d2d1b5201a48",
       "status": "publish",
-      "last_payload_digest": "37f9f4bb4be281004177c628faaac9563a7ce6d5b20e22332472e7bb31c96430",
+      "last_payload_digest": "37064c8de312775c31897b293adad7290cd478a0ed23d4d1c38c9fe84866a48e",
       "link": "https://dataloka.id/berita/14411/peringatan-dini-cuaca-sulawesi-tengah-6-desember-2026-siang/",
       "published_at": "2026-12-06T05:26:46",
-      "modified_at": "2026-12-06T05:26:46",
+      "modified_at": "2026-12-06T06:36:37",
       "marker_key": "984f49aeed07c306dafe",
       "region": "Sulawesi Tengah",
       "day": "2026-12-06",
       "period": "Siang",
-      "latest_key": "7196d10a95ed1b9a",
+      "latest_key": "231cd56fc782dd5c",
       "entries": [
+        {
+          "key": "231cd56fc782dd5c",
+          "identifier": "2.49.0.1.360.0.2026.12.06.06.72.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 13:20 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BALANTAK, BALANTAK SELATAN, BALANTAK UTARA, BATUI, BOLANO LAMBUNU, BUALEMO, BUKO, BUKO SELATAN, BULAGI, BULAGI SELATAN, BUNTA, DAMPAL SELATAN, DONDO, GUMBASA, KINTOM, KULAWI, LIANG, LINDU, LORE UTARA, MANTOH, MOUTONG, NOKILALAKI, PAGIMANA, PALOLO, PELING TENGAH, SIMPANG RAYA, TAOPA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 16:00 WITA.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-06T13:12:00+08:00",
+          "effective": "2026-12-06T13:20:00+08:00",
+          "expires": "2026-12-06T16:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "7196d10a95ed1b9a",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-06T13:12:00+08:00",
@@ -80178,20 +80193,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "984f49aeed07c306dafe": [
-      {
-        "digest": "f35f76c99cd50c5f2c045229181a66e042c2e7cf20a4e03a8c36abfa2e899d58",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (6 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 6 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-06T06:34:48.585349+00:00",
   "website_active_count": 21,
   "source_errors": [
@@ -80207,13 +80209,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 323,
-    "updated": 491
+    "updated": 492
   },
-  "last_publication_at": "2026-12-06T06:36:22.469815+00:00",
-  "last_publication_post_id": 14455,
-  "last_publish_cycle_at": "2026-12-06T06:25:58.291019+00:00",
+  "last_publication_at": "2026-12-06T06:36:45.787303+00:00",
+  "last_publication_post_id": 14411,
+  "last_publish_cycle_at": "2026-12-06T06:36:45.952299+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
