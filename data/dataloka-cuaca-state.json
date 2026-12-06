@@ -31296,7 +31296,42 @@
       "marker_key": "6dc765696352bfe43466"
     }
   },
-  "pending": {},
+  "pending": {
+    "0e1b620ef83b5ffa": {
+      "key": "0e1b620ef83b5ffa",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-07T01:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Timur: Sambelia, Kabupaten Sumbawa Barat: Sekongkang, Brang Rea. Potensi perluasan wilayah: Kabupaten Lombok Timur: Keruak, Pringgabaya, Aikmel, Wanasaba, Sembalun, Suwela, Labuhan Haji, Sakra Timur, Jerowaru, Kabupaten Sumbawa: Lunyuk, Alas, Utan, Batu Lanteh, Ropang, Alas Barat, Buer, Lenangguar, Orong Telu, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Seteluk, Poto Tano, Brang Ene, Maluk, Kabupaten Lombok Utara: Bayan.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-07T01:20:00+08:00",
+      "effective": "2026-12-07T01:30:00+08:00",
+      "expires": "2026-12-07T04:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "4753bcdfc1c5ce3a": {
+      "key": "4753bcdfc1c5ce3a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-07T00:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Musi Rawas: Tugumulyo, Jayaloka, Muara Beliti, Stl Ulu Terawas, Selangit, Megang Sakti, Purwodadi, Bts. Ulu, Tiang Pumpung Kepungut, Sumber Harta, Tuah Negeri, Kabupaten Empat Lawang: Ulu Musi, Tebing Tinggi, Talang Padang, Sikap Dalam, Pendopo Barat, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Karang Jaya, Ulu Rawas. Potensi perluasan wilayah: Kabupaten Muara Enim: Ujan Mas, Benakat, Kabupaten Lahat: Tanjungsakti Pumu, Jarai, Pajar Bulan, Kikim Selatan, Kikim Timur, Kikim Tengah, Kikim Barat, Pseksu, Tanjung Sakti Pumi, Muarapayang, Sukamerindu, Kabupaten Musi Rawas: Muara Lakitan, Muara Kelingi, Suka Karya, Kabupaten Musi Banyuasin: Sungai Keruh, Batang Hari Leko, Sanga Desa, Plakat Tinggi, Kabupaten Empat Lawang: Muara Pinang, Pendopo, Lintang Kanan, Pasemah Air Keruh, Saling, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Kabupaten Musi Rawas Utara: Rawas Ilir, Karang Dapo, Kota Pagar Alam: Pagar Alam Utara, Pagar Alam Selatan, Dempo Utara, Dempo Tengah, Kota Lubuklinggau: Lubuk Linggau Timur I, Lubuk Linggau Barat I, Lubuk Linggau Selatan I, Lubuk Linggau Utara I, Lubuk Linggau Timur Ii, Lubuk Linggau Barat Ii, Lubuk Linggau Selatan Ii, Lubuk Linggau Utara Ii.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-07T00:00:00+07:00",
+      "effective": "2026-12-07T00:30:00+07:00",
+      "expires": "2026-12-07T03:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38021,10 +38056,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206008_alert.xml"
-  ],
-  "last_checked_at": "2026-12-06T17:03:15.949403+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T17:34:39.246261+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -87393,20 +87426,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T17:24:23.735929+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-06T17:34:22.444608+00:00",
+  "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T17:24:37.374293+00:00",
-  "last_collection_at": "2026-12-06T17:24:37.374293+00:00",
+  "last_collection_attempt_at": "2026-12-06T17:34:39.246261+00:00",
+  "last_collection_at": "2026-12-06T17:34:39.246261+00:00",
   "runner_id": "47678870030",
   "active_province_count": 14,
   "status_updates": {
-    "6ba21f267be2852dcb24": "berakhir"
+    "6ba21f267be2852dcb24": "berakhir",
+    "e901021d44320fb3cc86": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
