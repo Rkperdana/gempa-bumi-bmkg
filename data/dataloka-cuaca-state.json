@@ -31504,7 +31504,25 @@
       "marker_key": "a4fd4fd91db294d18594"
     }
   },
-  "pending": {},
+  "pending": {
+    "1d136e6b673732e0": {
+      "key": "1d136e6b673732e0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-07T03:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Garut: Cibalong, Kabupaten Tasikmalaya: Cipatujah, Kabupaten Indramayu: Gabuswetan, Sindang, Cantigi, Lohbener, Arahan, Losarang, Kandanghaur, Pasekan. Potensi perluasan wilayah: Kabupaten Garut: Pameungpeuk, Cikelet, Kabupaten Tasikmalaya: Karangnunggal, Cikalong, Bantarkalong, Culamega, Bojonggambir, Kabupaten Cirebon: Kapetakan, Kabupaten Indramayu: Kroya, Krangkeng, Karangampel, Juntinyuat, Balongan, Indramayu, Bongas, Trisi, Patrol, Kabupaten Karawang: Batujaya, Pakisjaya, Kabupaten Pangandaran: Kalipucang, Pangandaran, Sidamulih.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-07T03:00:00+07:00",
+      "effective": "2026-12-07T03:15:00+07:00",
+      "expires": "2026-12-07T05:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -87857,15 +87875,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T20:14:17.720183+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-06T20:24:18.072774+00:00",
+  "website_active_count": 11,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-06T20:14:29.910295+00:00",
-  "last_collection_at": "2026-12-06T20:14:29.910295+00:00",
+  "last_collection_attempt_at": "2026-12-06T20:24:30.562076+00:00",
+  "last_collection_at": "2026-12-06T20:24:30.562076+00:00",
   "runner_id": "47678870030",
-  "active_province_count": 10,
+  "active_province_count": 11,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
