@@ -27696,7 +27696,60 @@
       "marker_key": "f58fe3ea517f1dd98fee"
     }
   },
-  "pending": {},
+  "pending": {
+    "8ae99976c3a14eda": {
+      "key": "8ae99976c3a14eda",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-06T10:51:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa Utara: Likupang Timur. Potensi perluasan wilayah: Kabupaten Bolaang Mongondow: Lolayan, Passi Barat, Passi Timur, Kabupaten Minahasa: Kombi, Lembean Timur, Kakas, Tompaso, Langowan Timur, Langowan Barat, Langowan Selatan, Langowan Utara, Kakas Barat, Kawangkoan Barat, Tompaso Barat, Kabupaten Minahasa Selatan: Modoinding, Maesaan, Kabupaten Minahasa Utara: Kema, Kauditan, Wori, Dimembe, Likupang Barat, Talawaan, Likupang Selatan, Kabupaten Minahasa Tenggara: Ratahan, Pusomaen, Ratatotok, Tombatu, Ratahan Timur, Kabupaten Kep. Siau Tagulandang Biaro: Biaro, Kabupaten Bolaang Mongondow Timur: Tutuyan, Kotabunan, Modayag, Modayag Barat, Motongkad, Mooat, Kabupaten Bolaang Mongondow Selatan: Posigadan, Kota Bitung: Lembeh Selatan, Madidir, Ranowulu, Aertembaga, Matuari, Maesa, Lembeh Utara, Kota Kotamobagu: Kotamobagu Utara, Kotamobagu Timur, Kotamobagu Selatan, Kotamobagu Barat.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-06T10:51:00+08:00",
+      "effective": "2026-12-06T10:58:00+08:00",
+      "expires": "2026-12-06T13:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "f76c1e0226025bec": {
+      "key": "f76c1e0226025bec",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-06T10:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat Laut, Lobalain, Rote Barat. Potensi perluasan wilayah: Kabupaten Rote Ndao: Rote Tengah, Rote Selatan, Ndao Nuse, Landu Leko.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-06T10:45:00+08:00",
+      "effective": "2026-12-06T11:00:00+08:00",
+      "expires": "2026-12-06T14:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "70a5800de0a2c4d0": {
+      "key": "70a5800de0a2c4d0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-06T10:10:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Sarmi: Sarmi, Pantai Barat, Apawer Hulu, Sarmi Selatan, Pantai Timur Bagian Barat, Kabupaten Keerom: Arso, Senggi, Web, Skanto, Towe, Arso Barat, Yaffi, Kaisenar. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Sarmi Timur.",
+      "region": "Papua",
+      "issued": "2026-12-06T10:10:00+09:00",
+      "effective": "2026-12-06T10:20:00+09:00",
+      "expires": "2026-12-06T12:40:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-06T12:00:00+09:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33992,7 +34045,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T02:54:35.009211+00:00",
+  "last_checked_at": "2026-12-06T03:04:36.060765+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-06T00:04:39.325639+00:00",
@@ -77546,14 +77599,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T02:54:29.624671+00:00",
-  "website_active_count": 4,
+  "website_checked_at": "2026-12-06T03:04:29.993524+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-06T02:54:35.009211+00:00",
-  "last_collection_at": "2026-12-06T02:54:35.009211+00:00",
+  "last_collection_attempt_at": "2026-12-06T03:04:36.060765+00:00",
+  "last_collection_at": "2026-12-06T03:04:36.060765+00:00",
   "runner_id": "47599731380",
-  "active_province_count": 4,
-  "status_updates": {},
+  "active_province_count": 5,
+  "status_updates": {
+    "92f42897c49d3a8ab952": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 291,
