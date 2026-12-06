@@ -62,6 +62,8 @@ class NationalEdition(unittest.TestCase):
                  official="https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32")
         body=markup([row],0,now,"Siang")
         self.assertIn("dataloka-no-related",body)
+        self.assertNotIn("</p>", body)
+        self.assertIn("#dataloka-nowcast-national .rt-inline-post{display:none", body)
         self.assertIn("nowcast-search",body)
         self.assertIn("Soreang",body)
         self.assertIn("Buletin Pagi",body)

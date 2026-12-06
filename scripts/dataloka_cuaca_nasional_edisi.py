@@ -88,7 +88,15 @@ def markup(rows, missing, now, period):
           CLIENT.replace('if(list)list.hidden=true; if(panel)panel.hidden=true;',
                          'if(list)list.dataset.archived="1"; if(panel)panel.hidden=true;'),
           END])
-    return "\n".join(parts)
+    # Rubrik adds inline related cards to paragraph tokens even inside a
+    # protected wrapper. Use block text rows so it has no paragraph anchors.
+    body = re.sub(r'<p(?=[ >])([^>]*)>', lambda m: '<div'+m.group(1)
+                  + ('' if 'style=' in m.group(1) else ' style="margin:0 0 12px;"') + '>',
+                  "\n".join(parts)).replace("</p>", "</div>")
+    # Also suppress any injected related block in this bulletin, not in the
+    # rest of the article template or on other posts.
+    guard = '<style>#dataloka-nowcast-national .rt-inline-post{display:none!important}</style>'
+    return body.replace(START, START+"\n"+guard, 1)
 
 
 def owned(post,slug,title):
