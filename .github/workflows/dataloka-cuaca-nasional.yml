@@ -9,22 +9,27 @@ on:
       - 'tests/test_dataloka_cuaca_nasional_edisi.py'
       - 'tests/test_dataloka_cuaca_nasional.py'
   schedule:
-    - cron: '7,17,27,37,47,57 * * * *'
+    # Backup bootstrap only; ongoing checks are chained by the national runner.
+    - cron: '37 */6 * * *'
   workflow_dispatch:
+
 permissions:
   contents: read
+
 concurrency:
   group: dataloka-nowcast-national-page
   cancel-in-progress: false
+
 jobs:
   refresh:
     if: vars.BMKG_NOWCAST_PAUSED != 'true' && vars.BMKG_NATIONAL_PAGE_PAUSED != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 130
     env:
       BMKG_NOWCAST_AUTHORIZED: 'true'
       WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
       WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+      EVENT_NAME: ${{ github.event_name }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +40,42 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install Pillow==12.0.0
       - run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_dataloka_cuaca_nasional*.py' -v
-      - name: Publish or update the current national Berita edition only
-        run: python -u scripts/dataloka_cuaca_nasional_edisi.py
+      - name: Refresh only the current national edition every 10 minutes
+        shell: bash
+        run: |
+          cycles=12
+          # A deployment performs one immediate iteration and hands off to a fresh runner.
+          if [[ "$EVENT_NAME" == push ]]; then cycles=1; fi
+          for (( n=1; n<=cycles; n++ )); do
+            started=$SECONDS
+            echo "National cycle $n/$cycles at $(date -u +%FT%TZ)"
+            snapshot=$(mktemp)
+            if timeout 30s git fetch --quiet --no-tags --depth=1 origin refs/heads/main &&
+                git show FETCH_HEAD:data/dataloka-cuaca-state.json > "$snapshot" &&
+                python -m json.tool "$snapshot" > /dev/null; then
+              cp "$snapshot" data/dataloka-cuaca-state.json
+              if ! timeout 90s python -u scripts/dataloka_cuaca_nasional_edisi.py; then
+                echo "::warning::National refresh failed; no unverified fallback; retry next cycle"
+              fi
+            else
+              echo "::warning::Current provincial snapshot unavailable; national cycle skipped"
+            fi
+            rm -f "$snapshot"
+            if (( n < cycles )); then
+              remaining=$((600 - (SECONDS - started)))
+              if (( remaining > 0 )); then sleep "$remaining"; fi
+            fi
+          done
 
-# Manual catch-up requested for the 6 December national Malam edition.
+  chain:
+    needs: refresh
+    if: ${{ !cancelled() && needs.refresh.result == 'success' && vars.BMKG_NOWCAST_PAUSED != 'true' && vars.BMKG_NATIONAL_PAGE_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Queue the next isolated national runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dataloka-cuaca-nasional.yml --ref main --repo "$GITHUB_REPOSITORY"
