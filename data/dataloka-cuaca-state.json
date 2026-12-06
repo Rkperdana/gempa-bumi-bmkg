@@ -29486,27 +29486,25 @@
       "published_at": "2026-12-06T07:10:17",
       "modified_at": "2026-12-06T08:23:34",
       "marker_key": "f3a484ddcb411e2b9ace"
-    }
-  },
-  "pending": {
+    },
     "f1e5cb1b6ca97c6e": {
-      "key": "f1e5cb1b6ca97c6e",
-      "identifier": "2.49.0.1.360.0.2026.12.06.07.21.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 14:00 WIB di sebagian wilayah Kep. Riau, khususnya di BATAM KOTA, BUKIT BESTARI, GALANG, LINGGA, LINGGA UTARA, NONGSA, SEI BEDUK, SENAYANG, TANJUNG PINANG BARAT, TANJUNG PINANG KOTA, TANJUNG PINANG TIMUR, TELOK SEBONG, TELUK BINTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 16:00 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-06T13:50:00+07:00",
-      "effective": "2026-12-06T14:00:00+07:00",
+      "fingerprint": "42fe63a48163571797866f65120e894c1d573d315db958d543f241cd59af09c8",
+      "editorial_version": 5,
+      "province_period_key": "f390348cc48687bc2ba5",
       "expires": "2026-12-06T16:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-06T15:00:00+07:00"
+      "post_id": 14533,
+      "media_id": 11587,
+      "last_wp_digest": "ea50740bdd84da95ad285f4709f73ace25a9d6321006950de7cbcf2f7cd5cab3",
+      "yoast_meta_digest": "3bf78dbdfec2f7a22ee1428d49fbdd829a64649988f9022fdf03680695c2fa97",
+      "status": "publish",
+      "last_payload_digest": "63d95651865a2f5797761b42b3613c534052cb9dda61fa3c596edbdae64a5cd1",
+      "link": "https://dataloka.id/berita/14533/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-sore/",
+      "published_at": "2026-12-06T08:11:18",
+      "modified_at": "2026-12-06T08:23:51",
+      "marker_key": "f390348cc48687bc2ba5"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -35886,7 +35884,7 @@
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T08:13:06.882198+00:00",
-    "Kep. Riau": "2026-12-06T06:17:04.010375+00:00",
+    "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
     "Kalimantan Utara": "2026-12-05T22:07:39.742415+00:00",
     "Bengkulu": "2026-12-06T08:23:21.487208+00:00",
@@ -82115,18 +82113,18 @@
     "f390348cc48687bc2ba5": {
       "post_id": 14533,
       "media_id": 11587,
-      "last_wp_digest": "fc078a3d70ac34c5c03e75fe3e7e008e96a4e36fe498c4fa81d55b2440b213da",
-      "yoast_meta_digest": "8fab556d3144bf7fd66b9482c11ede469f32d9d951d5a021f40a22c70ee7a070",
+      "last_wp_digest": "ea50740bdd84da95ad285f4709f73ace25a9d6321006950de7cbcf2f7cd5cab3",
+      "yoast_meta_digest": "3bf78dbdfec2f7a22ee1428d49fbdd829a64649988f9022fdf03680695c2fa97",
       "status": "publish",
-      "last_payload_digest": "73f5c5390fc24a3ecd0190034b6ce0af29884e1c915d5b11e54c198de4bc43e1",
+      "last_payload_digest": "63d95651865a2f5797761b42b3613c534052cb9dda61fa3c596edbdae64a5cd1",
       "link": "https://dataloka.id/berita/14533/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-sore/",
       "published_at": "2026-12-06T08:11:18",
-      "modified_at": "2026-12-06T08:11:18",
+      "modified_at": "2026-12-06T08:23:51",
       "marker_key": "f390348cc48687bc2ba5",
-      "region": "Kepulauan Riau",
+      "region": "Kep. Riau",
       "day": "2026-12-06",
       "period": "Sore",
-      "latest_key": "7df09ed82a826a55",
+      "latest_key": "f1e5cb1b6ca97c6e",
       "entries": [
         {
           "key": "7df09ed82a826a55",
@@ -82144,6 +82142,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-06T15:00:00+07:00"
+        },
+        {
+          "key": "f1e5cb1b6ca97c6e",
+          "identifier": "2.49.0.1.360.0.2026.12.06.07.21.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 14:00 WIB di sebagian wilayah Kep. Riau, khususnya di BATAM KOTA, BUKIT BESTARI, GALANG, LINGGA, LINGGA UTARA, NONGSA, SEI BEDUK, SENAYANG, TANJUNG PINANG BARAT, TANJUNG PINANG KOTA, TANJUNG PINANG TIMUR, TELOK SEBONG, TELUK BINTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 16:00 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-06T13:50:00+07:00",
+          "effective": "2026-12-06T14:00:00+07:00",
+          "expires": "2026-12-06T16:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-06T15:00:00+07:00"
         }
       ],
@@ -82556,14 +82571,14 @@
     }
   },
   "draft_intents": {
-    "f390348cc48687bc2ba5": [
+    "0dd504733351db42b887": [
       {
-        "digest": "ea50740bdd84da95ad285f4709f73ace25a9d6321006950de7cbcf2f7cd5cab3",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Sore (6 Desember 2026)",
+        "digest": "f0bde9fe18bda301e10b00732a700d8dd7bbc9c07564030bd3e610e6d3444888",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Siang (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 6 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 6 Desember 2026 sore. Sebanyak 13 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 6 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.50 WITA."
         },
         "media_id": 11587
       }
@@ -82598,14 +82613,14 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 353,
-    "updated": 513
+    "updated": 514
   },
-  "last_publication_at": "2026-12-06T08:23:37.619734+00:00",
-  "last_publication_post_id": 14485,
-  "last_publish_cycle_at": "2026-12-06T08:19:03.817802+00:00",
+  "last_publication_at": "2026-12-06T08:23:55.851427+00:00",
+  "last_publication_post_id": 14533,
+  "last_publish_cycle_at": "2026-12-06T08:23:55.953831+00:00",
   "last_publish_cycle": {
-    "processed": 9,
-    "pending": 2,
+    "processed": 6,
+    "pending": 0,
     "failures": []
   }
 }
