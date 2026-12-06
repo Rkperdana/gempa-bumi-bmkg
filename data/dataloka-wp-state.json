@@ -656,8 +656,8 @@
         "depth_km": 595.0,
         "lat": -6.25,
         "lon": 113.07,
-        "region": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
-        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "region": "89 km TimurLaut BANGKALAN-JATIM",
+        "potential": "Tidak berpotensi tsunami",
         "felt_info": "III Kab. Badung, II Kota Denpasar",
         "felt": true,
         "sources": [
@@ -666,7 +666,26 @@
           "gempaterkini.json"
         ]
       }
+    },
+    {
+      "key": "420eccd36a6f65",
+      "data": {
+        "key": "420eccd36a6f65",
+        "datetime": "2026-12-06T17:33:58Z",
+        "magnitude": 5.3,
+        "depth_km": 28.0,
+        "lat": -10.36,
+        "lon": 122.57,
+        "region": "74 km BaratLaut ROTENDAO-NTT",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "-",
+        "felt": true,
+        "sources": [
+          "autogempa.json",
+          "gempaterkini.json"
+        ]
+      }
     }
   ],
-  "last_checked_at": "2026-12-06T17:34:08.328836Z"
+  "last_checked_at": "2026-12-06T17:44:08.202668Z"
 }
