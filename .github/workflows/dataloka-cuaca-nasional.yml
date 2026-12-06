@@ -37,3 +37,5 @@ jobs:
       - run: PYTHONPATH=scripts python -m unittest discover -s tests -p 'test_dataloka_cuaca_nasional*.py' -v
       - name: Publish or update the current national Berita edition only
         run: python -u scripts/dataloka_cuaca_nasional_edisi.py
+
+# Manual catch-up requested for the 6 December national Malam edition.
