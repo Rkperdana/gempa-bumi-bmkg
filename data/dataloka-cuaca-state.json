@@ -27632,7 +27632,25 @@
       "marker_key": "92f42897c49d3a8ab952"
     }
   },
-  "pending": {},
+  "pending": {
+    "0536526a984edc11": {
+      "key": "0536526a984edc11",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-06T06:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Langkat: Kuala, Sei Bingei, Kabupaten Deli Serdang: Kutalimbaru, Pancur Batu, Kota Medan: Medan Sunggal, Medan Tuntungan, Medan Johor, Medan Selayang, Kota Binjai: Binjai Selatan. Potensi perluasan wilayah: Perairan: Danau Toba, Kabupaten Tapanuli Utara: Muara, Kabupaten Nias: Gido, Idanogawo, Bawolato, Sogae'Adu, Kabupaten Langkat: Salapian, Binjai, Selesai, Stabat, Wampu, Sirapit, Kutambaru, Kabupaten Karo: Berastagi, Tigapanah, Simpang Empat, Kutabuluh, Dolat Rayat, Merdeka, Naman Teran, Tiganderket, Kabupaten Deli Serdang: Gunung Meriah, Tanjung Morawa, Sibolangit, Namorambe, Sibiru-Biru, Stm Hilir, Stm Hulu, Patumbak, Deli Tua, Sunggal, Hamparan Perak, Labuhan Deli, Percut Sei Tuan, Kabupaten Simalungun: Siantar, Panei, Panombeian Pane, Jorlang Hataran, Sidamanik, Pematang Sidamanik, Tanah Jawa, Hatonduhan, Dolok Panribuan, Purba, Silimakuta, Dolok Silau, Tapian Dolok, Raya, Kabupaten Asahan: Bandar Pasir Mandoge, Kabupaten Labuhanbatu: Rantau Utara, Bilah Barat, Kabupaten Dairi: Silahisabungan, Kabupaten Toba: Balige, Tampahan, Kabupaten Humbang Hasundutan: Pollung, Paranginan, Dolok Sanggul, Kabupaten Samosir: Simanindo, Onan Runggu, Nainggolan, Palipi, Harian, Sianjar Mula Mula, Ronggur Nihuta, Pangururan, Sitio-Tio, Kabupaten Serdang Bedagai: Sipispis, Kabupaten Labuhanbatu Utara: Marbau, Na Ix - X, Aek Natas, Kota Medan: Medan Kota, Medan Helvetia, Medan Denai, Medan Barat, Medan Deli, Medan Amplas, Medan Area, Medan Marelan, Medan Tembung, Medan Maimun, Medan Polonia, Medan Baru, Medan Perjuangan, Medan Petisah, Medan Timur, Kota Pematangsiantar: Siantar Utara, Siantar Selatan, Siantar Marihat, Siantar Martoba, Siantar Sitalasari, Siantar Marimbun, Kota Binjai: Binjai Utara, Binjai Barat, Binjai Timur, Kota Gunungsitoli: Gunungsitoli, Gunungsitoli Selatan, Gunungsitoli Idanoi, Gunungsitoli Alo'Oa.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-06T06:30:00+07:00",
+      "effective": "2026-12-06T07:00:00+07:00",
+      "expires": "2026-12-06T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -33895,10 +33913,15 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-06T07:00:00+08:00",
       "reason": "expired"
+    },
+    "81bdc7410255718c": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-06T08:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-05T23:54:14.554427+00:00",
+  "last_checked_at": "2026-12-06T00:04:15.163954+00:00",
   "last_served": {
     "Bali": "2026-12-05T07:14:33.923895+00:00",
     "Sumatera Utara": "2026-12-05T23:54:45.311409+00:00",
@@ -77377,14 +77400,19 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-05T23:54:05.898008+00:00",
+  "website_checked_at": "2026-12-06T00:04:08.172413+00:00",
   "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-05T23:54:14.554427+00:00",
-  "last_collection_at": "2026-12-05T23:54:14.554427+00:00",
+  "last_collection_attempt_at": "2026-12-06T00:04:15.163954+00:00",
+  "last_collection_at": "2026-12-06T00:04:15.163954+00:00",
   "runner_id": "47573749773",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 6,
+  "status_updates": {
+    "5e17fd86a5357456c5fe": "berakhir",
+    "d138a2de262645b37c07": "berakhir",
+    "b06c34b3f5a4548a4189": "berakhir",
+    "92f42897c49d3a8ab952": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 291,
