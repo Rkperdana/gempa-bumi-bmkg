@@ -31632,7 +31632,25 @@
       "marker_key": "135bac23cf4898e898ec"
     }
   },
-  "pending": {},
+  "pending": {
+    "f188a1e2da28799a": {
+      "key": "f188a1e2da28799a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-07T05:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Seribu: Kepulauan Seribu Selatan., Kota Jakarta Pusat: Kemayoran, Senen, Kota Jakarta Utara: Tanjung Priok, Kota Jakarta Barat: Cengkareng, Kalideres, Kabupaten Bekasi: Sukakarya, Cabangbungin, Kabupaten Tangerang: Mauk, Kemiri, Sukadiri, Rajeg, Pasar Kemis, Teluknaga, Kosambi, Pakuhaji, Sepatan, Sindang Jaya, Sepatan Timur, Kota Tangerang: Batuceper, Benda, Neglasari. Potensi perluasan wilayah: Kota Jakarta Pusat: Gambir, Sawah Besar, Cempaka Putih, Menteng, Tanah Abang, Johar Baru, Kota Jakarta Utara: Penjaringan, Koja, Cilincing, Pademangan, Kelapa Gading, Kota Jakarta Barat: Grogol Petamburan, Taman Sari, Tambora, Kebon Jeruk, Pal Merah, Kembangan, Kota Jakarta Selatan: Tebet, Setiabudi, Mampang Prapatan, Kebayoran Lama, Kebayoran Baru, Pancoran, Pesanggrahan, Kota Jakarta Timur: Matraman, Pulogadung, Jatinegara, Kramatjati, Cakung, Duren Sawit, Makasar, Kabupaten Bekasi: Tarumajaya, Babelan, Sukawangi, Tambelang, Tambun Utara, Tambun Selatan, Cibitung, Karang Bahagia, Cikarang Timur, Kedung Waringin, Pebayuran, Sukatani, Muaragembong, Kota Bekasi: Bekasi Timur, Bekasi Barat, Bekasi Utara, Bekasi Selatan, Medan Satria, Kabupaten Tangerang: Balaraja, Jayanti, Tigaraksa, Jambe, Cisoka, Kresek, Kronjo, Curug, Cikupa, Panongan, Legok, Pagedangan, Sukamulya, Kelapa Dua, Solear, Gunung Kaler, Mekar Baru, Kota Tangerang: Tangerang, Jatiuwung, Cipondoh, Ciledug, Karawaci, Periuk, Cibodas, Pinang, Karang Tengah, Larangan, Kota Tangerang Selatan: Serpong, Serpong Utara, Pondok Aren, Ciputat, Ciputat Timur.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-07T05:10:00+07:00",
+      "effective": "2026-12-07T05:18:00+07:00",
+      "expires": "2026-12-07T07:15:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38437,10 +38455,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
-  ],
-  "last_checked_at": "2026-12-06T22:14:25.238565+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T22:25:03.659164+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -88207,13 +88223,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T22:14:54.043923+00:00",
-  "website_active_count": 8,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
-  ],
-  "last_collection_attempt_at": "2026-12-06T22:15:03.959783+00:00",
-  "last_collection_at": "2026-12-06T22:15:03.959783+00:00",
+  "website_checked_at": "2026-12-06T22:24:54.716961+00:00",
+  "website_active_count": 7,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T22:25:03.659164+00:00",
+  "last_collection_at": "2026-12-06T22:25:03.659164+00:00",
   "runner_id": "47708872653",
   "active_province_count": 8,
   "status_updates": {},
