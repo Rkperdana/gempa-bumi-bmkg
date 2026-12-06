@@ -31456,7 +31456,24 @@
       "marker_key": "7f5e7bd4e2d0e002761c"
     }
   },
-  "pending": {},
+  "pending": {
+    "d570aec67247db70": {
+      "key": "d570aec67247db70",
+      "identifier": "2.49.0.1.360.0.2026.12.06.18.53.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 02:10 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di KATALA HAMU LINGU, KATIKU TANA SELATAN, KODI, KODI BALAGHAR, KODI BANGEDO, KODI UTARA, LABOYA BARAT, LAMBOYA, LEMBOR SELATAN, LEWA TIDAHU, LOLI, WANOKAKA, WEWEWA BARAT, WEWEWA SELATAN, WEWEWA TENGAH, WEWEWA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 05:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-07T02:00:00+08:00",
+      "effective": "2026-12-07T02:10:00+08:00",
+      "expires": "2026-12-07T05:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38194,10 +38211,19 @@
       "region": "Aceh",
       "expires": "2026-12-07T01:31:00+07:00",
       "reason": "expired"
+    },
+    "ae66bcb09ce9f13e": {
+      "region": "Aceh",
+      "expires": "2026-12-07T01:31:00+07:00",
+      "reason": "expired"
+    },
+    "133786772792b3e0": {
+      "region": "Jambi",
+      "expires": "2026-12-07T01:39:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206009_alert.xml",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
   "last_checked_at": "2026-12-06T17:44:38.224326+00:00",
@@ -87739,19 +87765,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T18:34:21.883518+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-06T18:44:21.314792+00:00",
+  "website_active_count": 10,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206008_alert.xml",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-06T18:34:35.123986+00:00",
-  "last_collection_at": "2026-12-06T18:34:35.123986+00:00",
+  "last_collection_attempt_at": "2026-12-06T18:44:34.733677+00:00",
+  "last_collection_at": "2026-12-06T18:44:34.733677+00:00",
   "runner_id": "47678870030",
-  "active_province_count": 11,
+  "active_province_count": 10,
   "status_updates": {
-    "4d302bd29b8618193e84": "berakhir"
+    "4d302bd29b8618193e84": "berakhir",
+    "c5050708f3811d48eda1": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
