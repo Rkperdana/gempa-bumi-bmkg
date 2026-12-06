@@ -30976,7 +30976,25 @@
       "marker_key": "187d1d8df0f0aab8cd49"
     }
   },
-  "pending": {},
+  "pending": {
+    "76f5df6a10c44b8f": {
+      "key": "76f5df6a10c44b8f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-06T22:27:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Donggala: Rio Pakava, Pinembani, Kabupaten Buol: Paleleh, Gadung, Paleleh Barat, Kabupaten Parigi Moutong: Sausu, Torue, Parigi Selatan, Balinggi, Kabupaten Sigi: Dolo Selatan, Dolo Barat. Potensi perluasan wilayah: Kabupaten Poso: Lore Utara, Lore Tengah, Lore Selatan, Poso Pesisir Utara, Pamona Barat, Lore Barat, Lore Timur, Lore Piore, Kabupaten Donggala: Banawa, Labuan, Sindue, Banawa Selatan, Tanantovea, Sindue Tombusabora, Sindue Tobata, Banawa Tengah, Kabupaten Tolitoli: Dampal Utara, Dondo, Basidondo, Ogodeide, Lampasio, Baolan, Galang, Toli-Toli Utara, Dako Pemean, Kabupaten Buol: Momunu, Lakea, Bokat, Bunobogu, Biau, Tiloan, Bukal, Karamat, Kabupaten Parigi Moutong: Parigi, Ampibabo, Moutong, Tomini, Bolano Lambunu, Mepanga, Toribulu, Taopa, Parigi Barat, Siniu, Parigi Utara, Parigi Tengah, Bolano, Ongka Malino, Kabupaten Sigi: Sigi Biromaru, Palolo, Nokilalaki, Lindu, Kulawi, Kulawi Selatan, Pipikoro, Gumbasa, Tanambulava, Dolo, Kinovaro, Marawola, Marawola Barat, Kota Palu: Palu Timur, Palu Barat, Palu Selatan, Palu Utara, Ulujadi, Tatanga, Tawaeli, Mantikulore.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-06T22:27:00+08:00",
+      "effective": "2026-12-06T22:39:00+08:00",
+      "expires": "2026-12-07T00:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37624,10 +37642,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-06T23:30:00+09:00",
       "reason": "expired"
+    },
+    "15a88c71457952d7": {
+      "region": "Papua Selatan",
+      "expires": "2026-12-06T23:35:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T14:33:27.702345+00:00",
+  "last_checked_at": "2026-12-06T14:43:29.279948+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -86641,16 +86664,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T14:33:09.524862+00:00",
+  "website_checked_at": "2026-12-06T14:43:12.472217+00:00",
   "website_active_count": 14,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261206005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261206005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261206004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T14:33:27.702345+00:00",
-  "last_collection_at": "2026-12-06T14:33:27.702345+00:00",
+  "last_collection_attempt_at": "2026-12-06T14:43:29.279948+00:00",
+  "last_collection_at": "2026-12-06T14:43:29.279948+00:00",
   "runner_id": "47649853045",
   "active_province_count": 14,
   "status_updates": {
@@ -86677,7 +86698,8 @@
     "a19806b09973c051e1e3": "berakhir",
     "d888a052a410f39ce4e3": "berakhir",
     "a180e4e8451f7ad762e1": "berakhir",
-    "2d74a5dc879783313516": "berakhir"
+    "2d74a5dc879783313516": "berakhir",
+    "eb52e38e41315108d98e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
