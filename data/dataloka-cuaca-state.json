@@ -31424,7 +31424,41 @@
       "marker_key": "7f5e7bd4e2d0e002761c"
     }
   },
-  "pending": {},
+  "pending": {
+    "9cbc01cac472745f": {
+      "key": "9cbc01cac472745f",
+      "identifier": "2.49.0.1.360.0.2026.12.06.18.53.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 01:05 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di KODI, KODI BALAGHAR, KODI BANGEDO, KODI UTARA, KOTA TAMBOLAKA, LABOYA BARAT, LAMBOYA, WANOKAKA, WEWEWA BARAT, WEWEWA SELATAN, WEWEWA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 05:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-07T00:55:00+08:00",
+      "effective": "2026-12-07T01:05:00+08:00",
+      "expires": "2026-12-07T05:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "87692cc29489b0a0": {
+      "key": "87692cc29489b0a0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-07T01:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok: Hiliran Gumanti, Tigo Lurah, Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Kamang Baru, Lubuak Tarok, Sumpur Kudus, Kupitan, Kabupaten Lima Puluh Kota: Pangkalan Koto Baru, Kapur Ix, Kabupaten Pasaman: Mapat Tunggul Selatan, Kabupaten Dharmasraya: Sungai Rumbai, Koto Besar, Kabupaten Solok Selatan: Koto Parik Gadang Diateh. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Pantai Cermin, Lembah Gumanti, Payung Sekaki, Lembang Jaya, Gunung Talang, Bukit Sundi, Ix Koto Sungai Lasi, Kubung, X Koto Singkarak, X Koto Diatas, Junjung Sirih, Kabupaten Sijunjung: Koto Vii, Kabupaten Tanah Datar: Rambatan, Tanjung Emas, Lintau Buo, Padang Ganting, Lintau Buo Utara, Kabupaten Lima Puluh Kota: Lareh Sago Halaban, Mungka, Bukik Barisan, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Panti, Mapat Tunggul, Rao Utara, Rao Selatan, Kabupaten Kepulauan Mentawai: Pagai Utara, Siberut Selatan, Siberut Barat Daya, Siberut Tengah, Sikakap, Pagai Selatan, Kabupaten Dharmasraya: Koto Baru, Pulau Punjung, Sitiung, Timpeh, Koto Salak, Tiumang, Asam Jujuhan, Kabupaten Solok Selatan: Sangir Balai Janggo, Kota Padang: Lubuk Kilangan, Pauh, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Sawahlunto: Lembah Segar, Barangin, Silungkang, Talawi.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-07T01:20:00+07:00",
+      "effective": "2026-12-07T01:30:00+07:00",
+      "expires": "2026-12-07T04:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38152,9 +38186,20 @@
       "region": "Bengkulu",
       "expires": "2026-12-07T01:00:00+07:00",
       "reason": "expired"
+    },
+    "1be9989391aad9f6": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-07T02:30:00+08:00",
+      "reason": "expired"
+    },
+    "6f156ad60738a69c": {
+      "region": "Aceh",
+      "expires": "2026-12-07T01:31:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206009_alert.xml",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
   "last_checked_at": "2026-12-06T17:44:38.224326+00:00",
@@ -87661,16 +87706,22 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T18:24:23.359530+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-06T18:34:21.883518+00:00",
+  "website_active_count": 11,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206008_alert.xml",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-06T18:24:39.291468+00:00",
-  "last_collection_at": "2026-12-06T18:24:39.291468+00:00",
+  "last_collection_attempt_at": "2026-12-06T18:34:35.123986+00:00",
+  "last_collection_at": "2026-12-06T18:34:35.123986+00:00",
   "runner_id": "47678870030",
-  "active_province_count": 13,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "95c4a343892e286e99bb": "berakhir",
+    "04ee1b02f69679f9f260": "berakhir",
+    "4d302bd29b8618193e84": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
