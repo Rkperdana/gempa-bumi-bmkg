@@ -31502,27 +31502,25 @@
       "published_at": "2026-12-06T09:03:32",
       "modified_at": "2026-12-06T20:04:53",
       "marker_key": "a4fd4fd91db294d18594"
-    }
-  },
-  "pending": {
+    },
     "1d136e6b673732e0": {
-      "key": "1d136e6b673732e0",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-07T03:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Garut: Cibalong, Kabupaten Tasikmalaya: Cipatujah, Kabupaten Indramayu: Gabuswetan, Sindang, Cantigi, Lohbener, Arahan, Losarang, Kandanghaur, Pasekan. Potensi perluasan wilayah: Kabupaten Garut: Pameungpeuk, Cikelet, Kabupaten Tasikmalaya: Karangnunggal, Cikalong, Bantarkalong, Culamega, Bojonggambir, Kabupaten Cirebon: Kapetakan, Kabupaten Indramayu: Kroya, Krangkeng, Karangampel, Juntinyuat, Balongan, Indramayu, Bongas, Trisi, Patrol, Kabupaten Karawang: Batujaya, Pakisjaya, Kabupaten Pangandaran: Kalipucang, Pangandaran, Sidamulih.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-07T03:00:00+07:00",
-      "effective": "2026-12-07T03:15:00+07:00",
+      "fingerprint": "ab67cd3b80251f38c8a2533b8ce5d117fa7151bff639c2d1500b029249b04fa1",
+      "editorial_version": 5,
+      "province_period_key": "7d9b146b21090306b502",
       "expires": "2026-12-07T05:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 14685,
+      "media_id": 11578,
+      "last_wp_digest": "19b399106be12fbf995b74bc0f0ff73d4f9ae7e67528458d4680aa9347e6adf0",
+      "yoast_meta_digest": "695f7ba27c6d3581fb9a0e5d3cdd53772941a99eac98f5749692aa677fe94985",
+      "status": "publish",
+      "last_payload_digest": "2d9220990ed9493a44e5379bf93478cfe8bb527c7c96928e8c9d8934fd215abd",
+      "link": "https://dataloka.id/berita/14685/peringatan-dini-cuaca-jawa-barat-6-desember-2026-malam/",
+      "published_at": "2026-12-06T11:12:51",
+      "modified_at": "2026-12-06T20:24:47",
+      "marker_key": "7d9b146b21090306b502"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38316,7 +38314,7 @@
     "Sulawesi Selatan": "2026-12-06T10:04:21.582040+00:00",
     "Jakarta": "2026-12-06T06:06:41.588064+00:00",
     "Banten": "2026-12-06T11:10:18.520655+00:00",
-    "Jawa Barat": "2026-12-06T17:14:07.580583+00:00",
+    "Jawa Barat": "2026-12-06T20:24:50.731670+00:00",
     "Maluku Utara": "2026-12-06T11:32:05.258316+00:00",
     "Maluku": "2026-12-06T20:04:58.127085+00:00",
     "Jambi": "2026-12-06T19:16:22.987707+00:00",
@@ -87488,18 +87486,18 @@
     "7d9b146b21090306b502": {
       "post_id": 14685,
       "media_id": 11578,
-      "last_wp_digest": "0d6c447371771da921ec29a718f4997e8d1f578d255716b614f107f61dabaea1",
-      "yoast_meta_digest": "5e2503d420b23010cd834d11bb2b13e8a4b44af5001e5e01675fe71bb5a81e22",
+      "last_wp_digest": "19b399106be12fbf995b74bc0f0ff73d4f9ae7e67528458d4680aa9347e6adf0",
+      "yoast_meta_digest": "695f7ba27c6d3581fb9a0e5d3cdd53772941a99eac98f5749692aa677fe94985",
       "status": "publish",
-      "last_payload_digest": "defbabf45533210ed59323ad766c8e11fb86ce394f7b5bf78a1fe71abd8fe231",
+      "last_payload_digest": "2d9220990ed9493a44e5379bf93478cfe8bb527c7c96928e8c9d8934fd215abd",
       "link": "https://dataloka.id/berita/14685/peringatan-dini-cuaca-jawa-barat-6-desember-2026-malam/",
       "published_at": "2026-12-06T11:12:51",
-      "modified_at": "2026-12-06T19:35:06",
+      "modified_at": "2026-12-06T20:24:47",
       "marker_key": "7d9b146b21090306b502",
       "region": "Jawa Barat",
       "day": "2026-12-06",
       "period": "Malam",
-      "latest_key": "5cc2300bca7d0b91",
+      "latest_key": "1d136e6b673732e0",
       "entries": [
         {
           "key": "db149940349dc5b9",
@@ -87569,10 +87567,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "1d136e6b673732e0",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-07T03:00:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Garut: Cibalong, Kabupaten Tasikmalaya: Cipatujah, Kabupaten Indramayu: Gabuswetan, Sindang, Cantigi, Lohbener, Arahan, Losarang, Kandanghaur, Pasekan. Potensi perluasan wilayah: Kabupaten Garut: Pameungpeuk, Cikelet, Kabupaten Tasikmalaya: Karangnunggal, Cikalong, Bantarkalong, Culamega, Bojonggambir, Kabupaten Cirebon: Kapetakan, Kabupaten Indramayu: Kroya, Krangkeng, Karangampel, Juntinyuat, Balongan, Indramayu, Bongas, Trisi, Patrol, Kabupaten Karawang: Batujaya, Pakisjaya, Kabupaten Pangandaran: Kalipucang, Pangandaran, Sidamulih.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-07T03:00:00+07:00",
+          "effective": "2026-12-07T03:15:00+07:00",
+          "expires": "2026-12-07T05:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "b2b321525a98f681fb30": {
       "post_id": 14687,
@@ -87874,20 +87888,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "7d9b146b21090306b502": [
-      {
-        "digest": "19b399106be12fbf995b74bc0f0ff73d4f9ae7e67528458d4680aa9347e6adf0",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Barat, Malam (6 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.30 WIB."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-06T20:24:18.072774+00:00",
   "website_active_count": 11,
   "source_errors": [
@@ -87901,13 +87902,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
-    "updated": 603
+    "updated": 604
   },
-  "last_publication_at": "2026-12-06T20:04:58.127055+00:00",
-  "last_publication_post_id": 14589,
-  "last_publish_cycle_at": "2026-12-06T20:14:32.641608+00:00",
+  "last_publication_at": "2026-12-06T20:24:50.731641+00:00",
+  "last_publication_post_id": 14685,
+  "last_publish_cycle_at": "2026-12-06T20:24:50.874072+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
