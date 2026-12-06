@@ -30544,7 +30544,25 @@
       "marker_key": "6dc765696352bfe43466"
     }
   },
-  "pending": {},
+  "pending": {
+    "4a143f0ee9f41375": {
+      "key": "4a143f0ee9f41375",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-06T20:20:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Barat: Jailolo Selatan, Kabupaten Halmahera Utara: Tobelo Selatan, Malifut, Tobelo Barat, Kao Teluk, Kabupaten Kepulauan Sula: Sulabesi Selatan, Kabupaten Halmahera Timur: Wasile Selatan, Kota Maba. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo, Loloda, Sahu, Sahu Timur, Kabupaten Halmahera Tengah: Weda Utara, Weda Tengah, Kabupaten Halmahera Utara: Tobelo, Loloda Utara, Tobelo Utara, Tobelo Tengah, Galela Barat, Galela Utara, Galela Selatan, Kao Barat, Kabupaten Kepulauan Sula: Sulabesi Barat, Sulabesi Tengah, Sulabesi Timur, Kabupaten Halmahera Timur: Wasile, Maba, Maba Selatan, Wasile Tengah, Wasile Utara, Wasile Timur, Kabupaten Pulau Morotai: Morotai Selatan, Morotai Selatan Barat, Morotai Jaya, Kota Ternate: Kota Ternate Utara, Kota Tidore Kepulauan: Oba Utara.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-06T20:20:00+09:00",
+      "effective": "2026-12-06T20:30:00+09:00",
+      "expires": "2026-12-06T23:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37041,6 +37059,16 @@
     "e01104d623f185db": {
       "region": "Sulawesi Selatan",
       "expires": "2026-12-06T19:00:00+08:00",
+      "reason": "expired"
+    },
+    "453d8909cd08b1c1": {
+      "region": "Maluku",
+      "expires": "2026-12-06T20:25:00+09:00",
+      "reason": "expired"
+    },
+    "753ff9a6d5057302": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-06T18:30:00+07:00",
       "reason": "expired"
     }
   },
@@ -85537,8 +85565,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T11:21:16.296869+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-06T11:31:17.464705+00:00",
+  "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206003_alert.xml",
@@ -85558,10 +85586,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T11:21:43.418196+00:00",
-  "last_collection_at": "2026-12-06T11:21:43.418196+00:00",
+  "last_collection_attempt_at": "2026-12-06T11:31:43.083597+00:00",
+  "last_collection_at": "2026-12-06T11:31:43.083597+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 23,
+  "active_province_count": 21,
   "status_updates": {
     "c69a001d4f99f1e93a52": "berakhir",
     "004ea7c5bea47cd7bdd8": "berakhir",
@@ -85590,7 +85618,14 @@
     "d37c1cfaf8200bccaaf2": "berakhir",
     "6dc765696352bfe43466": "berakhir",
     "661d89db71392f41cd3f": "berakhir",
-    "5720a08387f76d751fe8": "berakhir"
+    "5720a08387f76d751fe8": "berakhir",
+    "590070943d278f7d3119": "berakhir",
+    "f23dedc138ca046943ad": "berakhir",
+    "406333d70b4b6b2306e2": "berakhir",
+    "a4fd4fd91db294d18594": "berakhir",
+    "6b670a16228142f54318": "berakhir",
+    "2de7b08dbb1194de84d3": "berakhir",
+    "cca214493176c542bc3e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
