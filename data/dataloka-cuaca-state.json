@@ -29840,7 +29840,25 @@
       "marker_key": "0e356ee27e6eab8b1460"
     }
   },
-  "pending": {},
+  "pending": {
+    "5d1ecd1655d18d44": {
+      "key": "5d1ecd1655d18d44",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-06T16:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Tulung Selapan, Air Sugihan, Kabupaten Musi Banyuasin: Bayung Lencir, Lalan, Kabupaten Banyuasin: Muara Sugihan. Potensi perluasan wilayah: Kabupaten Ogan Komering Ilir: Pangkalan Lampam, Kabupaten Muara Enim: Sungai Rotan, Kabupaten Musi Banyuasin: Lais, Batang Hari Leko, Sungai Lilin, Keluang, Tungkal Jaya, Kabupaten Banyuasin: Banyuasin I, Banyuasin Ii, Pulau Rimau, Rambutan, Muara Padang, Muara Telang, Makarti Jaya, Rantau Bayur, Tanjung Lago, Air Salek, Tungkal Ilir, Sumber Marga Telang, Air Kumbang, Kabupaten Empat Lawang: Pendopo, Ulu Musi, Lintang Kanan, Pasemah Air Keruh, Sikap Dalam, Kabupaten Penukal Abab Lematang Ilir: Penukal, Abab.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-06T16:10:00+07:00",
+      "effective": "2026-12-06T16:30:00+07:00",
+      "expires": "2026-12-06T19:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -36256,7 +36274,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T09:21:52.831623+00:00",
+  "last_checked_at": "2026-12-06T09:31:50.820340+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T09:22:28.445309+00:00",
@@ -83430,7 +83448,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T09:21:23.785031+00:00",
+  "website_checked_at": "2026-12-06T09:31:21.794237+00:00",
   "website_active_count": 26,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206006_alert.xml",
@@ -83446,12 +83464,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CML20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261206002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T09:21:52.831623+00:00",
-  "last_collection_at": "2026-12-06T09:21:52.831623+00:00",
+  "last_collection_attempt_at": "2026-12-06T09:31:50.820340+00:00",
+  "last_collection_at": "2026-12-06T09:31:50.820340+00:00",
   "runner_id": "47623844436",
   "active_province_count": 27,
   "status_updates": {
@@ -83467,7 +83483,10 @@
     "5424b61ec354a2da6e95": "berakhir",
     "ab17f971e8a481322f5d": "berakhir",
     "0e356ee27e6eab8b1460": "berakhir",
-    "961a9d1239fc3acbd55a": "berakhir"
+    "961a9d1239fc3acbd55a": "berakhir",
+    "a393f26524cbb7e7da5c": "berakhir",
+    "197f42d0e0bb8dcf3335": "berakhir",
+    "92c36e43ebd6959a2cba": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
