@@ -28560,7 +28560,41 @@
       "marker_key": "f8f1a495c01fd277061a"
     }
   },
-  "pending": {},
+  "pending": {
+    "fd74ca9b9968854e": {
+      "key": "fd74ca9b9968854e",
+      "identifier": "2.49.0.1.360.0.2026.12.06.05.21.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 12:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BULANG, KUNDUR BARAT, KUNDUR UTARA, MORO, SEKUPANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 14:30 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-06T12:13:00+07:00",
+      "effective": "2026-12-06T12:23:00+07:00",
+      "expires": "2026-12-06T14:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "8cfb36af2c48e116": {
+      "key": "8cfb36af2c48e116",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-06T13:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Utara: Kerkap, Hulu Palik, Arma Jaya, Kabupaten Mukomuko: Malin Deman, Sungai Rumbai, Kabupaten Kepahiang: Ujan Mas, Kabupaten Bengkulu Tengah: Pondok Kelapa, Pematang Tiga, Merigi Sakti, Pondok Kubang, Bang Haji. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Pino Raya, Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Sindang Kelingi, Curup, Bermani Ulu, Selupu Rejang, Curup Utara, Curup Timur, Curup Selatan, Curup Tengah, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Sindang Beliti Ilir, Bermani Ulu Raya, Kabupaten Bengkulu Utara: Kota Arga Makmur, Giri Mulya, Padang Jaya, Lais, Batik Nau, Ketahun, Napal Putih, Putri Hijau, Air Besi, Air Napal, Air Padang, Tanjung Agung Palik, Ulok Kupai, Pinang Raya, Marga Sakti Sebelat, Kabupaten Seluma: Seluma, Talo, Semidang Alas, Semidang Alas Maras, Seluma Timur, Seluma Utara, Seluma Selatan, Talo Kecil, Ulu Talo, Ilir Talo, Kabupaten Mukomuko: Lubuk Pinang, Kota Mukomuko, Teras Terunjam, Pondok Suguh, Ipuh, Air Rami, Teramang Jaya, Selagan Raya, Penarik, Xiv Koto, V Koto, Air Majunto, Air Dikit, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Rimbo Pengadang, Topos, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Pinang Belapis, Kabupaten Kepahiang: Bermani Ilir, Tebat Karai, Kepahiang, Merigi, Kebawetan, Seberang Musi, Muara Kemumu, Kabupaten Bengkulu Tengah: Karang Tinggi, Talang Empat, Pagar Jati, Taba Penanjung, Merigi Kelindang, Kota Bengkulu: Muara Bangka Hulu.",
+      "region": "Bengkulu",
+      "issued": "2026-12-06T13:00:00+07:00",
+      "effective": "2026-12-06T13:05:00+07:00",
+      "expires": "2026-12-06T15:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34871,7 +34905,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T06:05:14.446358+00:00",
+  "last_checked_at": "2026-12-06T06:15:15.748098+00:00",
   "last_served": {
     "Bali": "2026-12-06T05:57:06.148221+00:00",
     "Sumatera Utara": "2026-12-06T05:11:08.617277+00:00",
@@ -79907,18 +79941,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T06:04:51.640483+00:00",
+  "website_checked_at": "2026-12-06T06:14:51.945091+00:00",
   "website_active_count": 19,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261206001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261206002_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-06T06:05:14.446358+00:00",
-  "last_collection_at": "2026-12-06T06:05:14.446358+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-06T06:15:15.748098+00:00",
+  "last_collection_at": "2026-12-06T06:15:15.748098+00:00",
   "runner_id": "47599731380",
-  "active_province_count": 20,
-  "status_updates": {},
+  "active_province_count": 21,
+  "status_updates": {
+    "60fbc499ca055180f2ed": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 320,
