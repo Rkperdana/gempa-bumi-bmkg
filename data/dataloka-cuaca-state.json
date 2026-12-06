@@ -30160,7 +30160,25 @@
       "marker_key": "690de56f1b1f8977a915"
     }
   },
-  "pending": {},
+  "pending": {
+    "dc2706af4bc89a37": {
+      "key": "dc2706af4bc89a37",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-06T19:04:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mappi: Obaa, Mambioman Bapai, Haju, Minyamur, Kabupaten Boven Digoel: Waropko, Ninati, Ambatkwi, Kabupaten Asmat: Atsj, Jetsy, Agats, Fayit, Sirets, Betcbamu. Potensi perluasan wilayah: Kabupaten Asmat: Der Koumur, Safan, Ayip, Akat, Joerat, Kabupaten Boven Digoel: Arimop, Iniyandit, Kawagit, Sesnuk, Mindiptana, Manggelum, Kombut, Kabupaten Mappi: Bamgi.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-06T19:04:00+09:00",
+      "effective": "2026-12-06T19:15:00+09:00",
+      "expires": "2026-12-06T23:35:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -36601,7 +36619,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-06T10:12:02.788543+00:00",
+  "last_checked_at": "2026-12-06T10:22:06.633857+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T09:42:22.738686+00:00",
@@ -84358,8 +84376,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T10:11:30.598857+00:00",
-  "website_active_count": 28,
+  "website_checked_at": "2026-12-06T10:21:33.345989+00:00",
+  "website_active_count": 29,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206003_alert.xml",
@@ -84371,16 +84389,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261206006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261206002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T10:12:02.788543+00:00",
-  "last_collection_at": "2026-12-06T10:12:02.788543+00:00",
+  "last_collection_attempt_at": "2026-12-06T10:22:06.633857+00:00",
+  "last_collection_at": "2026-12-06T10:22:06.633857+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 28,
+  "active_province_count": 29,
   "status_updates": {
     "55c629ad379c8942ffc0": "berakhir",
     "5424b61ec354a2da6e95": "berakhir",
