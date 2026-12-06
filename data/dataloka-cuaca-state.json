@@ -28574,26 +28574,25 @@
       "published_at": "2026-12-06T06:16:33",
       "modified_at": "2026-12-06T06:16:33",
       "marker_key": "f8e6593c2bd8f91aec9e"
-    }
-  },
-  "pending": {
+    },
     "fd74ca9b9968854e": {
-      "key": "fd74ca9b9968854e",
-      "identifier": "2.49.0.1.360.0.2026.12.06.05.21.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 12:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BULANG, KUNDUR BARAT, KUNDUR UTARA, MORO, SEKUPANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 14:30 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-06T12:13:00+07:00",
-      "effective": "2026-12-06T12:23:00+07:00",
+      "fingerprint": "da1c4511c3ffe9d53c12242014dcb56e6d802c16ff741cf655a246691da5202d",
+      "editorial_version": 5,
+      "province_period_key": "18494ef9ee73e8d0e864",
       "expires": "2026-12-06T14:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 14409,
+      "media_id": 11609,
+      "last_wp_digest": "100d7bd2b92dc6a93dda2fb95617c07faa4a671545ff2a28074128a5dd27d4b0",
+      "yoast_meta_digest": "899578045b0db7985f5f240f8aba29c4ef35b30d5bc6a08e45d3854957775100",
+      "status": "publish",
+      "last_payload_digest": "2c4a4525fb5ea179acc13356c613f90e1b1757ac368480af7b2e25dd5e655232",
+      "link": "https://dataloka.id/berita/14409/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:26:11",
+      "modified_at": "2026-12-06T06:16:52",
+      "marker_key": "18494ef9ee73e8d0e864"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -34908,7 +34907,7 @@
   "last_served": {
     "Bali": "2026-12-06T05:57:06.148221+00:00",
     "Sumatera Utara": "2026-12-06T05:11:08.617277+00:00",
-    "Kep. Riau": "2026-12-05T05:02:55.395884+00:00",
+    "Kep. Riau": "2026-12-06T06:17:04.010375+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
     "Kalimantan Utara": "2026-12-05T22:07:39.742415+00:00",
     "Bengkulu": "2026-12-06T06:16:38.170782+00:00",
@@ -79652,18 +79651,18 @@
     "18494ef9ee73e8d0e864": {
       "post_id": 14409,
       "media_id": 11609,
-      "last_wp_digest": "ce7e4ec808fdda65937fcaf0eecdd66e1593c1830b463c69ea13a7fd3b99b9be",
-      "yoast_meta_digest": "b1ae89eea9a4522ec56af8018e1a126d6de927c58c7390dc782a9f70bc84e33d",
+      "last_wp_digest": "100d7bd2b92dc6a93dda2fb95617c07faa4a671545ff2a28074128a5dd27d4b0",
+      "yoast_meta_digest": "899578045b0db7985f5f240f8aba29c4ef35b30d5bc6a08e45d3854957775100",
       "status": "publish",
-      "last_payload_digest": "c67f2677e36d447d211e3e7cd844ac6b7d1e8ddc59b693f659130123abc4ace1",
+      "last_payload_digest": "2c4a4525fb5ea179acc13356c613f90e1b1757ac368480af7b2e25dd5e655232",
       "link": "https://dataloka.id/berita/14409/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-siang/",
       "published_at": "2026-12-06T05:26:11",
-      "modified_at": "2026-12-06T05:26:11",
+      "modified_at": "2026-12-06T06:16:52",
       "marker_key": "18494ef9ee73e8d0e864",
-      "region": "Kepulauan Riau",
+      "region": "Kep. Riau",
       "day": "2026-12-06",
       "period": "Siang",
-      "latest_key": "c0e2cdb6eecccbc2",
+      "latest_key": "fd74ca9b9968854e",
       "entries": [
         {
           "key": "c0e2cdb6eecccbc2",
@@ -79681,6 +79680,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "fd74ca9b9968854e",
+          "identifier": "2.49.0.1.360.0.2026.12.06.05.21.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 12:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BULANG, KUNDUR BARAT, KUNDUR UTARA, MORO, SEKUPANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 14:30 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-06T12:13:00+07:00",
+          "effective": "2026-12-06T12:23:00+07:00",
+          "expires": "2026-12-06T14:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -79976,16 +79991,16 @@
     }
   },
   "draft_intents": {
-    "18494ef9ee73e8d0e864": [
+    "60fbc499ca055180f2ed": [
       {
-        "digest": "100d7bd2b92dc6a93dda2fb95617c07faa4a671545ff2a28074128a5dd27d4b0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Siang (6 Desember 2026)",
+        "digest": "3c55324678a2796c2990c212e393724cb111cddc0f2e6000c925017c4ea8a745",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Pagi (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 6 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 6 Desember 2026 siang. Sebanyak 6 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 6 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 6 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.08 WIB."
         },
-        "media_id": 11609
+        "media_id": 11584
       }
     ]
   },
@@ -80002,13 +80017,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 321,
-    "updated": 488
+    "updated": 489
   },
-  "last_publication_at": "2026-12-06T06:16:38.170753+00:00",
-  "last_publication_post_id": 14447,
-  "last_publish_cycle_at": "2026-12-06T06:07:01.753285+00:00",
+  "last_publication_at": "2026-12-06T06:17:04.010346+00:00",
+  "last_publication_post_id": 14409,
+  "last_publish_cycle_at": "2026-12-06T06:17:04.176793+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
