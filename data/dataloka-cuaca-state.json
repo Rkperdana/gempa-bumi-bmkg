@@ -29075,6 +29075,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "0f320cf492bc0810": {
+      "key": "0f320cf492bc0810",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/96:2026-12-06T15:40:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/96",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat Daya",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sorong: Klayili, Makbon, Klasafet, Mayamuk, Klamono, Kabupaten Sorong Selatan: Salkma, Fokour, Kabupaten Raja Ampat: Salawati Tengah, Kota Sorong: Klaurung, Sorong Timur. Potensi perluasan wilayah: Kabupaten Sorong: Konhir, Maudus, Sunook, Malabotom, Sorong, Mariat, Wemak, Aimas, Sayosa Timur, Klawak, Salawati Tengah, Salawati Selatan, Salawati, Sayosa, Klaso, Saengkeduk, Kabupaten Raja Ampat: Salawati Barat, Salawati Utara, Teluk Mayalibit, Kabupaten Tambrauw: Kwoor, Tobouw, Moraid, Abun, Sausapor, Selemkai, Bikar, Kota Sorong: Sorong Kepulauan, Sorong Kota, Sorong Barat, Sorong, Malaimsimsa, Maladum Mes, Sorong Manoi, Sorong Utara, Kabupaten Sorong Selatan: Sawiat, Kabupaten Maybrat: Ayamaru Jaya.",
+      "region": "Papua Barat Daya",
+      "issued": "2026-12-06T15:40:00+09:00",
+      "effective": "2026-12-06T16:10:00+09:00",
+      "expires": "2026-12-06T19:10:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "82147f0cb447f858": {
+      "key": "82147f0cb447f858",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-06T14:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Tengah: Punggur, Seputih Raman, Seputih Banyak, Seputih Mataram, Kota Gajah, Kabupaten Lampung Timur: Pekalongan, Raman Utara, Batanghari Nuban. Potensi perluasan wilayah: Kabupaten Lampung Selatan: Natar, Jati Agung, Kabupaten Lampung Tengah: Gunung Sugih, Trimurjo, Terbanggi Besar, Rumbia, Terusan Nunyai, Bumi Ratu Nuban, Bekri, Seputih Agung, Way Pangubuan, Bandar Mataram, Anak Tuha, Way Seputih, Putra Rumbia, Kabupaten Lampung Utara: Abung Semuli, Blambangan Pagar, Kabupaten Lampung Barat: Balik Bukit, Belalau, Batu Brak, Sukau, Batu Ketulis, Kabupaten Lampung Timur: Sukadana, Sekampung, Batanghari, Purbolinggo, Metro Kibang, Marga Tiga, Bumi Agung, Way Bungur, Kabupaten Pesawaran: Tegineneng, Kedondong, Way Khilau, Kabupaten Pringsewu: Ambarawa, Pardasuka, Kabupaten Pesisir Barat: Pesisir Tengah, Karya Penggawa, Way Krui, Kota Metro: Metro Pusat, Metro Utara, Metro Barat, Metro Timur, Metro Selatan.",
+      "region": "Lampung",
+      "issued": "2026-12-06T14:00:00+07:00",
+      "effective": "2026-12-06T14:10:00+07:00",
+      "expires": "2026-12-06T17:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -35401,10 +35435,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261206001_alert.xml"
-  ],
-  "last_checked_at": "2026-12-06T06:55:14.407667+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T07:15:23.006385+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:06:24.314141+00:00",
     "Sumatera Utara": "2026-12-06T06:47:54.887720+00:00",
@@ -81242,24 +81274,30 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T07:05:04.265338+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-06T07:14:52.986446+00:00",
+  "website_active_count": 26,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261206001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261206001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261206005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261206002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261206001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T07:05:31.493189+00:00",
-  "last_collection_at": "2026-12-06T07:05:31.493189+00:00",
+  "last_collection_attempt_at": "2026-12-06T07:15:23.006385+00:00",
+  "last_collection_at": "2026-12-06T07:15:23.006385+00:00",
   "runner_id": "47599731380",
-  "active_province_count": 25,
+  "active_province_count": 27,
   "status_updates": {
     "4c1580938c46cdb248c6": "berakhir",
     "3d08a5c49c2d3925a1fe": "berakhir",
