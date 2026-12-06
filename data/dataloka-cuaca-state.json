@@ -28238,6 +28238,22 @@
       "published_at": "2026-12-06T05:11:02",
       "modified_at": "2026-12-06T05:11:02",
       "marker_key": "819216b527ca1deda34f"
+    },
+    "c0e2cdb6eecccbc2": {
+      "fingerprint": "f945c0c112a48e970d056757974a35183b8e89f8ca90d46aa450f5b1e540c36a",
+      "editorial_version": 5,
+      "province_period_key": "18494ef9ee73e8d0e864",
+      "expires": "2026-12-06T14:30:00+07:00",
+      "post_id": 14409,
+      "media_id": 11609,
+      "last_wp_digest": "ce7e4ec808fdda65937fcaf0eecdd66e1593c1830b463c69ea13a7fd3b99b9be",
+      "yoast_meta_digest": "b1ae89eea9a4522ec56af8018e1a126d6de927c58c7390dc782a9f70bc84e33d",
+      "status": "publish",
+      "last_payload_digest": "c67f2677e36d447d211e3e7cd844ac6b7d1e8ddc59b693f659130123abc4ace1",
+      "link": "https://dataloka.id/berita/14409/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:26:11",
+      "modified_at": "2026-12-06T05:26:11",
+      "marker_key": "18494ef9ee73e8d0e864"
     }
   },
   "pending": {
@@ -28287,23 +28303,6 @@
       "issued": "2026-12-06T13:12:00+08:00",
       "effective": "2026-12-06T13:20:00+08:00",
       "expires": "2026-12-06T16:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
-    "c0e2cdb6eecccbc2": {
-      "key": "c0e2cdb6eecccbc2",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-06T12:13:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Moro, Kundur Utara, Kundur Barat, Kota Batam: Sekupang, Bulang, Batu Aji. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Utara, Seri Kuala Lobam, Kabupaten Karimun: Kundur, Karimun, Buru, Ungar, Belat, Kota Batam: Belakang Padang, Lubuk Baja, Sei Beduk, Sagulung.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-06T12:13:00+07:00",
-      "effective": "2026-12-06T12:23:00+07:00",
-      "expires": "2026-12-06T14:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -34653,7 +34652,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-06T05:07:14.630944+00:00",
     "Kepulauan Bangka Belitung": "2026-12-05T11:40:07.277581+00:00",
-    "Kepulauan Riau": "2026-12-05T08:12:41.782508+00:00"
+    "Kepulauan Riau": "2026-12-06T05:26:19.148218+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -79151,19 +79150,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "18494ef9ee73e8d0e864": {
+      "post_id": 14409,
+      "media_id": 11609,
+      "last_wp_digest": "ce7e4ec808fdda65937fcaf0eecdd66e1593c1830b463c69ea13a7fd3b99b9be",
+      "yoast_meta_digest": "b1ae89eea9a4522ec56af8018e1a126d6de927c58c7390dc782a9f70bc84e33d",
+      "status": "publish",
+      "last_payload_digest": "c67f2677e36d447d211e3e7cd844ac6b7d1e8ddc59b693f659130123abc4ace1",
+      "link": "https://dataloka.id/berita/14409/peringatan-dini-cuaca-kepulauan-riau-6-desember-2026-siang/",
+      "published_at": "2026-12-06T05:26:11",
+      "modified_at": "2026-12-06T05:26:11",
+      "marker_key": "18494ef9ee73e8d0e864",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-06",
+      "period": "Siang",
+      "latest_key": "c0e2cdb6eecccbc2",
+      "entries": [
+        {
+          "key": "c0e2cdb6eecccbc2",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-06T12:13:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Moro, Kundur Utara, Kundur Barat, Kota Batam: Sekupang, Bulang, Batu Aji. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Utara, Seri Kuala Lobam, Kabupaten Karimun: Kundur, Karimun, Buru, Ungar, Belat, Kota Batam: Belakang Padang, Lubuk Baja, Sei Beduk, Sagulung.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-06T12:13:00+07:00",
+          "effective": "2026-12-06T12:23:00+07:00",
+          "expires": "2026-12-06T14:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "18494ef9ee73e8d0e864": [
+    "984f49aeed07c306dafe": [
       {
-        "digest": "ce7e4ec808fdda65937fcaf0eecdd66e1593c1830b463c69ea13a7fd3b99b9be",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Siang (6 Desember 2026)",
+        "digest": "3beaab3a3ef234221219765475ad5004984f7fc1e74191c1de457532823f6189",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 6 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 6 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 6 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WITA."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -79182,11 +79217,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 312,
+    "created": 313,
     "updated": 476
   },
-  "last_publication_at": "2026-12-06T05:11:08.868258+00:00",
-  "last_publication_post_id": 14406,
+  "last_publication_at": "2026-12-06T05:26:19.148187+00:00",
+  "last_publication_post_id": 14409,
   "last_publish_cycle_at": "2026-12-06T05:14:57.155473+00:00",
   "last_publish_cycle": {
     "processed": 0,
