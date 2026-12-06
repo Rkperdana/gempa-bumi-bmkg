@@ -29200,7 +29200,25 @@
       "marker_key": "7f0d40c07c9e9a3f58c0"
     }
   },
-  "pending": {},
+  "pending": {
+    "40148f2625358642": {
+      "key": "40148f2625358642",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-06T14:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Kampar Kiri, Kampar Kiri Hulu, Kabupaten Indragiri Hulu: Batang Cenaku, Batang Gangsal, Kuala Cenaku, Kabupaten Bengkalis: Bukit Batu, Rupat Utara, Pinggir, Kabupaten Indragiri Hilir: Reteh, Enok, Tempuling, Gaung Anak Serka, Mandah, Kateman, Keritang, Batang Tuaka, Gaung, Tembilahan Hulu, Kemuning, Pelangiran, Teluk Belengkong, Pulau Burung, Kempas, Kabupaten Pelalawan: Pelalawan, Bunut, Teluk Meranti, Kuala Kampar, Bandar Petalangan, Kabupaten Rokan Hulu: Rokan Iv Koto, Kabupaten Siak: Siak, Sungai Apit, Minas, Tualang, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Tebing Tinggi Barat, Merbau, Pulaumerbau, Tebing Tinggi Timur, Tasik Putri Puyu, Rangsang Pesisir, Kota Pekanbaru: Rumbai, Tenayan Raya, Payung Sekaki, Kota Dumai: Medang Kampai. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Tambang, Xiii Koto Kampar, Kuok, Tapung, Tapung Hilir, Tapung Hulu, Salo, Rumbio Jaya, Bangkinang, Kampar Timur, Kampar Utara, Koto Kampar Hulu, Kabupaten Bengkalis: Siak Kecil, Kabupaten Indragiri Hilir: Kuala Indragiri, Tembilahan, Tanah Merah, Concong, Sungai Batang, Kabupaten Pelalawan: Pangkalan Kerinci, Bandar Sei Kijang, Kabupaten Rokan Hulu: Ujung Batu, Rambah, Kepenuhan, Kunto Darussalam, Rambah Samo, Rambah Hilir, Bangun Purba, Tandun, Kabun, Bonai Darussalam, Pagaran Tapah Darussalam, Kepenuhan Hulu, Pendalian Iv Koto, Kabupaten Siak: Sungai Mandau, Dayun, Kerinci Kanan, Bunga Raya, Koto Gasib, Kandis, Lubuk Dalam, Sabak Auh, Mempura, Pusako, Kabupaten Kepulauan Meranti: Rangsang, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Bukit Raya, Tampan, Marpoyan Damai, Rumbai Pesisir.",
+      "region": "Riau",
+      "issued": "2026-12-06T14:30:00+07:00",
+      "effective": "2026-12-06T14:40:00+07:00",
+      "expires": "2026-12-06T17:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -35528,9 +35546,17 @@
       "region": "Jakarta",
       "expires": "2026-12-06T14:30:00+07:00",
       "reason": "expired"
+    },
+    "5f19a25e9efc3983": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-06T14:40:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
   "last_checked_at": "2026-12-06T07:39:36.119436+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -81639,28 +81665,26 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T07:39:03.418423+00:00",
+  "website_checked_at": "2026-12-06T07:49:02.019545+00:00",
   "website_active_count": 27,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261206003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261206005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261206001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261206002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261206002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206003_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
-  "last_collection_attempt_at": "2026-12-06T07:39:36.119436+00:00",
-  "last_collection_at": "2026-12-06T07:39:36.119436+00:00",
+  "last_collection_attempt_at": "2026-12-06T07:49:32.124757+00:00",
+  "last_collection_at": "2026-12-06T07:49:32.124757+00:00",
   "runner_id": "47623844436",
-  "active_province_count": 28,
+  "active_province_count": 26,
   "status_updates": {
     "233fcee689d6b29eb809": "berakhir",
     "2638d47ec08b91543b7f": "berakhir",
-    "149eb4cc63c8d61a71e0": "berakhir"
+    "149eb4cc63c8d61a71e0": "berakhir",
+    "f8f1a495c01fd277061a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
