@@ -30832,7 +30832,24 @@
       "marker_key": "6ba21f267be2852dcb24"
     }
   },
-  "pending": {},
+  "pending": {
+    "f6a46f3b775c3e9a": {
+      "key": "f6a46f3b775c3e9a",
+      "identifier": "2.49.0.1.360.0.2026.12.06.12.17.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261206004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bengkulu",
+      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 19:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR NIPIS, AIR PADANG, AIR RAMI, AMEN, ARMA JAYA, BANG HAJI, BATIK NAU, GIRI MULYA, HULU PALIK, KAUR UTARA, KERKAP, KOTA ARGA MAKMUR, KOTA MUKOMUKO, LEBONG SAKTI, LEBONG TENGAH, LEBONG UTARA, LUBUK SANDI, MARGA SAKTI SEBELAT, MERIGI KELINDANG, MERIGI SAKTI, NAPAL PUTIH, PADANG GUCI HILIR, PADANG GUCI HULU, PADANG JAYA, PAGAR JATI, PELABAI, PEMATANG TIGA, PINANG BELAPIS, PINANG RAYA, PUTRI HIJAU, SEBERANG MUSI, SELUMA UTARA, TABA PENANJUNG, ULOK KUPAI, ULU TALO, URAM JAYA, XIV KOTO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 06 December 2026, 21:00 WIB.",
+      "region": "Bengkulu",
+      "issued": "2026-12-06T18:50:00+07:00",
+      "effective": "2026-12-06T19:00:00+07:00",
+      "expires": "2026-12-06T21:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37472,7 +37489,10 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
+  ],
   "last_checked_at": "2026-12-06T13:43:24.811838+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -86329,14 +86349,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T13:43:07.902188+00:00",
+  "website_checked_at": "2026-12-06T13:53:06.830825+00:00",
   "website_active_count": 15,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261206004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261206004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
   ],
-  "last_collection_attempt_at": "2026-12-06T13:43:24.811838+00:00",
-  "last_collection_at": "2026-12-06T13:43:24.811838+00:00",
+  "last_collection_attempt_at": "2026-12-06T13:53:24.712265+00:00",
+  "last_collection_at": "2026-12-06T13:53:24.712265+00:00",
   "runner_id": "47649853045",
   "active_province_count": 15,
   "status_updates": {
