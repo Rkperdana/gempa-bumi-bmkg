@@ -28846,6 +28846,22 @@
       "published_at": "2026-12-06T05:09:38",
       "modified_at": "2026-12-06T06:56:56",
       "marker_key": "bb4914c12f8f59ce8ea0"
+    },
+    "75ff7890004829ef": {
+      "fingerprint": "9e73a4734e54fcd21a048274e23c32027e910d232219b63f63e36508c4d2d373",
+      "editorial_version": 5,
+      "province_period_key": "4906adae37e361f700a7",
+      "expires": "2026-12-06T15:30:00+08:00",
+      "post_id": 14475,
+      "media_id": 11578,
+      "last_wp_digest": "133b599620a32950c32b297defcc7140d00c582b8cc703ab5011239aabe0bb1a",
+      "yoast_meta_digest": "5b6b0f9d624fa60ba9365868831ce721a0329722694dfeb3bf0d37ddcd2342bc",
+      "status": "publish",
+      "last_payload_digest": "f993223471a688064f11760483b38191b1f6a7f3b85058c5e42cdcf9809842b1",
+      "link": "https://dataloka.id/berita/14475/peringatan-dini-cuaca-bali-6-desember-2026-sore/",
+      "published_at": "2026-12-06T07:06:21",
+      "modified_at": "2026-12-06T07:06:21",
+      "marker_key": "4906adae37e361f700a7"
     }
   },
   "pending": {
@@ -29025,24 +29041,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "75ff7890004829ef": {
-      "key": "75ff7890004829ef",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-06T13:47:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Petang. Potensi perluasan wilayah: Kabupaten Jembrana: Pekutatan, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Salemadeg Barat, Marga, Penebel, Baturiti, Pupuan, Kabupaten Gianyar: Tegallalang, Payangan, Kabupaten Buleleng: Busungbiu.",
-      "region": "Bali",
-      "issued": "2026-12-06T13:47:00+08:00",
-      "effective": "2026-12-06T13:52:00+08:00",
-      "expires": "2026-12-06T15:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-06T15:00:00+08:00"
     },
     "c28562053f27eee7": {
       "key": "c28562053f27eee7",
@@ -35426,7 +35424,7 @@
   ],
   "last_checked_at": "2026-12-06T06:55:14.407667+00:00",
   "last_served": {
-    "Bali": "2026-12-06T05:57:06.148221+00:00",
+    "Bali": "2026-12-06T07:06:24.314141+00:00",
     "Sumatera Utara": "2026-12-06T06:47:54.887720+00:00",
     "Kep. Riau": "2026-12-06T06:17:04.010375+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
@@ -80854,19 +80852,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4906adae37e361f700a7": {
+      "post_id": 14475,
+      "media_id": 11578,
+      "last_wp_digest": "133b599620a32950c32b297defcc7140d00c582b8cc703ab5011239aabe0bb1a",
+      "yoast_meta_digest": "5b6b0f9d624fa60ba9365868831ce721a0329722694dfeb3bf0d37ddcd2342bc",
+      "status": "publish",
+      "last_payload_digest": "f993223471a688064f11760483b38191b1f6a7f3b85058c5e42cdcf9809842b1",
+      "link": "https://dataloka.id/berita/14475/peringatan-dini-cuaca-bali-6-desember-2026-sore/",
+      "published_at": "2026-12-06T07:06:21",
+      "modified_at": "2026-12-06T07:06:21",
+      "marker_key": "4906adae37e361f700a7",
+      "region": "Bali",
+      "day": "2026-12-06",
+      "period": "Sore",
+      "latest_key": "75ff7890004829ef",
+      "entries": [
+        {
+          "key": "75ff7890004829ef",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-06T13:47:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Petang. Potensi perluasan wilayah: Kabupaten Jembrana: Pekutatan, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Salemadeg Barat, Marga, Penebel, Baturiti, Pupuan, Kabupaten Gianyar: Tegallalang, Payangan, Kabupaten Buleleng: Busungbiu.",
+          "region": "Bali",
+          "issued": "2026-12-06T13:47:00+08:00",
+          "effective": "2026-12-06T13:52:00+08:00",
+          "expires": "2026-12-06T15:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-06T15:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "4906adae37e361f700a7": [
+    "b88e5581c87abb598693": [
       {
-        "digest": "133b599620a32950c32b297defcc7140d00c582b8cc703ab5011239aabe0bb1a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Sore (6 Desember 2026)",
+        "digest": "110d07a7b56e662b7dd749525b97c0c04c01c0f31160fff6e50e145f40d4d03e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Sore (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 6 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 6 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 6 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 6 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.50 WITA."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   },
@@ -80898,11 +80933,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 325,
+    "created": 326,
     "updated": 501
   },
-  "last_publication_at": "2026-12-06T06:56:59.356862+00:00",
-  "last_publication_post_id": 14402,
+  "last_publication_at": "2026-12-06T07:06:24.314113+00:00",
+  "last_publication_post_id": 14475,
   "last_publish_cycle_at": "2026-12-06T06:56:59.509631+00:00",
   "last_publish_cycle": {
     "processed": 4,
