@@ -31342,26 +31342,25 @@
       "published_at": "2026-12-06T11:09:35",
       "modified_at": "2026-12-06T17:44:56",
       "marker_key": "187d1d8df0f0aab8cd49"
-    }
-  },
-  "pending": {
+    },
     "3b66051c4d7ff264": {
-      "key": "3b66051c4d7ff264",
-      "identifier": "2.49.0.1.360.0.2026.12.06.17.65.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261206002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 23:00 WITA di sebagian wilayah Kalimantan Utara, khususnya di KRAYAN BARAT, MALINAU SELATAN, MALINAU SELATAN HULU, MENTARANG, SUNGAI TUBU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 02:00 WITA.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-06T22:50:00+08:00",
-      "effective": "2026-12-06T23:00:00+08:00",
+      "fingerprint": "d071b543a18f64b0fc02fa688967dba45d1a2b33d473ac7a4975bd479b25056a",
+      "editorial_version": 5,
+      "province_period_key": "a6ab9911ff39ea8d0325",
       "expires": "2026-12-07T02:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 14760,
+      "media_id": 11587,
+      "last_wp_digest": "632c8927518223d058210d170f99607ff3a60a0556c44a327ee8d138724463fe",
+      "yoast_meta_digest": "f106b0cb56d83d3f42405039e66f5c1cb61bdcb4db37b197b082c6d0258cbc05",
+      "status": "publish",
+      "last_payload_digest": "de0bcb1453df145707da663b9d71f01fb43ebab0d33fb6b02c8e2274e4f0bde1",
+      "link": "https://dataloka.id/berita/14760/peringatan-dini-cuaca-kalimantan-utara-6-desember-2026-malam/",
+      "published_at": "2026-12-06T12:44:31",
+      "modified_at": "2026-12-06T17:55:02",
+      "marker_key": "a6ab9911ff39ea8d0325"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38095,7 +38094,7 @@
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
-    "Kalimantan Utara": "2026-12-06T15:23:58.990403+00:00",
+    "Kalimantan Utara": "2026-12-06T17:55:07.555324+00:00",
     "Bengkulu": "2026-12-06T16:03:57.918726+00:00",
     "Sumatera Barat": "2026-12-06T16:53:39.801769+00:00",
     "Jawa Timur": "2026-12-06T16:33:42.079848+00:00",
@@ -87458,18 +87457,18 @@
     "a6ab9911ff39ea8d0325": {
       "post_id": 14760,
       "media_id": 11587,
-      "last_wp_digest": "841ddf167c4258f2c163668c953c0592e228f4340e3e0b255c0ab8c0d1932626",
+      "last_wp_digest": "632c8927518223d058210d170f99607ff3a60a0556c44a327ee8d138724463fe",
       "yoast_meta_digest": "f106b0cb56d83d3f42405039e66f5c1cb61bdcb4db37b197b082c6d0258cbc05",
       "status": "publish",
-      "last_payload_digest": "d78b9e3d91cc851b2a8a8b7b5ed46282af85dc1e7c857c28c736ccbadd609126",
+      "last_payload_digest": "de0bcb1453df145707da663b9d71f01fb43ebab0d33fb6b02c8e2274e4f0bde1",
       "link": "https://dataloka.id/berita/14760/peringatan-dini-cuaca-kalimantan-utara-6-desember-2026-malam/",
       "published_at": "2026-12-06T12:44:31",
-      "modified_at": "2026-12-06T15:23:53",
+      "modified_at": "2026-12-06T17:55:02",
       "marker_key": "a6ab9911ff39ea8d0325",
       "region": "Kalimantan Utara",
       "day": "2026-12-06",
       "period": "Malam",
-      "latest_key": "91053741bd520f91",
+      "latest_key": "3b66051c4d7ff264",
       "entries": [
         {
           "key": "94706bef65e1a8d9",
@@ -87487,6 +87486,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "3b66051c4d7ff264",
+          "identifier": "2.49.0.1.360.0.2026.12.06.17.65.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261206002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 23:00 WITA di sebagian wilayah Kalimantan Utara, khususnya di KRAYAN BARAT, MALINAU SELATAN, MALINAU SELATAN HULU, MENTARANG, SUNGAI TUBU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 02:00 WITA.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-06T22:50:00+08:00",
+          "effective": "2026-12-06T23:00:00+08:00",
+          "expires": "2026-12-07T02:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "91053741bd520f91",
@@ -87509,20 +87524,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "a6ab9911ff39ea8d0325": [
-      {
-        "digest": "632c8927518223d058210d170f99607ff3a60a0556c44a327ee8d138724463fe",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (6 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 02.00 WITA."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-06T17:54:23.824953+00:00",
   "website_active_count": 14,
   "source_errors": [
@@ -87537,11 +87539,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
-    "updated": 593
+    "updated": 594
   },
-  "last_publication_at": "2026-12-06T17:45:00.151638+00:00",
-  "last_publication_post_id": 14681,
-  "last_publish_cycle_at": "2026-12-06T17:45:00.297863+00:00",
+  "last_publication_at": "2026-12-06T17:55:07.555302+00:00",
+  "last_publication_post_id": 14760,
+  "last_publish_cycle_at": "2026-12-06T17:55:07.701617+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
