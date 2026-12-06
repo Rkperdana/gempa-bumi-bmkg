@@ -695,16 +695,17 @@
         "depth_km": 595.0,
         "lat": -6.25,
         "lon": 113.07,
-        "region": "89 km TimurLaut BANGKALAN-JATIM",
-        "potential": "Tidak berpotensi tsunami",
-        "felt_info": "-",
+        "region": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
+        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "felt_info": "III Kab. Badung",
         "felt": true,
         "sources": [
           "autogempa.json",
+          "gempadirasakan.json",
           "gempaterkini.json"
         ]
       }
     }
   ],
-  "last_checked_at": "2026-12-06T06:13:29.319977Z"
+  "last_checked_at": "2026-12-06T06:23:29.445407Z"
 }
