@@ -29934,6 +29934,22 @@
       "published_at": "2026-12-06T08:33:25",
       "modified_at": "2026-12-06T09:52:38",
       "marker_key": "10215bd8ee191ad1074b"
+    },
+    "e87e7e7efa648a6c": {
+      "fingerprint": "ec30f7b0751e6be90f3859a1dad34a442f536eead819329ae08d412f043732f4",
+      "editorial_version": 5,
+      "province_period_key": "c8872ac574e8f2d3791b",
+      "expires": "2026-12-06T18:30:00+08:00",
+      "post_id": 14619,
+      "media_id": 11587,
+      "last_wp_digest": "d2ffebc1f57d918df0118c2e170abb2e3668c479c03bf66315b631fa20291598",
+      "yoast_meta_digest": "9fa0709e2b10b8260362281e0f151d1a8bd76dfe1b37d54fcaf14683d62dfc0b",
+      "status": "publish",
+      "last_payload_digest": "0f7173ed255cdfbf7514aedffc07fccf9d94968ce0c977a33c2c9da220fe76c9",
+      "link": "https://dataloka.id/berita/14619/peringatan-dini-cuaca-sulawesi-barat-6-desember-2026-malam/",
+      "published_at": "2026-12-06T10:02:46",
+      "modified_at": "2026-12-06T10:02:46",
+      "marker_key": "c8872ac574e8f2d3791b"
     }
   },
   "pending": {
@@ -30126,24 +30142,6 @@
       "region": "Kalimantan Timur",
       "issued": "2026-12-06T16:29:00+08:00",
       "effective": "2026-12-06T16:30:00+08:00",
-      "expires": "2026-12-06T18:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-06T18:00:00+08:00"
-    },
-    "e87e7e7efa648a6c": {
-      "key": "e87e7e7efa648a6c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-06T16:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu, Dapurang, Bulu Taba, Kabupaten Mamuju Tengah: Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Baras, Sarudu, Duripoku, Tikke Raya, Pedongga, Bambaira, Sarjo, Lariang, Kabupaten Mamuju Tengah: Tobadak, Topoyo.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-06T16:10:00+08:00",
-      "effective": "2026-12-06T16:40:00+08:00",
       "expires": "2026-12-06T18:30:00+08:00",
       "severity": null,
       "urgency": null,
@@ -36608,7 +36606,7 @@
     "Gorontalo": "2026-12-06T09:52:11.429298+00:00",
     "Sulawesi Tenggara": "2026-12-06T07:07:04.419230+00:00",
     "Kalimantan Timur": "2026-12-06T09:04:37.729690+00:00",
-    "Sulawesi Barat": "2026-12-06T09:02:37.480856+00:00",
+    "Sulawesi Barat": "2026-12-06T10:02:49.347757+00:00",
     "Lampung": "2026-12-06T08:17:31.336205+00:00",
     "Sulawesi Selatan": "2026-12-06T09:13:17.526708+00:00",
     "Jakarta": "2026-12-06T06:06:41.588064+00:00",
@@ -83858,19 +83856,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c8872ac574e8f2d3791b": {
+      "post_id": 14619,
+      "media_id": 11587,
+      "last_wp_digest": "d2ffebc1f57d918df0118c2e170abb2e3668c479c03bf66315b631fa20291598",
+      "yoast_meta_digest": "9fa0709e2b10b8260362281e0f151d1a8bd76dfe1b37d54fcaf14683d62dfc0b",
+      "status": "publish",
+      "last_payload_digest": "0f7173ed255cdfbf7514aedffc07fccf9d94968ce0c977a33c2c9da220fe76c9",
+      "link": "https://dataloka.id/berita/14619/peringatan-dini-cuaca-sulawesi-barat-6-desember-2026-malam/",
+      "published_at": "2026-12-06T10:02:46",
+      "modified_at": "2026-12-06T10:02:46",
+      "marker_key": "c8872ac574e8f2d3791b",
+      "region": "Sulawesi Barat",
+      "day": "2026-12-06",
+      "period": "Malam",
+      "latest_key": "e87e7e7efa648a6c",
+      "entries": [
+        {
+          "key": "e87e7e7efa648a6c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-06T16:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu, Dapurang, Bulu Taba, Kabupaten Mamuju Tengah: Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Baras, Sarudu, Duripoku, Tikke Raya, Pedongga, Bambaira, Sarjo, Lariang, Kabupaten Mamuju Tengah: Tobadak, Topoyo.",
+          "region": "Sulawesi Barat",
+          "issued": "2026-12-06T16:10:00+08:00",
+          "effective": "2026-12-06T16:40:00+08:00",
+          "expires": "2026-12-06T18:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-06T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "c8872ac574e8f2d3791b": [
+    "95c4a343892e286e99bb": [
       {
-        "digest": "d2ffebc1f57d918df0118c2e170abb2e3668c479c03bf66315b631fa20291598",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Malam (6 Desember 2026)",
+        "digest": "a608f8677e395d7e4200d567c8d1b05f0eea8bcc070a0f1c5dec10a9eb5a16fc",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (6 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 6 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 6 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WITA."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -83922,11 +83957,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 359,
+    "created": 360,
     "updated": 535
   },
-  "last_publication_at": "2026-12-06T09:52:41.177754+00:00",
-  "last_publication_post_id": 14564,
+  "last_publication_at": "2026-12-06T10:02:49.347731+00:00",
+  "last_publication_post_id": 14619,
   "last_publish_cycle_at": "2026-12-06T09:52:41.112015+00:00",
   "last_publish_cycle": {
     "processed": 3,
