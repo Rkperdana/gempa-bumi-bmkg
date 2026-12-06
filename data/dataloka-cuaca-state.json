@@ -31278,26 +31278,25 @@
       "published_at": "2026-12-06T10:10:17",
       "modified_at": "2026-12-06T17:14:34",
       "marker_key": "7f5e7bd4e2d0e002761c"
-    }
-  },
-  "pending": {
+    },
     "9b5d5b61a5489dba": {
-      "key": "9b5d5b61a5489dba",
-      "identifier": "2.49.0.1.360.0.2026.12.06.16.52.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 23:00 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di LANTUNG, LUNYUK, ROPANG, UTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 02:00 WITA.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-06T22:50:00+08:00",
-      "effective": "2026-12-06T23:00:00+08:00",
+      "fingerprint": "af1626198322a5418315b023d3cb40ed31d43450233068bea8918ee9c4d27286",
+      "editorial_version": 5,
+      "province_period_key": "6dc765696352bfe43466",
       "expires": "2026-12-07T02:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 14627,
+      "media_id": 11578,
+      "last_wp_digest": "53fe1cedc78d8d64f8f5b6aefdfb2cd01cc150bd99cfcc84a0d656f8c38706e7",
+      "yoast_meta_digest": "652318c6f05f6c35408abeaf5e76a6ef143b28fa17625de6b71829990bf324cc",
+      "status": "publish",
+      "last_payload_digest": "98ec4b9f120bea77ab6a1a151537bc7d5591b829ce23059bbd66123598022c82",
+      "link": "https://dataloka.id/berita/14627/peringatan-dini-cuaca-nusa-tenggara-barat-6-desember-2026-malam/",
+      "published_at": "2026-12-06T10:04:57",
+      "modified_at": "2026-12-06T17:23:41",
+      "marker_key": "6dc765696352bfe43466"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38042,7 +38041,7 @@
     "Riau": "2026-12-06T16:04:15.128784+00:00",
     "Sulawesi Tengah": "2026-12-06T14:43:52.596634+00:00",
     "Kalimantan Barat": "2026-12-04T23:10:15.828979+00:00",
-    "Nusa Tenggara Barat": "2026-12-06T15:04:08.868862+00:00",
+    "Nusa Tenggara Barat": "2026-12-06T17:23:44.852844+00:00",
     "Kalimantan Tengah": "2026-12-06T11:43:16.678799+00:00",
     "Sulawesi Utara": "2026-12-06T10:06:54.835334+00:00",
     "Jawa Tengah": "2026-12-06T17:14:23.019248+00:00",
@@ -85770,18 +85769,18 @@
     "6dc765696352bfe43466": {
       "post_id": 14627,
       "media_id": 11578,
-      "last_wp_digest": "5bc6db802de43bdf9a5dfcfc90cfef97784b08b61057bc4b3db7d828aaac6246",
-      "yoast_meta_digest": "e9d2fcda3fa6ff04e8d27660854185ef7c4c8c83068f385697739448375a668f",
+      "last_wp_digest": "53fe1cedc78d8d64f8f5b6aefdfb2cd01cc150bd99cfcc84a0d656f8c38706e7",
+      "yoast_meta_digest": "652318c6f05f6c35408abeaf5e76a6ef143b28fa17625de6b71829990bf324cc",
       "status": "publish",
-      "last_payload_digest": "4952cee2fbca844237d6b73bb38c10841ae1cb1b911a28c0e973518908cdb6fa",
+      "last_payload_digest": "98ec4b9f120bea77ab6a1a151537bc7d5591b829ce23059bbd66123598022c82",
       "link": "https://dataloka.id/berita/14627/peringatan-dini-cuaca-nusa-tenggara-barat-6-desember-2026-malam/",
       "published_at": "2026-12-06T10:04:57",
-      "modified_at": "2026-12-06T15:04:05",
+      "modified_at": "2026-12-06T17:23:41",
       "marker_key": "6dc765696352bfe43466",
       "region": "Nusa Tenggara Barat",
       "day": "2026-12-06",
       "period": "Malam",
-      "latest_key": "47857111ca44af78",
+      "latest_key": "9b5d5b61a5489dba",
       "entries": [
         {
           "key": "4b4a51f15711ecbd",
@@ -85851,6 +85850,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "9b5d5b61a5489dba",
+          "identifier": "2.49.0.1.360.0.2026.12.06.16.52.008",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261206008_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 06 December 2026, 23:00 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di LANTUNG, LUNYUK, ROPANG, UTAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 02:00 WITA.",
+          "region": "Nusa Tenggara Barat",
+          "issued": "2026-12-06T22:50:00+08:00",
+          "effective": "2026-12-06T23:00:00+08:00",
+          "expires": "2026-12-07T02:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -87378,20 +87393,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "6dc765696352bfe43466": [
-      {
-        "digest": "53fe1cedc78d8d64f8f5b6aefdfb2cd01cc150bd99cfcc84a0d656f8c38706e7",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Barat, Malam (6 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 6 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 6 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 02.00 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-06T17:23:02.770723+00:00",
   "website_active_count": 13,
   "source_errors": [
@@ -87406,8 +87408,6 @@
   "runner_id": "47649853045",
   "active_province_count": 14,
   "status_updates": {
-    "a83e6ee7ce2c33fbf45f": "berakhir",
-    "4d302bd29b8618193e84": "berakhir",
     "7d9b146b21090306b502": "berakhir",
     "b2b321525a98f681fb30": "berakhir",
     "6ba21f267be2852dcb24": "berakhir"
@@ -87415,13 +87415,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 389,
-    "updated": 589
+    "updated": 590
   },
-  "last_publication_at": "2026-12-06T17:14:37.904443+00:00",
-  "last_publication_post_id": 14639,
-  "last_publish_cycle_at": "2026-12-06T17:14:38.048576+00:00",
+  "last_publication_at": "2026-12-06T17:23:44.852820+00:00",
+  "last_publication_post_id": 14627,
+  "last_publish_cycle_at": "2026-12-06T17:23:45.009102+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
