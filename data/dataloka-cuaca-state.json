@@ -30848,7 +30848,42 @@
       "marker_key": "a83e6ee7ce2c33fbf45f"
     }
   },
-  "pending": {},
+  "pending": {
+    "e2221a11504bf47f": {
+      "key": "e2221a11504bf47f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-06T21:41:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Kenohan, Kembang Janggut, Tabang, Muara Wis, Kabupaten Berau: Kelay, Segah, Kabupaten Kutai Barat: Long Iram, Melak, Barong Tongkok, Damai, Muara Lawa, Mook Manaar Bulatn, Tering, Sekolaq Darat, Kabupaten Kutai Timur: Muara Wahau, Kabupaten Mahakam Ulu: Long Hubung. Potensi perluasan wilayah: Kabupaten Kutai Barat: Linggang Bigung, Nyuatan, Kabupaten Kutai Timur: Muara Ancalong, Busang, Kabupaten Mahakam Ulu: Long Bagun, Long Apari, Long Pahangai.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-06T21:41:00+08:00",
+      "effective": "2026-12-06T21:55:00+08:00",
+      "expires": "2026-12-07T00:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "e21d6b457c84e94d": {
+      "key": "e21d6b457c84e94d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-06T20:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Pino, Manna, Kota Manna, Pino Raya, Kedurang Ilir, Bunga Mas, Kabupaten Rejang Lebong: Kota Padang, Sindang Beliti Ulu, Sindang Beliti Ilir, Kabupaten Bengkulu Utara: Lais, Batik Nau, Ketahun, Pinang Raya, Kabupaten Kaur: Kaur Utara, Padang Guci Hilir, Kabupaten Seluma: Seluma Utara, Seluma Selatan, Ulu Talo, Ilir Talo. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Air Nipis, Ulu Manna, Kabupaten Rejang Lebong: Padang Ulak Tanding, Sindang Kelingi, Binduriang, Sindang Dataran, Kabupaten Bengkulu Utara: Giri Mulya, Padang Jaya, Napal Putih, Putri Hijau, Air Besi, Air Napal, Air Padang, Arma Jaya, Ulok Kupai, Marga Sakti Sebelat, Kabupaten Kaur: Tanjung Kemuning, Kelam Tengah, Lungkang Kule, Padang Guci Hulu, Kabupaten Seluma: Seluma, Talo, Semidang Alas, Semidang Alas Maras, Air Periukan, Lubuk Sandi, Seluma Barat, Seluma Timur, Talo Kecil, Kabupaten Mukomuko: Lubuk Pinang, Kota Mukomuko, Teras Terunjam, Pondok Suguh, Ipuh, Malin Deman, Air Rami, Teramang Jaya, Xiv Koto, Air Majunto, Air Dikit, Sungai Rumbai, Kabupaten Kepahiang: Bermani Ilir, Tebat Karai, Kebawetan, Seberang Musi, Muara Kemumu.",
+      "region": "Bengkulu",
+      "issued": "2026-12-06T20:50:00+07:00",
+      "effective": "2026-12-06T21:00:00+07:00",
+      "expires": "2026-12-06T23:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -37488,11 +37523,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
-  ],
-  "last_checked_at": "2026-12-06T13:43:24.811838+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-06T14:03:26.141392+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -86365,16 +86397,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-06T13:53:06.830825+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-06T14:03:06.549384+00:00",
+  "website_active_count": 16,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261206004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-06T13:53:24.712265+00:00",
-  "last_collection_at": "2026-12-06T13:53:24.712265+00:00",
+  "last_collection_attempt_at": "2026-12-06T14:03:26.141392+00:00",
+  "last_collection_at": "2026-12-06T14:03:26.141392+00:00",
   "runner_id": "47649853045",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {
     "6b670a16228142f54318": "berakhir",
     "2de7b08dbb1194de84d3": "berakhir",
