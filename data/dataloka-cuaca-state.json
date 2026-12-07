@@ -32878,6 +32878,22 @@
       "published_at": "2026-12-07T05:23:22",
       "modified_at": "2026-12-07T05:23:22",
       "marker_key": "120c00db300c5916721b"
+    },
+    "987438a8401b3527": {
+      "fingerprint": "8a7f007ba67d972c68a4447c819a37146ff4f43f1058e9a37fbadf55ce9f43e6",
+      "editorial_version": 5,
+      "province_period_key": "de306c9f5e242adbd6f5",
+      "expires": "2026-12-07T15:10:00+08:00",
+      "post_id": 15313,
+      "media_id": 11587,
+      "last_wp_digest": "6b8b0be9994fb2a0b4b54a188079ee4db132bb3b3ca2551e8e82b6461887a320",
+      "yoast_meta_digest": "507be81ad3ffb32158d8efbbce4851c98e87cc4c4f1352354eda0344d19ec18f",
+      "status": "publish",
+      "last_payload_digest": "3a4df81cc576a27be75098026d55404aa3c2c8cb08680a41a7f6dc27740632ae",
+      "link": "https://dataloka.id/berita/15313/peringatan-dini-cuaca-gorontalo-7-desember-2026-siang/",
+      "published_at": "2026-12-07T05:24:19",
+      "modified_at": "2026-12-07T05:24:19",
+      "marker_key": "de306c9f5e242adbd6f5"
     }
   },
   "pending": {
@@ -32932,23 +32948,6 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-07T12:00:00+07:00"
-    },
-    "987438a8401b3527": {
-      "key": "987438a8401b3527",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-07T12:45:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Tolangohula, Asparaga, Kabupaten Bone Bolango: Bulango Utara, Bulawa, Kabupaten Gorontalo Utara: Sumalata Timur. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Telaga Biru, Bongomeme, Biluhu, Kabupaten Boalemo: Mananggu, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bone, Bone Raya, Suwawa Timur, Bulango Ulu, Pinogu, Kabupaten Gorontalo Utara: Sumalata.",
-      "region": "Gorontalo",
-      "issued": "2026-12-07T12:45:00+08:00",
-      "effective": "2026-12-07T13:10:00+08:00",
-      "expires": "2026-12-07T15:10:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -39884,7 +39883,7 @@
     "Kalimantan Selatan": "2026-12-06T10:06:08.143419+00:00",
     "DI Yogyakarta": "2026-12-06T11:04:14.272387+00:00",
     "Sumatera Selatan": "2026-12-07T05:13:46.770308+00:00",
-    "Gorontalo": "2026-12-06T10:09:40.173717+00:00",
+    "Gorontalo": "2026-12-07T05:24:32.439518+00:00",
     "Sulawesi Tenggara": "2026-12-06T10:09:00.190255+00:00",
     "Kalimantan Timur": "2026-12-07T04:30:18.480173+00:00",
     "Sulawesi Barat": "2026-12-06T10:02:49.347757+00:00",
@@ -91698,19 +91697,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "de306c9f5e242adbd6f5": {
+      "post_id": 15313,
+      "media_id": 11587,
+      "last_wp_digest": "6b8b0be9994fb2a0b4b54a188079ee4db132bb3b3ca2551e8e82b6461887a320",
+      "yoast_meta_digest": "507be81ad3ffb32158d8efbbce4851c98e87cc4c4f1352354eda0344d19ec18f",
+      "status": "publish",
+      "last_payload_digest": "3a4df81cc576a27be75098026d55404aa3c2c8cb08680a41a7f6dc27740632ae",
+      "link": "https://dataloka.id/berita/15313/peringatan-dini-cuaca-gorontalo-7-desember-2026-siang/",
+      "published_at": "2026-12-07T05:24:19",
+      "modified_at": "2026-12-07T05:24:19",
+      "marker_key": "de306c9f5e242adbd6f5",
+      "region": "Gorontalo",
+      "day": "2026-12-07",
+      "period": "Siang",
+      "latest_key": "987438a8401b3527",
+      "entries": [
+        {
+          "key": "987438a8401b3527",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-07T12:45:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Gorontalo",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Tolangohula, Asparaga, Kabupaten Bone Bolango: Bulango Utara, Bulawa, Kabupaten Gorontalo Utara: Sumalata Timur. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Telaga Biru, Bongomeme, Biluhu, Kabupaten Boalemo: Mananggu, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bone, Bone Raya, Suwawa Timur, Bulango Ulu, Pinogu, Kabupaten Gorontalo Utara: Sumalata.",
+          "region": "Gorontalo",
+          "issued": "2026-12-07T12:45:00+08:00",
+          "effective": "2026-12-07T13:10:00+08:00",
+          "expires": "2026-12-07T15:10:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "de306c9f5e242adbd6f5": [
+    "2fe9021246f3778bfbcb": [
       {
-        "digest": "6b8b0be9994fb2a0b4b54a188079ee4db132bb3b3ca2551e8e82b6461887a320",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Siang (7 Desember 2026)",
+        "digest": "b30ca20bb089ef270afdf667d709c95a05a4e8d3f28659e311a364099a515e5e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Selatan, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 7 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.10 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Selatan 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Selatan 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.30 WIT."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -91735,11 +91770,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 429,
+    "created": 430,
     "updated": 650
   },
-  "last_publication_at": "2026-12-07T05:23:29.001556+00:00",
-  "last_publication_post_id": 15311,
+  "last_publication_at": "2026-12-07T05:24:32.439496+00:00",
+  "last_publication_post_id": 15313,
   "last_publish_cycle_at": "2026-12-07T05:18:05.852156+00:00",
   "last_publish_cycle": {
     "processed": 9,
