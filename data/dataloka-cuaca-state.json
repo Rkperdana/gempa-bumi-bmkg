@@ -33790,27 +33790,25 @@
       "published_at": "2026-12-07T07:31:22",
       "modified_at": "2026-12-07T07:31:22",
       "marker_key": "cd0227c0fa11ea963737"
-    }
-  },
-  "pending": {
+    },
     "fe949fe9a607129f": {
-      "key": "fe949fe9a607129f",
-      "identifier": "2.49.0.1.360.0.2026.12.07.06.53.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 13:50 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMFOANG TENGAH, BATU PUTIH, BOLENG, FATULEU, KOMODO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 15:50 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-07T13:20:00+08:00",
-      "effective": "2026-12-07T13:50:00+08:00",
+      "fingerprint": "bd2067e915490eeec879d833e43fb5acb3b745e85af7d2e68b047003e16bdee3",
+      "editorial_version": 5,
+      "province_period_key": "f09cf4d5d82d87ab2e8d",
       "expires": "2026-12-07T15:50:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-07T15:00:00+08:00"
+      "post_id": 15398,
+      "media_id": 11587,
+      "last_wp_digest": "e12fe7bb6bc4ed427e184fcf1b95f89977960433daf99b1cc89abbe349197e68",
+      "yoast_meta_digest": "f1ff34a6b2332d722b2ae4e15a14471e970f1319d713bd6f13553e6f5fc1e6c9",
+      "status": "publish",
+      "last_payload_digest": "1b8fe6abe2da18bb2f0def46e0ec1587bffed1a3d1df9971136c6e9bf90d4fa9",
+      "link": "https://dataloka.id/berita/15398/peringatan-dini-cuaca-nusa-tenggara-timur-7-desember-2026-sore/",
+      "published_at": "2026-12-07T07:01:26",
+      "modified_at": "2026-12-07T07:31:59",
+      "marker_key": "f09cf4d5d82d87ab2e8d"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -40830,7 +40828,7 @@
     "Maluku": "2026-12-07T06:41:25.441605+00:00",
     "Jambi": "2026-12-07T06:52:28.648217+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-07T07:01:32.893177+00:00",
+    "Nusa Tenggara Timur": "2026-12-07T07:32:06.972325+00:00",
     "Papua Selatan": "2026-12-07T07:22:23.043287+00:00",
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-07T05:41:46.138362+00:00",
@@ -93694,18 +93692,18 @@
     "f09cf4d5d82d87ab2e8d": {
       "post_id": 15398,
       "media_id": 11587,
-      "last_wp_digest": "2f769b90dc302fa765b0ecdbced18ba9995ff1b25cbde5c1b33e8617d8f6b5e1",
-      "yoast_meta_digest": "985eb84e6d8f5bdff50439bd4222e11c9ffcc3ecb58226b677be9b31805994ab",
+      "last_wp_digest": "e12fe7bb6bc4ed427e184fcf1b95f89977960433daf99b1cc89abbe349197e68",
+      "yoast_meta_digest": "f1ff34a6b2332d722b2ae4e15a14471e970f1319d713bd6f13553e6f5fc1e6c9",
       "status": "publish",
-      "last_payload_digest": "40bf5d26299195edb108cdfc3dcdea3dffec387ca7d10ec501b489ae01f0ae44",
+      "last_payload_digest": "1b8fe6abe2da18bb2f0def46e0ec1587bffed1a3d1df9971136c6e9bf90d4fa9",
       "link": "https://dataloka.id/berita/15398/peringatan-dini-cuaca-nusa-tenggara-timur-7-desember-2026-sore/",
       "published_at": "2026-12-07T07:01:26",
-      "modified_at": "2026-12-07T07:01:26",
+      "modified_at": "2026-12-07T07:31:59",
       "marker_key": "f09cf4d5d82d87ab2e8d",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-07",
       "period": "Sore",
-      "latest_key": "c05fc1bb4c6c6654",
+      "latest_key": "fe949fe9a607129f",
       "entries": [
         {
           "key": "c05fc1bb4c6c6654",
@@ -93723,6 +93721,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-07T15:00:00+08:00"
+        },
+        {
+          "key": "fe949fe9a607129f",
+          "identifier": "2.49.0.1.360.0.2026.12.07.06.53.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 13:50 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMFOANG TENGAH, BATU PUTIH, BOLENG, FATULEU, KOMODO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 15:50 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-07T13:20:00+08:00",
+          "effective": "2026-12-07T13:50:00+08:00",
+          "expires": "2026-12-07T15:50:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-07T15:00:00+08:00"
         }
       ],
@@ -94079,16 +94094,16 @@
     }
   },
   "draft_intents": {
-    "f09cf4d5d82d87ab2e8d": [
+    "120c00db300c5916721b": [
       {
-        "digest": "e12fe7bb6bc4ed427e184fcf1b95f89977960433daf99b1cc89abbe349197e68",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Timur, Sore (7 Desember 2026)",
+        "digest": "5fcc2b0431f77e0b622dffcd68a2950bce7d376c2a625b4ec8416557fc56a747",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 7 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 7 Desember 2026 sore. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.50 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -94119,7 +94134,6 @@
   "runner_id": "47740306296",
   "active_province_count": 24,
   "status_updates": {
-    "b40d9233eb801f30493f": "berakhir",
     "120c00db300c5916721b": "berakhir",
     "249666e5881159bf3615": "berakhir",
     "896ededca0f7e49f7f71": "berakhir",
@@ -94132,13 +94146,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 453,
-    "updated": 683
+    "updated": 684
   },
-  "last_publication_at": "2026-12-07T07:31:32.209208+00:00",
-  "last_publication_post_id": 15408,
-  "last_publish_cycle_at": "2026-12-07T07:22:23.267021+00:00",
+  "last_publication_at": "2026-12-07T07:32:06.972298+00:00",
+  "last_publication_post_id": 15398,
+  "last_publish_cycle_at": "2026-12-07T07:32:07.148149+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
