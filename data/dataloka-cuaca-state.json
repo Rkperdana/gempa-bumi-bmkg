@@ -34304,7 +34304,25 @@
       "marker_key": "7232bf3a6676a0cbc1be"
     }
   },
-  "pending": {},
+  "pending": {
+    "ee6e90d99d24f9a9": {
+      "key": "ee6e90d99d24f9a9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-07T15:42:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Pino, Manna, Kota Manna, Pino Raya, Kedurang Ilir, Air Nipis, Ulu Manna, Bunga Mas, Kabupaten Rejang Lebong: Sindang Kelingi, Bermani Ulu, Selupu Rejang, Curup Utara, Curup Selatan, Curup Tengah, Bermani Ulu Raya, Kabupaten Bengkulu Utara: Kerkap, Giri Mulya, Padang Jaya, Lais, Batik Nau, Ketahun, Napal Putih, Putri Hijau, Air Besi, Air Napal, Hulu Palik, Air Padang, Arma Jaya, Ulok Kupai, Pinang Raya, Marga Sakti Sebelat, Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Selatan, Maje, Nasal, Luas, Muara Sahung, Tetap, Padang Guci Hilir, Padang Guci Hulu, Kabupaten Seluma: Sukaraja, Semidang Alas, Air Periukan, Lubuk Sandi, Seluma Timur, Seluma Utara, Seluma Selatan, Talo Kecil, Ulu Talo, Kabupaten Mukomuko: Kota Mukomuko, Teras Terunjam, Pondok Suguh, Malin Deman, Air Rami, Teramang Jaya, Selagan Raya, Penarik, V Koto, Air Majunto, Air Dikit, Sungai Rumbai, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Rimbo Pengadang, Topos, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Pinang Belapis, Kabupaten Kepahiang: Ujan Mas, Tebat Karai, Kepahiang, Merigi, Kebawetan, Seberang Musi, Kabupaten Bengkulu Tengah: Karang Tinggi, Talang Empat, Pondok Kelapa, Pematang Tiga, Pagar Jati, Taba Penanjung, Merigi Kelindang, Merigi Sakti, Pondok Kubang, Bang Haji, Kota Bengkulu: Selebar, Gading Cempaka, Muara Bangka Hulu, Kampung Melayu, Ratu Agung, Ratu Samban, Sungai Serut, Singaran Pati. Potensi perluasan wilayah: Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Sindang Beliti Ilir, Kabupaten Seluma: Talo, Seluma Barat, Ilir Talo, Kabupaten Mukomuko: Lubuk Pinang, Ipuh, Xiv Koto, Kabupaten Kepahiang: Bermani Ilir, Muara Kemumu.",
+      "region": "Bengkulu",
+      "issued": "2026-12-07T15:42:00+07:00",
+      "effective": "2026-12-07T15:45:00+07:00",
+      "expires": "2026-12-07T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41314,7 +41332,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml"
+  ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -95470,9 +95490,22 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T08:40:08.732080+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-07T08:50:14.689997+00:00",
+  "website_active_count": 27,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261207002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261207005_alert.xml",
@@ -95487,10 +95520,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261207003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T08:40:37.708552+00:00",
-  "last_collection_at": "2026-12-07T08:40:37.708552+00:00",
+  "last_collection_attempt_at": "2026-12-07T08:50:45.297470+00:00",
+  "last_collection_at": "2026-12-07T08:50:45.297470+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 26,
+  "active_province_count": 27,
   "status_updates": {
     "0f5029728ff54d03f735": "berakhir",
     "1f01be1a061defa41a23": "berakhir",
@@ -95509,7 +95542,8 @@
     "de306c9f5e242adbd6f5": "berakhir",
     "d25cc22f0b766aaad026": "berakhir",
     "4e27613aa96d948c7cbf": "berakhir",
-    "9da53bc425e1c49f1890": "berakhir"
+    "9da53bc425e1c49f1890": "berakhir",
+    "c9a83d13060c269fce29": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
