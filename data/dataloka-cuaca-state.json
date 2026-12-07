@@ -32112,7 +32112,42 @@
       "marker_key": "8fa921d7a07e5de6e183"
     }
   },
-  "pending": {},
+  "pending": {
+    "3617bf9452453eff": {
+      "key": "3617bf9452453eff",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-07T09:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanjung Harapan, Paser Belengkong, Tanah Grogot, Muara Samu, Kabupaten Berau: Gunung Tabur, Pulau Derawan, Maratua. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Kuaro, Long Ikis, Long Kali, Batu Engau.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-07T09:45:00+08:00",
+      "effective": "2026-12-07T10:00:00+08:00",
+      "expires": "2026-12-07T11:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "1c986789805898e2": {
+      "key": "1c986789805898e2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-07T08:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Tengah: Bandar Mataram, Kabupaten Tulang Bawang: Gedung Meneng, Rawa Jitu Selatan, Rawa Jitu Timur, Rawa Pitu, Gedung Aji Baru, Kabupaten Lampung Timur: Labuhan Maringgai, Bandar Sribhawono, Mataram Baru, Melinting, Kabupaten Mesuji: Rawa Jitu Utara. Potensi perluasan wilayah: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Sukadana, Jabung, Sekampung, Batanghari, Way Jepara, Purbolinggo, Raman Utara, Marga Tiga, Sekampung Udik, Batanghari Nuban, Bumi Agung, Gunung Pelindung, Pasir Sakti, Waway Karya, Labuhan Ratu, Braja Selebah, Way Bungur, Marga Sekampung, Kabupaten Lampung Selatan: Tanjung Bintang, Kalianda, Sidomulyo, Katibung, Penengahan, Palas, Jati Agung, Ketapang, Sragi, Raja Basa, Candipuro, Merbau Mataram, Bakauheni, Tanjung Sari, Way Sulan, Way Panji, Kabupaten Lampung Tengah: Terbanggi Besar, Seputih Raman, Rumbia, Seputih Banyak, Seputih Mataram, Seputih Surabaya, Terusan Nunyai, Seputih Agung, Way Pangubuan, Bumi Nabung, Way Seputih, Bandar Surabaya, Putra Rumbia, Kabupaten Lampung Utara: Abung Timur, Abung Semuli, Abung Surakarta, Muara Sungkai, Blambangan Pagar, Kabupaten Tulang Bawang: Menggala, Gedung Aji, Banjar Agung, Penawar Tama, Banjar Margo, Penawar Aji, Dente Teladas, Meraksa Aji, Banjar Baru, Menggala Timur, Kabupaten Way Kanan: Negara Batin, Negeri Besar, Kabupaten Mesuji: Mesuji, Mesuji Timur, Way Serdang, Simpang Pematang, Panca Jaya, Tanjung Raya, Kabupaten Tulang Bawang Barat: Tulang Bawang Tengah, Tumijajar, Tulang Bawang Udik, Gunung Terang, Gunung Agung, Way Kenanga, Lambu Kibang, Pagar Dewa, Batu Putih.",
+      "region": "Lampung",
+      "issued": "2026-12-07T08:50:00+07:00",
+      "effective": "2026-12-07T09:00:00+07:00",
+      "expires": "2026-12-07T11:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38950,10 +38985,15 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-07T08:30:00+07:00",
       "reason": "expired"
+    },
+    "20599361cd713f25": {
+      "region": "Riau",
+      "expires": "2026-12-07T09:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T01:55:16.060226+00:00",
+  "last_checked_at": "2026-12-07T02:05:15.973055+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -89510,14 +89550,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T01:55:02.362346+00:00",
+  "website_checked_at": "2026-12-07T02:05:02.410505+00:00",
   "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T01:55:16.060226+00:00",
-  "last_collection_at": "2026-12-07T01:55:16.060226+00:00",
+  "last_collection_attempt_at": "2026-12-07T02:05:15.973055+00:00",
+  "last_collection_at": "2026-12-07T02:05:15.973055+00:00",
   "runner_id": "47708872653",
   "active_province_count": 13,
-  "status_updates": {},
+  "status_updates": {
+    "d03d1b32f7b99bd924bf": "berakhir",
+    "2175f2eb2cb063683492": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 405,
