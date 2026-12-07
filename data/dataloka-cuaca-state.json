@@ -36478,27 +36478,25 @@
       "published_at": "2026-12-07T23:05:29",
       "modified_at": "2026-12-07T23:33:38",
       "marker_key": "31ba42e465b000544ae8"
-    }
-  },
-  "pending": {
+    },
     "d1ee846acb485379": {
-      "key": "d1ee846acb485379",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-08T06:25:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Singkil: Pulau Banyak Barat, Kota Sabang: Sukakarya, Sukajaya. Potensi perluasan wilayah: Kabupaten Aceh Besar: Seulimeum, Mesjid Raya, Lembah Seulawah, Kabupaten Pidie: Muara Tiga, Kabupaten Simeulue: Simeulue Tengah, Salang, Teupah Barat, Simeulue Timur, Teluk Dalam, Simeulue Barat, Teupah Selatan, Alapan, Teupah Tengah, Simeulue Cut.",
-      "region": "Aceh",
-      "issued": "2026-12-08T06:25:00+07:00",
-      "effective": "2026-12-08T06:35:00+07:00",
+      "fingerprint": "14a4d8c79a67be57a29ff014527ea85ce17ac4943eed97bd89acc9872d4adfaa",
+      "editorial_version": 5,
+      "province_period_key": "8ef5b0febb75a5de78f6",
       "expires": "2026-12-08T09:56:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15999,
+      "media_id": 11609,
+      "last_wp_digest": "63c2b8b9f4e18508f8bfd28231f11ba002ebef138077496855a3ba901a9f628f",
+      "yoast_meta_digest": "1ee49ac105c1fee53f862d92542f22fa0d6f41ebc57df515b99c718f610850d2",
+      "status": "publish",
+      "last_payload_digest": "af811a4156469902d8d3d5b42850c13136df331913668c8b1443b9fb1a450b90",
+      "link": "https://dataloka.id/berita/15999/peringatan-dini-cuaca-aceh-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T23:44:52",
+      "modified_at": "2026-12-07T23:44:52",
+      "marker_key": "8ef5b0febb75a5de78f6"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43914,7 +43912,7 @@
     "Bengkulu": "2026-12-07T11:15:20.527014+00:00",
     "Sumatera Barat": "2026-12-07T17:42:39.444245+00:00",
     "Jawa Timur": "2026-12-07T23:04:36.186839+00:00",
-    "Aceh": "2026-12-07T17:42:59.077413+00:00",
+    "Aceh": "2026-12-07T23:45:01.545793+00:00",
     "Papua": "2026-12-07T14:38:44.951893+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-07T23:06:25.273284+00:00",
@@ -101371,17 +101369,53 @@
         }
       ],
       "editorial_version": 5
+    },
+    "8ef5b0febb75a5de78f6": {
+      "post_id": 15999,
+      "media_id": 11609,
+      "last_wp_digest": "63c2b8b9f4e18508f8bfd28231f11ba002ebef138077496855a3ba901a9f628f",
+      "yoast_meta_digest": "1ee49ac105c1fee53f862d92542f22fa0d6f41ebc57df515b99c718f610850d2",
+      "status": "publish",
+      "last_payload_digest": "af811a4156469902d8d3d5b42850c13136df331913668c8b1443b9fb1a450b90",
+      "link": "https://dataloka.id/berita/15999/peringatan-dini-cuaca-aceh-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T23:44:52",
+      "modified_at": "2026-12-07T23:44:52",
+      "marker_key": "8ef5b0febb75a5de78f6",
+      "region": "Aceh",
+      "day": "2026-12-08",
+      "period": "Pagi",
+      "latest_key": "d1ee846acb485379",
+      "entries": [
+        {
+          "key": "d1ee846acb485379",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-08T06:25:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Aceh",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Singkil: Pulau Banyak Barat, Kota Sabang: Sukakarya, Sukajaya. Potensi perluasan wilayah: Kabupaten Aceh Besar: Seulimeum, Mesjid Raya, Lembah Seulawah, Kabupaten Pidie: Muara Tiga, Kabupaten Simeulue: Simeulue Tengah, Salang, Teupah Barat, Simeulue Timur, Teluk Dalam, Simeulue Barat, Teupah Selatan, Alapan, Teupah Tengah, Simeulue Cut.",
+          "region": "Aceh",
+          "issued": "2026-12-08T06:25:00+07:00",
+          "effective": "2026-12-08T06:35:00+07:00",
+          "expires": "2026-12-08T09:56:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "8ef5b0febb75a5de78f6": [
+    "71bbcc26f04723758fe2": [
       {
-        "digest": "63c2b8b9f4e18508f8bfd28231f11ba002ebef138077496855a3ba901a9f628f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Pagi (8 Desember 2026)",
+        "digest": "7e17e2d68f6d3e1bd2a135926dca535b0f538b8dbe74141ef0b6bff726607d23",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 8 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 09.56 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.30 WIB."
         },
         "media_id": 11609
       }
@@ -101402,12 +101436,12 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 516,
+    "created": 517,
     "updated": 789
   },
-  "last_publication_at": "2026-12-07T23:33:43.064506+00:00",
-  "last_publication_post_id": 15977,
-  "last_publish_cycle_at": "2026-12-07T23:33:42.965176+00:00",
+  "last_publication_at": "2026-12-07T23:45:01.545765+00:00",
+  "last_publication_post_id": 15999,
+  "last_publish_cycle_at": "2026-12-07T23:45:01.720754+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
