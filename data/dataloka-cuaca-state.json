@@ -35422,27 +35422,25 @@
       "published_at": "2026-12-07T10:06:39",
       "modified_at": "2026-12-07T13:12:58",
       "marker_key": "9891d1db1a403ab4efa7"
-    }
-  },
-  "pending": {
+    },
     "93fb2513712f252e": {
-      "key": "93fb2513712f252e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-07T20:54:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Malinau Utara, Kabupaten Nunukan: Lumbis, Tulin Onsoi. Potensi perluasan wilayah: Kabupaten Malinau: Mentarang Hulu, Kabupaten Nunukan: Sebuku, Lumbis Ogong.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-07T20:54:00+08:00",
-      "effective": "2026-12-07T21:06:00+08:00",
+      "fingerprint": "6311d2442e043993094d0c5e791c4bbe03f018b2239611cc7cb0d5a08d21062d",
+      "editorial_version": 5,
+      "province_period_key": "e48f61658d430d647b04",
       "expires": "2026-12-07T23:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15653,
+      "media_id": 11578,
+      "last_wp_digest": "b4c0327d9ec2bb1f90b75537050857f3cf63175cf0305efbc848c206ffe794c1",
+      "yoast_meta_digest": "f7d8a19ab1979afc7b280224b11bd102f937501b593bc2ef07e458e25cc2d9bd",
+      "status": "publish",
+      "last_payload_digest": "108428adff4d791e7b11c05834f5326c72a5f24e47e86097db57df2cf29a1da0",
+      "link": "https://dataloka.id/berita/15653/peringatan-dini-cuaca-kalimantan-utara-7-desember-2026-malam/",
+      "published_at": "2026-12-07T12:31:25",
+      "modified_at": "2026-12-07T13:13:20",
+      "marker_key": "e48f61658d430d647b04"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42609,7 +42607,7 @@
     "Sumatera Utara": "2026-12-07T11:25:16.741628+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
-    "Kalimantan Utara": "2026-12-07T12:31:30.083371+00:00",
+    "Kalimantan Utara": "2026-12-07T13:13:25.268722+00:00",
     "Bengkulu": "2026-12-07T11:15:20.527014+00:00",
     "Sumatera Barat": "2026-12-07T12:02:07.597324+00:00",
     "Jawa Timur": "2026-12-07T11:31:57.993056+00:00",
@@ -98621,18 +98619,18 @@
     "e48f61658d430d647b04": {
       "post_id": 15653,
       "media_id": 11578,
-      "last_wp_digest": "0d3915220d4c9fe1479f2ad79dc4ce332ecad5c6ef521d53980fea7c94c5a49d",
-      "yoast_meta_digest": "d0ab42668c7a0f49ebdae82034cab8eb9b234df49a3a0b02246b3497a0f5cafb",
+      "last_wp_digest": "b4c0327d9ec2bb1f90b75537050857f3cf63175cf0305efbc848c206ffe794c1",
+      "yoast_meta_digest": "f7d8a19ab1979afc7b280224b11bd102f937501b593bc2ef07e458e25cc2d9bd",
       "status": "publish",
-      "last_payload_digest": "de45775ebc524498c23876f61a1bbef08bc5771c03990ddd07a6b145855d0af7",
+      "last_payload_digest": "108428adff4d791e7b11c05834f5326c72a5f24e47e86097db57df2cf29a1da0",
       "link": "https://dataloka.id/berita/15653/peringatan-dini-cuaca-kalimantan-utara-7-desember-2026-malam/",
       "published_at": "2026-12-07T12:31:25",
-      "modified_at": "2026-12-07T12:31:25",
+      "modified_at": "2026-12-07T13:13:20",
       "marker_key": "e48f61658d430d647b04",
       "region": "Kalimantan Utara",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "b4d7a2b661a62e02",
+      "latest_key": "93fb2513712f252e",
       "entries": [
         {
           "key": "b4d7a2b661a62e02",
@@ -98650,22 +98648,39 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "93fb2513712f252e",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-07T20:54:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Malinau Utara, Kabupaten Nunukan: Lumbis, Tulin Onsoi. Potensi perluasan wilayah: Kabupaten Malinau: Mentarang Hulu, Kabupaten Nunukan: Sebuku, Lumbis Ogong.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-07T20:54:00+08:00",
+          "effective": "2026-12-07T21:06:00+08:00",
+          "expires": "2026-12-07T23:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
     }
   },
   "draft_intents": {
-    "e48f61658d430d647b04": [
+    "8108d22be04f2e074cc0": [
       {
-        "digest": "b4c0327d9ec2bb1f90b75537050857f3cf63175cf0305efbc848c206ffe794c1",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (7 Desember 2026)",
+        "digest": "65f2093ec1260191b485e70e1c4040c30365f275425a61d50a7e1ee56f62f290",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WITA."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -98727,13 +98742,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 503,
-    "updated": 736
+    "updated": 737
   },
-  "last_publication_at": "2026-12-07T13:13:02.677425+00:00",
-  "last_publication_post_id": 15557,
-  "last_publish_cycle_at": "2026-12-07T13:02:43.358275+00:00",
+  "last_publication_at": "2026-12-07T13:13:25.268694+00:00",
+  "last_publication_post_id": 15653,
+  "last_publish_cycle_at": "2026-12-07T13:13:25.467964+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
