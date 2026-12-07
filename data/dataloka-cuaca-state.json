@@ -35616,7 +35616,41 @@
       "marker_key": "6ace048040b0c0c9c474"
     }
   },
-  "pending": {},
+  "pending": {
+    "af0e1136adfe634c": {
+      "key": "af0e1136adfe634c",
+      "identifier": "2.49.0.1.360.0.2026.12.07.14.33.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 21:40 WIB di sebagian wilayah Jawa Tengah, khususnya di AYAH, BALAPULANG, BOJONG, BUMIJAWA, KRAMAT, NUSAWUNGU, SURADADI, WARUREJA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 23:00 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-07T20:30:00+07:00",
+      "effective": "2026-12-07T21:40:00+07:00",
+      "expires": "2026-12-07T23:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "042e461cb2352773": {
+      "key": "042e461cb2352773",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-07T22:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wundulako, Kolaka, Kabupaten Konawe: Routa, Onembute, Kabupaten Kolaka Utara: Lasusua, Batu Putih, Rante Angin, Kodeoha, Lambai, Pakue Utara, Porehu, Katoi, Tolala, Kabupaten Konawe Utara: Molawe, Lasolo, Wawolesea, Kabupaten Kolaka Timur: Tirawuta, Loea, Ladongi, Lalolae, Mowewe, Tinondo. Potensi perluasan wilayah: Kabupaten Kolaka: Pomalaa, Wolo, Baula, Latambaga, Tanggetada, Samaturu, Iwoimendaa, Kabupaten Konawe: Lambuya, Puriala, Uepai, Anggaberi, Meluhu, Kabupaten Konawe Selatan: Angata, Benua, Kabupaten Bombana: Mata Usu, Kabupaten Kolaka Utara: Pakue, Ngapa, Wawo, Watunohu, Pakue Tengah, Tiwu, Kabupaten Konawe Utara: Lembo, Andowia, Lasolo Kepulauan, Kabupaten Kolaka Timur: Poli Polia, Lambandia, Uluiwoi, Aere, Ueesi, Dangia.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-07T22:00:00+08:00",
+      "effective": "2026-12-07T22:30:00+08:00",
+      "expires": "2026-12-08T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42844,12 +42878,15 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-07T22:20:00+08:00",
       "reason": "expired"
+    },
+    "32446e680cfa3d94": {
+      "region": "Aceh",
+      "expires": "2026-12-07T21:32:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207006_alert.xml"
-  ],
-  "last_checked_at": "2026-12-07T13:32:35.377435+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-07T14:32:28.795199+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99133,20 +99170,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T14:22:10.100256+00:00",
+  "website_checked_at": "2026-12-07T14:32:12.984689+00:00",
   "website_active_count": 13,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T14:22:25.844063+00:00",
-  "last_collection_at": "2026-12-07T14:22:25.844063+00:00",
+  "last_collection_attempt_at": "2026-12-07T14:32:28.795199+00:00",
+  "last_collection_at": "2026-12-07T14:32:28.795199+00:00",
   "runner_id": "47826091226",
-  "active_province_count": 14,
+  "active_province_count": 15,
   "status_updates": {
     "b033c2750de7f1a5816a": "berakhir",
     "f962cea96841b9c0254d": "berakhir",
