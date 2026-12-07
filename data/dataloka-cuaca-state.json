@@ -36144,7 +36144,42 @@
       "marker_key": "c57156c5fefe07307078"
     }
   },
-  "pending": {},
+  "pending": {
+    "2f815fe90ffcd5f2": {
+      "key": "2f815fe90ffcd5f2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-08T04:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sinjai: Sinjai Selatan, Tellu Limpoe. Potensi perluasan wilayah: Kabupaten Bulukumba: Bonto Bahari, Bonto Tiro, Herlang, Kajang, Bulukumpa, Ujungloe, Rilauale, Kabupaten Sinjai: Sinjai Barat, Sinjai Timur, Sinjai Tengah, Sinjai Utara, Bulupoddo, Sinjai Borong, Kabupaten Bone: Kahu, Kajuara, Salomekko, Tonra, Mare, Sibulue, Barebbo, Cina, Ponre, Palakka, Awangpone, Tanete Riattang, Tanete Riattang Barat, Tanete Riattang Timur, Patimpeng.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-08T04:30:00+08:00",
+      "effective": "2026-12-08T05:00:00+08:00",
+      "expires": "2026-12-08T07:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "9338849668164087": {
+      "key": "9338849668164087",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-08T04:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Pomalaa. Potensi perluasan wilayah: Kabupaten Kolaka: Wundulako, Kolaka, Baula, Tanggetada, Polinggona.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-08T04:30:00+08:00",
+      "effective": "2026-12-08T05:00:00+08:00",
+      "expires": "2026-12-08T08:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43502,10 +43537,25 @@
       "region": "Riau",
       "expires": "2026-12-08T03:30:00+07:00",
       "reason": "expired"
+    },
+    "4c24ea385b7cab10": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-08T05:00:00+08:00",
+      "reason": "expired"
+    },
+    "4adfd3399d18fd41": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-08T03:55:00+07:00",
+      "reason": "expired"
+    },
+    "276e33c3c8c749cf": {
+      "region": "Aceh",
+      "expires": "2026-12-08T03:56:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T20:53:15.408014+00:00",
+  "last_checked_at": "2026-12-07T21:03:17.304518+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T18:02:49.873460+00:00",
@@ -100396,14 +100446,18 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T20:53:06.290828+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-07T21:03:09.366490+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T20:53:15.408014+00:00",
-  "last_collection_at": "2026-12-07T20:53:15.408014+00:00",
+  "last_collection_attempt_at": "2026-12-07T21:03:17.304518+00:00",
+  "last_collection_at": "2026-12-07T21:03:17.304518+00:00",
   "runner_id": "47904593851",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 5,
+  "status_updates": {
+    "03a1954fcaae22c794aa": "berakhir",
+    "599121caf70eb596e43f": "berakhir",
+    "0e69bc0b475eaedd84ef": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
