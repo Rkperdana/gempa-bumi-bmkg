@@ -33982,6 +33982,22 @@
       "published_at": "2026-12-07T08:09:01",
       "modified_at": "2026-12-07T08:09:01",
       "marker_key": "c74a83f24a61c3a60b9e"
+    },
+    "7dc949fe4f651f9c": {
+      "fingerprint": "6c2b7c68ba969153f04c29ccab90053e1ab3700a4cf72eeb75a992f74c2a3b42",
+      "editorial_version": 5,
+      "province_period_key": "67adbe724ece3669e6c5",
+      "expires": "2026-12-07T16:09:00+07:00",
+      "post_id": 15473,
+      "media_id": 11584,
+      "last_wp_digest": "1482afb0aac7214829279e19610300549ce9bd59e8dc9acc54a02b0b93b92d6a",
+      "yoast_meta_digest": "96ccdc67caa653b1f984935be048dbbff3f367bfbb65abdc9e783874bb972058",
+      "status": "publish",
+      "last_payload_digest": "0093414a7b20a5bb0401ba8e6211e549eaedc55c0a37f866bc818a3025436348",
+      "link": "https://dataloka.id/berita/15473/peringatan-dini-cuaca-kepulauan-riau-7-desember-2026-sore/",
+      "published_at": "2026-12-07T08:12:00",
+      "modified_at": "2026-12-07T08:12:00",
+      "marker_key": "67adbe724ece3669e6c5"
     }
   },
   "pending": {
@@ -34050,24 +34066,6 @@
       "issued": "2026-12-07T14:05:00+07:00",
       "effective": "2026-12-07T14:15:00+07:00",
       "expires": "2026-12-07T16:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-07T15:00:00+07:00"
-    },
-    "7dc949fe4f651f9c": {
-      "key": "7dc949fe4f651f9c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-07T14:03:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Utara, Teluk Bintan, Seri Kuala Lobam, Kota Tanjungpinang: Tanjung Pinang Barat, Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Mantang, Kabupaten Natuna: Bunguran Barat, Bunguran Utara, Bunguran Batubi, Kota Batam: Galang.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-07T14:03:00+07:00",
-      "effective": "2026-12-07T14:13:00+07:00",
-      "expires": "2026-12-07T16:09:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -41184,7 +41182,7 @@
     "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
     "Jabodetabek": "2026-12-07T07:52:06.176568+00:00",
     "Kepulauan Bangka Belitung": "2026-12-07T08:02:51.792176+00:00",
-    "Kepulauan Riau": "2026-12-07T07:21:07.263940+00:00",
+    "Kepulauan Riau": "2026-12-07T08:12:05.424043+00:00",
     "Papua Barat Daya": "2026-12-07T03:06:28.942064+00:00"
   },
   "province_days": {
@@ -94793,19 +94791,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "67adbe724ece3669e6c5": {
+      "post_id": 15473,
+      "media_id": 11584,
+      "last_wp_digest": "1482afb0aac7214829279e19610300549ce9bd59e8dc9acc54a02b0b93b92d6a",
+      "yoast_meta_digest": "96ccdc67caa653b1f984935be048dbbff3f367bfbb65abdc9e783874bb972058",
+      "status": "publish",
+      "last_payload_digest": "0093414a7b20a5bb0401ba8e6211e549eaedc55c0a37f866bc818a3025436348",
+      "link": "https://dataloka.id/berita/15473/peringatan-dini-cuaca-kepulauan-riau-7-desember-2026-sore/",
+      "published_at": "2026-12-07T08:12:00",
+      "modified_at": "2026-12-07T08:12:00",
+      "marker_key": "67adbe724ece3669e6c5",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-07",
+      "period": "Sore",
+      "latest_key": "7dc949fe4f651f9c",
+      "entries": [
+        {
+          "key": "7dc949fe4f651f9c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-07T14:03:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Utara, Teluk Bintan, Seri Kuala Lobam, Kota Tanjungpinang: Tanjung Pinang Barat, Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Mantang, Kabupaten Natuna: Bunguran Barat, Bunguran Utara, Bunguran Batubi, Kota Batam: Galang.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-07T14:03:00+07:00",
+          "effective": "2026-12-07T14:13:00+07:00",
+          "expires": "2026-12-07T16:09:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-07T15:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "67adbe724ece3669e6c5": [
+    "e59b26bef64951b53245": [
       {
-        "digest": "1482afb0aac7214829279e19610300549ce9bd59e8dc9acc54a02b0b93b92d6a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Sore (7 Desember 2026)",
+        "digest": "764111eddbe0f163e5c906af1caaade955b5e82112e89653b73d1a9c382a1d68",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Sore (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 7 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 7 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.09 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 7 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 7 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.11 WIB."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -94849,11 +94884,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 461,
+    "created": 462,
     "updated": 687
   },
-  "last_publication_at": "2026-12-07T08:09:06.871815+00:00",
-  "last_publication_post_id": 15469,
+  "last_publication_at": "2026-12-07T08:12:05.424014+00:00",
+  "last_publication_post_id": 15473,
   "last_publish_cycle_at": "2026-12-07T08:09:07.030776+00:00",
   "last_publish_cycle": {
     "processed": 8,
