@@ -33214,6 +33214,22 @@
       "published_at": "2026-12-07T05:13:34",
       "modified_at": "2026-12-07T06:16:12",
       "marker_key": "0f5029728ff54d03f735"
+    },
+    "301804bc93056e8d": {
+      "fingerprint": "40003b9f2e86a7191310578f8ce9bd270d5becc42d0a7f995cc1dc9c25de2b95",
+      "editorial_version": 5,
+      "province_period_key": "45a485d63354279b935b",
+      "expires": "2026-12-07T13:45:00+07:00",
+      "post_id": 15305,
+      "media_id": 11609,
+      "last_wp_digest": "10f8a659cd56108915dd7fcd6b801db15b09c7c0af469e43774613eef471de3f",
+      "yoast_meta_digest": "9b45d24b04c8015074876a96b715b2e740d19efd567d57d26ac1b5778ca00dae",
+      "status": "publish",
+      "last_payload_digest": "e981059fc41a00d388aeec12760a454b210b127da10661fed4770c8c1c3a2fa1",
+      "link": "https://dataloka.id/berita/15305/peringatan-dini-cuaca-kep-bangka-belitung-7-desember-2026-siang/",
+      "published_at": "2026-12-07T05:21:14",
+      "modified_at": "2026-12-07T06:20:13",
+      "marker_key": "45a485d63354279b935b"
     }
   },
   "pending": {
@@ -33228,22 +33244,6 @@
       "issued": "2026-12-07T12:00:00+07:00",
       "effective": "2026-12-07T12:10:00+07:00",
       "expires": "2026-12-07T14:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "301804bc93056e8d": {
-      "key": "301804bc93056e8d",
-      "identifier": "2.49.0.1.360.0.2026.12.07.05.19.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 12:10 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 13:45 WIB.",
-      "region": "Kep. Bangka Belitung",
-      "issued": "2026-12-07T12:00:00+07:00",
-      "effective": "2026-12-07T12:10:00+07:00",
-      "expires": "2026-12-07T13:45:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -40274,7 +40274,7 @@
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T06:14:45.577736+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
-    "Kep. Bangka Belitung": "2026-12-05T08:16:34.368744+00:00",
+    "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
     "Kalimantan Utara": "2026-12-07T06:10:48.823590+00:00",
     "Bengkulu": "2026-12-07T05:40:41.852825+00:00",
     "Sumatera Barat": "2026-12-07T05:15:31.802438+00:00",
@@ -92087,19 +92087,35 @@
     "45a485d63354279b935b": {
       "post_id": 15305,
       "media_id": 11609,
-      "last_wp_digest": "e5f6e349bb827f2790fa45607cfcca3a2761109087b8fb30d7fb2a01d585b6fe",
+      "last_wp_digest": "10f8a659cd56108915dd7fcd6b801db15b09c7c0af469e43774613eef471de3f",
       "yoast_meta_digest": "9b45d24b04c8015074876a96b715b2e740d19efd567d57d26ac1b5778ca00dae",
       "status": "publish",
-      "last_payload_digest": "271ae4fa0fffe834f4cfbe2b90287528890c19219434c9b1d2e504fc1159cb1e",
+      "last_payload_digest": "e981059fc41a00d388aeec12760a454b210b127da10661fed4770c8c1c3a2fa1",
       "link": "https://dataloka.id/berita/15305/peringatan-dini-cuaca-kep-bangka-belitung-7-desember-2026-siang/",
       "published_at": "2026-12-07T05:21:14",
-      "modified_at": "2026-12-07T05:21:14",
+      "modified_at": "2026-12-07T06:20:13",
       "marker_key": "45a485d63354279b935b",
-      "region": "Kepulauan Bangka Belitung",
+      "region": "Kep. Bangka Belitung",
       "day": "2026-12-07",
       "period": "Siang",
-      "latest_key": "783760f2415a1226",
+      "latest_key": "301804bc93056e8d",
       "entries": [
+        {
+          "key": "301804bc93056e8d",
+          "identifier": "2.49.0.1.360.0.2026.12.07.05.19.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 12:10 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 13:45 WIB.",
+          "region": "Kep. Bangka Belitung",
+          "issued": "2026-12-07T12:00:00+07:00",
+          "effective": "2026-12-07T12:10:00+07:00",
+          "expires": "2026-12-07T13:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "783760f2415a1226",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-07T12:00:00+07:00",
@@ -92719,14 +92735,14 @@
     }
   },
   "draft_intents": {
-    "45a485d63354279b935b": [
+    "f488d3e4f28705478d07": [
       {
-        "digest": "10f8a659cd56108915dd7fcd6b801db15b09c7c0af469e43774613eef471de3f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Siang (7 Desember 2026)",
+        "digest": "49da3122bb5c82a28a60eba164f8d6c405ad0a0cc92ca330de149cfccc728593",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Tengah, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 7 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.45 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Tengah 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
         },
         "media_id": 11609
       }
@@ -92760,10 +92776,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 442,
-    "updated": 658
+    "updated": 659
   },
-  "last_publication_at": "2026-12-07T06:16:23.648337+00:00",
-  "last_publication_post_id": 15291,
+  "last_publication_at": "2026-12-07T06:20:17.458153+00:00",
+  "last_publication_post_id": 15305,
   "last_publish_cycle_at": "2026-12-07T06:16:23.550094+00:00",
   "last_publish_cycle": {
     "processed": 9,
