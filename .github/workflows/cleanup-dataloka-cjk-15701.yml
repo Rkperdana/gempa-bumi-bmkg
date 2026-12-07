@@ -1,0 +1,48 @@
+name: Dataloka | Bersihkan Duplikat CJK 15701 (sekali)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/cleanup_dataloka_cjk_duplicate_15701.py'
+      - 'tests/test_cleanup_dataloka_cjk_duplicate_15701.py'
+      - '.github/workflows/cleanup-dataloka-cjk-15701.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dataloka-wp-weather-cleanup-15701
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate exact reversible cleanup
+        run: |
+          python -m py_compile scripts/cleanup_dataloka_cjk_duplicate_15701.py
+          python -m unittest discover -s tests -p test_cleanup_dataloka_cjk_duplicate_15701.py -v
+
+  cleanup-one-post:
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Trash only unchanged CJK duplicate post 15701
+        run: python scripts/cleanup_dataloka_cjk_duplicate_15701.py
