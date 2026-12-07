@@ -35822,27 +35822,25 @@
       "published_at": "2026-12-07T10:09:25",
       "modified_at": "2026-12-07T15:33:49",
       "marker_key": "6ace048040b0c0c9c474"
-    }
-  },
-  "pending": {
+    },
     "a7605c22ade5a650": {
-      "key": "a7605c22ade5a650",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-07T22:27:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Subulussalam: Penanggalan, Sultan Daulat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Trumon, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Babul Rahmah, Leuser, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kota Subulussalam: Simpang Kiri, Rundeng, Longkib.",
-      "region": "Aceh",
-      "issued": "2026-12-07T22:27:00+07:00",
-      "effective": "2026-12-07T22:37:00+07:00",
+      "fingerprint": "7abd963c4f18760e7f7e29de060cc579d7e5b6cee1d6ca5745bf0e47883c6b50",
+      "editorial_version": 5,
+      "province_period_key": "599121caf70eb596e43f",
       "expires": "2026-12-08T01:57:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15615,
+      "media_id": 11587,
+      "last_wp_digest": "d4e919c0c5072ac4623235226aa59b76eaa30da4597d6186b07418e86ecb76d3",
+      "yoast_meta_digest": "b82fa1ced704f77e73f4f6eab1a4539df4d3c91f7fad7669d24c9f7845968356",
+      "status": "publish",
+      "last_payload_digest": "e424ad6a0ca14f2394c6a9406f9a91492c03cc4a2fbda7f5fc2f5bd26cf6f4da",
+      "link": "https://dataloka.id/berita/15615/peringatan-dini-cuaca-aceh-7-desember-2026-malam/",
+      "published_at": "2026-12-07T11:18:52",
+      "modified_at": "2026-12-07T15:42:57",
+      "marker_key": "599121caf70eb596e43f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43123,7 +43121,7 @@
     "Bengkulu": "2026-12-07T11:15:20.527014+00:00",
     "Sumatera Barat": "2026-12-07T12:02:07.597324+00:00",
     "Jawa Timur": "2026-12-07T11:31:57.993056+00:00",
-    "Aceh": "2026-12-07T13:43:19.564045+00:00",
+    "Aceh": "2026-12-07T15:43:04.026796+00:00",
     "Papua": "2026-12-07T14:38:44.951893+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-07T15:03:10.619336+00:00",
@@ -99257,18 +99255,18 @@
     "599121caf70eb596e43f": {
       "post_id": 15615,
       "media_id": 11587,
-      "last_wp_digest": "08fbde991b937987fb7eddbea2b2283704412f9c2e0a4c237357321f5f9a991b",
-      "yoast_meta_digest": "63772b63e69708ba22bc04018361b32901a34861233d61b95624ab4b6e68ffe0",
+      "last_wp_digest": "d4e919c0c5072ac4623235226aa59b76eaa30da4597d6186b07418e86ecb76d3",
+      "yoast_meta_digest": "b82fa1ced704f77e73f4f6eab1a4539df4d3c91f7fad7669d24c9f7845968356",
       "status": "publish",
-      "last_payload_digest": "840923eaf24f89af508eaae370ae30ed243e70b8de1a3cdaf21efc74a66ee417",
+      "last_payload_digest": "e424ad6a0ca14f2394c6a9406f9a91492c03cc4a2fbda7f5fc2f5bd26cf6f4da",
       "link": "https://dataloka.id/berita/15615/peringatan-dini-cuaca-aceh-7-desember-2026-malam/",
       "published_at": "2026-12-07T11:18:52",
-      "modified_at": "2026-12-07T13:43:11",
+      "modified_at": "2026-12-07T15:42:57",
       "marker_key": "599121caf70eb596e43f",
       "region": "Aceh",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "809fd15ca8dbb481",
+      "latest_key": "a7605c22ade5a650",
       "entries": [
         {
           "key": "441e4b3ff2a6d143",
@@ -99300,6 +99298,23 @@
           "issued": "2026-12-07T20:00:00+07:00",
           "effective": "2026-12-07T20:10:00+07:00",
           "expires": "2026-12-07T21:32:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "a7605c22ade5a650",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-07T22:27:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Aceh",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Subulussalam: Penanggalan, Sultan Daulat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Trumon, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Babul Rahmah, Leuser, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kota Subulussalam: Simpang Kiri, Rundeng, Longkib.",
+          "region": "Aceh",
+          "issued": "2026-12-07T22:27:00+07:00",
+          "effective": "2026-12-07T22:37:00+07:00",
+          "expires": "2026-12-08T01:57:00+07:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -99646,16 +99661,16 @@
     }
   },
   "draft_intents": {
-    "599121caf70eb596e43f": [
+    "9396851ab7d1a9ff9739": [
       {
-        "digest": "d4e919c0c5072ac4623235226aa59b76eaa30da4597d6186b07418e86ecb76d3",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Malam (7 Desember 2026)",
+        "digest": "263a620131af7f53b83e5774290f861de370276403f8e3f3478249d81824e0b9",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Barat, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.57 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.30 WIB."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -99698,13 +99713,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
-    "updated": 759
+    "updated": 760
   },
-  "last_publication_at": "2026-12-07T15:34:01.462179+00:00",
-  "last_publication_post_id": 15564,
-  "last_publish_cycle_at": "2026-12-07T15:34:01.337694+00:00",
+  "last_publication_at": "2026-12-07T15:43:04.026762+00:00",
+  "last_publication_post_id": 15615,
+  "last_publish_cycle_at": "2026-12-07T15:43:04.208079+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
