@@ -42298,11 +42298,16 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-07T18:30:00+08:00",
       "reason": "expired"
+    },
+    "e1dd8c3104fb4e61": {
+      "region": "Banten",
+      "expires": "2026-12-07T18:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207002_alert.xml"
@@ -97697,8 +97702,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T11:00:25.513064+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-07T11:10:21.064743+00:00",
+  "website_active_count": 22,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207004_alert.xml",
@@ -97726,14 +97731,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T11:00:51.240311+00:00",
-  "last_collection_at": "2026-12-07T11:00:51.240311+00:00",
+  "last_collection_attempt_at": "2026-12-07T11:10:46.415597+00:00",
+  "last_collection_at": "2026-12-07T11:10:46.415597+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 23,
+  "active_province_count": 22,
   "status_updates": {
     "264354c00f5eef3df093": "berakhir",
     "bd9f006f0756a4cbd249": "berakhir",
@@ -97765,7 +97769,9 @@
     "a3a58552a253ea4b8b08": "berakhir",
     "dc75cbd184fa9dd14e31": "berakhir",
     "650318949301f685562b": "berakhir",
-    "03a1954fcaae22c794aa": "berakhir"
+    "03a1954fcaae22c794aa": "berakhir",
+    "9da53bc425e1c49f1890": "berakhir",
+    "c57156c5fefe07307078": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
