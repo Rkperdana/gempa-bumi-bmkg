@@ -36048,7 +36048,25 @@
       "marker_key": "0e69bc0b475eaedd84ef"
     }
   },
-  "pending": {},
+  "pending": {
+    "c7c996d916cb000e": {
+      "key": "c7c996d916cb000e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-08T02:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Konawe Utara: Molawe, Lasolo Kepulauan. Potensi perluasan wilayah: Kabupaten Kolaka: Wundulako, Kolaka, Wolo, Latambaga, Samaturu, Iwoimendaa, Kabupaten Konawe: Kapoiala, Kabupaten Buton: Lasalimu, Kabupaten Kolaka Utara: Lasusua, Pakue, Batu Putih, Rante Angin, Kodeoha, Ngapa, Wawo, Lambai, Watunohu, Pakue Tengah, Pakue Utara, Porehu, Katoi, Tiwu, Tolala, Kabupaten Konawe Utara: Langgikima, Lasolo, Lembo, Sawa, Oheo, Andowia, Motui, Wawolesea, Landawe, Kabupaten Buton Utara: Kambowa.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-08T02:00:00+08:00",
+      "effective": "2026-12-08T02:30:00+08:00",
+      "expires": "2026-12-08T05:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43366,12 +43384,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-08T01:00:00+07:00",
       "reason": "expired"
+    },
+    "d0a4f3b968ba02ce": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-08T01:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207005_alert.xml"
-  ],
-  "last_checked_at": "2026-12-07T18:12:04.367766+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-07T18:32:05.388664+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T18:02:49.873460+00:00",
@@ -100157,16 +100178,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T18:21:53.536235+00:00",
+  "website_checked_at": "2026-12-07T18:31:52.951439+00:00",
   "website_active_count": 10,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207005_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T18:22:06.404234+00:00",
-  "last_collection_at": "2026-12-07T18:22:06.404234+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T18:32:05.388664+00:00",
+  "last_collection_at": "2026-12-07T18:32:05.388664+00:00",
   "runner_id": "47848818253",
   "active_province_count": 10,
-  "status_updates": {},
+  "status_updates": {
+    "c57156c5fefe07307078": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
