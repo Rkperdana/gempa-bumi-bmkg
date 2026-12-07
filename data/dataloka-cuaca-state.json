@@ -36254,6 +36254,22 @@
       "published_at": "2026-12-07T11:24:54",
       "modified_at": "2026-12-07T21:33:47",
       "marker_key": "0e69bc0b475eaedd84ef"
+    },
+    "41c2230a0c434a06": {
+      "fingerprint": "05826026255f87dd3c82cf6aa3fec3c35749b022d3c44da5c48b47cc5a786c65",
+      "editorial_version": 5,
+      "province_period_key": "5479fbb471bdc39df9ce",
+      "expires": "2026-12-08T06:30:00+08:00",
+      "post_id": 15953,
+      "media_id": 11609,
+      "last_wp_digest": "1ebf9dddf1dee6e7cebe9392b0aa014b68417ed9f7e62988fd97ba33ff210c3f",
+      "yoast_meta_digest": "7347b8f6e23bf40e5546f3dfa11db4b48010e30dc3546e7e7e21507c5069fc9d",
+      "status": "publish",
+      "last_payload_digest": "97e0fb652ec00e555053e37e354046190ba57b7bcae070ce710b16f1fcca2a58",
+      "link": "https://dataloka.id/berita/15953/peringatan-dini-cuaca-kalimantan-selatan-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T22:04:30",
+      "modified_at": "2026-12-07T22:04:30",
+      "marker_key": "5479fbb471bdc39df9ce"
     }
   },
   "pending": {
@@ -36305,24 +36321,6 @@
       "issued": "2026-12-08T04:30:00+08:00",
       "effective": "2026-12-08T05:00:00+08:00",
       "expires": "2026-12-08T08:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-08T06:00:00+08:00"
-    },
-    "41c2230a0c434a06": {
-      "key": "41c2230a0c434a06",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-08T04:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotabaru: Pulausebuku, Pulaulaut Utara, Kelumpang Utara, Kelumpang Hilir, Kabupaten Tabalong: Muara Uya, Jaro. Potensi perluasan wilayah: Kabupaten Kotabaru: Pulaulaut Timur, Kelumpang Selatan, Kelumpang Hulu, Kelumpang Tengah, Pulaulaut Tengah, Kabupaten Tabalong: Haruai, Upau, Kabupaten Tanah Bumbu: Simpang Empat.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-08T04:20:00+08:00",
-      "effective": "2026-12-08T04:30:00+08:00",
-      "expires": "2026-12-08T06:30:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -43730,7 +43728,7 @@
     "Kalimantan Tengah": "2026-12-07T20:44:24.905576+00:00",
     "Sulawesi Utara": "2026-12-07T10:04:04.163848+00:00",
     "Jawa Tengah": "2026-12-07T21:24:08.168496+00:00",
-    "Kalimantan Selatan": "2026-12-07T20:33:52.229644+00:00",
+    "Kalimantan Selatan": "2026-12-07T22:04:36.834687+00:00",
     "DI Yogyakarta": "2026-12-07T17:22:57.895143+00:00",
     "Sumatera Selatan": "2026-12-07T15:33:31.582680+00:00",
     "Gorontalo": "2026-12-07T21:23:47.376689+00:00",
@@ -100714,19 +100712,56 @@
       ],
       "editorial_version": 5,
       "expiry_noted": "berakhir"
+    },
+    "5479fbb471bdc39df9ce": {
+      "post_id": 15953,
+      "media_id": 11609,
+      "last_wp_digest": "1ebf9dddf1dee6e7cebe9392b0aa014b68417ed9f7e62988fd97ba33ff210c3f",
+      "yoast_meta_digest": "7347b8f6e23bf40e5546f3dfa11db4b48010e30dc3546e7e7e21507c5069fc9d",
+      "status": "publish",
+      "last_payload_digest": "97e0fb652ec00e555053e37e354046190ba57b7bcae070ce710b16f1fcca2a58",
+      "link": "https://dataloka.id/berita/15953/peringatan-dini-cuaca-kalimantan-selatan-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T22:04:30",
+      "modified_at": "2026-12-07T22:04:30",
+      "marker_key": "5479fbb471bdc39df9ce",
+      "region": "Kalimantan Selatan",
+      "day": "2026-12-08",
+      "period": "Pagi",
+      "latest_key": "41c2230a0c434a06",
+      "entries": [
+        {
+          "key": "41c2230a0c434a06",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-08T04:20:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotabaru: Pulausebuku, Pulaulaut Utara, Kelumpang Utara, Kelumpang Hilir, Kabupaten Tabalong: Muara Uya, Jaro. Potensi perluasan wilayah: Kabupaten Kotabaru: Pulaulaut Timur, Kelumpang Selatan, Kelumpang Hulu, Kelumpang Tengah, Pulaulaut Tengah, Kabupaten Tabalong: Haruai, Upau, Kabupaten Tanah Bumbu: Simpang Empat.",
+          "region": "Kalimantan Selatan",
+          "issued": "2026-12-08T04:20:00+08:00",
+          "effective": "2026-12-08T04:30:00+08:00",
+          "expires": "2026-12-08T06:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-08T06:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5479fbb471bdc39df9ce": [
+    "2ce1fedc730951d9c65f": [
       {
-        "digest": "1ebf9dddf1dee6e7cebe9392b0aa014b68417ed9f7e62988fd97ba33ff210c3f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Selatan, Pagi (8 Desember 2026)",
+        "digest": "71e839ae45d4862845fe6795e0c40882657f175b6c34592465648a3b8e34ed33",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Pagi (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Selatan 8 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Selatan 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 06.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 8 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 06.35 WITA."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -100742,11 +100777,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 505,
+    "created": 506,
     "updated": 786
   },
-  "last_publication_at": "2026-12-07T21:33:53.438972+00:00",
-  "last_publication_post_id": 15617,
+  "last_publication_at": "2026-12-07T22:04:36.834661+00:00",
+  "last_publication_post_id": 15953,
   "last_publish_cycle_at": "2026-12-07T21:53:27.786357+00:00",
   "last_publish_cycle": {
     "processed": 0,
