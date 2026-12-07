@@ -34512,7 +34512,25 @@
       "marker_key": "e59b26bef64951b53245"
     }
   },
-  "pending": {},
+  "pending": {
+    "5d60d100e8f3ad98": {
+      "key": "5d60d100e8f3ad98",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-07T16:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Tulung Selapan, Air Sugihan, Cengal, Kabupaten Lahat: Tanjungsakti Pumu, Kabupaten Musi Rawas: Muara Lakitan, Kabupaten Musi Banyuasin: Batang Hari Leko, Babat Toman, Bayung Lencir, Lawang Wetan, Kabupaten Banyuasin: Rambutan, Muara Padang, Talang Kelapa, Rantau Bayur, Air Salek, Air Kumbang, Kabupaten Ogan Komering Ulu Selatan: Muara Dua Kisam, Kisam Tinggi, Kabupaten Empat Lawang: Pendopo, Kabupaten Musi Rawas Utara: Rawas Ilir, Kota Palembang: Ilir Barat I, Gandus, Alang-Alang Lebar, Kota Pagar Alam: Dempo Selatan. Potensi perluasan wilayah: Kabupaten Ogan Komering Ulu: Ulu Ogan, Lengkiti, Muara Jaya, Kabupaten Ogan Komering Ilir: Pampangan, Jejawi, Pangkalan Lampam, Kabupaten Muara Enim: Rambang Dangku, Gelumbang, Semende Darat Laut, Semende Darat Tengah, Semende Darat Ulu, Sungai Rotan, Lembak, Muara Belida, Belida Darat, Kabupaten Lahat: Jarai, Kota Agung, Tanjung Sakti Pumi, Muarapayang, Kabupaten Musi Rawas: Muara Kelingi, Megang Sakti, Bts. Ulu, Kabupaten Musi Banyuasin: Sekayu, Lais, Sungai Keruh, Sanga Desa, Sungai Lilin, Keluang, Plakat Tinggi, Lalan, Tungkal Jaya, Babat Supat, Kabupaten Banyuasin: Banyuasin I, Banyuasin Ii, Banyuasin Iii, Pulau Rimau, Betung, Muara Telang, Makarti Jaya, Tanjung Lago, Muara Sugihan, Tungkal Ilir, Suak Tapeh, Sembawa, Sumber Marga Telang, Kabupaten Ogan Komering Ulu Selatan: Pulau Beringin, Banding Agung, Buay Sandang Aji, Buay Runjung, Mekakau Ilir, Kisam Ilir, Runjung Agung, Sungai Are, Sindang Danau, Tiga Dihaji, Kabupaten Ogan Ilir: Pemulutan, Indralaya Utara, Pemulutan Selatan, Pemulutan Barat, Kabupaten Empat Lawang: Muara Pinang, Ulu Musi, Lintang Kanan, Talang Padang, Pasemah Air Keruh, Sikap Dalam, Pendopo Barat, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Karang Dapo, Kota Palembang: Ilir Barat Ii, Seberang Ulu I, Seberang Ulu Ii, Ilir Timur I, Ilir Timur Ii, Sukarami, Sako, Kemuning, Kalidoni, Bukit Kecil, Kertapati, Plaju, Sematang Borang, Kota Pagar Alam: Pagar Alam Utara, Pagar Alam Selatan, Dempo Utara, Dempo Tengah, Kota Prabumulih: Prabumulih Barat, Prabumulih Timur, Cambai, Prabumulih Utara, Prabumulih Selatan.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-07T16:00:00+07:00",
+      "effective": "2026-12-07T16:30:00+07:00",
+      "expires": "2026-12-07T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41544,6 +41562,11 @@
     "6197aedcbfe980be": {
       "region": "Sulawesi Selatan",
       "expires": "2026-12-07T17:00:00+08:00",
+      "reason": "expired"
+    },
+    "6d806f4f67181965": {
+      "region": "Lampung",
+      "expires": "2026-12-07T16:30:00+07:00",
       "reason": "expired"
     }
   },
@@ -96013,8 +96036,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T09:20:12.382471+00:00",
-  "website_active_count": 27,
+  "website_checked_at": "2026-12-07T09:30:12.980716+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
@@ -96032,10 +96055,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T09:20:44.413110+00:00",
-  "last_collection_at": "2026-12-07T09:20:44.413110+00:00",
+  "last_collection_attempt_at": "2026-12-07T09:30:41.232962+00:00",
+  "last_collection_at": "2026-12-07T09:30:41.232962+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 27,
+  "active_province_count": 25,
   "status_updates": {
     "747d1bc19953ef1e15c5": "berakhir",
     "dc75cbd184fa9dd14e31": "berakhir",
@@ -96058,7 +96081,11 @@
     "b40d9233eb801f30493f": "berakhir",
     "67adbe724ece3669e6c5": "berakhir",
     "b1461fd019dff1e6315e": "berakhir",
-    "e59b26bef64951b53245": "berakhir"
+    "e59b26bef64951b53245": "berakhir",
+    "1984a77e15ec34cec8f1": "berakhir",
+    "7897e451a0522d5c0128": "berakhir",
+    "186a9f27acee6fdcbbcc": "berakhir",
+    "572867d3dafe5132d006": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
