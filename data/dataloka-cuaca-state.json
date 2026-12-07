@@ -35566,26 +35566,25 @@
       "published_at": "2026-12-07T11:24:54",
       "modified_at": "2026-12-07T14:03:41",
       "marker_key": "0e69bc0b475eaedd84ef"
-    }
-  },
-  "pending": {
+    },
     "89982ab868b05492": {
-      "key": "89982ab868b05492",
-      "identifier": "2.49.0.1.360.0.2026.12.07.12.73.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 20:15 WITA di sebagian wilayah Sulawesi Selatan, khususnya di MALILI, WASUPONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:15 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-07T19:45:00+08:00",
-      "effective": "2026-12-07T20:15:00+08:00",
+      "fingerprint": "3a80f6525c8faabf47a7738594949b653e7fa8078df7bed517b8ed033893fe2f",
+      "editorial_version": 5,
+      "province_period_key": "6ace048040b0c0c9c474",
       "expires": "2026-12-07T22:15:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 15564,
+      "media_id": 11578,
+      "last_wp_digest": "df0e61557c77e0f564cec12c75f2e530eac9750dac86efb60eb21464c11279e8",
+      "yoast_meta_digest": "7937de3fe7693b904bc86cd4f24a295c30546beafdd00711f9edde9105cdd5da",
+      "status": "publish",
+      "last_payload_digest": "ae50b4687f962c505d0bec26d2d850de03728090526445a40f5978482d557c51",
+      "link": "https://dataloka.id/berita/15564/peringatan-dini-cuaca-sulawesi-selatan-7-desember-2026-malam/",
+      "published_at": "2026-12-07T10:09:25",
+      "modified_at": "2026-12-07T14:13:01",
+      "marker_key": "6ace048040b0c0c9c474"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42842,7 +42841,7 @@
     "Kalimantan Timur": "2026-12-07T10:05:52.659897+00:00",
     "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
     "Lampung": "2026-12-07T11:04:23.573896+00:00",
-    "Sulawesi Selatan": "2026-12-07T12:21:18.903039+00:00",
+    "Sulawesi Selatan": "2026-12-07T14:13:05.076759+00:00",
     "Jakarta": "2026-12-07T06:40:40.911198+00:00",
     "Banten": "2026-12-07T08:33:23.138462+00:00",
     "Jawa Barat": "2026-12-07T11:17:13.749308+00:00",
@@ -97945,18 +97944,18 @@
     "6ace048040b0c0c9c474": {
       "post_id": 15564,
       "media_id": 11578,
-      "last_wp_digest": "f48685cf339d042b00aa033cd28e224fe994eaceac8963a7f28ba018ea9d4ad1",
+      "last_wp_digest": "df0e61557c77e0f564cec12c75f2e530eac9750dac86efb60eb21464c11279e8",
       "yoast_meta_digest": "7937de3fe7693b904bc86cd4f24a295c30546beafdd00711f9edde9105cdd5da",
       "status": "publish",
-      "last_payload_digest": "399ee65ca59a7755fb61f5d75601d130dd29811046217109003e63d3f6305bd6",
+      "last_payload_digest": "ae50b4687f962c505d0bec26d2d850de03728090526445a40f5978482d557c51",
       "link": "https://dataloka.id/berita/15564/peringatan-dini-cuaca-sulawesi-selatan-7-desember-2026-malam/",
       "published_at": "2026-12-07T10:09:25",
-      "modified_at": "2026-12-07T12:21:14",
+      "modified_at": "2026-12-07T14:13:01",
       "marker_key": "6ace048040b0c0c9c474",
       "region": "Sulawesi Selatan",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "cf6f4f666594844b",
+      "latest_key": "89982ab868b05492",
       "entries": [
         {
           "key": "f4a17d8ea2bdc55b",
@@ -97975,6 +97974,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-07T18:00:00+08:00"
+        },
+        {
+          "key": "89982ab868b05492",
+          "identifier": "2.49.0.1.360.0.2026.12.07.12.73.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 20:15 WITA di sebagian wilayah Sulawesi Selatan, khususnya di MALILI, WASUPONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:15 WITA.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-07T19:45:00+08:00",
+          "effective": "2026-12-07T20:15:00+08:00",
+          "expires": "2026-12-07T22:15:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "cf6f4f666594844b",
@@ -99027,20 +99042,7 @@
       "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "6ace048040b0c0c9c474": [
-      {
-        "digest": "df0e61557c77e0f564cec12c75f2e530eac9750dac86efb60eb21464c11279e8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (7 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.15 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-07T14:12:10.382150+00:00",
   "website_active_count": 13,
   "source_errors": [
@@ -99059,8 +99061,6 @@
   "runner_id": "47826091226",
   "active_province_count": 14,
   "status_updates": {
-    "8fc7708bde9c3f9fbf68": "berakhir",
-    "7faba5b206b0263a7e88": "berakhir",
     "96e44e9dbbbd65c52e63": "berakhir",
     "67adbe724ece3669e6c5": "berakhir",
     "b033c2750de7f1a5816a": "berakhir",
@@ -99098,13 +99098,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 503,
-    "updated": 745
+    "updated": 746
   },
-  "last_publication_at": "2026-12-07T14:03:48.355358+00:00",
-  "last_publication_post_id": 15617,
-  "last_publish_cycle_at": "2026-12-07T14:03:48.237454+00:00",
+  "last_publication_at": "2026-12-07T14:13:05.076732+00:00",
+  "last_publication_post_id": 15564,
+  "last_publish_cycle_at": "2026-12-07T14:13:05.269380+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   }
