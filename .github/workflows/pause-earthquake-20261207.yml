@@ -1,0 +1,38 @@
+name: Pause earthquake workflows only (2026-12-07)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pause-earthquake-20261207.yml'
+
+permissions:
+  actions: write
+
+jobs:
+  pause:
+    if: github.event.head_commit.message == 'Pause earthquake and Pirsadata ingest workflows'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Disable only earthquake and Pirsadata ingestion
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY/actions"
+          for workflow in dataloka-wp-gempa.yml update-bmkg.yml schedule-bmkg.yml publish-lensadata.yml; do
+            gh api --method PUT "$repo/workflows/$workflow/disable"
+            gh api "$repo/workflows/$workflow" --jq '[.path,.state]|@tsv'
+          done
+          for workflow in dataloka-wp-gempa.yml update-bmkg.yml schedule-bmkg.yml publish-lensadata.yml; do
+            ids=$(gh api --paginate "$repo/workflows/$workflow/runs?per_page=50" --jq '.workflow_runs[] | select(.status=="in_progress" or .status=="queued" or .status=="pending" or .status=="waiting" or .status=="requested") | .id')
+            for id in $ids; do
+              if [ "$(gh api "$repo/runs/$id" --jq .status)" = completed ]; then continue; fi
+              echo "Cancel $workflow run $id"
+              if ! gh api --method POST "$repo/runs/$id/cancel"; then
+                if [ "$(gh api "$repo/runs/$id" --jq .status)" != completed ]; then exit 1; fi
+              fi
+            done
+          done
