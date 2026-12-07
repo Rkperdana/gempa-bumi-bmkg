@@ -309,6 +309,14 @@ def province_day_key(entry):
 
 def canonical_province(entry):
     province = " ".join(html.unescape(str(entry["region"])).split()).casefold()
+    # BMKG publishes the same Jabodetabek bulletin through two surfaces:
+    # CAP labels CJK alerts as Jakarta, while the official nowcasting page
+    # labels the region Jabodetabek. Keep one canonical period ledger so a
+    # CAP recovery updates the existing article instead of queueing a second
+    # Jakarta article.
+    if (province in ("jakarta", "dki jakarta", "dki", "d.k.i. jakarta")
+            and re.search(r"/CJK[0-9]+_alert\.xml$", str(entry.get("url", "")))):
+        return "jabodetabek"
     aliases = {
         "kep riau": "kepulauan riau", "kep. riau": "kepulauan riau",
         "dki": "jakarta", "d.k.i. jakarta": "jakarta",
@@ -378,11 +386,9 @@ def province_period_key(entry):
 
 def display_region(entry):
     """BMKG's CJK feed covers Jabodetabek, including areas outside Jakarta."""
-    region = entry["region"]
-    if (region.strip().casefold() in ("jakarta", "dki jakarta")
-            and re.search(r"/CJK[0-9]+_alert\.xml$", entry["url"])):
+    if canonical_province(entry) == "jabodetabek":
         return "Jabodetabek"
-    return region
+    return entry["region"]
 
 
 def article(entries, marker_key=None):

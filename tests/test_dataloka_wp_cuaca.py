@@ -321,7 +321,11 @@ class WeatherTests(unittest.TestCase):
         self.assertIn("di Jabodetabek,", payload["title"])
         self.assertIn("di luar DKI Jakarta", payload["content"])
         self.assertIn("BOGOR SELATAN", payload["content"])
-        self.assertEqual(payload["slug"], "peringatan-dini-cuaca-jakarta-2026-11-22-pagi")
+        self.assertEqual(payload["slug"], "peringatan-dini-cuaca-jabodetabek-2026-11-22-pagi")
+        self.assertEqual(pub.canonical_province(entry), "jabodetabek")
+        self.assertEqual(pub.province_period_key(entry), pub.province_period_key(
+            dict(entry, region="Jabodetabek",
+                 url="https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31")))
         self.assertEqual(pub.province_period_key(entry), pub.province_period_key(
             dict(entry, region="DKI Jakarta")))
         self.assertEqual(pub.province_day_key(entry), pub.province_day_key(
