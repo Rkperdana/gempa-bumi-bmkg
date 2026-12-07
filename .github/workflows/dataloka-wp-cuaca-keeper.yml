@@ -51,6 +51,11 @@ jobs:
           for script in scripts/save-cuaca-state.sh scripts/run-cuaca-cycle.sh scripts/dataloka-cuaca-keeper.sh; do bash -n "$script" || exit 1; done
       - name: Run isolated weather tests
         run: python -m unittest discover -s tests -p 'test_dataloka_wp_cuaca*.py' -v
+      - name: Restore separate Jakarta article and ledger once
+        run: |
+          python -m unittest discover -s tests -p 'test_restore_dataloka_jakarta_15701.py' -v
+          python scripts/restore_dataloka_jakarta_15701.py
+          bash scripts/save-cuaca-state.sh
       - name: Check BMKG and WordPress every 10 minutes
         id: weather
         run: bash scripts/dataloka-cuaca-keeper.sh 30 600
