@@ -35582,25 +35582,25 @@
       "published_at": "2026-12-07T10:09:25",
       "modified_at": "2026-12-07T14:13:01",
       "marker_key": "6ace048040b0c0c9c474"
+    },
+    "1ed956e48e577ba0": {
+      "fingerprint": "369495a3a309d30b42d0cc93703089a55c35789296eef122e924f0b3d32ab4c2",
+      "editorial_version": 5,
+      "province_period_key": "5858ec66498014fd115c",
+      "expires": "2026-12-07T22:35:00+07:00",
+      "post_id": 15701,
+      "media_id": 11578,
+      "last_wp_digest": "42df7af958a2e6c2b75673f99e1e917de8c3f04728bc19a7588140797639e699",
+      "yoast_meta_digest": "956699b0853887f48681624004dc37259d697c695081907acc44738ec5799426",
+      "status": "publish",
+      "last_payload_digest": "03f9d8ee963e83907c03bfc0bab73798af0cff6ff2c93f46947b5cdbb1eda76c",
+      "link": "https://dataloka.id/berita/15701/peringatan-dini-cuaca-jakarta-7-desember-2026-malam/",
+      "published_at": "2026-12-07T14:23:25",
+      "modified_at": "2026-12-07T14:23:25",
+      "marker_key": "5858ec66498014fd115c"
     }
   },
   "pending": {
-    "1ed956e48e577ba0": {
-      "key": "1ed956e48e577ba0",
-      "identifier": "2.49.0.1.360.0.2026.12.07.13.31.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 20:35 WIB di sebagian wilayah Jakarta, khususnya di CENGKARENG, KALIDERES, KOSAMBI, PENJARINGAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:35 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-07T20:25:00+07:00",
-      "effective": "2026-12-07T20:35:00+07:00",
-      "expires": "2026-12-07T22:35:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "44877b13df45eacd": {
       "key": "44877b13df45eacd",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-07T21:45:00+08:00",
@@ -42880,7 +42880,7 @@
     "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
     "Lampung": "2026-12-07T11:04:23.573896+00:00",
     "Sulawesi Selatan": "2026-12-07T14:13:05.076759+00:00",
-    "Jakarta": "2026-12-07T06:40:40.911198+00:00",
+    "Jakarta": "2026-12-07T14:23:30.024121+00:00",
     "Banten": "2026-12-07T08:33:23.138462+00:00",
     "Jawa Barat": "2026-12-07T11:17:13.749308+00:00",
     "Maluku Utara": "2026-12-07T12:10:50.164630+00:00",
@@ -99078,17 +99078,52 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5858ec66498014fd115c": {
+      "post_id": 15701,
+      "media_id": 11578,
+      "last_wp_digest": "42df7af958a2e6c2b75673f99e1e917de8c3f04728bc19a7588140797639e699",
+      "yoast_meta_digest": "956699b0853887f48681624004dc37259d697c695081907acc44738ec5799426",
+      "status": "publish",
+      "last_payload_digest": "03f9d8ee963e83907c03bfc0bab73798af0cff6ff2c93f46947b5cdbb1eda76c",
+      "link": "https://dataloka.id/berita/15701/peringatan-dini-cuaca-jakarta-7-desember-2026-malam/",
+      "published_at": "2026-12-07T14:23:25",
+      "modified_at": "2026-12-07T14:23:25",
+      "marker_key": "5858ec66498014fd115c",
+      "region": "Jakarta",
+      "day": "2026-12-07",
+      "period": "Malam",
+      "latest_key": "1ed956e48e577ba0",
+      "entries": [
+        {
+          "key": "1ed956e48e577ba0",
+          "identifier": "2.49.0.1.360.0.2026.12.07.13.31.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 20:35 WIB di sebagian wilayah Jakarta, khususnya di CENGKARENG, KALIDERES, KOSAMBI, PENJARINGAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:35 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-07T20:25:00+07:00",
+          "effective": "2026-12-07T20:35:00+07:00",
+          "expires": "2026-12-07T22:35:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5858ec66498014fd115c": [
+    "6ace048040b0c0c9c474": [
       {
-        "digest": "42df7af958a2e6c2b75673f99e1e917de8c3f04728bc19a7588140797639e699",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Malam (7 Desember 2026)",
+        "digest": "3352941db3f9e40f60d791c85dfd92bf864bd47f9d885ac6e8c69955128bf544",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 7 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.35 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 00.15 WITA."
         },
         "media_id": 11578
       }
@@ -99146,11 +99181,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 503,
+    "created": 504,
     "updated": 746
   },
-  "last_publication_at": "2026-12-07T14:13:05.076732+00:00",
-  "last_publication_post_id": 15564,
+  "last_publication_at": "2026-12-07T14:23:30.024097+00:00",
+  "last_publication_post_id": 15701,
   "last_publish_cycle_at": "2026-12-07T14:13:05.269380+00:00",
   "last_publish_cycle": {
     "processed": 1,
