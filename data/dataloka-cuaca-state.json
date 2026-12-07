@@ -36016,7 +36016,24 @@
       "marker_key": "599121caf70eb596e43f"
     }
   },
-  "pending": {},
+  "pending": {
+    "0151909caf542c63": {
+      "key": "0151909caf542c63",
+      "identifier": "2.49.0.1.360.0.2026.12.07.17.12.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 21:00 WIB di sebagian wilayah Sumatera Utara, khususnya di BATANG SERANGAN, BESITANG, DOLOK PANRIBUAN, DOLOK PARDAMEAN, HARANGGAOL HORISON, JORLANG HATARAN, MEREK, NATAL, PAGINDAR, PAMATANG SILIMA HUTA, PANEI, PANOMBEIAN PANE, PEMATANG SIDAMANIK, PURBA, RAYA, RAYA KAHEAN, SEI LEPAN, SIANTAR SITALASARI, SIDAMANIK, SILIMAKUTA, SORKAM, SORKAM BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 01:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-07T20:30:00+07:00",
+      "effective": "2026-12-07T21:00:00+07:00",
+      "expires": "2026-12-08T01:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43332,7 +43349,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T17:42:13.231620+00:00",
+  "last_checked_at": "2026-12-07T17:52:10.822413+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -100080,15 +100097,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T17:41:59.680795+00:00",
-  "website_active_count": 11,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261207007_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T17:42:13.231620+00:00",
-  "last_collection_at": "2026-12-07T17:42:13.231620+00:00",
+  "website_checked_at": "2026-12-07T17:51:58.264056+00:00",
+  "website_active_count": 10,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T17:52:10.822413+00:00",
+  "last_collection_at": "2026-12-07T17:52:10.822413+00:00",
   "runner_id": "47848818253",
   "active_province_count": 11,
   "status_updates": {
