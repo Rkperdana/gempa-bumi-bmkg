@@ -32702,26 +32702,25 @@
       "published_at": "2026-12-07T05:11:36",
       "modified_at": "2026-12-07T05:11:36",
       "marker_key": "1984a77e15ec34cec8f1"
+    },
+    "653cf8b7af832cac": {
+      "fingerprint": "2e0ac71acb15afaf6d4b685ae8897eae9ff89dbb2965452fbc9c8cea5e34c5af",
+      "editorial_version": 5,
+      "province_period_key": "bcd36aac8183c127d3e5",
+      "expires": "2026-12-07T13:00:00+07:00",
+      "post_id": 15289,
+      "media_id": 11587,
+      "last_wp_digest": "2c6eb6454f7159ecca7ace6330df576fd28249f573edee0f609d900678339bac",
+      "yoast_meta_digest": "11296444a9a56fc37a35a121f805d47863077b58a14b57bb049e0fb8a13e382f",
+      "status": "publish",
+      "last_payload_digest": "20bfc61c0dad4ef0fb5119ba7f07a9549eafc1a109adfcb6d87c357ae57e2c34",
+      "link": "https://dataloka.id/berita/15289/peringatan-dini-cuaca-jakarta-7-desember-2026-siang/",
+      "published_at": "2026-12-07T05:12:48",
+      "modified_at": "2026-12-07T05:12:48",
+      "marker_key": "bcd36aac8183c127d3e5"
     }
   },
   "pending": {
-    "653cf8b7af832cac": {
-      "key": "653cf8b7af832cac",
-      "identifier": "2.49.0.1.360.0.2026.12.07.04.31.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 10:40 WIB di sebagian wilayah Jakarta, khususnya di BOJONGMANGU, CIAMPEA, CIBARUSAH, CIBUNGBULANG, CIOMAS, CIPAYUNG, CISARUA, CISEENG, DRAMAGA, KEMANG, KEPULAUAN SERIBU UTARA, MEGAMENDUNG, PANCORAN MAS, RANCA BUNGUR, RUMPIN, TAMANSARI, TENJOLAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 13:00 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-07T10:30:00+07:00",
-      "effective": "2026-12-07T10:40:00+07:00",
-      "expires": "2026-12-07T13:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-07T12:00:00+07:00"
-    },
     "5f84023fa53de6d5": {
       "key": "5f84023fa53de6d5",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-07T13:50:00+09:00",
@@ -39840,7 +39839,7 @@
     "Sulawesi Barat": "2026-12-06T10:02:49.347757+00:00",
     "Lampung": "2026-12-07T04:40:49.145575+00:00",
     "Sulawesi Selatan": "2026-12-06T10:04:21.582040+00:00",
-    "Jakarta": "2026-12-07T04:10:49.286810+00:00",
+    "Jakarta": "2026-12-07T05:12:53.477051+00:00",
     "Banten": "2026-12-07T04:40:10.415975+00:00",
     "Jawa Barat": "2026-12-07T05:00:51.806266+00:00",
     "Maluku Utara": "2026-12-07T04:10:29.748119+00:00",
@@ -91245,19 +91244,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "bcd36aac8183c127d3e5": {
+      "post_id": 15289,
+      "media_id": 11587,
+      "last_wp_digest": "2c6eb6454f7159ecca7ace6330df576fd28249f573edee0f609d900678339bac",
+      "yoast_meta_digest": "11296444a9a56fc37a35a121f805d47863077b58a14b57bb049e0fb8a13e382f",
+      "status": "publish",
+      "last_payload_digest": "20bfc61c0dad4ef0fb5119ba7f07a9549eafc1a109adfcb6d87c357ae57e2c34",
+      "link": "https://dataloka.id/berita/15289/peringatan-dini-cuaca-jakarta-7-desember-2026-siang/",
+      "published_at": "2026-12-07T05:12:48",
+      "modified_at": "2026-12-07T05:12:48",
+      "marker_key": "bcd36aac8183c127d3e5",
+      "region": "Jakarta",
+      "day": "2026-12-07",
+      "period": "Siang",
+      "latest_key": "653cf8b7af832cac",
+      "entries": [
+        {
+          "key": "653cf8b7af832cac",
+          "identifier": "2.49.0.1.360.0.2026.12.07.04.31.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 10:40 WIB di sebagian wilayah Jakarta, khususnya di BOJONGMANGU, CIAMPEA, CIBARUSAH, CIBUNGBULANG, CIOMAS, CIPAYUNG, CISARUA, CISEENG, DRAMAGA, KEMANG, KEPULAUAN SERIBU UTARA, MEGAMENDUNG, PANCORAN MAS, RANCA BUNGUR, RUMPIN, TAMANSARI, TENJOLAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 13:00 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-07T10:30:00+07:00",
+          "effective": "2026-12-07T10:40:00+07:00",
+          "expires": "2026-12-07T13:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-07T12:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "bcd36aac8183c127d3e5": [
+    "0f5029728ff54d03f735": [
       {
-        "digest": "2c6eb6454f7159ecca7ace6330df576fd28249f573edee0f609d900678339bac",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Siang (7 Desember 2026)",
+        "digest": "4c71620954d4876c5a7f7214e6bd2b9616c07358e0c9d0fb3f04f159fe025c6f",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 7 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 7 Desember 2026 siang. Sebanyak 17 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.00 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -91273,11 +91308,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 418,
+    "created": 419,
     "updated": 650
   },
-  "last_publication_at": "2026-12-07T05:11:42.609301+00:00",
-  "last_publication_post_id": 15287,
+  "last_publication_at": "2026-12-07T05:12:53.477027+00:00",
+  "last_publication_post_id": 15289,
   "last_publish_cycle_at": "2026-12-07T05:00:51.979195+00:00",
   "last_publish_cycle": {
     "processed": 2,
