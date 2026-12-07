@@ -42355,8 +42355,10 @@
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261207006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261207001_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -98114,9 +98116,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T11:30:09.760210+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-07T11:40:16.421364+00:00",
+  "website_active_count": 19,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261207001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207004_alert.xml",
@@ -98141,10 +98148,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261207002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T11:30:32.422007+00:00",
-  "last_collection_at": "2026-12-07T11:30:32.422007+00:00",
+  "last_collection_attempt_at": "2026-12-07T11:40:38.613623+00:00",
+  "last_collection_at": "2026-12-07T11:40:38.613623+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 20,
+  "active_province_count": 19,
   "status_updates": {
     "b1461fd019dff1e6315e": "berakhir",
     "e59b26bef64951b53245": "berakhir",
@@ -98180,7 +98187,9 @@
     "53a1d87c175047e97715": "berakhir",
     "8fc7708bde9c3f9fbf68": "berakhir",
     "7faba5b206b0263a7e88": "berakhir",
-    "96e44e9dbbbd65c52e63": "berakhir"
+    "96e44e9dbbbd65c52e63": "berakhir",
+    "67adbe724ece3669e6c5": "berakhir",
+    "b033c2750de7f1a5816a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
