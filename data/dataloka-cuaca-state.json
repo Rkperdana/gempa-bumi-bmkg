@@ -36208,7 +36208,42 @@
       "marker_key": "630dd955c5f7227a3115"
     }
   },
-  "pending": {},
+  "pending": {
+    "efc646345c0dde35": {
+      "key": "efc646345c0dde35",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-08T05:02:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo Utara: Monano. Potensi perluasan wilayah: Kabupaten Gorontalo Utara: Anggrek, Sumalata, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-08T05:02:00+08:00",
+      "effective": "2026-12-08T05:15:00+08:00",
+      "expires": "2026-12-08T06:35:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "e11655a0f354a000": {
+      "key": "e11655a0f354a000",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-08T04:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Rembang: Sarang, Sedan, Pamotan, Pancur, Kragan, Sluke, Lasem. Potensi perluasan wilayah: Kabupaten Blora: Jiken, Jepon, Blora, Tunjungan, Todanan, Bogorejo, Japah, Kabupaten Rembang: Sumber, Bulu, Gunem, Sale, Sulang, Kaliori, Rembang, Kabupaten Pati: Tambakromo, Winong, Pucakwangi, Jaken, Batangan, Juwana, Jakenan, Pati, Gabus, Margorejo, Gembong, Tlogowungu, Wedarijaksa, Margoyoso, Gunungwungkal, Tayu, Trangkil, Kabupaten Kudus: Jekulo.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-08T04:10:00+07:00",
+      "effective": "2026-12-08T04:20:00+07:00",
+      "expires": "2026-12-08T06:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43584,7 +43619,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T21:13:11.043647+00:00",
+  "last_checked_at": "2026-12-07T21:23:12.453698+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T18:02:49.873460+00:00",
@@ -100543,13 +100578,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T21:13:01.956815+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-07T21:23:02.065011+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T21:13:11.043647+00:00",
-  "last_collection_at": "2026-12-07T21:13:11.043647+00:00",
+  "last_collection_attempt_at": "2026-12-07T21:23:12.453698+00:00",
+  "last_collection_at": "2026-12-07T21:23:12.453698+00:00",
   "runner_id": "47904593851",
-  "active_province_count": 7,
+  "active_province_count": 9,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
