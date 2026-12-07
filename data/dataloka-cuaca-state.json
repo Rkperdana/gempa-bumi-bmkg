@@ -35840,7 +35840,25 @@
       "marker_key": "599121caf70eb596e43f"
     }
   },
-  "pending": {},
+  "pending": {
+    "5da8e042be39325d": {
+      "key": "5da8e042be39325d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-07T22:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Banyuwangi: Rogojampi. Potensi perluasan wilayah: Kabupaten Jember: Gumukmas, Puger, Wuluhan, Ambulu, Tempurejo, Kabupaten Banyuwangi: Muncar, Cluring, Gambiran, Srono, Genteng, Singojuruh, Rogojampi, Kabat, Glagah, Banyuwangi, Songgon, Sempu, Licin, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Pamekasan, Larangan, Kadur, Kabupaten Sumenep: Bluto, Saronggi, Gili Ginting, Pragaan.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-07T22:30:00+07:00",
+      "effective": "2026-12-07T23:00:00+07:00",
+      "expires": "2026-12-08T02:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43108,10 +43126,25 @@
       "region": "Jakarta",
       "expires": "2026-12-07T22:35:00+07:00",
       "reason": "expired"
+    },
+    "0a79426070f27012": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-07T23:55:00+08:00",
+      "reason": "expired"
+    },
+    "47cba821138ef865": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-07T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "ca85c47a8fae093a": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-07T23:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T15:52:21.305291+00:00",
+  "last_checked_at": "2026-12-07T16:02:18.184128+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99664,18 +99697,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T15:52:04.484197+00:00",
-  "website_active_count": 14,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207011_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207008_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T15:52:21.305291+00:00",
-  "last_collection_at": "2026-12-07T15:52:21.305291+00:00",
+  "website_checked_at": "2026-12-07T16:02:03.499697+00:00",
+  "website_active_count": 12,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T16:02:18.184128+00:00",
+  "last_collection_at": "2026-12-07T16:02:18.184128+00:00",
   "runner_id": "47848818253",
-  "active_province_count": 14,
+  "active_province_count": 12,
   "status_updates": {
     "e59b26bef64951b53245": "berakhir",
     "53229a9cfbc91d7c4df9": "berakhir",
@@ -99694,7 +99722,10 @@
     "8fc7708bde9c3f9fbf68": "berakhir",
     "e48f61658d430d647b04": "berakhir",
     "7faba5b206b0263a7e88": "berakhir",
-    "5858ec66498014fd115c": "berakhir"
+    "5858ec66498014fd115c": "berakhir",
+    "8108d22be04f2e074cc0": "berakhir",
+    "c57156c5fefe07307078": "berakhir",
+    "af27584f7dc4d3e7aeb7": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
