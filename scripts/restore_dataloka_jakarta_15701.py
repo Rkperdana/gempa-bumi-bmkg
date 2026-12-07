@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 
 from scripts.dataloka_wp_gempa import WordPress, hash_value
 from scripts.dataloka_wp_cuaca import load_state, write_state

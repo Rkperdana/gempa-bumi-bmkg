@@ -329,6 +329,15 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(pub.province_day_key(entry), pub.province_day_key(
             dict(entry, region="DKI Jakarta")))
 
+    def test_cap_jakarta_and_nowcasting_jabodetabek_have_separate_periods(self):
+        jakarta = dict(example(), region="Jakarta",
+                       url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261122001_alert.xml")
+        jabodetabek = dict(jakarta, region="Jabodetabek",
+                          url="https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31")
+        self.assertNotEqual(pub.province_period_key(jakarta),
+                            pub.province_period_key(jabodetabek))
+        self.assertNotEqual(article(jakarta)["slug"], article(jabodetabek)["slug"])
+
     def test_period_boundaries_and_local_bmkg_time(self):
         entry = example()
         cases = [
