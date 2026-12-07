@@ -33776,7 +33776,42 @@
       "marker_key": "b71b917c1ca7ab79bbec"
     }
   },
-  "pending": {},
+  "pending": {
+    "fe949fe9a607129f": {
+      "key": "fe949fe9a607129f",
+      "identifier": "2.49.0.1.360.0.2026.12.07.06.53.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 13:50 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMFOANG TENGAH, BATU PUTIH, BOLENG, FATULEU, KOMODO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 15:50 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-07T13:20:00+08:00",
+      "effective": "2026-12-07T13:50:00+08:00",
+      "expires": "2026-12-07T15:50:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-07T15:00:00+08:00"
+    },
+    "8d5ba472c5d547fb": {
+      "key": "8d5ba472c5d547fb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-07T15:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Boliyohuto, Bongomeme, Tabongo, Bilato, Dungaliyo, Kabupaten Boalemo: Paguyaman, Wonosari, Mananggu, Botumoita, Kabupaten Bone Bolango: Suwawa, Tilongkabila, Bulango Ulu, Kabupaten Pahuwato: Taluditi, Wanggarasi, Kabupaten Gorontalo Utara: Tolinggula. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Batudaa, Tibawa, Batudaa Pantai, Telaga Biru, Tolangohula, Mootilango, Limboto Barat, Biluhu, Asparaga, Kabupaten Boalemo: Dulupi, Tilamuta, Paguyaman Pantai, Kabupaten Bone Bolango: Tapa, Bonepantai, Bulango Utara, Kabila Bone, Suwawa Timur, Suwawa Selatan, Suwawa Tengah, Bulango Selatan, Bulango Timur, Bulawa, Pinogu, Kabupaten Pahuwato: Popayato, Lemito, Patilanggio, Dengilo, Buntulia, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Kwandang, Gentuma Raya, Kota Gorontalo: Kota Utara, Sipatana.",
+      "region": "Gorontalo",
+      "issued": "2026-12-07T15:00:00+08:00",
+      "effective": "2026-12-07T15:20:00+08:00",
+      "expires": "2026-12-07T17:20:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -40739,13 +40774,26 @@
       "region": "Maluku Utara",
       "expires": "2026-12-07T16:00:00+09:00",
       "reason": "expired"
+    },
+    "aabc21443ba8031c": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-07T15:00:00+08:00",
+      "reason": "expired"
+    },
+    "69091986f4f2bf88": {
+      "region": "Jakarta",
+      "expires": "2026-12-07T14:30:00+07:00",
+      "reason": "expired"
+    },
+    "cfc4d4612e103898": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-07T13:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207003_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
   ],
   "last_checked_at": "2026-12-07T06:49:46.355226+00:00",
   "last_served": {
@@ -94009,8 +94057,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-07T07:19:51.036615+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-07T07:29:49.313577+00:00",
+  "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261207002_alert.xml",
@@ -94028,23 +94076,23 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207001_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
   ],
-  "last_collection_attempt_at": "2026-12-07T07:20:20.179350+00:00",
-  "last_collection_at": "2026-12-07T07:20:20.179350+00:00",
+  "last_collection_attempt_at": "2026-12-07T07:30:16.089409+00:00",
+  "last_collection_at": "2026-12-07T07:30:16.089409+00:00",
   "runner_id": "47740306296",
-  "active_province_count": 26,
+  "active_province_count": 24,
   "status_updates": {
     "b40d9233eb801f30493f": "berakhir",
     "120c00db300c5916721b": "berakhir",
     "249666e5881159bf3615": "berakhir",
     "896ededca0f7e49f7f71": "berakhir",
-    "1341b40242b6e1d3e565": "berakhir"
+    "1341b40242b6e1d3e565": "berakhir",
+    "2175f2eb2cb063683492": "berakhir",
+    "1984a77e15ec34cec8f1": "berakhir",
+    "bcd36aac8183c127d3e5": "berakhir",
+    "2fe9021246f3778bfbcb": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
