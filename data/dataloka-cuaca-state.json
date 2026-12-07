@@ -35440,7 +35440,42 @@
       "marker_key": "e48f61658d430d647b04"
     }
   },
-  "pending": {},
+  "pending": {
+    "e611ecb8da0b5578": {
+      "key": "e611ecb8da0b5578",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-07T21:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Takisung, Jorong, Pelaihari, Kintap, Batu Ampar, Bajuin, Bumi Makmur, Kabupaten Banjar: Aluh Aluh, Beruntung Baru, Tatah Makmur, Kabupaten Barito Kuala: Tabunganen, Tamban, Anjir Pasar, Anjir Muara, Belawang, Mekarsari, Wanaraya. Potensi perluasan wilayah: Kabupaten Tanah Laut: Kurau, Panyipatan.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-07T21:20:00+08:00",
+      "effective": "2026-12-07T21:30:00+08:00",
+      "expires": "2026-12-07T23:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "39d7139c3be58408": {
+      "key": "39d7139c3be58408",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-07T20:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Air Sugihan, Kabupaten Musi Rawas: Muara Lakitan, Kabupaten Musi Banyuasin: Sungai Keruh, Kabupaten Banyuasin: Banyuasin I, Muara Padang, Muara Sugihan, Air Kumbang, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal Utara. Potensi perluasan wilayah: Kabupaten Musi Rawas: Muara Kelingi, Jayaloka, Bts. Ulu, Kabupaten Musi Banyuasin: Plakat Tinggi, Kabupaten Banyuasin: Banyuasin Ii, Muara Telang, Makarti Jaya, Talang Kelapa, Tanjung Lago, Air Salek, Sumber Marga Telang.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-07T20:10:00+07:00",
+      "effective": "2026-12-07T20:30:00+07:00",
+      "expires": "2026-12-07T22:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42608,10 +42643,15 @@
       "region": "Aceh",
       "expires": "2026-12-07T20:17:00+07:00",
       "reason": "expired"
+    },
+    "23124caa367c5774": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-07T20:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T13:22:34.166442+00:00",
+  "last_checked_at": "2026-12-07T13:32:35.377435+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T11:25:16.741628+00:00",
@@ -98685,8 +98725,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T13:22:13.338939+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-07T13:32:15.342854+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207004_alert.xml",
@@ -98696,10 +98736,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T13:22:34.166442+00:00",
-  "last_collection_at": "2026-12-07T13:22:34.166442+00:00",
+  "last_collection_attempt_at": "2026-12-07T13:32:35.377435+00:00",
+  "last_collection_at": "2026-12-07T13:32:35.377435+00:00",
   "runner_id": "47826091226",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "dc75cbd184fa9dd14e31": "berakhir",
     "650318949301f685562b": "berakhir",
@@ -98735,7 +98775,10 @@
     "c74a83f24a61c3a60b9e": "berakhir",
     "e59b26bef64951b53245": "berakhir",
     "53229a9cfbc91d7c4df9": "berakhir",
-    "599121caf70eb596e43f": "berakhir"
+    "599121caf70eb596e43f": "berakhir",
+    "5f6ec9e41ce8a4e1ee7f": "berakhir",
+    "488df05ec982000f2987": "berakhir",
+    "0e69bc0b475eaedd84ef": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
