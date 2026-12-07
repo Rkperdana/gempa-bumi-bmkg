@@ -33824,7 +33824,41 @@
       "marker_key": "60c531d8419fc2ec1b8e"
     }
   },
-  "pending": {},
+  "pending": {
+    "a7950d709e4396ba": {
+      "key": "a7950d709e4396ba",
+      "identifier": "2.49.0.1.360.0.2026.12.07.06.12.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 13:00 WIB di sebagian wilayah Sumatera Utara, khususnya di ANGKOLA BARAT, ARSE, BALIGE, BATANG NATAL, HARIAN, HIBALA, HILIMEGAI, KUTALIMBARU, KUTAMBARU, LAGUBOTI, MARANCAR, MUARA BATANG GADIS, NATAL, O'O'U, ONAN GANJANG, PAHAE JAE, PANGARIBUAN, PARBULUAN, PARLILITAN, PARMONANGAN, SAIPAR DOLOK HOLE, SEI BINGEI, SIJAMAPOLANG, SIMANGUMBAN, SIPAHUTAR, SIPIROK, SOSOPAN, SUMBUL, TANAH MASA, TIGANDERKET, ULUNOYO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 16:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-07T12:30:00+07:00",
+      "effective": "2026-12-07T13:00:00+07:00",
+      "expires": "2026-12-07T16:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "ee3896019deb6918": {
+      "key": "ee3896019deb6918",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-07T14:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Cariu, Parung Panjang, Cigudeg, Tenjo, Ciawi, Tanjungsari, Cigombong, Kabupaten Tangerang: Jambe, Pagedangan, Cisauk, Kota Tangerang Selatan: Serpong, Ciputat. Potensi perluasan wilayah: Kota Jakarta Selatan: Jagakarsa, Kota Jakarta Timur: Pasar Rebo, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Sukamakmur, Parung, Gunung Sindur, Kemang, Bojong Gede, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Rumpin, Jasinga, Nanggung, Cisarua, Megamendung, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Klapanunggal, Ciseeng, Ranca Bungur, Sukajaya, Tajurhalang, Leuwisadeng, Tenjolaya, Kabupaten Bekasi: Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Jati Sempurna, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Limo, Sukmajaya, Beji, Cipayung, Cilodong, Cinere, Tapos, Bojongsari, Kabupaten Tangerang: Tigaraksa, Cisoka, Curug, Cikupa, Panongan, Legok, Kelapa Dua, Solear, Kota Tangerang Selatan: Serpong Utara, Pondok Aren, Ciputat Timur, Pamulang, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-07T14:30:00+07:00",
+      "effective": "2026-12-07T14:40:00+07:00",
+      "expires": "2026-12-07T16:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -40801,6 +40835,16 @@
     "cfc4d4612e103898": {
       "region": "Jawa Barat",
       "expires": "2026-12-07T13:45:00+07:00",
+      "reason": "expired"
+    },
+    "ddcf72fe4225db0a": {
+      "region": "Jakarta",
+      "expires": "2026-12-07T14:30:00+07:00",
+      "reason": "expired"
+    },
+    "d296b3413e76f68e": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-07T15:50:00+08:00",
       "reason": "expired"
     }
   },
@@ -94129,7 +94173,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T07:39:40.891957+00:00",
+  "website_checked_at": "2026-12-07T07:49:40.025698+00:00",
   "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207004_alert.xml",
@@ -94158,8 +94202,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T07:40:08.680572+00:00",
-  "last_collection_at": "2026-12-07T07:40:08.680572+00:00",
+  "last_collection_attempt_at": "2026-12-07T07:50:07.785764+00:00",
+  "last_collection_at": "2026-12-07T07:50:07.785764+00:00",
   "runner_id": "47740306296",
   "active_province_count": 25,
   "status_updates": {
@@ -94167,7 +94211,9 @@
     "2175f2eb2cb063683492": "berakhir",
     "1984a77e15ec34cec8f1": "berakhir",
     "bcd36aac8183c127d3e5": "berakhir",
-    "2fe9021246f3778bfbcb": "berakhir"
+    "2fe9021246f3778bfbcb": "berakhir",
+    "727236be00aaaf41fb7d": "berakhir",
+    "f09cf4d5d82d87ab2e8d": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
