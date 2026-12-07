@@ -35170,6 +35170,23 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-07T18:00:00+07:00"
+    },
+    "a6e274fd565395bc": {
+      "key": "a6e274fd565395bc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-07T18:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wundulako, Kolaka, Pomalaa, Watubangga, Baula, Latambaga, Tanggetada, Samaturu, Polinggona, Kabupaten Konawe: Routa, Kabupaten Konawe Selatan: Andoolo, Palangga, Lalembuu, Benua, Buke, Baito, Andoolo Barat, Kabupaten Kolaka Utara: Porehu, Tolala, Kabupaten Kolaka Timur: Poli Polia, Aere, Dangia. Potensi perluasan wilayah: Kabupaten Kolaka: Wolo, Toari, Iwoimendaa, Kabupaten Konawe: Puriala, Kabupaten Konawe Selatan: Tinanggea, Angata, Palangga Selatan, Mowila, Basala, Kabupaten Bombana: Poleang Barat, Lantari Jaya, Mata Usu, Kabupaten Kolaka Utara: Lasusua, Pakue, Batu Putih, Rante Angin, Kodeoha, Ngapa, Wawo, Lambai, Watunohu, Pakue Tengah, Pakue Utara, Katoi, Tiwu, Kabupaten Kolaka Timur: Ladongi, Lambandia, Ueesi.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-07T18:50:00+08:00",
+      "effective": "2026-12-07T19:20:00+08:00",
+      "expires": "2026-12-07T22:20:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -42292,11 +42309,9 @@
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -97947,9 +97962,10 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T11:10:21.064743+00:00",
+  "website_checked_at": "2026-12-07T11:20:09.518183+00:00",
   "website_active_count": 22,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207005_alert.xml",
@@ -97970,17 +97986,11 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261207002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T11:10:46.415597+00:00",
-  "last_collection_at": "2026-12-07T11:10:46.415597+00:00",
+  "last_collection_attempt_at": "2026-12-07T11:20:34.525709+00:00",
+  "last_collection_at": "2026-12-07T11:20:34.525709+00:00",
   "runner_id": "47777743960",
   "active_province_count": 22,
   "status_updates": {
@@ -98016,7 +98026,9 @@
     "650318949301f685562b": "berakhir",
     "03a1954fcaae22c794aa": "berakhir",
     "9da53bc425e1c49f1890": "berakhir",
-    "c57156c5fefe07307078": "berakhir"
+    "c57156c5fefe07307078": "berakhir",
+    "cd0227c0fa11ea963737": "berakhir",
+    "9891d1db1a403ab4efa7": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
