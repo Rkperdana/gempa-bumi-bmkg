@@ -35232,7 +35232,42 @@
       "marker_key": "71bbcc26f04723758fe2"
     }
   },
-  "pending": {},
+  "pending": {
+    "6fa8946a91348c4f": {
+      "key": "6fa8946a91348c4f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-07T20:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Kaisenar, Kabupaten Waropen: Oudate. Potensi perluasan wilayah: Kabupaten Sarmi: Pantai Timur, Kabupaten Waropen: Inggerus, Kabupaten Mamberamo Raya: Mamberamo Hulu.",
+      "region": "Papua",
+      "issued": "2026-12-07T20:30:00+09:00",
+      "effective": "2026-12-07T20:45:00+09:00",
+      "expires": "2026-12-07T22:45:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "9f9b5d1f40e50a2a": {
+      "key": "9f9b5d1f40e50a2a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-07T20:25:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Pegunungan",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Pegunungan Bintang: Iwur, Awinbon, Oksibil, Kalomdol, Kawor, Pepera, Oksamol, Tarup, Kabupaten Yahukimo: Talambo, Kabupaten Yalimo: Benawa, Kabupaten Mamberamo Tengah: Megambilis. Potensi perluasan wilayah: Kabupaten Pegunungan Bintang: Teiraplu, Oksebang, Serambakon, Alemsom, Okbape, Ok Aom, Okbibab, Oklip, Batani, Kiwirok Timur, Oksop, Batom, Okbab, Okbemtau, Okhika, Kiwirok, Kabupaten Yalimo: Welarek, Apalapsili, Abenaho, Elelim, Kabupaten Yahukimo: Hereapini, Kona, Bomela, Suntamon, Ubalihi, Seredela, Kabupaten Mamberamo Tengah: Kobagma, Eragayam, Kabupaten Tolikara: Bokondini, Bewani.",
+      "region": "Papua Pegunungan",
+      "issued": "2026-12-07T20:25:00+09:00",
+      "effective": "2026-12-07T20:45:00+09:00",
+      "expires": "2026-12-07T23:45:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42358,7 +42393,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261207001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207003_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -98117,7 +98153,7 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T11:40:16.421364+00:00",
+  "website_checked_at": "2026-12-07T11:50:16.970298+00:00",
   "website_active_count": 19,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261207001_alert.xml",
@@ -98149,8 +98185,8 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261207002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T11:40:38.613623+00:00",
-  "last_collection_at": "2026-12-07T11:40:38.613623+00:00",
+  "last_collection_attempt_at": "2026-12-07T11:50:38.665945+00:00",
+  "last_collection_at": "2026-12-07T11:50:38.665945+00:00",
   "runner_id": "47777743960",
   "active_province_count": 19,
   "status_updates": {
@@ -98188,7 +98224,10 @@
     "7faba5b206b0263a7e88": "berakhir",
     "96e44e9dbbbd65c52e63": "berakhir",
     "67adbe724ece3669e6c5": "berakhir",
-    "b033c2750de7f1a5816a": "berakhir"
+    "b033c2750de7f1a5816a": "berakhir",
+    "f962cea96841b9c0254d": "berakhir",
+    "5af26d3f58100655d34f": "berakhir",
+    "6ace048040b0c0c9c474": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
