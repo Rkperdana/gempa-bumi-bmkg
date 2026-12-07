@@ -35408,7 +35408,42 @@
       "marker_key": "af27584f7dc4d3e7aeb7"
     }
   },
-  "pending": {},
+  "pending": {
+    "58fe031d942ca2b3": {
+      "key": "58fe031d942ca2b3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-07T20:56:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Mootilango, Kabupaten Gorontalo Utara: Monano. Potensi perluasan wilayah: Kabupaten Gorontalo: Tibawa, Boliyohuto, Tolangohula, Pulubala, Asparaga, Bilato, Kabupaten Boalemo: Paguyaman, Kabupaten Gorontalo Utara: Atinggola, Kwandang, Anggrek, Sumalata, Gentuma Raya, Tomolito, Ponelo Kepulauan, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-07T20:56:00+08:00",
+      "effective": "2026-12-07T21:10:00+08:00",
+      "expires": "2026-12-07T23:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "93fb2513712f252e": {
+      "key": "93fb2513712f252e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-07T20:54:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Malinau Utara, Kabupaten Nunukan: Lumbis, Tulin Onsoi. Potensi perluasan wilayah: Kabupaten Malinau: Mentarang Hulu, Kabupaten Nunukan: Sebuku, Lumbis Ogong.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-07T20:54:00+08:00",
+      "effective": "2026-12-07T21:06:00+08:00",
+      "expires": "2026-12-07T23:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42568,10 +42603,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207003_alert.xml"
-  ],
-  "last_checked_at": "2026-12-07T12:20:25.379089+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-07T13:12:35.945762+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T11:25:16.741628+00:00",
@@ -98607,10 +98640,11 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T13:02:18.690258+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-07T13:12:13.593331+00:00",
+  "website_active_count": 19,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261207004_alert.xml",
@@ -98620,10 +98654,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T13:02:39.858940+00:00",
-  "last_collection_at": "2026-12-07T13:02:39.858940+00:00",
+  "last_collection_attempt_at": "2026-12-07T13:12:35.945762+00:00",
+  "last_collection_at": "2026-12-07T13:12:35.945762+00:00",
   "runner_id": "47826091226",
-  "active_province_count": 17,
+  "active_province_count": 19,
   "status_updates": {
     "8108d22be04f2e074cc0": "berakhir",
     "e6a2f386edb61ac07046": "berakhir",
