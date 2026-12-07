@@ -35648,7 +35648,25 @@
       "marker_key": "650318949301f685562b"
     }
   },
-  "pending": {},
+  "pending": {
+    "fe44c0da51040f39": {
+      "key": "fe44c0da51040f39",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-07T23:29:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Sarmi: Sarmi, Sarmi Timur, Kabupaten Keerom: Kaisenar. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Pantai Barat, Pantai Timur, Bonggo, Pantai Timur Bagian Barat.",
+      "region": "Papua",
+      "issued": "2026-12-07T23:29:00+09:00",
+      "effective": "2026-12-07T23:30:00+09:00",
+      "expires": "2026-12-08T01:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42884,7 +42902,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T14:32:28.795199+00:00",
+  "last_checked_at": "2026-12-07T14:37:24.436286+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99203,14 +99221,15 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T14:32:12.984689+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-07T14:37:06.185276+00:00",
+  "website_active_count": 14,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T14:32:28.795199+00:00",
-  "last_collection_at": "2026-12-07T14:32:28.795199+00:00",
-  "runner_id": "47826091226",
+  "last_collection_attempt_at": "2026-12-07T14:37:24.436286+00:00",
+  "last_collection_at": "2026-12-07T14:37:24.436286+00:00",
+  "runner_id": "47843861201",
   "active_province_count": 15,
   "status_updates": {
     "5af26d3f58100655d34f": "berakhir",
