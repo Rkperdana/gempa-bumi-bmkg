@@ -35696,7 +35696,41 @@
       "marker_key": "5858ec66498014fd115c"
     }
   },
-  "pending": {},
+  "pending": {
+    "39fc1e490db6a8fa": {
+      "key": "39fc1e490db6a8fa",
+      "identifier": "2.49.0.1.360.0.2026.12.07.14.75.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 21:10 WITA di sebagian wilayah Gorontalo, khususnya di MONANO, MOOTILANGO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 23:10 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-07T20:56:00+08:00",
+      "effective": "2026-12-07T21:10:00+08:00",
+      "expires": "2026-12-07T23:10:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "b06fcc7f25ab9fb2": {
+      "key": "b06fcc7f25ab9fb2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-07T21:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indragiri Hulu: Rengat Barat, Lubuk Batu Jaya, Kabupaten Pelalawan: Ukui, Pangkalan Kuras, Pangkalan Lesung, Pelalawan, Kerumutan, Teluk Meranti, Bandar Petalangan, Kabupaten Siak: Dayun, Kabupaten Kuantan Singingi: Kuantan Hilir, Benai, Pangean, Logas Tanah Darat, Inuman, Sentajo Raya, Kabupaten Kepulauan Meranti: Rangsang, Rangsang Pesisir. Potensi perluasan wilayah: Kabupaten Indragiri Hulu: Rengat, Kelayang, Pasir Penyu, Peranap, Lirik, Sungai Lala, Rakit Kulim, Batang Peranap, Kabupaten Pelalawan: Pangkalan Kerinci, Langgam, Bunut, Kabupaten Siak: Sungai Apit, Kabupaten Kuantan Singingi: Kuantan Mudik, Kuantan Tengah, Singingi, Cerenti, Gunungtoar, Hulu Kuantan, Kuantan Hilir Seberang, Pucuk Rantau, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Tebing Tinggi Barat, Tebing Tinggi Timur.",
+      "region": "Riau",
+      "issued": "2026-12-07T21:50:00+07:00",
+      "effective": "2026-12-07T22:00:00+07:00",
+      "expires": "2026-12-08T01:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42944,9 +42978,16 @@
       "region": "Papua Pegunungan",
       "expires": "2026-12-07T23:45:00+09:00",
       "reason": "expired"
+    },
+    "09f1aab658c07cc0": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-07T23:45:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+  ],
   "last_checked_at": "2026-12-07T14:57:23.245522+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -99321,16 +99362,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T14:57:07.454626+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-07T15:02:01.887095+00:00",
+  "website_active_count": 14,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207004_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
   ],
-  "last_collection_attempt_at": "2026-12-07T14:57:23.245522+00:00",
-  "last_collection_at": "2026-12-07T14:57:23.245522+00:00",
-  "runner_id": "47843861201",
-  "active_province_count": 14,
+  "last_collection_attempt_at": "2026-12-07T15:02:19.508546+00:00",
+  "last_collection_at": "2026-12-07T15:02:19.508546+00:00",
+  "runner_id": "47848818253",
+  "active_province_count": 15,
   "status_updates": {
     "4c6897913fad8d1811fd": "berakhir",
     "904f13550054134e6608": "berakhir",
