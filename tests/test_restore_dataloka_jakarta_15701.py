@@ -23,15 +23,18 @@ class WP:
             return {
                 "id": post_id,
                 "status": "publish",
-                "content": {"raw": "<p>Jabodetabek</p>" + m.CANONICAL_MARKER},
-                "featured_media": m.CANONICAL_MEDIA_ID,
             }
         return {
             "id": post_id,
             "status": self.jakarta_status,
+            "slug": m.JAKARTA_SLUG if self.jakarta_status == "publish" else m.JAKARTA_SLUG + "__trashed",
             "content": {"raw": "<p>Jakarta</p>" + m.JAKARTA_MARKER},
             "featured_media": m.JAKARTA_MEDIA_ID,
         }
+
+    def by_slug(self, slug):
+        self.calls.append(("GET SLUG", slug))
+        return None
 
     def call(self, method, route, params=None, payload=None):
         self.calls.append((method, route, payload))
@@ -40,8 +43,6 @@ class WP:
 
 
 def digest(raw):
-    if m.CANONICAL_MARKER in raw:
-        return m.CANONICAL_DIGEST
     if m.JAKARTA_MARKER in raw:
         return m.JAKARTA_DIGEST
     return "unknown"
@@ -55,13 +56,27 @@ class RestoreTests(unittest.TestCase):
             m.restore(wp, state)
         self.assertEqual(state["province_periods"][m.GROUP_KEY]["post_id"], m.JAKARTA_ID)
         self.assertEqual(state["alerts"][m.ALERT_KEY]["post_id"], m.JAKARTA_ID)
-        self.assertIn(("POST", f"posts/{m.JAKARTA_ID}", {"status": "publish"}), wp.calls)
+        self.assertIn(("POST", f"posts/{m.JAKARTA_ID}", {"status": "publish", "slug": m.JAKARTA_SLUG}), wp.calls)
 
     def test_idempotent_when_already_published(self):
         wp = WP("publish")
         state = {"province_periods": {}, "alerts": {}, "pending": {}, "skipped": {}}
         with mock.patch.object(m, "hash_value", side_effect=digest):
             m.restore(wp, state)
+        self.assertFalse(any(call[0] == "POST" for call in wp.calls))
+
+    def test_later_keeper_starts_do_not_touch_website(self):
+        wp = WP("publish")
+        state = {m.RESTORED_KEY: m.JAKARTA_ID}
+        m.restore(wp, state)
+        self.assertEqual(wp.calls, [])
+
+    def test_refuses_slug_taken_by_another_post(self):
+        wp = WP("trash")
+        wp.by_slug = lambda _: {"id": 999}
+        with mock.patch.object(m, "hash_value", side_effect=digest):
+            with self.assertRaisesRegex(RuntimeError, "URL is already in use"):
+                m.restore(wp, {})
         self.assertFalse(any(call[0] == "POST" for call in wp.calls))
 
     def test_refuses_changed_content(self):
