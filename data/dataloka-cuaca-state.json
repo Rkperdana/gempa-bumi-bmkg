@@ -39285,7 +39285,10 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207001_alert.xml"
+  ],
   "last_checked_at": "2026-12-07T03:49:15.474781+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -90248,14 +90251,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T03:49:02.986966+00:00",
-  "website_active_count": 11,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T03:49:15.474781+00:00",
-  "last_collection_at": "2026-12-07T03:49:15.474781+00:00",
+  "website_checked_at": "2026-12-07T03:59:05.251664+00:00",
+  "website_active_count": 10,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-07T03:59:16.721118+00:00",
+  "last_collection_at": "2026-12-07T03:59:16.721118+00:00",
   "runner_id": "47740306296",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "1908e6c9d7724bdad7c9": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 410,
