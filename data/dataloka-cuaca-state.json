@@ -36286,27 +36286,25 @@
       "published_at": "2026-12-07T22:05:36",
       "modified_at": "2026-12-07T22:05:36",
       "marker_key": "2ce1fedc730951d9c65f"
+    },
+    "ca32576a876a558b": {
+      "fingerprint": "250b9a1e04e513892deee320f172655e561657c9464af0760123b3aba8eb9cc0",
+      "editorial_version": 5,
+      "province_period_key": "c13727d553a08372560b",
+      "expires": "2026-12-08T07:30:00+08:00",
+      "post_id": 15957,
+      "media_id": 11587,
+      "last_wp_digest": "691bf8e8cad89dc1f0e4f4e4b87d1be86c6adc2cacee23ec0d49e8e51624aee7",
+      "yoast_meta_digest": "7c568a9263fb926191e065d54af8f33b29a2a52fb26c3d8bc50f12a892f1cb12",
+      "status": "publish",
+      "last_payload_digest": "1317069608bd4cad5f7fc109cc94888a45ba169a61dbba4d22240e3016d6b306",
+      "link": "https://dataloka.id/berita/15957/peringatan-dini-cuaca-sulawesi-selatan-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T22:06:26",
+      "modified_at": "2026-12-07T22:06:26",
+      "marker_key": "c13727d553a08372560b"
     }
   },
   "pending": {
-    "ca32576a876a558b": {
-      "key": "ca32576a876a558b",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-08T04:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sinjai: Sinjai Selatan, Tellu Limpoe. Potensi perluasan wilayah: Kabupaten Bulukumba: Bonto Bahari, Bonto Tiro, Herlang, Kajang, Bulukumpa, Ujungloe, Rilauale, Kabupaten Sinjai: Sinjai Barat, Sinjai Timur, Sinjai Tengah, Sinjai Utara, Bulupoddo, Sinjai Borong, Kabupaten Bone: Kahu, Kajuara, Salomekko, Tonra, Mare, Sibulue, Barebbo, Cina, Ponre, Palakka, Awangpone, Tanete Riattang, Tanete Riattang Barat, Tanete Riattang Timur, Patimpeng.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-08T04:30:00+08:00",
-      "effective": "2026-12-08T05:00:00+08:00",
-      "expires": "2026-12-08T07:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-08T06:00:00+08:00"
-    },
     "17a93c07f534daa7": {
       "key": "17a93c07f534daa7",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-08T04:30:00+08:00",
@@ -43734,7 +43732,7 @@
     "Kalimantan Timur": "2026-12-07T18:42:59.231391+00:00",
     "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
     "Lampung": "2026-12-07T11:04:23.573896+00:00",
-    "Sulawesi Selatan": "2026-12-07T21:04:43.934680+00:00",
+    "Sulawesi Selatan": "2026-12-07T22:06:36.978479+00:00",
     "Jakarta": "2026-12-07T14:23:30.024121+00:00",
     "Banten": "2026-12-07T08:33:23.138462+00:00",
     "Jawa Barat": "2026-12-07T19:52:30.427118+00:00",
@@ -100784,19 +100782,56 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c13727d553a08372560b": {
+      "post_id": 15957,
+      "media_id": 11587,
+      "last_wp_digest": "691bf8e8cad89dc1f0e4f4e4b87d1be86c6adc2cacee23ec0d49e8e51624aee7",
+      "yoast_meta_digest": "7c568a9263fb926191e065d54af8f33b29a2a52fb26c3d8bc50f12a892f1cb12",
+      "status": "publish",
+      "last_payload_digest": "1317069608bd4cad5f7fc109cc94888a45ba169a61dbba4d22240e3016d6b306",
+      "link": "https://dataloka.id/berita/15957/peringatan-dini-cuaca-sulawesi-selatan-8-desember-2026-pagi/",
+      "published_at": "2026-12-07T22:06:26",
+      "modified_at": "2026-12-07T22:06:26",
+      "marker_key": "c13727d553a08372560b",
+      "region": "Sulawesi Selatan",
+      "day": "2026-12-08",
+      "period": "Pagi",
+      "latest_key": "ca32576a876a558b",
+      "entries": [
+        {
+          "key": "ca32576a876a558b",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-08T04:30:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sinjai: Sinjai Selatan, Tellu Limpoe. Potensi perluasan wilayah: Kabupaten Bulukumba: Bonto Bahari, Bonto Tiro, Herlang, Kajang, Bulukumpa, Ujungloe, Rilauale, Kabupaten Sinjai: Sinjai Barat, Sinjai Timur, Sinjai Tengah, Sinjai Utara, Bulupoddo, Sinjai Borong, Kabupaten Bone: Kahu, Kajuara, Salomekko, Tonra, Mare, Sibulue, Barebbo, Cina, Ponre, Palakka, Awangpone, Tanete Riattang, Tanete Riattang Barat, Tanete Riattang Timur, Patimpeng.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-08T04:30:00+08:00",
+          "effective": "2026-12-08T05:00:00+08:00",
+          "expires": "2026-12-08T07:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-08T06:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "c13727d553a08372560b": [
+    "bd959b21659a9446c52f": [
       {
-        "digest": "691bf8e8cad89dc1f0e4f4e4b87d1be86c6adc2cacee23ec0d49e8e51624aee7",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Pagi (8 Desember 2026)",
+        "digest": "8eaa4d167c91a4307c2627fdb17e3d68e9d0e95f2e1d9940383a34bca9286c47",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Pagi (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 8 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 07.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 8 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.00 WITA."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -100812,11 +100847,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 507,
+    "created": 508,
     "updated": 786
   },
-  "last_publication_at": "2026-12-07T22:05:41.955126+00:00",
-  "last_publication_post_id": 15955,
+  "last_publication_at": "2026-12-07T22:06:36.978457+00:00",
+  "last_publication_post_id": 15957,
   "last_publish_cycle_at": "2026-12-07T21:53:27.786357+00:00",
   "last_publish_cycle": {
     "processed": 0,
