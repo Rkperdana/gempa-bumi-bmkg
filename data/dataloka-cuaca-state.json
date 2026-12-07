@@ -34590,27 +34590,25 @@
       "published_at": "2026-12-07T07:02:11",
       "modified_at": "2026-12-07T09:51:33",
       "marker_key": "f962cea96841b9c0254d"
-    }
-  },
-  "pending": {
+    },
     "1df7ca07e566d42c": {
-      "key": "1df7ca07e566d42c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-07T17:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mamasa: Mambi, Pana, Sumarorong, Messawa, Sesenapadang, Tanduk Kalua, Bambang, Balla, Nosu, Tawalian, Rantebulahan Timur, Mehalaan, Kabupaten Polewali Mandar: Tutar, Binuang, Tapango, Matangnga, Anreapi, Matakali, Allu, Bulo. Potensi perluasan wilayah: Kabupaten Mamasa: Aralle, Mamasa, Tabulahan, Kabupaten Polewali Mandar: Polewali, Mapilli, Kabupaten Majene: Ulumanda.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-07T17:20:00+08:00",
-      "effective": "2026-12-07T17:45:00+08:00",
+      "fingerprint": "b72772b6185cd5c54a6f05512311b966dc5203f01eb376810ee95dc5a342fc8d",
+      "editorial_version": 5,
+      "province_period_key": "b3941f96b3c600df16a9",
       "expires": "2026-12-07T20:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15411,
+      "media_id": 11587,
+      "last_wp_digest": "60111f28879cef36d8ab30d4add9e7ed5ee3d1f3d8ce5aea2b8d695b58ae4ca1",
+      "yoast_meta_digest": "972dfa9e57477dc7bf670d6b923aec5166217e77702188ac7c4d2250518c9003",
+      "status": "publish",
+      "last_payload_digest": "41e251b40be99bfa180af9c52488c4c00841c0ae958efe986052b94c0739d704",
+      "link": "https://dataloka.id/berita/15411/peringatan-dini-cuaca-sulawesi-barat-7-desember-2026-sore/",
+      "published_at": "2026-12-07T07:06:54",
+      "modified_at": "2026-12-07T09:52:10",
+      "marker_key": "b3941f96b3c600df16a9"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41685,7 +41683,7 @@
     "Gorontalo": "2026-12-07T09:21:30.025646+00:00",
     "Sulawesi Tenggara": "2026-12-07T09:05:28.757786+00:00",
     "Kalimantan Timur": "2026-12-07T09:06:04.570187+00:00",
-    "Sulawesi Barat": "2026-12-07T07:07:00.069431+00:00",
+    "Sulawesi Barat": "2026-12-07T09:52:22.443669+00:00",
     "Lampung": "2026-12-07T09:51:16.449080+00:00",
     "Sulawesi Selatan": "2026-12-07T09:51:38.506540+00:00",
     "Jakarta": "2026-12-07T06:40:40.911198+00:00",
@@ -95001,18 +94999,18 @@
     "b3941f96b3c600df16a9": {
       "post_id": 15411,
       "media_id": 11587,
-      "last_wp_digest": "2d32a871356ed2ddf4d65dab49a3d278aa7c31e8d3729c816ed63b6bc89cc584",
-      "yoast_meta_digest": "dac2dd73670b2d087a590d9215f8aa610f8ccd4c75e63697980ef8430c680e5d",
+      "last_wp_digest": "60111f28879cef36d8ab30d4add9e7ed5ee3d1f3d8ce5aea2b8d695b58ae4ca1",
+      "yoast_meta_digest": "972dfa9e57477dc7bf670d6b923aec5166217e77702188ac7c4d2250518c9003",
       "status": "publish",
-      "last_payload_digest": "81417ae303e05f6bf883b9c64fcf220d2ecb874e97695825fe37a4eafd33ddce",
+      "last_payload_digest": "41e251b40be99bfa180af9c52488c4c00841c0ae958efe986052b94c0739d704",
       "link": "https://dataloka.id/berita/15411/peringatan-dini-cuaca-sulawesi-barat-7-desember-2026-sore/",
       "published_at": "2026-12-07T07:06:54",
-      "modified_at": "2026-12-07T07:06:54",
+      "modified_at": "2026-12-07T09:52:10",
       "marker_key": "b3941f96b3c600df16a9",
       "region": "Sulawesi Barat",
       "day": "2026-12-07",
       "period": "Sore",
-      "latest_key": "3294f26608f491d6",
+      "latest_key": "1df7ca07e566d42c",
       "entries": [
         {
           "key": "3294f26608f491d6",
@@ -95031,6 +95029,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-07T15:00:00+08:00"
+        },
+        {
+          "key": "1df7ca07e566d42c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-07T17:20:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mamasa: Mambi, Pana, Sumarorong, Messawa, Sesenapadang, Tanduk Kalua, Bambang, Balla, Nosu, Tawalian, Rantebulahan Timur, Mehalaan, Kabupaten Polewali Mandar: Tutar, Binuang, Tapango, Matangnga, Anreapi, Matakali, Allu, Bulo. Potensi perluasan wilayah: Kabupaten Mamasa: Aralle, Mamasa, Tabulahan, Kabupaten Polewali Mandar: Polewali, Mapilli, Kabupaten Majene: Ulumanda.",
+          "region": "Sulawesi Barat",
+          "issued": "2026-12-07T17:20:00+08:00",
+          "effective": "2026-12-07T17:45:00+08:00",
+          "expires": "2026-12-07T20:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -96207,14 +96222,14 @@
     }
   },
   "draft_intents": {
-    "b3941f96b3c600df16a9": [
+    "4ce132302cfd4ef2c5c8": [
       {
-        "digest": "60111f28879cef36d8ab30d4add9e7ed5ee3d1f3d8ce5aea2b8d695b58ae4ca1",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Sore (7 Desember 2026)",
+        "digest": "a8293a7f97b57782a92a94cb2e1660282d3471a4b073cdd0c97443cbd6468790",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 7 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 7 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 20.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.40 WIT."
         },
         "media_id": 11587
       }
@@ -96269,13 +96284,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 473,
-    "updated": 713
+    "updated": 714
   },
-  "last_publication_at": "2026-12-07T09:51:38.506509+00:00",
-  "last_publication_post_id": 15400,
-  "last_publish_cycle_at": "2026-12-07T09:41:39.656757+00:00",
+  "last_publication_at": "2026-12-07T09:52:22.443642+00:00",
+  "last_publication_post_id": 15411,
+  "last_publish_cycle_at": "2026-12-07T09:52:22.642498+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 3,
     "pending": 0,
     "failures": []
   }
