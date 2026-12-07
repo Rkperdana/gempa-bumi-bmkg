@@ -35246,27 +35246,25 @@
       "published_at": "2026-12-07T11:51:39",
       "modified_at": "2026-12-07T11:51:39",
       "marker_key": "c007efce56618bd6a7ac"
-    }
-  },
-  "pending": {
+    },
     "9f9b5d1f40e50a2a": {
-      "key": "9f9b5d1f40e50a2a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-07T20:25:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Pegunungan",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Pegunungan Bintang: Iwur, Awinbon, Oksibil, Kalomdol, Kawor, Pepera, Oksamol, Tarup, Kabupaten Yahukimo: Talambo, Kabupaten Yalimo: Benawa, Kabupaten Mamberamo Tengah: Megambilis. Potensi perluasan wilayah: Kabupaten Pegunungan Bintang: Teiraplu, Oksebang, Serambakon, Alemsom, Okbape, Ok Aom, Okbibab, Oklip, Batani, Kiwirok Timur, Oksop, Batom, Okbab, Okbemtau, Okhika, Kiwirok, Kabupaten Yalimo: Welarek, Apalapsili, Abenaho, Elelim, Kabupaten Yahukimo: Hereapini, Kona, Bomela, Suntamon, Ubalihi, Seredela, Kabupaten Mamberamo Tengah: Kobagma, Eragayam, Kabupaten Tolikara: Bokondini, Bewani.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-12-07T20:25:00+09:00",
-      "effective": "2026-12-07T20:45:00+09:00",
+      "fingerprint": "596f4aed3e608098b831d15a076f9620e6fcd85ad9d094f6dc6204127c9e2d36",
+      "editorial_version": 5,
+      "province_period_key": "e7d2138c917b6eff7701",
       "expires": "2026-12-07T23:45:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15631,
+      "media_id": 11587,
+      "last_wp_digest": "41c8624e53dec0cffcf90ae0823f2648dcc158222e90bd0c38a22df17822e6a8",
+      "yoast_meta_digest": "1e17223ef62f74d97ec8f836f4bcaa335e8d4f6e3ee354c1b6124b813e5552a0",
+      "status": "publish",
+      "last_payload_digest": "1a30f1e270164f245e3df5036f55b148e8ba3325baa34eed0751a91c3e0048c8",
+      "link": "https://dataloka.id/berita/15631/peringatan-dini-cuaca-papua-pegunungan-7-desember-2026-malam/",
+      "published_at": "2026-12-07T11:52:21",
+      "modified_at": "2026-12-07T11:52:21",
+      "marker_key": "e7d2138c917b6eff7701"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42433,7 +42431,7 @@
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-07T10:13:31.140288+00:00",
     "Papua Selatan": "2026-12-07T09:22:58.632882+00:00",
-    "Papua Pegunungan": "2026-12-01T12:38:45.320699+00:00",
+    "Papua Pegunungan": "2026-12-07T11:52:26.435651+00:00",
     "Jabodetabek": "2026-12-07T11:03:20.207676+00:00",
     "Kepulauan Bangka Belitung": "2026-12-07T08:22:08.249416+00:00",
     "Kepulauan Riau": "2026-12-07T11:05:18.105983+00:00",
@@ -98185,19 +98183,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "e7d2138c917b6eff7701": {
+      "post_id": 15631,
+      "media_id": 11587,
+      "last_wp_digest": "41c8624e53dec0cffcf90ae0823f2648dcc158222e90bd0c38a22df17822e6a8",
+      "yoast_meta_digest": "1e17223ef62f74d97ec8f836f4bcaa335e8d4f6e3ee354c1b6124b813e5552a0",
+      "status": "publish",
+      "last_payload_digest": "1a30f1e270164f245e3df5036f55b148e8ba3325baa34eed0751a91c3e0048c8",
+      "link": "https://dataloka.id/berita/15631/peringatan-dini-cuaca-papua-pegunungan-7-desember-2026-malam/",
+      "published_at": "2026-12-07T11:52:21",
+      "modified_at": "2026-12-07T11:52:21",
+      "marker_key": "e7d2138c917b6eff7701",
+      "region": "Papua Pegunungan",
+      "day": "2026-12-07",
+      "period": "Malam",
+      "latest_key": "9f9b5d1f40e50a2a",
+      "entries": [
+        {
+          "key": "9f9b5d1f40e50a2a",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-07T20:25:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Pegunungan",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Pegunungan Bintang: Iwur, Awinbon, Oksibil, Kalomdol, Kawor, Pepera, Oksamol, Tarup, Kabupaten Yahukimo: Talambo, Kabupaten Yalimo: Benawa, Kabupaten Mamberamo Tengah: Megambilis. Potensi perluasan wilayah: Kabupaten Pegunungan Bintang: Teiraplu, Oksebang, Serambakon, Alemsom, Okbape, Ok Aom, Okbibab, Oklip, Batani, Kiwirok Timur, Oksop, Batom, Okbab, Okbemtau, Okhika, Kiwirok, Kabupaten Yalimo: Welarek, Apalapsili, Abenaho, Elelim, Kabupaten Yahukimo: Hereapini, Kona, Bomela, Suntamon, Ubalihi, Seredela, Kabupaten Mamberamo Tengah: Kobagma, Eragayam, Kabupaten Tolikara: Bokondini, Bewani.",
+          "region": "Papua Pegunungan",
+          "issued": "2026-12-07T20:25:00+09:00",
+          "effective": "2026-12-07T20:45:00+09:00",
+          "expires": "2026-12-07T23:45:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "e7d2138c917b6eff7701": [
+    "1984a77e15ec34cec8f1": [
       {
-        "digest": "41c8624e53dec0cffcf90ae0823f2648dcc158222e90bd0c38a22df17822e6a8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Pegunungan, Malam (7 Desember 2026)",
+        "digest": "5300d051b14e20afded8859154ba11d28b567ae84350ce2851eee180136cb28c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Siang (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Pegunungan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Pegunungan 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Pegunungan 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.45 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 7 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.30 WIB."
         },
-        "media_id": 11587
+        "media_id": 12441
       }
     ]
   },
@@ -98279,14 +98313,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 500,
+    "created": 501,
     "updated": 727
   },
-  "last_publication_at": "2026-12-07T11:51:44.080177+00:00",
-  "last_publication_post_id": 15629,
-  "last_publish_cycle_at": "2026-12-07T11:40:42.503152+00:00",
+  "last_publication_at": "2026-12-07T11:52:26.435624+00:00",
+  "last_publication_post_id": 15631,
+  "last_publish_cycle_at": "2026-12-07T11:52:26.615558+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   }
