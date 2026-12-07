@@ -36110,27 +36110,25 @@
       "published_at": "2026-12-07T11:17:08",
       "modified_at": "2026-12-07T19:52:25",
       "marker_key": "9396851ab7d1a9ff9739"
-    }
-  },
-  "pending": {
+    },
     "ab8cb5f40ecc83da": {
-      "key": "ab8cb5f40ecc83da",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-08T04:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotabaru: Pulausebuku, Pulaulaut Utara, Kelumpang Utara, Kelumpang Hilir, Kabupaten Tabalong: Muara Uya, Jaro. Potensi perluasan wilayah: Kabupaten Kotabaru: Pulaulaut Timur, Kelumpang Selatan, Kelumpang Hulu, Kelumpang Tengah, Pulaulaut Tengah, Kabupaten Tabalong: Haruai, Upau, Kabupaten Tanah Bumbu: Simpang Empat.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-08T04:20:00+08:00",
-      "effective": "2026-12-08T04:30:00+08:00",
+      "fingerprint": "05826026255f87dd3c82cf6aa3fec3c35749b022d3c44da5c48b47cc5a786c65",
+      "editorial_version": 5,
+      "province_period_key": "8fc7708bde9c3f9fbf68",
       "expires": "2026-12-08T06:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15562,
+      "media_id": 11578,
+      "last_wp_digest": "03e8c02fa38749ffed810b41c0f76e994ef8034392d9183cc34d7755de24838e",
+      "yoast_meta_digest": "580901bb40f0200a18a4325d0bdaad170d50c2b5f0a2c6fa19222085b757985d",
+      "status": "publish",
+      "last_payload_digest": "78a014733316a1578131b2e6a8f5e428bd129367400426917c2a206dade09f4e",
+      "link": "https://dataloka.id/berita/15562/peringatan-dini-cuaca-kalimantan-selatan-7-desember-2026-malam/",
+      "published_at": "2026-12-07T10:08:21",
+      "modified_at": "2026-12-07T20:33:42",
+      "marker_key": "8fc7708bde9c3f9fbf68"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43511,7 +43509,7 @@
     "Kalimantan Tengah": "2026-12-07T18:42:40.246565+00:00",
     "Sulawesi Utara": "2026-12-07T10:04:04.163848+00:00",
     "Jawa Tengah": "2026-12-07T14:48:41.995947+00:00",
-    "Kalimantan Selatan": "2026-12-07T13:33:19.860924+00:00",
+    "Kalimantan Selatan": "2026-12-07T20:33:52.229644+00:00",
     "DI Yogyakarta": "2026-12-07T17:22:57.895143+00:00",
     "Sumatera Selatan": "2026-12-07T15:33:31.582680+00:00",
     "Gorontalo": "2026-12-07T15:23:07.061333+00:00",
@@ -98684,18 +98682,18 @@
     "8fc7708bde9c3f9fbf68": {
       "post_id": 15562,
       "media_id": 11578,
-      "last_wp_digest": "50e2393c0bf3a2b8f892b8b32f9c293e516f87d73b9d59d2ea127122731a1c80",
-      "yoast_meta_digest": "0dc12d5cc0082dc21206fd77ac4bf72d8853c627265bbc88e6e1696141871d6a",
+      "last_wp_digest": "03e8c02fa38749ffed810b41c0f76e994ef8034392d9183cc34d7755de24838e",
+      "yoast_meta_digest": "580901bb40f0200a18a4325d0bdaad170d50c2b5f0a2c6fa19222085b757985d",
       "status": "publish",
-      "last_payload_digest": "4d2503a9bf592233842e9b67ff71bb8f6b12f5bf0a93ddc63fa4830bc645cbb5",
+      "last_payload_digest": "78a014733316a1578131b2e6a8f5e428bd129367400426917c2a206dade09f4e",
       "link": "https://dataloka.id/berita/15562/peringatan-dini-cuaca-kalimantan-selatan-7-desember-2026-malam/",
       "published_at": "2026-12-07T10:08:21",
-      "modified_at": "2026-12-07T17:12:51",
+      "modified_at": "2026-12-07T20:33:42",
       "marker_key": "8fc7708bde9c3f9fbf68",
       "region": "Kalimantan Selatan",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "e611ecb8da0b5578",
+      "latest_key": "ab8cb5f40ecc83da",
       "entries": [
         {
           "key": "f2c9b80d7f4f7c01",
@@ -98748,10 +98746,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "ab8cb5f40ecc83da",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-08T04:20:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotabaru: Pulausebuku, Pulaulaut Utara, Kelumpang Utara, Kelumpang Hilir, Kabupaten Tabalong: Muara Uya, Jaro. Potensi perluasan wilayah: Kabupaten Kotabaru: Pulaulaut Timur, Kelumpang Selatan, Kelumpang Hulu, Kelumpang Tengah, Pulaulaut Tengah, Kabupaten Tabalong: Haruai, Upau, Kabupaten Tanah Bumbu: Simpang Empat.",
+          "region": "Kalimantan Selatan",
+          "issued": "2026-12-08T04:20:00+08:00",
+          "effective": "2026-12-08T04:30:00+08:00",
+          "expires": "2026-12-08T06:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "6ace048040b0c0c9c474": {
       "post_id": 15564,
@@ -100348,14 +100362,14 @@
     }
   },
   "draft_intents": {
-    "8fc7708bde9c3f9fbf68": [
+    "630dd955c5f7227a3115": [
       {
-        "digest": "03e8c02fa38749ffed810b41c0f76e994ef8034392d9183cc34d7755de24838e",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Selatan, Malam (7 Desember 2026)",
+        "digest": "84a1ec94da75e7e023dd8b8cc54fd94826c9de76f394ab1843f3612576a878d0",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Selatan 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Selatan 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 03.30 WIB."
         },
         "media_id": 11578
       }
@@ -100374,13 +100388,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
-    "updated": 777
+    "updated": 778
   },
-  "last_publication_at": "2026-12-07T20:03:19.897070+00:00",
-  "last_publication_post_id": 15611,
-  "last_publish_cycle_at": "2026-12-07T20:23:14.413643+00:00",
+  "last_publication_at": "2026-12-07T20:33:52.229614+00:00",
+  "last_publication_post_id": 15562,
+  "last_publish_cycle_at": "2026-12-07T20:33:52.422200+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
