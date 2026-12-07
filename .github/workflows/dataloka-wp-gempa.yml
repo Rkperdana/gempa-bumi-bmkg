@@ -9,12 +9,6 @@ on:
       - 'tests/test_dataloka_wp_gempa.py'
       - 'scripts/dataloka_gempa_image.py'
       - 'assets/natural-earth-110m-land.json'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/dataloka-wp-gempa.yml'
-      - 'scripts/dataloka_wp_gempa.py'
-      - 'scripts/run-dataloka-gempa.sh'
   workflow_dispatch:
     inputs:
       mode:
@@ -29,9 +23,6 @@ on:
         type: choice
         default: events
         options: [events, daily, keeper]
-  schedule:
-    # Hourly recovery trigger; the keeper also queues its own successor.
-    - cron: '17 * * * *'
 
 permissions:
   contents: read
@@ -60,7 +51,8 @@ jobs:
         run: git diff --exit-code -- data/dataloka-wp-state.json
 
   send-to-dataloka:
-    if: github.event_name != 'pull_request' && vars.BMKG_GEMPA_PAUSED != 'true'
+    # Temporarily paused by owner; block even queued keeper dispatches.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     permissions:
