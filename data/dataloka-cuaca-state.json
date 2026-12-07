@@ -32000,7 +32000,42 @@
       "marker_key": "f497350c43934d6b838f"
     }
   },
-  "pending": {},
+  "pending": {
+    "33f4116af3214204": {
+      "key": "33f4116af3214204",
+      "identifier": "2.49.0.1.360.0.2026.12.07.00.62.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261206005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 06:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di UUT MURUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 08:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-07T05:50:00+07:00",
+      "effective": "2026-12-07T06:00:00+07:00",
+      "expires": "2026-12-07T08:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-07T06:00:00+07:00"
+    },
+    "85b58757aeb522dc": {
+      "key": "85b58757aeb522dc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-07T07:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Cilegon: Pulomerak, Ciwandan, Gerogol, Citangkil. Potensi perluasan wilayah: Kabupaten Pandeglang: Mandalawangi, Cadasari, Kabupaten Lebak: Maja, Rangkasbitung, Cibadak, Kabupaten Serang: Kramatwatu, Waringinkurung, Bojonegara, Pulo Ampel, Ciruas, Kragilan, Pontang, Tirtayasa, Tanara, Cikande, Kibin, Carenang, Binuang, Petir, Tunjung Teja, Baros, Cikeusal, Pamarayan, Kopo, Jawilan, Ciomas, Pabuaran, Padarincang, Anyar, Cinangka, Mancak, Gunung Sari, Bandung, Lebak Wangi, Kota Cilegon: Cibeber, Cilegon, Jombang, Purwakarta, Kota Serang: Serang, Kasemen, Walantaka, Curug, Cipocok Jaya, Taktakan.",
+      "region": "Banten",
+      "issued": "2026-12-07T07:35:00+07:00",
+      "effective": "2026-12-07T07:45:00+07:00",
+      "expires": "2026-12-07T09:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38831,7 +38866,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T00:45:10.785716+00:00",
+  "last_checked_at": "2026-12-07T00:55:11.169505+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -89230,13 +89265,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T00:44:56.182564+00:00",
+  "website_checked_at": "2026-12-07T00:54:56.598447+00:00",
   "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T00:45:10.785716+00:00",
-  "last_collection_at": "2026-12-07T00:45:10.785716+00:00",
+  "last_collection_attempt_at": "2026-12-07T00:55:11.169505+00:00",
+  "last_collection_at": "2026-12-07T00:55:11.169505+00:00",
   "runner_id": "47708872653",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
