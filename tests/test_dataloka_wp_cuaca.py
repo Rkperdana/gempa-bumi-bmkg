@@ -950,5 +950,57 @@ class WeatherTests(unittest.TestCase):
         self.assertFalse(wp.calls)
 
 
+
+class CjkLedgerCleanupTests(unittest.TestCase):
+    def test_prunes_only_trashed_legacy_cjk_record(self):
+        entry = dict(example(), region="Jakarta",
+                     url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml")
+        canonical_key = pub.province_period_key(entry)
+        state = {
+            "version": 1,
+            "alerts": {"old": {"post_id": 15701}},
+            "province_periods": {
+                canonical_key: {"post_id": 15590, "status": "publish"},
+                "legacy-jakarta": {
+                    "post_id": 15701, "status": "publish", "entries": [entry]
+                },
+            },
+        }
+
+        class WP:
+            def by_id(self, post_id):
+                self.assertEqual(post_id, 15701)
+                return {"id": post_id, "status": "trash"}
+
+        wp = WP()
+        wp.assertEqual = self.assertEqual
+        self.assertEqual(pub.prune_trashed_cjk_duplicate_records(wp, state), 1)
+        self.assertNotIn("legacy-jakarta", state["province_periods"])
+        self.assertIn(canonical_key, state["province_periods"])
+        self.assertNotIn("old", state["alerts"])
+
+    def test_keeps_published_legacy_record(self):
+        entry = dict(example(), region="Jakarta",
+                     url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml")
+        canonical_key = pub.province_period_key(entry)
+        state = {
+            "version": 1,
+            "alerts": {},
+            "province_periods": {
+                canonical_key: {"post_id": 15590, "status": "publish"},
+                "legacy-jakarta": {
+                    "post_id": 15701, "status": "publish", "entries": [entry]
+                },
+            },
+        }
+
+        class WP:
+            def by_id(self, post_id):
+                return {"id": post_id, "status": "publish"}
+
+        self.assertEqual(pub.prune_trashed_cjk_duplicate_records(WP(), state), 0)
+        self.assertIn("legacy-jakarta", state["province_periods"])
+
+
 if __name__ == "__main__":
     unittest.main()
