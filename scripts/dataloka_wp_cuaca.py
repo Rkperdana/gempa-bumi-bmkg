@@ -1168,6 +1168,42 @@ def save_existing_weather_period(wp, payload, old, state, group_key, marker_key,
         raise
 
 
+
+def prune_trashed_cjk_duplicate_records(wp, state):
+    """Drop only legacy Jakarta ledger rows whose bot post is already in Trash."""
+    periods = state.setdefault("province_periods", {})
+    removed = 0
+    for group_key, record in list(periods.items()):
+        entries = record.get("entries") or []
+        if not entries or not record.get("post_id"):
+            continue
+        if not all(re.search(r"/CJK[0-9]+_alert\.xml$", str(item.get("url", "")))
+                   for item in entries):
+            continue
+        latest = max(entries, key=lambda item: (instant(item["issued"]), item["key"]))
+        canonical_key = province_period_key(latest)
+        if canonical_key == group_key:
+            continue
+        target = periods.get(canonical_key, {})
+        if (not target.get("post_id")
+                or int(target["post_id"]) == int(record["post_id"])
+                or target.get("status") != "publish"):
+            continue
+        duplicate = wp.by_id(record["post_id"])
+        if duplicate.get("status") != "trash":
+            continue
+        periods.pop(group_key, None)
+        for alert_key, alert in list(state.get("alerts", {}).items()):
+            if int(alert.get("post_id") or 0) == int(record["post_id"]):
+                state["alerts"].pop(alert_key, None)
+        removed += 1
+        print(
+            f"REMOVED trashed legacy CJK ledger post_id={record['post_id']} "
+            f"canonical_post_id={target['post_id']}",
+            flush=True,
+        )
+    return removed
+
 def process(entries, mode, now=None, wp=None, state=None):
     if mode not in ("fixture", "dry-run", "live"):
         raise ValueError("Unsupported mode")
@@ -1182,6 +1218,9 @@ def process(entries, mode, now=None, wp=None, state=None):
         print("WordPress cooldown active; queue retained")
         return 0
     province_periods = state.setdefault("province_periods", {})
+    if mode == "live" and isinstance(wp, WeatherWordPress):
+        if prune_trashed_cjk_duplicate_records(wp, state) and persistent:
+            write_state(state)
     last_served = state.setdefault("last_served", {})
     candidates = [e for e in pending.values() if e["url"] not in state.get("unread_urls", [])]
     grouped = {}
