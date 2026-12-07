@@ -35904,7 +35904,25 @@
       "marker_key": "6ace048040b0c0c9c474"
     }
   },
-  "pending": {},
+  "pending": {
+    "a926398914965945": {
+      "key": "a926398914965945",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-08T00:43:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Kuaro, Kabupaten Berau: Segah, Tabalar. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanah Grogot, Long Ikis, Kabupaten Berau: Kelay, Sambaliung, Biatan.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-08T00:43:00+08:00",
+      "effective": "2026-12-08T00:45:00+08:00",
+      "expires": "2026-12-08T03:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43195,7 +43213,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T16:42:11.980343+00:00",
+  "last_checked_at": "2026-12-07T16:52:14.633103+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99821,16 +99839,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T16:41:57.280808+00:00",
-  "website_active_count": 12,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207009_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T16:42:11.980343+00:00",
-  "last_collection_at": "2026-12-07T16:42:11.980343+00:00",
+  "website_checked_at": "2026-12-07T16:51:58.157866+00:00",
+  "website_active_count": 13,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T16:52:14.633103+00:00",
+  "last_collection_at": "2026-12-07T16:52:14.633103+00:00",
   "runner_id": "47848818253",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {
     "1f4fb46f1e99821928ac": "berakhir",
     "650318949301f685562b": "berakhir",
