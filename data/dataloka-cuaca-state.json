@@ -34382,26 +34382,25 @@
       "published_at": "2026-12-07T07:04:36",
       "modified_at": "2026-12-07T09:05:17",
       "marker_key": "4e27613aa96d948c7cbf"
+    },
+    "6220a628d4c6b60e": {
+      "fingerprint": "f9b8f7460f745c0494a0542f667d2d3293980c9051f6bfb3814b081c50a7ffb3",
+      "editorial_version": 5,
+      "province_period_key": "a3a58552a253ea4b8b08",
+      "expires": "2026-12-07T19:00:00+08:00",
+      "post_id": 15409,
+      "media_id": 11578,
+      "last_wp_digest": "4a3d26d5f4bae5f46bf6e47286b73692ca86212d5d94aaea92c67854616bea47",
+      "yoast_meta_digest": "c859d01bce25db4413550c8dadb72be51247f11a5b1b29ba654372d79758b3cd",
+      "status": "publish",
+      "last_payload_digest": "71eecf4d1e51d60b0cac9d4c966cbf6ae4d1ad0edf585269e73516e2e345af17",
+      "link": "https://dataloka.id/berita/15409/peringatan-dini-cuaca-kalimantan-timur-7-desember-2026-sore/",
+      "published_at": "2026-12-07T07:06:05",
+      "modified_at": "2026-12-07T09:05:55",
+      "marker_key": "a3a58552a253ea4b8b08"
     }
   },
   "pending": {
-    "6220a628d4c6b60e": {
-      "key": "6220a628d4c6b60e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-07T16:50:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Tabang, Kabupaten Kutai Timur: Bengalon, Kaubun, Karangan, Kabupaten Mahakam Ulu: Laham. Potensi perluasan wilayah: Kabupaten Kutai Timur: Muara Wahau, Telen, Kongbeng, Rantau Pulung, Kabupaten Mahakam Ulu: Long Bagun.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-07T16:50:00+08:00",
-      "effective": "2026-12-07T17:00:00+08:00",
-      "expires": "2026-12-07T19:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "4d605edccb4200e0": {
       "key": "4d605edccb4200e0",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-07T15:48:00+07:00",
@@ -41468,7 +41467,7 @@
     "Sumatera Selatan": "2026-12-07T08:16:59.725290+00:00",
     "Gorontalo": "2026-12-07T08:32:24.395253+00:00",
     "Sulawesi Tenggara": "2026-12-07T09:05:28.757786+00:00",
-    "Kalimantan Timur": "2026-12-07T07:06:12.203999+00:00",
+    "Kalimantan Timur": "2026-12-07T09:06:04.570187+00:00",
     "Sulawesi Barat": "2026-12-07T07:07:00.069431+00:00",
     "Lampung": "2026-12-07T08:13:37.980128+00:00",
     "Sulawesi Selatan": "2026-12-07T07:12:36.627903+00:00",
@@ -94708,18 +94707,18 @@
     "a3a58552a253ea4b8b08": {
       "post_id": 15409,
       "media_id": 11578,
-      "last_wp_digest": "d71d67142ae9c515f97320f2f034a1c47d49d84d33aea82bed2039b3fdf53b66",
-      "yoast_meta_digest": "a8304e240e8fa64392216ddb4100022681ac3dfca2d7be804e36cf2c9f7be030",
+      "last_wp_digest": "4a3d26d5f4bae5f46bf6e47286b73692ca86212d5d94aaea92c67854616bea47",
+      "yoast_meta_digest": "c859d01bce25db4413550c8dadb72be51247f11a5b1b29ba654372d79758b3cd",
       "status": "publish",
-      "last_payload_digest": "e705b8e93a87e8de0a0018ba80f01df194e7da82bb6891dd17364a360b442d8b",
+      "last_payload_digest": "71eecf4d1e51d60b0cac9d4c966cbf6ae4d1ad0edf585269e73516e2e345af17",
       "link": "https://dataloka.id/berita/15409/peringatan-dini-cuaca-kalimantan-timur-7-desember-2026-sore/",
       "published_at": "2026-12-07T07:06:05",
-      "modified_at": "2026-12-07T07:06:05",
+      "modified_at": "2026-12-07T09:05:55",
       "marker_key": "a3a58552a253ea4b8b08",
       "region": "Kalimantan Timur",
       "day": "2026-12-07",
       "period": "Sore",
-      "latest_key": "7af25150912264b4",
+      "latest_key": "6220a628d4c6b60e",
       "entries": [
         {
           "key": "7af25150912264b4",
@@ -94738,6 +94737,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-07T15:00:00+08:00"
+        },
+        {
+          "key": "6220a628d4c6b60e",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-07T16:50:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Tabang, Kabupaten Kutai Timur: Bengalon, Kaubun, Karangan, Kabupaten Mahakam Ulu: Laham. Potensi perluasan wilayah: Kabupaten Kutai Timur: Muara Wahau, Telen, Kongbeng, Rantau Pulung, Kabupaten Mahakam Ulu: Long Bagun.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-07T16:50:00+08:00",
+          "effective": "2026-12-07T17:00:00+08:00",
+          "expires": "2026-12-07T19:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -95764,16 +95780,16 @@
     }
   },
   "draft_intents": {
-    "a3a58552a253ea4b8b08": [
+    "c74a83f24a61c3a60b9e": [
       {
-        "digest": "4a3d26d5f4bae5f46bf6e47286b73692ca86212d5d94aaea92c67854616bea47",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Sore (7 Desember 2026)",
+        "digest": "f24c377f39ca4fbb386c329d45be70ecbf7a17306d18adb249e884b0716edb41",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Sore (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 7 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 7 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 7 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 7 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.00 WIB."
         },
-        "media_id": 11578
+        "media_id": 11609
       }
     ]
   },
@@ -95834,10 +95850,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 473,
-    "updated": 700
+    "updated": 701
   },
-  "last_publication_at": "2026-12-07T09:05:28.757760+00:00",
-  "last_publication_post_id": 15406,
+  "last_publication_at": "2026-12-07T09:06:04.570160+00:00",
+  "last_publication_post_id": 15409,
   "last_publish_cycle_at": "2026-12-07T08:52:25.429949+00:00",
   "last_publish_cycle": {
     "processed": 1,
