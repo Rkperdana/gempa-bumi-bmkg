@@ -32430,6 +32430,22 @@
       "published_at": "2026-12-06T23:07:24",
       "modified_at": "2026-12-07T04:10:45",
       "marker_key": "6771a18fbe1137d47cc6"
+    },
+    "14c61133ff094200": {
+      "fingerprint": "22ada9b71c5bbb657e0a188071a4b6bac5be751656a089be6b978ab118328b7e",
+      "editorial_version": 5,
+      "province_period_key": "6f258c7208ac06c2414c",
+      "expires": "2026-12-07T14:12:00+08:00",
+      "post_id": 15255,
+      "media_id": 11609,
+      "last_wp_digest": "18a13ca947e3f733b8f0c18397fde34175bcdf9f693cbad2f518fa2898b630da",
+      "yoast_meta_digest": "77eb0c71a247091a680e7fd0936d8b191d0b60e71c66de164fbe44f95d80ec15",
+      "status": "publish",
+      "last_payload_digest": "4152972bc074686a9da5abd7434ec9125f4656b561acf9caa4c74c48374c6e4b",
+      "link": "https://dataloka.id/berita/15255/peringatan-dini-cuaca-sulawesi-tengah-7-desember-2026-siang/",
+      "published_at": "2026-12-07T04:20:09",
+      "modified_at": "2026-12-07T04:20:09",
+      "marker_key": "6f258c7208ac06c2414c"
     }
   },
   "pending": {
@@ -32448,23 +32464,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "14c61133ff094200": {
-      "key": "14c61133ff094200",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-07T12:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Donggala: Labuan, Sindue, Kabupaten Parigi Moutong: Ampibabo, Siniu. Potensi perluasan wilayah: Kabupaten Donggala: Sirenja, Balaesang, Tanantovea, Sindue Tombusabora, Sindue Tobata, Balaesang Tanjung, Kabupaten Parigi Moutong: Kasimbar, Tinombo Selatan, Toribulu, Parigi Barat, Parigi Utara, Parigi Tengah, Kabupaten Tojo Una-Una: Una Una, Kota Palu: Palu Utara, Tawaeli, Mantikulore.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-07T12:00:00+08:00",
-      "effective": "2026-12-07T12:12:00+08:00",
-      "expires": "2026-12-07T14:12:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     },
     "fe5b30d9d346276e": {
       "key": "fe5b30d9d346276e",
@@ -39410,7 +39409,7 @@
     "Papua": "2026-12-07T01:06:12.394303+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-07T02:37:42.299546+00:00",
-    "Sulawesi Tengah": "2026-12-07T00:35:59.230948+00:00",
+    "Sulawesi Tengah": "2026-12-07T04:20:14.667974+00:00",
     "Kalimantan Barat": "2026-12-04T23:10:15.828979+00:00",
     "Nusa Tenggara Barat": "2026-12-06T17:35:21.061395+00:00",
     "Kalimantan Tengah": "2026-12-07T02:45:43.695999+00:00",
@@ -90409,19 +90408,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "6f258c7208ac06c2414c": {
+      "post_id": 15255,
+      "media_id": 11609,
+      "last_wp_digest": "18a13ca947e3f733b8f0c18397fde34175bcdf9f693cbad2f518fa2898b630da",
+      "yoast_meta_digest": "77eb0c71a247091a680e7fd0936d8b191d0b60e71c66de164fbe44f95d80ec15",
+      "status": "publish",
+      "last_payload_digest": "4152972bc074686a9da5abd7434ec9125f4656b561acf9caa4c74c48374c6e4b",
+      "link": "https://dataloka.id/berita/15255/peringatan-dini-cuaca-sulawesi-tengah-7-desember-2026-siang/",
+      "published_at": "2026-12-07T04:20:09",
+      "modified_at": "2026-12-07T04:20:09",
+      "marker_key": "6f258c7208ac06c2414c",
+      "region": "Sulawesi Tengah",
+      "day": "2026-12-07",
+      "period": "Siang",
+      "latest_key": "14c61133ff094200",
+      "entries": [
+        {
+          "key": "14c61133ff094200",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-07T12:00:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Donggala: Labuan, Sindue, Kabupaten Parigi Moutong: Ampibabo, Siniu. Potensi perluasan wilayah: Kabupaten Donggala: Sirenja, Balaesang, Tanantovea, Sindue Tombusabora, Sindue Tobata, Balaesang Tanjung, Kabupaten Parigi Moutong: Kasimbar, Tinombo Selatan, Toribulu, Parigi Barat, Parigi Utara, Parigi Tengah, Kabupaten Tojo Una-Una: Una Una, Kota Palu: Palu Utara, Tawaeli, Mantikulore.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-07T12:00:00+08:00",
+          "effective": "2026-12-07T12:12:00+08:00",
+          "expires": "2026-12-07T14:12:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "6f258c7208ac06c2414c": [
+    "ef88ed236344b6ab81f2": [
       {
-        "digest": "18a13ca947e3f733b8f0c18397fde34175bcdf9f693cbad2f518fa2898b630da",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (7 Desember 2026)",
+        "digest": "3ee60d0c90af4d8018ec74bdeb2d38513729a803cd6ea8ac4e48cdd472a699c4",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Pagi (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 7 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.12 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 7 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.45 WIB."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -90435,11 +90470,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 411,
+    "created": 412,
     "updated": 640
   },
-  "last_publication_at": "2026-12-07T04:10:49.545824+00:00",
-  "last_publication_post_id": 15076,
+  "last_publication_at": "2026-12-07T04:20:14.667950+00:00",
+  "last_publication_post_id": 15255,
   "last_publish_cycle_at": "2026-12-07T04:10:49.444682+00:00",
   "last_publish_cycle": {
     "processed": 2,
