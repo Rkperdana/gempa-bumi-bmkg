@@ -32256,7 +32256,24 @@
       "marker_key": "8fa921d7a07e5de6e183"
     }
   },
-  "pending": {},
+  "pending": {
+    "271c2b489f557720": {
+      "key": "271c2b489f557720",
+      "identifier": "2.49.0.1.360.0.2026.12.07.02.81.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CML20261207002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Maluku",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 10:00 WIT di sebagian wilayah Maluku, khususnya di ARU TENGAH, ARU TENGAH SELATAN, ARU TENGAH TIMUR, KUR SELATAN, PULAU-PULAU KUR, TAYANDO TAM, TEOR, WAKATE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 14:00 WIT.",
+      "region": "Maluku",
+      "issued": "2026-12-07T09:59:00+09:00",
+      "effective": "2026-12-07T10:00:00+09:00",
+      "expires": "2026-12-07T14:00:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -39126,7 +39143,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81"
+  ],
   "last_checked_at": "2026-12-07T02:45:17.356635+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -89878,14 +89897,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T02:45:03.402404+00:00",
+  "website_checked_at": "2026-12-07T02:55:06.015681+00:00",
   "website_active_count": 11,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261207001_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81"
   ],
-  "last_collection_attempt_at": "2026-12-07T02:45:17.356635+00:00",
-  "last_collection_at": "2026-12-07T02:45:17.356635+00:00",
+  "last_collection_attempt_at": "2026-12-07T02:55:19.806016+00:00",
+  "last_collection_at": "2026-12-07T02:55:19.806016+00:00",
   "runner_id": "47708872653",
   "active_province_count": 11,
   "status_updates": {
