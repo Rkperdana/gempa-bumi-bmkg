@@ -35966,26 +35966,25 @@
       "published_at": "2026-12-07T09:01:55",
       "modified_at": "2026-12-07T17:23:14",
       "marker_key": "5af26d3f58100655d34f"
-    }
-  },
-  "pending": {
+    },
     "37ff176ec24ebd08": {
-      "key": "37ff176ec24ebd08",
-      "identifier": "2.49.0.1.360.0.2026.12.07.17.11.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 22:37 WIB di sebagian wilayah Aceh, khususnya di PENANGGALAN, SULTAN DAULAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 01:57 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-07T22:27:00+07:00",
-      "effective": "2026-12-07T22:37:00+07:00",
+      "fingerprint": "efac965e6e52f496b15be84909f57c5b3dc2abbb8734b906127f6d576996a251",
+      "editorial_version": 5,
+      "province_period_key": "599121caf70eb596e43f",
       "expires": "2026-12-08T01:57:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 15615,
+      "media_id": 11587,
+      "last_wp_digest": "555681bd4b3a4f31520d35ff9e21c76e2c747b137090003626cd005bbc4907b8",
+      "yoast_meta_digest": "b82fa1ced704f77e73f4f6eab1a4539df4d3c91f7fad7669d24c9f7845968356",
+      "status": "publish",
+      "last_payload_digest": "c11972afe253a715ad144873a4e77b2411b2f3f57d9e9c0a714d8edfa86b3bd0",
+      "link": "https://dataloka.id/berita/15615/peringatan-dini-cuaca-aceh-7-desember-2026-malam/",
+      "published_at": "2026-12-07T11:18:52",
+      "modified_at": "2026-12-07T17:32:33",
+      "marker_key": "599121caf70eb596e43f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43311,7 +43310,7 @@
     "Bengkulu": "2026-12-07T11:15:20.527014+00:00",
     "Sumatera Barat": "2026-12-07T12:02:07.597324+00:00",
     "Jawa Timur": "2026-12-07T16:02:54.430499+00:00",
-    "Aceh": "2026-12-07T15:43:04.026796+00:00",
+    "Aceh": "2026-12-07T17:32:37.966891+00:00",
     "Papua": "2026-12-07T14:38:44.951893+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-07T17:12:34.193513+00:00",
@@ -99587,18 +99586,18 @@
     "599121caf70eb596e43f": {
       "post_id": 15615,
       "media_id": 11587,
-      "last_wp_digest": "d4e919c0c5072ac4623235226aa59b76eaa30da4597d6186b07418e86ecb76d3",
+      "last_wp_digest": "555681bd4b3a4f31520d35ff9e21c76e2c747b137090003626cd005bbc4907b8",
       "yoast_meta_digest": "b82fa1ced704f77e73f4f6eab1a4539df4d3c91f7fad7669d24c9f7845968356",
       "status": "publish",
-      "last_payload_digest": "e424ad6a0ca14f2394c6a9406f9a91492c03cc4a2fbda7f5fc2f5bd26cf6f4da",
+      "last_payload_digest": "c11972afe253a715ad144873a4e77b2411b2f3f57d9e9c0a714d8edfa86b3bd0",
       "link": "https://dataloka.id/berita/15615/peringatan-dini-cuaca-aceh-7-desember-2026-malam/",
       "published_at": "2026-12-07T11:18:52",
-      "modified_at": "2026-12-07T15:42:57",
+      "modified_at": "2026-12-07T17:32:33",
       "marker_key": "599121caf70eb596e43f",
       "region": "Aceh",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "a7605c22ade5a650",
+      "latest_key": "37ff176ec24ebd08",
       "entries": [
         {
           "key": "441e4b3ff2a6d143",
@@ -99634,6 +99633,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "37ff176ec24ebd08",
+          "identifier": "2.49.0.1.360.0.2026.12.07.17.11.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 22:37 WIB di sebagian wilayah Aceh, khususnya di PENANGGALAN, SULTAN DAULAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 01:57 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-07T22:27:00+07:00",
+          "effective": "2026-12-07T22:37:00+07:00",
+          "expires": "2026-12-08T01:57:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "a7605c22ade5a650",
@@ -99997,14 +100012,14 @@
     }
   },
   "draft_intents": {
-    "599121caf70eb596e43f": [
+    "8108d22be04f2e074cc0": [
       {
-        "digest": "555681bd4b3a4f31520d35ff9e21c76e2c747b137090003626cd005bbc4907b8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Malam (7 Desember 2026)",
+        "digest": "d6ec2dfd67a49339048eee73fd93bd983d5870a9185eb43b5b423c9adff1668c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.57 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.55 WITA."
         },
         "media_id": 11587
       }
@@ -100030,13 +100045,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
-    "updated": 768
+    "updated": 769
   },
-  "last_publication_at": "2026-12-07T17:23:20.083215+00:00",
-  "last_publication_post_id": 15514,
-  "last_publish_cycle_at": "2026-12-07T17:23:19.955892+00:00",
+  "last_publication_at": "2026-12-07T17:32:37.966863+00:00",
+  "last_publication_post_id": 15615,
+  "last_publish_cycle_at": "2026-12-07T17:32:38.151793+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
