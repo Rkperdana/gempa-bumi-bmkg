@@ -35950,27 +35950,25 @@
       "published_at": "2026-12-07T11:17:52",
       "modified_at": "2026-12-07T17:22:39",
       "marker_key": "53229a9cfbc91d7c4df9"
-    }
-  },
-  "pending": {
+    },
     "295c42a3ee57f248": {
-      "key": "295c42a3ee57f248",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-08T02:02:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mappi: Mambioman Bapai, Citak-Mitak, Passue, Passue Bawah, Yakomi, Edera, Minyamur, Kabupaten Boven Digoel: Mandobo, Kabupaten Asmat: Atsj, Safan, Pantai Kasuari, Kopay, Sirets, Kabupaten Merauke: Tabonji. Potensi perluasan wilayah: Kabupaten Asmat: Der Koumur, Ayip, Fayit, Kabupaten Mappi: Obaa, Bamgi, Venaha, Ti Zain, Syahcame, Kaibar, Haju, Kabupaten Boven Digoel: Subur, Fofi, Ki, Kabupaten Merauke: Ilwayab, Kimaam.",
-      "region": "Papua Selatan",
-      "issued": "2026-12-08T02:02:00+09:00",
-      "effective": "2026-12-08T02:15:00+09:00",
+      "fingerprint": "3b4dfc0d1e31074ca98a962af29c160d1335840428520a1b6841ba0b88667cc9",
+      "editorial_version": 5,
+      "province_period_key": "5af26d3f58100655d34f",
       "expires": "2026-12-08T05:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15514,
+      "media_id": 11584,
+      "last_wp_digest": "a80bfa6fb4acd0de508bb93152d507a1407987dba131a27ffde656ef1d148941",
+      "yoast_meta_digest": "e2319dae0bc8c812b0b2ee8b2c85bd190bccce3d669dec1a92688258287feb11",
+      "status": "publish",
+      "last_payload_digest": "0fc106a3476ef9ce1e5b8934b36f9d36b45e72c66bd48ee1bfe635433b339ac0",
+      "link": "https://dataloka.id/berita/15514/peringatan-dini-cuaca-papua-selatan-7-desember-2026-malam/",
+      "published_at": "2026-12-07T09:01:55",
+      "modified_at": "2026-12-07T17:23:14",
+      "marker_key": "5af26d3f58100655d34f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43313,7 +43311,7 @@
     "Jambi": "2026-12-07T12:20:54.256048+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-07T10:13:31.140288+00:00",
-    "Papua Selatan": "2026-12-07T09:22:58.632882+00:00",
+    "Papua Selatan": "2026-12-07T17:23:19.770711+00:00",
     "Papua Pegunungan": "2026-12-07T11:52:26.435651+00:00",
     "Jabodetabek": "2026-12-07T13:43:48.908785+00:00",
     "Kepulauan Bangka Belitung": "2026-12-07T08:22:08.249416+00:00",
@@ -97875,18 +97873,18 @@
     "5af26d3f58100655d34f": {
       "post_id": 15514,
       "media_id": 11584,
-      "last_wp_digest": "9ca077596b8c09434bde6799941d72450f82e909f67cbff5fd2d61e3ad897186",
-      "yoast_meta_digest": "3ef70bbafb3f5df4f9425e4663e239c9c980c93474bb7438665a4a9d081757d9",
+      "last_wp_digest": "a80bfa6fb4acd0de508bb93152d507a1407987dba131a27ffde656ef1d148941",
+      "yoast_meta_digest": "e2319dae0bc8c812b0b2ee8b2c85bd190bccce3d669dec1a92688258287feb11",
       "status": "publish",
-      "last_payload_digest": "707ab07348b18448cdbe79f732e3ee150f10efa0b797c0a0b7ab7df6239edf2a",
+      "last_payload_digest": "0fc106a3476ef9ce1e5b8934b36f9d36b45e72c66bd48ee1bfe635433b339ac0",
       "link": "https://dataloka.id/berita/15514/peringatan-dini-cuaca-papua-selatan-7-desember-2026-malam/",
       "published_at": "2026-12-07T09:01:55",
-      "modified_at": "2026-12-07T14:39:03",
+      "modified_at": "2026-12-07T17:23:14",
       "marker_key": "5af26d3f58100655d34f",
       "region": "Papua Selatan",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "a03ed4fe130c0822",
+      "latest_key": "295c42a3ee57f248",
       "entries": [
         {
           "key": "d91611db34788815",
@@ -97922,10 +97920,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "295c42a3ee57f248",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-08T02:02:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Selatan",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mappi: Mambioman Bapai, Citak-Mitak, Passue, Passue Bawah, Yakomi, Edera, Minyamur, Kabupaten Boven Digoel: Mandobo, Kabupaten Asmat: Atsj, Safan, Pantai Kasuari, Kopay, Sirets, Kabupaten Merauke: Tabonji. Potensi perluasan wilayah: Kabupaten Asmat: Der Koumur, Ayip, Fayit, Kabupaten Mappi: Obaa, Bamgi, Venaha, Ti Zain, Syahcame, Kaibar, Haju, Kabupaten Boven Digoel: Subur, Fofi, Ki, Kabupaten Merauke: Ilwayab, Kimaam.",
+          "region": "Papua Selatan",
+          "issued": "2026-12-08T02:02:00+09:00",
+          "effective": "2026-12-08T02:15:00+09:00",
+          "expires": "2026-12-08T05:00:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "dfd1b2a2fb55a8dc2bcb": {
       "post_id": 15516,
@@ -99954,16 +99968,16 @@
     }
   },
   "draft_intents": {
-    "5af26d3f58100655d34f": [
+    "7faba5b206b0263a7e88": [
       {
-        "digest": "a80bfa6fb4acd0de508bb93152d507a1407987dba131a27ffde656ef1d148941",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Selatan, Malam (7 Desember 2026)",
+        "digest": "f6b9ab433ae9633a82bdd057d235969ac3f3837f946f5a0ab50228bc64253a00",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Selatan 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Selatan 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.35 WIB."
         },
-        "media_id": 11584
+        "media_id": 13708
       }
     ]
   },
@@ -99987,13 +100001,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
-    "updated": 767
+    "updated": 768
   },
-  "last_publication_at": "2026-12-07T17:22:57.895107+00:00",
-  "last_publication_post_id": 15613,
-  "last_publish_cycle_at": "2026-12-07T17:12:34.378258+00:00",
+  "last_publication_at": "2026-12-07T17:23:19.770676+00:00",
+  "last_publication_post_id": 15514,
+  "last_publish_cycle_at": "2026-12-07T17:23:19.955892+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
