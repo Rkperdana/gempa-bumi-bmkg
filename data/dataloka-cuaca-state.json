@@ -32494,25 +32494,25 @@
       "published_at": "2026-12-07T00:26:44",
       "modified_at": "2026-12-07T04:21:34",
       "marker_key": "7a2932d2abc8fd69a246"
+    },
+    "427a61ed65d79219": {
+      "fingerprint": "bee3d0b2040ee029cfafd56f658c791240363e947107815f0e22ee55d53125d9",
+      "editorial_version": 5,
+      "province_period_key": "5d3e2372a13bdd589475",
+      "expires": "2026-12-07T14:00:00+08:00",
+      "post_id": 15262,
+      "media_id": 11609,
+      "last_wp_digest": "579bb83b399795af4992a95fc58c95ebd901b9fabc5821068f317daaf8eaaaf5",
+      "yoast_meta_digest": "f5eea7929bd4f03545b787e83676da43bf292c269e456044c0f6563c05e8a299",
+      "status": "publish",
+      "last_payload_digest": "7fb40dd99215717678bb1c1eb4a78d001f9074659f4a0834a65c6b77bcdd480f",
+      "link": "https://dataloka.id/berita/15262/peringatan-dini-cuaca-kalimantan-timur-7-desember-2026-siang/",
+      "published_at": "2026-12-07T04:30:13",
+      "modified_at": "2026-12-07T04:30:13",
+      "marker_key": "5d3e2372a13bdd589475"
     }
   },
   "pending": {
-    "c04612f80f36252c": {
-      "key": "c04612f80f36252c",
-      "identifier": "2.49.0.1.360.0.2026.12.07.04.36.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Banten",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 09:35 WIB di sebagian wilayah Banten, khususnya di CIMANUK, CIOMAS, CIPEUCANG, KADUHEJO, MANDALAWANGI, MEKARJAYA, PADARINCANG, PULOSARI, SAKETI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 11:30 WIB.",
-      "region": "Banten",
-      "issued": "2026-12-07T09:25:00+07:00",
-      "effective": "2026-12-07T09:35:00+07:00",
-      "expires": "2026-12-07T11:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "4303a39c9668cc10": {
       "key": "4303a39c9668cc10",
       "identifier": "2.49.0.1.360.0.2026.12.07.03.35.002",
@@ -32528,23 +32528,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "427a61ed65d79219": {
-      "key": "427a61ed65d79219",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-07T12:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanjung Harapan, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Muara Muntai, Loa Kulu, Anggana, Kabupaten Kutai Barat: Bongan, Kota Samarinda: Palaran, Samarinda Utara, Sungai Pinang. Potensi perluasan wilayah: Kabupaten Paser: Paser Belengkong, Long Kali, Kabupaten Kutai Kartanegara: Loa Janan, Tenggarong, Muara Jawa, Sanga Sanga, Tenggarong Seberang, Kabupaten Kutai Barat: Jempang, Kabupaten Penajam Paser Utara: Penajam, Sepaku, Kota Samarinda: Samarinda Seberang, Samarinda Ulu, Samarinda Ilir, Sungai Kunjang, Sambutan, Samarinda Kota, Loa Janan Ilir.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-07T12:10:00+08:00",
-      "effective": "2026-12-07T12:25:00+08:00",
-      "expires": "2026-12-07T14:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     },
     "0e4481f3d5bb6965": {
       "key": "0e4481f3d5bb6965",
@@ -39456,6 +39439,11 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-07T11:00:00+07:00",
       "reason": "expired"
+    },
+    "c04612f80f36252c": {
+      "region": "Banten",
+      "expires": "2026-12-07T11:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
@@ -39484,7 +39472,7 @@
     "Sumatera Selatan": "2026-12-07T04:21:39.307959+00:00",
     "Gorontalo": "2026-12-06T10:09:40.173717+00:00",
     "Sulawesi Tenggara": "2026-12-06T10:09:00.190255+00:00",
-    "Kalimantan Timur": "2026-12-07T02:06:18.999402+00:00",
+    "Kalimantan Timur": "2026-12-07T04:30:18.480173+00:00",
     "Sulawesi Barat": "2026-12-06T10:02:49.347757+00:00",
     "Lampung": "2026-12-07T03:09:48.898369+00:00",
     "Sulawesi Selatan": "2026-12-06T10:04:21.582040+00:00",
@@ -90576,19 +90564,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5d3e2372a13bdd589475": {
+      "post_id": 15262,
+      "media_id": 11609,
+      "last_wp_digest": "579bb83b399795af4992a95fc58c95ebd901b9fabc5821068f317daaf8eaaaf5",
+      "yoast_meta_digest": "f5eea7929bd4f03545b787e83676da43bf292c269e456044c0f6563c05e8a299",
+      "status": "publish",
+      "last_payload_digest": "7fb40dd99215717678bb1c1eb4a78d001f9074659f4a0834a65c6b77bcdd480f",
+      "link": "https://dataloka.id/berita/15262/peringatan-dini-cuaca-kalimantan-timur-7-desember-2026-siang/",
+      "published_at": "2026-12-07T04:30:13",
+      "modified_at": "2026-12-07T04:30:13",
+      "marker_key": "5d3e2372a13bdd589475",
+      "region": "Kalimantan Timur",
+      "day": "2026-12-07",
+      "period": "Siang",
+      "latest_key": "427a61ed65d79219",
+      "entries": [
+        {
+          "key": "427a61ed65d79219",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-07T12:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanjung Harapan, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Muara Muntai, Loa Kulu, Anggana, Kabupaten Kutai Barat: Bongan, Kota Samarinda: Palaran, Samarinda Utara, Sungai Pinang. Potensi perluasan wilayah: Kabupaten Paser: Paser Belengkong, Long Kali, Kabupaten Kutai Kartanegara: Loa Janan, Tenggarong, Muara Jawa, Sanga Sanga, Tenggarong Seberang, Kabupaten Kutai Barat: Jempang, Kabupaten Penajam Paser Utara: Penajam, Sepaku, Kota Samarinda: Samarinda Seberang, Samarinda Ulu, Samarinda Ilir, Sungai Kunjang, Sambutan, Samarinda Kota, Loa Janan Ilir.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-07T12:10:00+08:00",
+          "effective": "2026-12-07T12:25:00+08:00",
+          "expires": "2026-12-07T14:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "5d3e2372a13bdd589475": [
+    "8fa921d7a07e5de6e183": [
       {
-        "digest": "579bb83b399795af4992a95fc58c95ebd901b9fabc5821068f317daaf8eaaaf5",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Siang (7 Desember 2026)",
+        "digest": "596e0ac61c87ca7d5ebc33b6cb152f1bd59ad1252e1ae03ce827f73cb25a5746",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 7 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 7 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 7 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.00 WIB."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -90609,11 +90633,11 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 413,
+    "created": 414,
     "updated": 642
   },
-  "last_publication_at": "2026-12-07T04:21:39.307934+00:00",
-  "last_publication_post_id": 15109,
+  "last_publication_at": "2026-12-07T04:30:18.480148+00:00",
+  "last_publication_post_id": 15262,
   "last_publish_cycle_at": "2026-12-07T04:21:39.461803+00:00",
   "last_publish_cycle": {
     "processed": 4,
