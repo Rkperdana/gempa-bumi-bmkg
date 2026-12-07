@@ -36320,7 +36320,42 @@
       "marker_key": "bd959b21659a9446c52f"
     }
   },
-  "pending": {},
+  "pending": {
+    "805dfabe90a3e88e": {
+      "key": "805dfabe90a3e88e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-08T05:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kapuas: Kapuas Hulu, Kabupaten Katingan: Sanaman Mantikei, Kabupaten Gunung Mas: Manuhing, Damang Batu, Miri Manasa. Potensi perluasan wilayah: Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Mentaya Hulu, Parenggean, Baamang, Antang Kalang, Seranau, Cempaga Hulu, Telawang, Bukit Santuai, Tualan Hulu, Telaga Antang, Kabupaten Kapuas: Mantangai, Timpah, Kapuas Tengah, Pasak Talawang, Mandau Talawang, Kabupaten Barito Selatan: Karau Kuala, Kabupaten Barito Utara: Montallat, Gunung Timang, Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Kabupaten Katingan: Kamipang, Katingan Hilir, Tewang Sangalang Garing, Pulau Malan, Katingan Tengah, Marikit, Katingan Hulu, Tasik Payawan, Petak Malai, Bukit Raya, Kabupaten Seruyan: Seruyan Hulu, Kabupaten Sukamara: Jelai, Pantai Lunci, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Kahayan Hulu Utara, Rungan, Mihing Raya, Rungan Hulu, Mahuning Raya, Rungan Barat, Kabupaten Pulang Pisau: Kahayan Tengah, Banama Tingang, Jabiren, Kabupaten Murung Raya: Murung, Tanah Siang, Permata Intan, Sumber Barito, Tanah Siang Selatan, Sungai Babuat, Seribu Riam, Kota Palangkaraya: Pahandut, Bukit Batu, Jekan Raya, Sabangau, Rakumpit.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-08T05:40:00+07:00",
+      "effective": "2026-12-08T05:50:00+07:00",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "bd52981e2e1c9be0": {
+      "key": "bd52981e2e1c9be0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-08T05:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Jabung, Gunung Pelindung, Waway Karya, Braja Selebah, Marga Sekampung. Potensi perluasan wilayah: Kabupaten Lampung Selatan: Tanjung Bintang, Sidomulyo, Katibung, Candipuro, Merbau Mataram, Tanjung Sari, Way Sulan, Way Panji, Kabupaten Lampung Tengah: Rumbia, Seputih Banyak, Putra Rumbia, Kabupaten Lampung Timur: Sukadana, Labuhan Maringgai, Sekampung, Way Jepara, Purbolinggo, Raman Utara, Marga Tiga, Sekampung Udik, Batanghari Nuban, Bumi Agung, Bandar Sribhawono, Mataram Baru, Melinting, Labuhan Ratu, Way Bungur.",
+      "region": "Lampung",
+      "issued": "2026-12-08T05:40:00+07:00",
+      "effective": "2026-12-08T05:50:00+07:00",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43716,7 +43751,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T22:43:16.804303+00:00",
+  "last_checked_at": "2026-12-07T22:53:18.574291+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T21:33:53.438999+00:00",
@@ -100876,13 +100911,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T22:43:07.282545+00:00",
-  "website_active_count": 6,
+  "website_checked_at": "2026-12-07T22:53:08.013779+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T22:43:16.804303+00:00",
-  "last_collection_at": "2026-12-07T22:43:16.804303+00:00",
+  "last_collection_attempt_at": "2026-12-07T22:53:18.574291+00:00",
+  "last_collection_at": "2026-12-07T22:53:18.574291+00:00",
   "runner_id": "47904593851",
-  "active_province_count": 6,
+  "active_province_count": 8,
   "status_updates": {
     "2ce1fedc730951d9c65f": "berakhir"
   },
