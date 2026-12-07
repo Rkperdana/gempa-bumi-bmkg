@@ -72,12 +72,12 @@ class NationalEdition(unittest.TestCase):
         self.assertEqual(wp.request.call_args.args,("POST","tags"))
         self.assertEqual(wp.request.call_args.kwargs["payload"],{"name":"Peringatan Dini","slug":"peringatan-dini"})
 
-    def test_backfill_touches_only_owned_national_posts_and_only_tags(self):
+    def test_backfill_preserves_editorial_edits_and_touches_only_national_tags(self):
         wp=Mock()
         now=dt.datetime.fromisoformat("2026-12-06T13:00:00+07:00")
         slug,title,_=edition(now)
         post={"id":8,"slug":slug,"status":"publish","tags":[42],"title":{"raw":title},
-              "featured_media":99,"categories":[9],"content":{"raw":f"<!-- dataloka-national-edition-v1:99:{digest('body')} -->\nbody"}}
+              "featured_media":99,"categories":[9],"content":{"raw":"<p>Editorial content, changed by the editor</p>"}}
         changed={**post,"tags":[1,2,3,4,42]}
         wp.request.side_effect=[[{"id":5,"slug":"peringatan-dini-provinsi","tags":[]},post],
                                 post,changed,changed]

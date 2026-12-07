@@ -156,15 +156,20 @@ def backfill_recent_tags(wp,now):
         expected_slug,title,_=edition(dt.datetime.fromisoformat(f"{date}T{hour:02d}:00:00+07:00"))
         route=f"posts/{int(post['id'])}"
         current=wp.request("GET",route,{"context":"edit"})
-        if expected_slug!=slug or current.get("status")!="publish" or not owned(current,slug,title):
+        # A tag-only update is safe for national posts with editorial changes.
+        # Do not use this relaxed identity check to allow content updates.
+        raw_title=current.get("title",{}).get("raw","")
+        raw_content=current.get("content",{}).get("raw","")
+        if (expected_slug!=slug or current.get("slug")!=slug or current.get("status")!="publish"
+                or not (raw_title.startswith(title) or MARK.match(raw_content))):
             continue
         tags=sorted(set(current.get("tags") or []) | set(ids))
         if set(tags)==set(current.get("tags") or []):
             continue
         wp.request("POST",route,payload={"tags":tags})
         check=wp.request("GET",route,{"context":"edit"})
-        if (set(tags)!=set(check.get("tags",[])) or not owned(check,slug,title)
-                or any(current.get(k)!=check.get(k) for k in ("content","featured_media","status","categories"))):
+        if (set(tags)!=set(check.get("tags",[]))
+                or any(current.get(k)!=check.get(k) for k in ("slug","title","content","featured_media","status","categories"))):
             raise ValueError("WordPress did not confirm safe tags-only update")
         print(json.dumps({"result":"national-tags-backfilled","id":post["id"],"tags":tags}),flush=True)
 
@@ -247,12 +252,12 @@ def main():
         listing=None
     now=lambda:dt.datetime.now(UTC)
     wp=WeatherWordPress(os.getenv("WP_USERNAME"),os.getenv("WP_APP_PASSWORD"))
-    refresh(wp,state,listing,now(),clock=now)
     if os.getenv("EVENT_NAME")=="push":
         try:
             backfill_recent_tags(wp,now())
         except (ValueError,RuntimeError,OSError,TypeError,KeyError) as exc:
             print(f"National tag backfill deferred: {type(exc).__name__}",flush=True)
+    refresh(wp,state,listing,now(),clock=now)
 
 
 if __name__=="__main__":
