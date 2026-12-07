@@ -36158,27 +36158,25 @@
       "published_at": "2026-12-07T10:09:25",
       "modified_at": "2026-12-07T21:04:26",
       "marker_key": "6ace048040b0c0c9c474"
-    }
-  },
-  "pending": {
+    },
     "9338849668164087": {
-      "key": "9338849668164087",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-08T04:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Pomalaa. Potensi perluasan wilayah: Kabupaten Kolaka: Wundulako, Kolaka, Baula, Tanggetada, Polinggona.",
-      "region": "Sulawesi Tenggara",
-      "issued": "2026-12-08T04:30:00+08:00",
-      "effective": "2026-12-08T05:00:00+08:00",
+      "fingerprint": "5ef0a2e03a762c8e3cf427b93efd29a9493f0a1b5feeb5dd68f9babc3f2dc2ff",
+      "editorial_version": 5,
+      "province_period_key": "650318949301f685562b",
       "expires": "2026-12-08T08:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15553,
+      "media_id": 11609,
+      "last_wp_digest": "e800ae03fda7a758ad03b14dddf2c967f857ae79b18759622677b271db4450fa",
+      "yoast_meta_digest": "7bcde9d9c548838b60934cf7221fae883acda2b6cb714b6b8d7ab1c5a575d0b1",
+      "status": "publish",
+      "last_payload_digest": "1352fac0853d7104a3afa964c523831d952a872842ebe755a70663970a5ffe34",
+      "link": "https://dataloka.id/berita/15553/peringatan-dini-cuaca-sulawesi-tenggara-7-desember-2026-malam/",
+      "published_at": "2026-12-07T10:04:51",
+      "modified_at": "2026-12-07T21:05:30",
+      "marker_key": "650318949301f685562b"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43578,7 +43576,7 @@
     "DI Yogyakarta": "2026-12-07T17:22:57.895143+00:00",
     "Sumatera Selatan": "2026-12-07T15:33:31.582680+00:00",
     "Gorontalo": "2026-12-07T15:23:07.061333+00:00",
-    "Sulawesi Tenggara": "2026-12-07T18:32:37.706768+00:00",
+    "Sulawesi Tenggara": "2026-12-07T21:05:45.053607+00:00",
     "Kalimantan Timur": "2026-12-07T18:42:59.231391+00:00",
     "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
     "Lampung": "2026-12-07T11:04:23.573896+00:00",
@@ -98500,18 +98498,18 @@
     "650318949301f685562b": {
       "post_id": 15553,
       "media_id": 11609,
-      "last_wp_digest": "a307cc3c33c383bc62f65985808275364cf1ccd7551e765e102f17554ca73864",
-      "yoast_meta_digest": "4d20089677b4b32c279065c9ae31bd7c3bfd20598ba6efd26d9a5cd229d0f215",
+      "last_wp_digest": "e800ae03fda7a758ad03b14dddf2c967f857ae79b18759622677b271db4450fa",
+      "yoast_meta_digest": "7bcde9d9c548838b60934cf7221fae883acda2b6cb714b6b8d7ab1c5a575d0b1",
       "status": "publish",
-      "last_payload_digest": "00191f3675c805b20eaa5f26f9f870f88705be4751f376465b40ad92e057c573",
+      "last_payload_digest": "1352fac0853d7104a3afa964c523831d952a872842ebe755a70663970a5ffe34",
       "link": "https://dataloka.id/berita/15553/peringatan-dini-cuaca-sulawesi-tenggara-7-desember-2026-malam/",
       "published_at": "2026-12-07T10:04:51",
-      "modified_at": "2026-12-07T18:32:32",
+      "modified_at": "2026-12-07T21:05:30",
       "marker_key": "650318949301f685562b",
       "region": "Sulawesi Tenggara",
       "day": "2026-12-07",
       "period": "Malam",
-      "latest_key": "c7c996d916cb000e",
+      "latest_key": "9338849668164087",
       "entries": [
         {
           "key": "f2b1303224842364",
@@ -98577,6 +98575,23 @@
           "issued": "2026-12-08T02:00:00+08:00",
           "effective": "2026-12-08T02:30:00+08:00",
           "expires": "2026-12-08T05:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "9338849668164087",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-08T04:30:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Pomalaa. Potensi perluasan wilayah: Kabupaten Kolaka: Wundulako, Kolaka, Baula, Tanggetada, Polinggona.",
+          "region": "Sulawesi Tenggara",
+          "issued": "2026-12-08T04:30:00+08:00",
+          "effective": "2026-12-08T05:00:00+08:00",
+          "expires": "2026-12-08T08:00:00+08:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -100461,16 +100476,16 @@
     }
   },
   "draft_intents": {
-    "650318949301f685562b": [
+    "03a1954fcaae22c794aa": [
       {
-        "digest": "e800ae03fda7a758ad03b14dddf2c967f857ae79b18759622677b271db4450fa",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Malam (7 Desember 2026)",
+        "digest": "b06070dcc390909fcbfc8ffe57b96fc333b149067fc09a5bbbf69b25f96ee0a8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 08.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 7 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.00 WITA."
         },
-        "media_id": 11609
+        "media_id": 11584
       }
     ]
   },
@@ -100489,13 +100504,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
-    "updated": 780
+    "updated": 781
   },
-  "last_publication_at": "2026-12-07T21:04:43.934651+00:00",
-  "last_publication_post_id": 15564,
-  "last_publish_cycle_at": "2026-12-07T20:53:19.013706+00:00",
+  "last_publication_at": "2026-12-07T21:05:45.053582+00:00",
+  "last_publication_post_id": 15553,
+  "last_publish_cycle_at": "2026-12-07T21:05:45.232701+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
