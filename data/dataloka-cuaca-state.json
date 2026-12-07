@@ -32608,7 +32608,42 @@
       "marker_key": "2175f2eb2cb063683492"
     }
   },
-  "pending": {},
+  "pending": {
+    "1f3987b1429e8512": {
+      "key": "1f3987b1429e8512",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-07T13:39:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Amahai, Teon Nila Serua, Seram Utara, Tehoru, Saparua, Salahutu, Telutih, Kabupaten Kepulauan Aru: Aru Selatan, Aru Tengah, Aru Tengah Timur, Aru Tengah Selatan, Aru Selatan Timur, Aru Selatan Utara, Kota Ambon: Nusaniwe, Sirimau, Leitimur Selatan, Kabupaten Seram Bagian Barat: Seram Barat. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Banda, Pulau Haruku, Leihitu, Seram Utara Barat, Teluk Elpaputih, Leihitu Barat, Seram Utara Timur Kobi, Saparua Timur, Kabupaten Maluku Tenggara: Kei Besar Selatan, Kei Kecil Timur, Kei Kecil Barat, Hoat Sorbay, Kei Besar Selatan Barat, Kei Kecil Timur Selatan, Kabupaten Kepulauan Tanimbar: Tanimbar Utara, Fordata, Wuar Labobar, Molu Maru, Kabupaten Seram Bagian Timur: Siwalalat, Kabupaten Seram Bagian Barat: Kairatu, Huamual Belakang, Amalatu, Inamosol, Kairatu Barat, Huamual, Kepulauan Manipa, Elpaputih, Kota Ambon: Baguala, Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-07T13:39:00+09:00",
+      "effective": "2026-12-07T13:40:00+09:00",
+      "expires": "2026-12-07T17:40:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "3ac1a159437364d8": {
+      "key": "3ac1a159437364d8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-07T11:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Membalong. Potensi perluasan wilayah: Kabupaten Belitung: Tanjung Pandan, Selat Nasik, Badau, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Kabupaten Belitung Timur: Dendang, Simpang Pesak.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-07T11:30:00+07:00",
+      "effective": "2026-12-07T11:40:00+07:00",
+      "expires": "2026-12-07T13:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -39511,10 +39546,15 @@
       "region": "Kep. Riau",
       "expires": "2026-12-07T11:30:00+07:00",
       "reason": "expired"
+    },
+    "d49213257de03e89": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-07T11:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T04:39:22.322730+00:00",
+  "last_checked_at": "2026-12-07T04:49:23.793638+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -90771,20 +90811,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T04:39:06.263779+00:00",
-  "website_active_count": 14,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261207001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207001_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T04:39:22.322730+00:00",
-  "last_collection_at": "2026-12-07T04:39:22.322730+00:00",
+  "website_checked_at": "2026-12-07T04:49:06.913237+00:00",
+  "website_active_count": 15,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T04:49:23.793638+00:00",
+  "last_collection_at": "2026-12-07T04:49:23.793638+00:00",
   "runner_id": "47740306296",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
