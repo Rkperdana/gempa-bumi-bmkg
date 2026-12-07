@@ -1,7 +1,7 @@
 import datetime as dt
 import unittest
 from unittest.mock import Mock,patch
-from dataloka_cuaca_nasional_edisi import edition,refresh,same_edition,markup
+from dataloka_cuaca_nasional_edisi import edition,refresh,same_edition,markup,national_tag_ids,backfill_recent_tags,digest
 
 class NationalEdition(unittest.TestCase):
     def test_wib_boundaries_and_night_date(self):
@@ -35,6 +35,10 @@ class NationalEdition(unittest.TestCase):
         now=dt.datetime.fromisoformat("2026-12-06T13:00:00+07:00")
         post={}
         def call(method,route,params=None,payload=None):
+            if route=="tags":
+                self.assertEqual(method,"GET")
+                return [{"slug":s,"name":n,"id":i} for i,(s,n) in enumerate(
+                    [("cuaca","Cuaca"),("bmkg","BMKG"),("peringatan-dini","Peringatan Dini"),("featured","featured")],10)]
             self.assertIn(route,("posts","posts/8"))
             if method=="GET":
                 return ([dict(post)] if post else []) if route=="posts" else dict(post)
@@ -49,10 +53,40 @@ class NationalEdition(unittest.TestCase):
              patch("dataloka_cuaca_nasional_edisi.markup",side_effect=["<p>awal</p>","<p>baru</p>"]):
             refresh(wp,{},None,now)
             self.assertEqual(post["status"],"publish")
+            self.assertEqual(post["tags"],[10,11,12,13])
+            post["tags"].append(42)
             refresh(wp,{},None,now+dt.timedelta(minutes=5))
         creates=[c for c in wp.request.call_args_list if c.args==("POST","posts")]
         self.assertEqual(len(creates),1)
         self.assertIn("baru",post["content"]["raw"])
+        self.assertEqual(post["tags"],[10,11,12,13,42])
+
+    def test_creates_only_missing_requested_tag(self):
+        wp=Mock()
+        wp.request.side_effect=[
+            [{"slug":"cuaca","name":"Cuaca","id":1},{"slug":"bmkg","name":"BMKG","id":2},
+             {"slug":"featured","name":"featured","id":4}],
+            [], {"name":"Peringatan Dini","slug":"peringatan-dini","id":3}
+        ]
+        self.assertEqual(national_tag_ids(wp),[1,2,3,4])
+        self.assertEqual(wp.request.call_args.args,("POST","tags"))
+        self.assertEqual(wp.request.call_args.kwargs["payload"],{"name":"Peringatan Dini","slug":"peringatan-dini"})
+
+    def test_backfill_touches_only_owned_national_posts_and_only_tags(self):
+        wp=Mock()
+        now=dt.datetime.fromisoformat("2026-12-06T13:00:00+07:00")
+        slug,title,_=edition(now)
+        post={"id":8,"slug":slug,"status":"publish","tags":[42],"title":{"raw":title},
+              "featured_media":99,"categories":[9],"content":{"raw":f"<!-- dataloka-national-edition-v1:99:{digest('body')} -->\nbody"}}
+        changed={**post,"tags":[1,2,3,4,42]}
+        wp.request.side_effect=[[{"id":5,"slug":"peringatan-dini-provinsi","tags":[]},post],
+                                post,changed,changed]
+        with patch("dataloka_cuaca_nasional_edisi.national_tag_ids",return_value=[1,2,3,4]):
+            backfill_recent_tags(wp,now)
+        writes=[c for c in wp.request.call_args_list if c.args[0]=="POST"]
+        self.assertEqual(len(writes),1)
+        self.assertEqual(writes[0].args,("POST","posts/8"))
+        self.assertEqual(writes[0].kwargs["payload"],{"tags":[1,2,3,4,42]})
 
     def test_mobile_cards_are_one_protected_content_block(self):
         now=dt.datetime.fromisoformat("2026-12-06T13:10:00+07:00")

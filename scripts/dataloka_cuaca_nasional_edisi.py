@@ -114,11 +114,68 @@ def find(wp,slug):
     return rows[0] if rows else None
 
 
-def verify(wp,post_id,slug,title,content,category,status):
+TAG_NAMES = {"cuaca":"Cuaca", "bmkg":"BMKG", "peringatan-dini":"Peringatan Dini", "featured":"Featured"}
+NATIONAL_SLUG = re.compile(r"peringatan-dini-cuaca-bmkg-nasional-(\d{4}-\d{2}-\d{2})-(pagi|siang|sore|malam)")
+
+
+def national_tag_ids(wp):
+    rows=wp.request("GET","tags",{"slug":",".join(TAG_NAMES),"per_page":20})
+    ids=[]
+    for slug,name in TAG_NAMES.items():
+        exact=[r for r in rows if r.get("slug")==slug and r.get("name","").casefold()==name.casefold()]
+        if not exact:
+            search=wp.request("GET","tags",{"search":name,"per_page":50})
+            exact=[r for r in search if r.get("name","").casefold()==name.casefold()]
+        if not exact:
+            try:
+                exact=[wp.request("POST","tags",payload={"name":name,"slug":slug})]
+            except RuntimeError:
+                # Reconcile a race or a timed-out creation on a later run. Do not
+                # delay a time-sensitive warning because taxonomy is unavailable.
+                print(f"National tag unavailable: {name}",flush=True)
+                continue
+        if len(exact)==1 and exact[0].get("name","").casefold()==name.casefold():
+            ids.append(int(exact[0]["id"]))
+    return sorted(set(ids))
+
+
+def backfill_recent_tags(wp,now):
+    ids=national_tag_ids(wp)
+    if not ids:
+        return
+    since=(now.astimezone(WIB).date()-dt.timedelta(days=2)).isoformat()+"T00:00:00"
+    posts=wp.request("GET","posts",{"context":"edit","status":"publish","search":"Peringatan Dini Cuaca BMKG Nasional",
+                                   "after":since,"per_page":25,"_fields":"id,slug,tags"})
+    for post in posts:
+        slug=post.get("slug","")
+        match=NATIONAL_SLUG.fullmatch(slug)
+        if not match or set(ids).issubset(post.get("tags",[])):
+            continue
+        date,period=match.groups()
+        hour=next(h for h,p in CUTS if p.lower()==period)
+        expected_slug,title,_=edition(dt.datetime.fromisoformat(f"{date}T{hour:02d}:00:00+07:00"))
+        route=f"posts/{int(post['id'])}"
+        current=wp.request("GET",route,{"context":"edit"})
+        if expected_slug!=slug or current.get("status")!="publish" or not owned(current,slug,title):
+            continue
+        tags=sorted(set(current.get("tags") or []) | set(ids))
+        if set(tags)==set(current.get("tags") or []):
+            continue
+        wp.request("POST",route,payload={"tags":tags})
+        check=wp.request("GET",route,{"context":"edit"})
+        if (set(tags)!=set(check.get("tags",[])) or not owned(check,slug,title)
+                or any(current.get(k)!=check.get(k) for k in ("content","featured_media","status","categories"))):
+            raise ValueError("WordPress did not confirm safe tags-only update")
+        print(json.dumps({"result":"national-tags-backfilled","id":post["id"],"tags":tags}),flush=True)
+
+
+def verify(wp,post_id,slug,title,content,category,status,tags=()):
     p=wp.request("GET",f"posts/{post_id}",{"context":"edit"})
     if (not owned(p,slug,title) or p["status"]!=status or category not in p.get("categories",[])
             or digest(p["content"]["raw"])!=digest(content)):
         raise ValueError("WordPress did not confirm national edition, image, category and status")
+    if not set(tags).issubset(p.get("tags",[])):
+        print(f"Warning: WordPress has not confirmed all requested tags for post {post_id}",flush=True)
     return p
 
 
@@ -133,6 +190,11 @@ def refresh(wp,state,listing,now,clock=None):
     if old and not owned(old,slug,title):
         raise ValueError("National edition was edited; no write")
     same_edition(clock(),slug)
+    try:
+        tag_ids=national_tag_ids(wp)
+    except (ValueError,RuntimeError,OSError,TypeError,KeyError) as exc:
+        print(f"National tag lookup deferred: {type(exc).__name__}",flush=True)
+        tag_ids=[]
     kind=condition(rows)
     media=cover(wp,kind)
     body=markup(rows,missing,now,period)
@@ -143,31 +205,35 @@ def refresh(wp,state,listing,now,clock=None):
           "categories":[category]}
     same_edition(clock(),slug)
     if not old:
+        if tag_ids:
+            data["tags"]=tag_ids
         p=wp.request("POST","posts",payload={**data,"slug":slug,"status":"draft"})
         post_id=int(p["id"])
-        current=verify(wp,post_id,slug,title,content,category,"draft")
+        current=verify(wp,post_id,slug,title,content,category,"draft",tag_ids)
     else:
         post_id=int(old["id"])
         current=wp.request("GET",f"posts/{post_id}",{"context":"edit"})
-        if any(old.get(k)!=current.get(k) for k in ("modified_gmt","content","title","featured_media","status","categories")) or not owned(current,slug,title):
+        if any(old.get(k)!=current.get(k) for k in ("modified_gmt","content","title","featured_media","status","categories","tags")) or not owned(current,slug,title):
             raise ValueError("Article changed during check; no write")
         # Preserve editorial category choices instead of silently removing them.
         if current.get("categories") != [category]:
             raise ValueError("National article categories changed; no write")
         same_edition(clock(),slug)
+        if tag_ids:
+            data["tags"]=sorted(set(current.get("tags") or []) | set(tag_ids))
         wp.request("POST",f"posts/{post_id}",payload=data)
-        current=verify(wp,post_id,slug,title,content,category,old["status"])
+        current=verify(wp,post_id,slug,title,content,category,old["status"],tag_ids)
     if current["status"]=="draft":
         same_edition(clock(),slug)
-        latest=verify(wp,post_id,slug,title,content,category,"draft")
+        latest=verify(wp,post_id,slug,title,content,category,"draft",tag_ids)
         if current.get("modified_gmt")!=latest.get("modified_gmt"):
             raise ValueError("Draft changed before publication")
         same_edition(clock(),slug)
         wp.request("POST",f"posts/{post_id}",payload={"status":"publish"})
-        current=verify(wp,post_id,slug,title,content,category,"publish")
+        current=verify(wp,post_id,slug,title,content,category,"publish",tag_ids)
     print(json.dumps({"result":"updated" if old else "published","wp_status":current["status"],
         "id":post_id,"slug":slug,"link":current.get("link"),"edition":period,"regions":len(rows),
-        "unmatched":missing,"cover":kind,"media_id":media,"category_id":category},ensure_ascii=False),flush=True)
+        "unmatched":missing,"cover":kind,"media_id":media,"category_id":category,"tags":current.get("tags",[])},ensure_ascii=False),flush=True)
 
 
 def main():
@@ -180,8 +246,13 @@ def main():
         print("BMKG national listing not verified:",type(exc).__name__,flush=True)
         listing=None
     now=lambda:dt.datetime.now(UTC)
-    refresh(WeatherWordPress(os.getenv("WP_USERNAME"),os.getenv("WP_APP_PASSWORD")),
-            state,listing,now(),clock=now)
+    wp=WeatherWordPress(os.getenv("WP_USERNAME"),os.getenv("WP_APP_PASSWORD"))
+    refresh(wp,state,listing,now(),clock=now)
+    if os.getenv("EVENT_NAME")=="push":
+        try:
+            backfill_recent_tags(wp,now())
+        except (ValueError,RuntimeError,OSError,TypeError,KeyError) as exc:
+            print(f"National tag backfill deferred: {type(exc).__name__}",flush=True)
 
 
 if __name__=="__main__":
