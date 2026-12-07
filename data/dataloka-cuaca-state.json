@@ -34816,7 +34816,42 @@
       "marker_key": "e938bd72a627bc098c83"
     }
   },
-  "pending": {},
+  "pending": {
+    "6cb5f1cdc92b27a3": {
+      "key": "6cb5f1cdc92b27a3",
+      "identifier": "2.49.0.1.360.0.2026.12.07.07.12.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 15:00 WIB di sebagian wilayah Sumatera Utara, khususnya di ADIAN KOTING, ALASA TALUMUZOI, ANGKOLA BARAT, ANGKOLA SELATAN, ARSE, BAHOROK, BANDAR PASIR MANDOGE, BATANG ANGKOLA, BATANG SERANGAN, BATANG TORU, BONATUA LUNASI, BORBOR, BOTOMUZOI, DANAU TOBA, DOLOK PANRIBUAN, DOLOK SANGGUL, GAROGA, GIRSANG SIPANGAN BOLON, HABINSARAN, HARIAN, HATONDUHAN, HILIDUHO, HURUNA, JUHAR, KABANJAHE, KERAJAAN, KUALA, KUTABULUH, KUTALIMBARU, KUTAMBARU, LAGUBOTI, LAHEWA TIMUR, LINTONG NIHUTA, LOLOMATUA, LUMBAN JULU, MARANCAR, MUARA BATANG GADIS, NAMAN TERAN, NAMOHALU ESIWA, NASSAU, ONAN GANJANG, PAGARAN, PAGINDAR, PAHAE JAE, PAHAE JULU, PAKKAT, PANGARIBUAN, PANGURURAN, PARANGINAN, PARLILITAN, PARMONANGAN, PEGAGAN HILIR, PERGETTENG GETTENG SENGKUT, POLLUNG, PORSEA, PURBA TUA, RAYA, SALAK, SALAPIAN, SAYUR MATINGGI, SEI BINGEI, SIABU, SIBIRU-BIRU, SIBOLANGIT, SIBORONG-BORONG, SIDIKALANG, SIEMPAT NEMPU, SIEMPAT NEMPU HULU, SIEMPAT RUBE, SIGUMPAR, SIJAMAPOLANG, SIMANGUMBAN, SIMPANG EMPAT, SIPAHUTAR, SIPIROK, SIPOHOLON, SITELU TALI URANG JEHE, SITINJO, TANAH PINEM, TARABINTANG, TIGABINANGA, TIGALINGGA, TIGANDERKET, TIGAPANAH, TINADA, ULUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 18:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-07T14:30:00+07:00",
+      "effective": "2026-12-07T15:00:00+07:00",
+      "expires": "2026-12-07T18:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-07T15:00:00+07:00"
+    },
+    "1d46dec005f7e168": {
+      "key": "1d46dec005f7e168",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-07T17:09:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Bukitkerman, Kabupaten Merangin: Jangkat, Bangko, Sungai Manau, Pamenang, Lembah Masurai, Bangko Barat, Batang Masumai, Pamenang Barat, Tabir Barat, Kabupaten Sarolangun: Sarolangun, Pauh, Pelawan, Air Hitam, Kabupaten Batanghari: Maro Sebo Ulu, Kabupaten Bungo: Rantau Pandan, Pelepat, Limbur Lubuk Mengkuang, Bathin Iii Ulu, Kabupaten Tebo: Tebo Ilir, Muara Tabir, Kota Sungai Penuh: Kumun Debai. Potensi perluasan wilayah: Kabupaten Kerinci: Batang Merangin, Keliling Danau, Kabupaten Merangin: Nalo Tatan, Renah Pembarap, Pangkalan Jambu, Jangkat Timur, Renah Pamenang, Kabupaten Batanghari: Mersam, Kabupaten Tanjung Jabung Barat: Renah Mendaluh, Senyerang, Kabupaten Bungo: Pelepat Ilir, Kabupaten Tebo: Tebo Tengah, Tengah Ilir, Kota Sungai Penuh: Pondok Tinggi.",
+      "region": "Jambi",
+      "issued": "2026-12-07T17:09:00+07:00",
+      "effective": "2026-12-07T17:19:00+07:00",
+      "expires": "2026-12-07T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41869,12 +41904,22 @@
       "region": "Kep. Bangka Belitung",
       "expires": "2026-12-07T15:30:00+07:00",
       "reason": "expired"
+    },
+    "be17e6aea4b2313d": {
+      "region": "Jakarta",
+      "expires": "2026-12-07T16:30:00+07:00",
+      "reason": "expired"
+    },
+    "ba364d1a704cc06e": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-07T17:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207005_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -96885,8 +96930,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T10:10:19.476479+00:00",
-  "website_active_count": 28,
+  "website_checked_at": "2026-12-07T10:20:25.737032+00:00",
+  "website_active_count": 26,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
@@ -96898,14 +96943,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T10:10:52.030310+00:00",
-  "last_collection_at": "2026-12-07T10:10:52.030310+00:00",
+  "last_collection_attempt_at": "2026-12-07T10:20:55.898292+00:00",
+  "last_collection_at": "2026-12-07T10:20:55.898292+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 28,
+  "active_province_count": 27,
   "status_updates": {
     "4e27613aa96d948c7cbf": "berakhir",
     "9da53bc425e1c49f1890": "berakhir",
@@ -96929,7 +96972,9 @@
     "1341b40242b6e1d3e565": "berakhir",
     "b71b917c1ca7ab79bbec": "berakhir",
     "f375da33a5b26687b1eb": "berakhir",
-    "dfd1b2a2fb55a8dc2bcb": "berakhir"
+    "dfd1b2a2fb55a8dc2bcb": "berakhir",
+    "4a8dc81d0ef7e44a8390": "berakhir",
+    "ddf27c3a071de206f92e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
