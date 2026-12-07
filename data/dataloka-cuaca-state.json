@@ -36128,7 +36128,25 @@
       "marker_key": "8fc7708bde9c3f9fbf68"
     }
   },
-  "pending": {},
+  "pending": {
+    "cfd4d31e0f8c7647": {
+      "key": "cfd4d31e0f8c7647",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-08T03:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gunung Mas: Tewah, Kahayan Hulu Utara, Damang Batu, Rungan Hulu, Kabupaten Barito Timur: Pematang Karau. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Kabupaten Kotawaringin Timur: Antang Kalang, Cempaga Hulu, Tualan Hulu, Telaga Antang, Kabupaten Kapuas: Mantangai, Timpah, Kapuas Tengah, Kapuas Hulu, Pasak Talawang, Mandau Talawang, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Karau Kuala, Dusun Utara, Gn. Bintang Awai, Dusun Selatan, Kabupaten Barito Utara: Montallat, Gunung Timang, Gunung Purei, Teweh Timur, Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Katingan Hilir, Tewang Sangalang Garing, Pulau Malan, Katingan Tengah, Sanaman Mantikei, Marikit, Katingan Hulu, Tasik Payawan, Petak Malai, Bukit Raya, Kabupaten Seruyan: Seruyan Hilir, Kabupaten Gunung Mas: Sepang Simin, Kurun, Rungan, Manuhing, Mihing Raya, Miri Manasa, Mahuning Raya, Rungan Barat, Kabupaten Pulang Pisau: Kahayan Kuala, Kahayan Tengah, Banama Tingang, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Murung, Tanah Siang, Laung Tuhup, Permata Intan, Sumber Barito, Barito Tuhup Raya, Tanah Siang Selatan, Sungai Babuat, Seribu Riam, Kabupaten Barito Timur: Dusun Timur, Banua Lima, Patangkep Tutui, Awang, Dusun Tengah, Paju Epat, Raren Batuah, Paku, Karusen Janang, Kota Palangkaraya: Bukit Batu, Sabangau, Rakumpit.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-08T03:30:00+07:00",
+      "effective": "2026-12-08T03:40:00+07:00",
+      "expires": "2026-12-08T05:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43489,7 +43507,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T20:33:10.231322+00:00",
+  "last_checked_at": "2026-12-07T20:43:15.447347+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T18:02:49.873460+00:00",
@@ -100363,14 +100381,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T20:33:01.150452+00:00",
+  "website_checked_at": "2026-12-07T20:43:06.625501+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T20:33:10.231322+00:00",
-  "last_collection_at": "2026-12-07T20:33:10.231322+00:00",
+  "last_collection_attempt_at": "2026-12-07T20:43:15.447347+00:00",
+  "last_collection_at": "2026-12-07T20:43:15.447347+00:00",
   "runner_id": "47904593851",
   "active_province_count": 7,
-  "status_updates": {},
+  "status_updates": {
+    "c57156c5fefe07307078": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 505,
