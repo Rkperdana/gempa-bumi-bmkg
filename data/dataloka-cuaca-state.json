@@ -35726,27 +35726,25 @@
       "published_at": "2026-12-07T11:07:23",
       "modified_at": "2026-12-07T15:03:06",
       "marker_key": "630dd955c5f7227a3115"
-    }
-  },
-  "pending": {
+    },
     "6b1c8c270f5cac78": {
-      "key": "6b1c8c270f5cac78",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-07T22:50:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jembrana: Negara, Jembrana. Potensi perluasan wilayah: Kabupaten Jembrana: Mendoyo, Melaya, Kabupaten Karangasem: Manggis, Karangasem, Abang, Bebandem, Selat.",
-      "region": "Bali",
-      "issued": "2026-12-07T22:50:00+08:00",
-      "effective": "2026-12-07T23:00:00+08:00",
+      "fingerprint": "4098ea8da72fc005e578ef1e7fc4de9bc094e39846a9083b99d830105484426a",
+      "editorial_version": 5,
+      "province_period_key": "0fe54637f40e1b185fd4",
       "expires": "2026-12-08T01:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 15728,
+      "media_id": 11578,
+      "last_wp_digest": "3fb0e4ec05f3ce060a5938bcf850113c887eb6906952cd1a117b53c1a0adf0c3",
+      "yoast_meta_digest": "a76cd88d6610e66bf595555203e62ce630302e18bd079cbc2a7c46620f053a5a",
+      "status": "publish",
+      "last_payload_digest": "c0291bc933c55817152bbab155988badb72252058d1bb22c191454ff51054287",
+      "link": "https://dataloka.id/berita/15728/peringatan-dini-cuaca-bali-7-desember-2026-malam/",
+      "published_at": "2026-12-07T15:13:11",
+      "modified_at": "2026-12-07T15:13:11",
+      "marker_key": "0fe54637f40e1b185fd4"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43009,7 +43007,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-12-07T15:12:14.093749+00:00",
   "last_served": {
-    "Bali": "2026-12-06T07:26:28.209999+00:00",
+    "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
@@ -99413,22 +99411,45 @@
         }
       ],
       "editorial_version": 5
+    },
+    "0fe54637f40e1b185fd4": {
+      "post_id": 15728,
+      "media_id": 11578,
+      "last_wp_digest": "3fb0e4ec05f3ce060a5938bcf850113c887eb6906952cd1a117b53c1a0adf0c3",
+      "yoast_meta_digest": "a76cd88d6610e66bf595555203e62ce630302e18bd079cbc2a7c46620f053a5a",
+      "status": "publish",
+      "last_payload_digest": "c0291bc933c55817152bbab155988badb72252058d1bb22c191454ff51054287",
+      "link": "https://dataloka.id/berita/15728/peringatan-dini-cuaca-bali-7-desember-2026-malam/",
+      "published_at": "2026-12-07T15:13:11",
+      "modified_at": "2026-12-07T15:13:11",
+      "marker_key": "0fe54637f40e1b185fd4",
+      "region": "Bali",
+      "day": "2026-12-07",
+      "period": "Malam",
+      "latest_key": "6b1c8c270f5cac78",
+      "entries": [
+        {
+          "key": "6b1c8c270f5cac78",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-07T22:50:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jembrana: Negara, Jembrana. Potensi perluasan wilayah: Kabupaten Jembrana: Mendoyo, Melaya, Kabupaten Karangasem: Manggis, Karangasem, Abang, Bebandem, Selat.",
+          "region": "Bali",
+          "issued": "2026-12-07T22:50:00+08:00",
+          "effective": "2026-12-07T23:00:00+08:00",
+          "expires": "2026-12-08T01:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "0fe54637f40e1b185fd4": [
-      {
-        "digest": "3fb0e4ec05f3ce060a5938bcf850113c887eb6906952cd1a117b53c1a0adf0c3",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Malam (7 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 7 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 7 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.00 WITA."
-        },
-        "media_id": 11578
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-07T15:11:56.997262+00:00",
   "website_active_count": 14,
   "source_errors": [
@@ -99439,8 +99460,6 @@
   "runner_id": "47848818253",
   "active_province_count": 15,
   "status_updates": {
-    "af27584f7dc4d3e7aeb7": "berakhir",
-    "630dd955c5f7227a3115": "berakhir",
     "2a773d3b9c669c1a0906": "berakhir",
     "f257371b0ca40b929917": "berakhir",
     "2680c3b6497dc5b0cae8": "berakhir",
@@ -99466,14 +99485,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 504,
+    "created": 505,
     "updated": 754
   },
-  "last_publication_at": "2026-12-07T15:03:10.924210+00:00",
-  "last_publication_post_id": 15598,
-  "last_publish_cycle_at": "2026-12-07T15:03:10.802515+00:00",
+  "last_publication_at": "2026-12-07T15:13:16.284321+00:00",
+  "last_publication_post_id": 15728,
+  "last_publish_cycle_at": "2026-12-07T15:13:16.471241+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
