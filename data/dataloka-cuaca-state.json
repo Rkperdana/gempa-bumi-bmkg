@@ -32400,7 +32400,41 @@
       "marker_key": "9f0085b8c8d1b8ca9014"
     }
   },
-  "pending": {},
+  "pending": {
+    "388eae067d243569": {
+      "key": "388eae067d243569",
+      "identifier": "2.49.0.1.360.0.2026.12.07.03.31.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 10:40 WIB di sebagian wilayah Jakarta, khususnya di BOJONGMANGU, CIAMPEA, CIBARUSAH, CIBUNGBULANG, CIOMAS, CIPAYUNG, CISARUA, CISEENG, DRAMAGA, KEMANG, KEPULAUAN SERIBU UTARA, MEGAMENDUNG, PANCORAN MAS, RANCA BUNGUR, RUMPIN, TAMANSARI, TENJOLAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 13:00 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-07T10:30:00+07:00",
+      "effective": "2026-12-07T10:40:00+07:00",
+      "expires": "2026-12-07T13:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "803159c1dc9cd94c": {
+      "key": "803159c1dc9cd94c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-07T12:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Barat: Tabaru, Ibu Selatan, Kabupaten Halmahera Tengah: Weda Utara, Weda Tengah, Kabupaten Halmahera Utara: Tobelo Barat, Kao Barat, Kabupaten Halmahera Selatan: Obi Selatan, Kabupaten Kepulauan Sula: Mangoli Barat, Mangoli Selatan, Kabupaten Halmahera Timur: Maba Tengah, Maba Utara, Kabupaten Pulau Morotai: Morotai Selatan. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Ibu, Sahu Timur, Kabupaten Halmahera Tengah: Weda, Pulau Gebe, Patani Barat, Weda Timur, Kabupaten Halmahera Utara: Tobelo Selatan, Kao, Malifut, Tobelo Tengah, Kabupaten Halmahera Selatan: Obi, Obi Timur, Kabupaten Kepulauan Sula: Mangoli Utara, Kabupaten Halmahera Timur: Wasile, Maba, Wasile Tengah, Kota Maba, Kabupaten Pulau Morotai: Morotai Selatan Barat, Morotai Timur, Kabupaten Pulau Taliabu: Taliabu Timur, Taliabu Timur Selatan, Kota Tidore Kepulauan: Oba, Oba Tengah.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-07T12:30:00+09:00",
+      "effective": "2026-12-07T13:05:00+09:00",
+      "expires": "2026-12-07T15:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -39283,13 +39317,20 @@
       "region": "Papua Barat Daya",
       "expires": "2026-12-07T12:30:00+09:00",
       "reason": "expired"
+    },
+    "33426da93d4a92f2": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-07T11:55:00+08:00",
+      "reason": "expired"
+    },
+    "b18756d009161530": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-07T11:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207001_alert.xml"
-  ],
-  "last_checked_at": "2026-12-07T03:49:15.474781+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-07T04:09:17.044243+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -90252,18 +90293,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T03:59:05.251664+00:00",
+  "website_checked_at": "2026-12-07T04:09:05.113896+00:00",
   "website_active_count": 10,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261207001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207003_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-07T03:59:16.721118+00:00",
-  "last_collection_at": "2026-12-07T03:59:16.721118+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-07T04:09:17.044243+00:00",
+  "last_collection_at": "2026-12-07T04:09:17.044243+00:00",
   "runner_id": "47740306296",
   "active_province_count": 11,
-  "status_updates": {},
+  "status_updates": {
+    "7a2932d2abc8fd69a246": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 410,
