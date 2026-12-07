@@ -35678,6 +35678,22 @@
       "published_at": "2026-12-07T11:07:23",
       "modified_at": "2026-12-07T14:58:33",
       "marker_key": "630dd955c5f7227a3115"
+    },
+    "1ed956e48e577ba0": {
+      "fingerprint": "369495a3a309d30b42d0cc93703089a55c35789296eef122e924f0b3d32ab4c2",
+      "editorial_version": 5,
+      "province_period_key": "5858ec66498014fd115c",
+      "expires": "2026-12-07T22:35:00+07:00",
+      "post_id": 15701,
+      "media_id": 11578,
+      "last_wp_digest": "42df7af958a2e6c2b75673f99e1e917de8c3f04728bc19a7588140797639e699",
+      "yoast_meta_digest": "956699b0853887f48681624004dc37259d697c695081907acc44738ec5799426",
+      "status": "publish",
+      "last_payload_digest": "03f9d8ee963e83907c03bfc0bab73798af0cff6ff2c93f46947b5cdbb1eda76c",
+      "link": "https://dataloka.id/berita/15701/peringatan-dini-cuaca-jakarta-7-desember-2026-malam/",
+      "published_at": "2026-12-07T14:23:25",
+      "modified_at": "2026-12-07T14:23:25",
+      "marker_key": "5858ec66498014fd115c"
     }
   },
   "pending": {},
@@ -99267,6 +99283,41 @@
         }
       ],
       "editorial_version": 5
+    },
+    "5858ec66498014fd115c": {
+      "post_id": 15701,
+      "media_id": 11578,
+      "last_wp_digest": "42df7af958a2e6c2b75673f99e1e917de8c3f04728bc19a7588140797639e699",
+      "yoast_meta_digest": "956699b0853887f48681624004dc37259d697c695081907acc44738ec5799426",
+      "status": "publish",
+      "last_payload_digest": "03f9d8ee963e83907c03bfc0bab73798af0cff6ff2c93f46947b5cdbb1eda76c",
+      "link": "https://dataloka.id/berita/15701/peringatan-dini-cuaca-jakarta-7-desember-2026-malam/",
+      "published_at": "2026-12-07T14:23:25",
+      "modified_at": "2026-12-07T14:23:25",
+      "marker_key": "5858ec66498014fd115c",
+      "region": "Jakarta",
+      "day": "2026-12-07",
+      "period": "Malam",
+      "latest_key": "1ed956e48e577ba0",
+      "entries": [
+        {
+          "key": "1ed956e48e577ba0",
+          "identifier": "2.49.0.1.360.0.2026.12.07.13.31.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 20:35 WIB di sebagian wilayah Jakarta, khususnya di CENGKARENG, KALIDERES, KOSAMBI, PENJARINGAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:35 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-07T20:25:00+07:00",
+          "effective": "2026-12-07T20:35:00+07:00",
+          "expires": "2026-12-07T22:35:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {},
@@ -99319,5 +99370,6 @@
     "processed": 1,
     "pending": 0,
     "failures": []
-  }
+  },
+  "jakarta_15701_restored": 15701
 }
