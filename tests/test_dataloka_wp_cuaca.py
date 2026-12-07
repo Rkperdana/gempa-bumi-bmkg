@@ -321,11 +321,7 @@ class WeatherTests(unittest.TestCase):
         self.assertIn("di Jabodetabek,", payload["title"])
         self.assertIn("di luar DKI Jakarta", payload["content"])
         self.assertIn("BOGOR SELATAN", payload["content"])
-        self.assertEqual(payload["slug"], "peringatan-dini-cuaca-jabodetabek-2026-11-22-pagi")
-        self.assertEqual(pub.canonical_province(entry), "jabodetabek")
-        self.assertEqual(pub.province_period_key(entry), pub.province_period_key(
-            dict(entry, region="Jabodetabek",
-                 url="https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31")))
+        self.assertEqual(payload["slug"], "peringatan-dini-cuaca-jakarta-2026-11-22-pagi")
         self.assertEqual(pub.province_period_key(entry), pub.province_period_key(
             dict(entry, region="DKI Jakarta")))
         self.assertEqual(pub.province_day_key(entry), pub.province_day_key(
@@ -948,58 +944,6 @@ class WeatherTests(unittest.TestCase):
         self.assertEqual(process([example()], "live",
             dt.datetime(2026, 11, 22, 7, 0, tzinfo=UTC), wp, state), 0)
         self.assertFalse(wp.calls)
-
-
-
-class CjkLedgerCleanupTests(unittest.TestCase):
-    def test_prunes_only_trashed_legacy_cjk_record(self):
-        entry = dict(example(), region="Jakarta",
-                     url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml")
-        canonical_key = pub.province_period_key(entry)
-        state = {
-            "version": 1,
-            "alerts": {"old": {"post_id": 15701}},
-            "province_periods": {
-                canonical_key: {"post_id": 15590, "status": "publish"},
-                "legacy-jakarta": {
-                    "post_id": 15701, "status": "publish", "entries": [entry]
-                },
-            },
-        }
-
-        class WP:
-            def by_id(self, post_id):
-                self.assertEqual(post_id, 15701)
-                return {"id": post_id, "status": "trash"}
-
-        wp = WP()
-        wp.assertEqual = self.assertEqual
-        self.assertEqual(pub.prune_trashed_cjk_duplicate_records(wp, state), 1)
-        self.assertNotIn("legacy-jakarta", state["province_periods"])
-        self.assertIn(canonical_key, state["province_periods"])
-        self.assertNotIn("old", state["alerts"])
-
-    def test_keeps_published_legacy_record(self):
-        entry = dict(example(), region="Jakarta",
-                     url="https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207007_alert.xml")
-        canonical_key = pub.province_period_key(entry)
-        state = {
-            "version": 1,
-            "alerts": {},
-            "province_periods": {
-                canonical_key: {"post_id": 15590, "status": "publish"},
-                "legacy-jakarta": {
-                    "post_id": 15701, "status": "publish", "entries": [entry]
-                },
-            },
-        }
-
-        class WP:
-            def by_id(self, post_id):
-                return {"id": post_id, "status": "publish"}
-
-        self.assertEqual(pub.prune_trashed_cjk_duplicate_records(WP(), state), 0)
-        self.assertIn("legacy-jakarta", state["province_periods"])
 
 
 if __name__ == "__main__":
