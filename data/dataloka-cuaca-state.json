@@ -33040,7 +33040,42 @@
       "marker_key": "de306c9f5e242adbd6f5"
     }
   },
-  "pending": {},
+  "pending": {
+    "5a53f0286dc81282": {
+      "key": "5a53f0286dc81282",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-07T13:42:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Banggai: Bunta, Kabupaten Donggala: Labuan, Sindue, Banawa Selatan, Tanantovea, Sindue Tombusabora, Banawa Tengah, Kabupaten Tolitoli: Dondo, Basidondo, Galang, Kabupaten Buol: Gadung, Kabupaten Parigi Moutong: Tomini, Mepanga, Kabupaten Sigi: Sigi Biromaru, Palolo, Marawola Barat, Kota Palu: Palu Utara, Tawaeli. Potensi perluasan wilayah: Kabupaten Banggai: Balantak, Pagimana, Bualemo, Masama, Lobu, Simpang Raya, Balantak Utara, Kabupaten Donggala: Rio Pakava, Banawa, Sojol, Pinembani, Sindue Tobata, Sojol Utara, Kabupaten Tolitoli: Dampal Selatan, Baolan, Toli-Toli Utara, Dako Pemean, Kabupaten Buol: Lakea, Bunobogu, Paleleh Barat, Kabupaten Parigi Moutong: Ampibabo, Tinombo, Torue, Parigi Selatan, Parigi Barat, Siniu, Palasa, Parigi Utara, Parigi Tengah, Ongka Malino, Kabupaten Sigi: Nokilalaki, Gumbasa, Dolo Selatan, Tanambulava, Dolo Barat, Dolo, Kinovaro, Marawola, Kota Palu: Palu Timur, Palu Barat, Palu Selatan, Ulujadi, Tatanga, Mantikulore.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-07T13:42:00+08:00",
+      "effective": "2026-12-07T13:54:00+08:00",
+      "expires": "2026-12-07T16:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "1c172604dcdf15f6": {
+      "key": "1c172604dcdf15f6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-07T13:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Fatuleu, Amfoang Tengah, Kabupaten Timor Tengah Selatan: Batu Putih, Kabupaten Manggarai Barat: Komodo, Boleng. Potensi perluasan wilayah: Kabupaten Kupang: Kupang Barat, Kupang Timur, Sulamu, Kupang Tengah, Takari, Amfoang Selatan, Amfoang Utara, Nekamese, Amabi Oefeto Timur, Amfoang Barat Daya, Amfoang Barat Laut, Taebenu, Amabi Oefeto, Amfoang Timur, Fatuleu Barat, Fatuleu Tengah, Kabupaten Timor Tengah Selatan: Kota Soe, Mollo Selatan, Mollo Utara, Amanuban Selatan, Amanuban Barat, Fatumnasi, Mollo Barat, Noebeba, Mollo Tengah, Nunbena, Kabupaten Timor Tengah Utara: Mutis, Kabupaten Manggarai Barat: Macang Pacar, Lembor, Sano Nggoang, Lembor Selatan, Mbeliling, Kota Kupang: Alak, Maulafa, Kelapa Lima, Oebobo, Kota Raja, Kota Lama.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-07T13:20:00+08:00",
+      "effective": "2026-12-07T13:50:00+08:00",
+      "expires": "2026-12-07T15:50:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -39961,8 +39996,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207004_alert.xml"
   ],
   "last_checked_at": "2026-12-07T05:39:42.852513+00:00",
   "last_served": {
@@ -92090,8 +92124,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T05:49:20.283397+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-07T05:59:18.700324+00:00",
+  "website_active_count": 22,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261207001_alert.xml",
@@ -92099,13 +92133,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261207002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T05:49:44.048278+00:00",
-  "last_collection_at": "2026-12-07T05:49:44.048278+00:00",
+  "last_collection_attempt_at": "2026-12-07T05:59:44.106131+00:00",
+  "last_collection_at": "2026-12-07T05:59:44.106131+00:00",
   "runner_id": "47740306296",
-  "active_province_count": 23,
+  "active_province_count": 24,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
