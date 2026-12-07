@@ -35984,7 +35984,42 @@
       "marker_key": "599121caf70eb596e43f"
     }
   },
-  "pending": {},
+  "pending": {
+    "03271c322fb1df15": {
+      "key": "03271c322fb1df15",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-08T00:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Trumon, Kabupaten Gayo Lues: Pining, Kabupaten Aceh Tamiang: Tamiang Hulu, Tenggulun. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Babul Rahmah, Kabupaten Aceh Timur: Serbajadi, Simpang Jernih, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kabupaten Aceh Tamiang: Bandar Pusaka, Kabupaten Bener Meriah: Syiah Utama, Kota Subulussalam: Simpang Kiri, Penanggalan, Rundeng, Sultan Daulat, Longkib.",
+      "region": "Aceh",
+      "issued": "2026-12-08T00:25:00+07:00",
+      "effective": "2026-12-08T00:35:00+07:00",
+      "expires": "2026-12-08T03:56:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7032325d285412ef": {
+      "key": "7032325d285412ef",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-08T00:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sijunjung: Sijunjung, Sumpur Kudus, Kabupaten Pasaman Barat: Sungaiberemas, Lembah Melintang, Koto Balingka, Sungaiaur. Potensi perluasan wilayah: Kabupaten Sijunjung: Tanjung Gadang, Iv Nagari, Kamang Baru, Lubuak Tarok, Koto Vii, Kabupaten Tanah Datar: Tanjung Emas, Lintau Buo, Sungayang, Sungai Tarab, Salimpauang, Padang Ganting, Lintau Buo Utara, Kabupaten Lima Puluh Kota: Luak, Harau, Lareh Sago Halaban, Situjuah Limo Nagari, Kabupaten Pasaman: Duo Koto, Kabupaten Pasaman Barat: Pasaman, Talamau, Kinali, Gunungtuleh, Ranah Batahan, Luhak Nan Duo, Sasak Ranah Pesisir, Kota Sawahlunto: Talawi.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-08T00:10:00+07:00",
+      "effective": "2026-12-08T00:40:00+07:00",
+      "expires": "2026-12-08T02:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43300,7 +43335,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T17:32:07.806855+00:00",
+  "last_checked_at": "2026-12-07T17:42:13.231620+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -100013,13 +100048,17 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T17:31:56.415914+00:00",
-  "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T17:32:07.806855+00:00",
-  "last_collection_at": "2026-12-07T17:32:07.806855+00:00",
+  "website_checked_at": "2026-12-07T17:41:59.680795+00:00",
+  "website_active_count": 11,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261207007_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-07T17:42:13.231620+00:00",
+  "last_collection_at": "2026-12-07T17:42:13.231620+00:00",
   "runner_id": "47848818253",
-  "active_province_count": 10,
+  "active_province_count": 11,
   "status_updates": {
     "af27584f7dc4d3e7aeb7": "berakhir",
     "ddf27c3a071de206f92e": "berakhir",
