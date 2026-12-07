@@ -34896,7 +34896,42 @@
       "marker_key": "5632488e44003ef7c5d0"
     }
   },
-  "pending": {},
+  "pending": {
+    "840a4693852dd16a": {
+      "key": "840a4693852dd16a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-07T18:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Poso Pesisir Selatan, Kabupaten Donggala: Sojol Utara, Kabupaten Tolitoli: Dampal Selatan, Dampal Utara, Lampasio, Baolan, Galang, Kabupaten Buol: Momunu, Lakea, Tiloan, Bukal, Kabupaten Tojo Una-Una: Ulubongka, Tojo Barat, Tojo, Kabupaten Sigi: Palolo, Kulawi, Gumbasa, Dolo Selatan. Potensi perluasan wilayah: Kabupaten Poso: Poso Pesisir, Lage, Pamona Puselemba, Lore Utara, Lore Tengah, Lore Selatan, Poso Kota Selatan, Poso Kota Utara, Lore Barat, Lore Timur, Lore Piore, Pamona Utara, Kabupaten Donggala: Rio Pakava, Sojol, Banawa Selatan, Pinembani, Kabupaten Tolitoli: Dondo, Basidondo, Ogodeide, Toli-Toli Utara, Dako Pemean, Kabupaten Buol: Bokat, Bunobogu, Paleleh, Biau, Gadung, Karamat, Paleleh Barat, Kabupaten Parigi Moutong: Tinombo, Moutong, Tomini, Bolano Lambunu, Mepanga, Taopa, Palasa, Bolano, Ongka Malino, Sidoan, Kabupaten Tojo Una-Una: Ampana Tete, Kabupaten Sigi: Sigi Biromaru, Nokilalaki, Lindu, Kulawi Selatan, Pipikoro, Tanambulava, Dolo Barat, Dolo, Marawola Barat, Kabupaten Morowali Utara: Mori Utara, Soyo Jaya, Bungku Utara, Mamosalato.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-07T18:35:00+08:00",
+      "effective": "2026-12-07T18:47:00+08:00",
+      "expires": "2026-12-07T21:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "c18fcbb6d01200ce": {
+      "key": "c18fcbb6d01200ce",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-07T17:34:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Wates, Pengasih, Kabupaten Bantul: Banguntapan, Kabupaten Gunungkidul: Nglipar, Patuk, Panggang, Karangmojo, Semin, Ngawen, Gedangsari, Saptosari, Purwosari, Kabupaten Sleman: Mlati, Depok, Prambanan, Kalasan, Ngemplak, Ngaglik, Sleman, Turi, Pakem, Cangkringan, Kota Yogyakarta: Tegalrejo, Jetis, Gondokusuman, Danurejan, Gedongtengen, Pakualaman, Umbulharjo, Kotagede. Potensi perluasan wilayah: Kabupaten Kulon Progo: Temon, Panjatan, Galur, Lendah, Sentolo, Kokap, Girimulyo, Nanggulan, Samigaluh, Kalibawang, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Pajangan, Bantul, Jetis, Imogiri, Dlingo, Pleret, Piyungan, Sewon, Kasihan, Sedayu, Kabupaten Gunungkidul: Wonosari, Playen, Paliyan, Tepus, Semanu, Ponjong, Rongkop, Girisubo, Tanjungsari, Kabupaten Sleman: Gamping, Godean, Moyudan, Minggir, Seyegan, Berbah, Tempel, Kota Yogyakarta: Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Mergangsan.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-07T17:34:00+07:00",
+      "effective": "2026-12-07T17:44:00+07:00",
+      "expires": "2026-12-07T20:15:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41984,17 +42019,33 @@
       "region": "DI Yogyakarta",
       "expires": "2026-12-07T16:00:00+07:00",
       "reason": "expired"
+    },
+    "39c75bb1e74a685a": {
+      "region": "Jakarta",
+      "expires": "2026-12-07T16:30:00+07:00",
+      "reason": "expired"
+    },
+    "8831b0462b743f8a": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-07T19:00:00+09:00",
+      "reason": "expired"
+    },
+    "eff7b970f49a07ef": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-07T15:30:00+07:00",
+      "reason": "expired"
+    },
+    "24dc3488d4a557a4": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-07T16:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261207003_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -97093,8 +97144,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T10:40:26.671040+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-07T10:50:23.186345+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
@@ -97104,15 +97155,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261207004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T10:40:55.286349+00:00",
-  "last_collection_at": "2026-12-07T10:40:55.286349+00:00",
+  "last_collection_attempt_at": "2026-12-07T10:50:52.044904+00:00",
+  "last_collection_at": "2026-12-07T10:50:52.044904+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 23,
+  "active_province_count": 25,
   "status_updates": {
     "a3a58552a253ea4b8b08": "berakhir",
     "b3941f96b3c600df16a9": "berakhir",
