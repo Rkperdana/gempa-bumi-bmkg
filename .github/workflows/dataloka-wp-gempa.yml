@@ -51,8 +51,7 @@ jobs:
         run: git diff --exit-code -- data/dataloka-wp-state.json
 
   send-to-dataloka:
-    # Temporarily paused by owner; block even queued keeper dispatches.
-    if: ${{ false }}
+    if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (github.actor == 'Rkperdana' || github.actor == 'github-actions[bot]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     permissions:
