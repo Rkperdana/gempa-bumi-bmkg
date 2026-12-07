@@ -19,7 +19,9 @@ permissions:
 
 concurrency:
   group: dataloka-nowcast-only
-  cancel-in-progress: false
+  # A code push must replace a keeper that is still running old code.
+  # Normal workflow_dispatch handoffs remain non-preemptive.
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   keeper:
