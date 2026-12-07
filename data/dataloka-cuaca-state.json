@@ -32510,25 +32510,25 @@
       "published_at": "2026-12-07T04:30:13",
       "modified_at": "2026-12-07T04:30:13",
       "marker_key": "5d3e2372a13bdd589475"
+    },
+    "4303a39c9668cc10": {
+      "fingerprint": "c3f771fc22f8b4478b314b626f77296a41cf2f48dc3b27833e282d848a42aa16",
+      "editorial_version": 5,
+      "province_period_key": "8fa921d7a07e5de6e183",
+      "expires": "2026-12-07T12:00:00+07:00",
+      "post_id": 15078,
+      "media_id": 11578,
+      "last_wp_digest": "596e0ac61c87ca7d5ebc33b6cb152f1bd59ad1252e1ae03ce827f73cb25a5746",
+      "yoast_meta_digest": "743e6514b0eb31d7bda8472d214181b8e05062b642ccb5c293c77ab686ab47e8",
+      "status": "publish",
+      "last_payload_digest": "ad60ae136564a6a98544f8776a5c1d701fc97eefaa4eb26df41b8318c1cc9f73",
+      "link": "https://dataloka.id/berita/15078/peringatan-dini-cuaca-jawa-timur-7-desember-2026-pagi/",
+      "published_at": "2026-12-06T23:07:50",
+      "modified_at": "2026-12-07T04:30:35",
+      "marker_key": "8fa921d7a07e5de6e183"
     }
   },
   "pending": {
-    "4303a39c9668cc10": {
-      "key": "4303a39c9668cc10",
-      "identifier": "2.49.0.1.360.0.2026.12.07.03.35.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261207002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 09:30 WIB di sebagian wilayah Jawa Timur, khususnya di GAPURA, GAYAM, KALIANGET, KOTA SUMENEP, NONGGUNONG, SEMANDING. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 12:00 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-07T09:20:00+07:00",
-      "effective": "2026-12-07T09:30:00+07:00",
-      "expires": "2026-12-07T12:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "0e4481f3d5bb6965": {
       "key": "0e4481f3d5bb6965",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-07T11:10:00+07:00",
@@ -39456,7 +39456,7 @@
     "Kalimantan Utara": "2026-12-07T03:50:19.578403+00:00",
     "Bengkulu": "2026-12-06T16:03:57.918726+00:00",
     "Sumatera Barat": "2026-12-06T23:46:13.428948+00:00",
-    "Jawa Timur": "2026-12-07T02:46:00.733099+00:00",
+    "Jawa Timur": "2026-12-07T04:30:39.058626+00:00",
     "Aceh": "2026-12-06T15:13:58.793457+00:00",
     "Papua": "2026-12-07T01:06:12.394303+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
@@ -89692,18 +89692,18 @@
     "8fa921d7a07e5de6e183": {
       "post_id": 15078,
       "media_id": 11578,
-      "last_wp_digest": "62b02b8581b90e3352f29a78c48d611a9daac0dc9dbbd48944d3b09a13237969",
+      "last_wp_digest": "596e0ac61c87ca7d5ebc33b6cb152f1bd59ad1252e1ae03ce827f73cb25a5746",
       "yoast_meta_digest": "743e6514b0eb31d7bda8472d214181b8e05062b642ccb5c293c77ab686ab47e8",
       "status": "publish",
-      "last_payload_digest": "939cb76f4ba7919c9b519db8e805e31f16bd44c4a7c47e3d8e91362a8642b2a5",
+      "last_payload_digest": "ad60ae136564a6a98544f8776a5c1d701fc97eefaa4eb26df41b8318c1cc9f73",
       "link": "https://dataloka.id/berita/15078/peringatan-dini-cuaca-jawa-timur-7-desember-2026-pagi/",
       "published_at": "2026-12-06T23:07:50",
-      "modified_at": "2026-12-07T02:45:57",
+      "modified_at": "2026-12-07T04:30:35",
       "marker_key": "8fa921d7a07e5de6e183",
       "region": "Jawa Timur",
       "day": "2026-12-07",
       "period": "Pagi",
-      "latest_key": "f47c616f2e3885f1",
+      "latest_key": "4303a39c9668cc10",
       "entries": [
         {
           "key": "0b8bf5d35d34cbca",
@@ -89773,6 +89773,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "4303a39c9668cc10",
+          "identifier": "2.49.0.1.360.0.2026.12.07.03.35.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261207002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 09:30 WIB di sebagian wilayah Jawa Timur, khususnya di GAPURA, GAYAM, KALIANGET, KOTA SUMENEP, NONGGUNONG, SEMANDING. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 12:00 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-07T09:20:00+07:00",
+          "effective": "2026-12-07T09:30:00+07:00",
+          "expires": "2026-12-07T12:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "f47c616f2e3885f1",
@@ -90603,16 +90619,16 @@
     }
   },
   "draft_intents": {
-    "8fa921d7a07e5de6e183": [
+    "3733975f09a11dbb4b43": [
       {
-        "digest": "596e0ac61c87ca7d5ebc33b6cb152f1bd59ad1252e1ae03ce827f73cb25a5746",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (7 Desember 2026)",
+        "digest": "95ae05f1785431fa26bae6d1bd9d23fcba0ec15949ab6d6cd29c9fa489f021ca",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Pagi (7 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 7 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 7 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 7 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -90634,10 +90650,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 414,
-    "updated": 642
+    "updated": 643
   },
-  "last_publication_at": "2026-12-07T04:30:18.480148+00:00",
-  "last_publication_post_id": 15262,
+  "last_publication_at": "2026-12-07T04:30:39.058603+00:00",
+  "last_publication_post_id": 15078,
   "last_publish_cycle_at": "2026-12-07T04:21:39.461803+00:00",
   "last_publish_cycle": {
     "processed": 4,
