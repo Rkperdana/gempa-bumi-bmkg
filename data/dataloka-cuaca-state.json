@@ -35664,7 +35664,24 @@
       "marker_key": "af27584f7dc4d3e7aeb7"
     }
   },
-  "pending": {},
+  "pending": {
+    "1ad782f65a620986": {
+      "key": "1ad782f65a620986",
+      "identifier": "2.49.0.1.360.0.2026.12.07.13.14.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261207004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 19:10 WIB di sebagian wilayah Riau, khususnya di BANDAR PETALANGAN, BATANG CENAKU, BUNUT, KERUMUTAN, KUALA CENAKU, LIRIK, PANGKALAN KURAS, PANGKALAN LESUNG, RENGAT, SIBERIDA, TELUK MERANTI, UKUI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 07 December 2026, 22:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-07T19:00:00+07:00",
+      "effective": "2026-12-07T19:10:00+07:00",
+      "expires": "2026-12-07T22:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -42915,7 +42932,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T14:47:23.468231+00:00",
+  "last_checked_at": "2026-12-07T14:57:23.245522+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99236,13 +99253,14 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T14:47:06.184812+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-07T14:57:07.454626+00:00",
+  "website_active_count": 13,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261207004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T14:47:23.468231+00:00",
-  "last_collection_at": "2026-12-07T14:47:23.468231+00:00",
+  "last_collection_attempt_at": "2026-12-07T14:57:23.245522+00:00",
+  "last_collection_at": "2026-12-07T14:57:23.245522+00:00",
   "runner_id": "47843861201",
   "active_province_count": 14,
   "status_updates": {
