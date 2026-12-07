@@ -32096,7 +32096,25 @@
       "marker_key": "cf293a6b615ac697088b"
     }
   },
-  "pending": {},
+  "pending": {
+    "f43640adadbb10cc": {
+      "key": "f43640adadbb10cc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-07T08:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Cerme, Kabupaten Sumenep: Kota Sumenep, Kalianget, Gapura, Gayam, Nonggunong, Kota Surabaya: Rungkut, Gunung Anyar. Potensi perluasan wilayah: Kabupaten Pasuruan: Gempol, Beji, Bangil, Rembang, Kraton, Kabupaten Sidoarjo: Tarik, Prambon, Krembung, Porong, Jabon, Tanggulangin, Candi, Sidoarjo, Tulangan, Wonoayu, Krian, Balongbendo, Taman, Sukodono, Buduran, Gedangan, Sedati, Waru, Kabupaten Mojokerto: Kemlagi, Jetis, Dawarblandong, Kabupaten Lamongan: Mantup, Kembangbahu, Tikung, Sarirejo, Kabupaten Gresik: Balongpanggang, Benjeng, Duduksampeyan, Wringinanom, Kedamean, Manyar, Menganti, Kebomas, Driyorejo, Gresik, Sangkapura, Kabupaten Bangkalan: Blega, Modung, Kabupaten Sampang: Sreseh, Torjun, Sampang, Camplong, Omben, Kedungdung, Jrengik, Robatal, Sokobanah, Ketapang, Pangarengan, Karangpenang, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Pamekasan, Proppo, Palenggaan, Pegantenan, Larangan, Pakong, Waru, Batumarmar, Kadur, Pasean, Kabupaten Sumenep: Manding, Talango, Bluto, Saronggi, Lenteng, Gili Ginting, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Ra\"As, Batuan, Kota Surabaya: Karangpilang, Wonocolo, Wonokromo, Tegalsari, Sawahan, Genteng, Gubeng, Sukolilo, Tambaksari, Simokerto, Pabean Cantikan, Bubutan, Tandes, Krembangan, Semampir, Kenjeran, Lakarsantri, Benowo, Wiyung, Dukuhpakis, Gayungan, Jambangan, Tenggilis Mejoyo, Mulyorejo, Sukomanunggal, Asem Rowo, Bulak, Pakal, Sambikerep.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-07T08:20:00+07:00",
+      "effective": "2026-12-07T08:30:00+07:00",
+      "expires": "2026-12-07T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -38929,10 +38947,15 @@
       "region": "Jawa Barat",
       "expires": "2026-12-07T08:00:00+07:00",
       "reason": "expired"
+    },
+    "8105d1188e661da4": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-07T08:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T01:25:15.351590+00:00",
+  "last_checked_at": "2026-12-07T01:35:15.648828+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
     "Sumatera Utara": "2026-12-06T13:33:57.331002+00:00",
@@ -89471,14 +89494,16 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T01:24:59.688717+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-07T01:35:01.949453+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T01:25:15.351590+00:00",
-  "last_collection_at": "2026-12-07T01:25:15.351590+00:00",
+  "last_collection_attempt_at": "2026-12-07T01:35:15.648828+00:00",
+  "last_collection_at": "2026-12-07T01:35:15.648828+00:00",
   "runner_id": "47708872653",
-  "active_province_count": 14,
-  "status_updates": {},
+  "active_province_count": 13,
+  "status_updates": {
+    "66f3c42b64599c78e43f": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 405,
