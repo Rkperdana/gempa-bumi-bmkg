@@ -36464,7 +36464,25 @@
       "marker_key": "969b0d98310bfd168214"
     }
   },
-  "pending": {},
+  "pending": {
+    "d87f355712ba74e2": {
+      "key": "d87f355712ba74e2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-08T06:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Blora: Tunjungan, Todanan, Japah, Kabupaten Pati: Pucakwangi, Jaken, Batangan, Juwana, Jakenan, Pati, Wedarijaksa, Margoyoso, Tayu, Trangkil. Potensi perluasan wilayah: Kabupaten Grobogan: Wirosari, Tawangharjo, Grobogan, Brati, Klambu, Kabupaten Pati: Sukolilo, Kayen, Tambakromo, Winong, Gabus, Margorejo, Gembong, Tlogowungu, Gunungwungkal, Cluwak, Dukuhseti, Kabupaten Kudus: Kaliwungu, Kota Kudus, Jati, Undaan, Mejobo, Jekulo, Bae, Gebog, Dawe, Kabupaten Jepara: Kedung, Pecangaan, Welahan, Mayong, Batealit, Jepara, Mlonggo, Bangsri, Keling, Tahunan, Nalumsari, Kalinyamatan, Kembang, Pakis Aji, Donorojo, Kabupaten Demak: Wonosalam, Dempet, Gajah, Karanganyar, Mijen, Demak, Bonang, Wedung, Kebonagung.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-08T06:20:00+07:00",
+      "effective": "2026-12-08T06:30:00+07:00",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43857,10 +43875,20 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-08T05:40:00+07:00",
       "reason": "expired"
+    },
+    "7238b6741dbab21c": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-08T07:30:00+08:00",
+      "reason": "expired"
+    },
+    "00a2628aa594b73c": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-08T06:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T23:23:17.896415+00:00",
+  "last_checked_at": "2026-12-07T23:33:14.141424+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T23:07:11.904356+00:00",
@@ -101311,14 +101339,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T23:23:06.463211+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-07T23:33:05.880183+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T23:23:17.896415+00:00",
-  "last_collection_at": "2026-12-07T23:23:17.896415+00:00",
+  "last_collection_attempt_at": "2026-12-07T23:33:14.141424+00:00",
+  "last_collection_at": "2026-12-07T23:33:14.141424+00:00",
   "runner_id": "47904593851",
-  "active_province_count": 9,
-  "status_updates": {},
+  "active_province_count": 7,
+  "status_updates": {
+    "6ace048040b0c0c9c474": "berakhir",
+    "af27584f7dc4d3e7aeb7": "berakhir",
+    "71bbcc26f04723758fe2": "berakhir",
+    "c13727d553a08372560b": "berakhir",
+    "bbcb51e57144a6860db0": "berakhir",
+    "31ba42e465b000544ae8": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 516,
