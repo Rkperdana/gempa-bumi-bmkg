@@ -34416,7 +34416,25 @@
       "marker_key": "c74a83f24a61c3a60b9e"
     }
   },
-  "pending": {},
+  "pending": {
+    "8a08affb0c9f7679": {
+      "key": "8a08affb0c9f7679",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-07T15:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indragiri Hulu: Rengat, Kelayang, Kuala Cenaku, Rakit Kulim, Kabupaten Indragiri Hilir: Gaung, Kabupaten Pelalawan: Pelalawan, Teluk Meranti, Kabupaten Rokan Hilir: Tanah Putih, Rimba Melintang, Bagan Sinembah, Tanah Putih Tanjung Melawan, Bangko Pusako, Simpang Kanan, Batu Hampar, Pekaitan, Kubu Babussalam, Kabupaten Siak: Sungai Apit, Kabupaten Kuantan Singingi: Cerenti, Logas Tanah Darat, Inuman, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Tebing Tinggi Timur. Potensi perluasan wilayah: Kabupaten Indragiri Hulu: Rengat Barat, Pasir Penyu, Peranap, Siberida, Batang Cenaku, Batang Gangsal, Lirik, Sungai Lala, Lubuk Batu Jaya, Batang Peranap, Kabupaten Bengkalis: Bukit Batu, Siak Kecil, Kabupaten Indragiri Hilir: Keritang, Kemuning, Kempas, Kabupaten Pelalawan: Ukui, Pangkalan Kerinci, Pangkalan Lesung, Kerumutan, Bunut, Bandar Petalangan, Kabupaten Rokan Hilir: Kubu, Pujud, Kabupaten Siak: Siak, Sungai Mandau, Dayun, Kerinci Kanan, Bunga Raya, Koto Gasib, Lubuk Dalam, Mempura, Pusako, Kabupaten Kuantan Singingi: Kuantan Hilir, Benai, Pangean, Kuantan Hilir Seberang, Sentajo Raya, Kabupaten Kepulauan Meranti: Merbau, Tasik Putri Puyu.",
+      "region": "Riau",
+      "issued": "2026-12-07T15:50:00+07:00",
+      "effective": "2026-12-07T16:00:00+07:00",
+      "expires": "2026-12-07T19:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -41434,11 +41452,27 @@
       "region": "Riau",
       "expires": "2026-12-07T16:00:00+07:00",
       "reason": "expired"
+    },
+    "13251ad7b3a4ac2a": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-07T16:09:00+07:00",
+      "reason": "expired"
+    },
+    "24d9d8cfd5464031": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-07T17:00:00+08:00",
+      "reason": "expired"
+    },
+    "6197aedcbfe980be": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-07T17:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261207005_alert.xml"
   ],
   "last_checked_at": "2026-12-07T08:40:37.708552+00:00",
   "last_served": {
@@ -95797,8 +95831,8 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T09:00:12.221661+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-07T09:10:07.774515+00:00",
+  "website_active_count": 24,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261207005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261207003_alert.xml",
@@ -95815,16 +95849,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261207003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261207004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261207005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPS20261207002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261207003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261207006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T09:00:41.439434+00:00",
-  "last_collection_at": "2026-12-07T09:00:41.439434+00:00",
+  "last_collection_attempt_at": "2026-12-07T09:10:35.911993+00:00",
+  "last_collection_at": "2026-12-07T09:10:35.911993+00:00",
   "runner_id": "47777743960",
-  "active_province_count": 25,
+  "active_province_count": 24,
   "status_updates": {
     "c50f8ecdda4ff6bdce66": "berakhir",
     "45a485d63354279b935b": "berakhir",
@@ -95847,7 +95877,9 @@
     "a3a58552a253ea4b8b08": "berakhir",
     "b3941f96b3c600df16a9": "berakhir",
     "264354c00f5eef3df093": "berakhir",
-    "bd9f006f0756a4cbd249": "berakhir"
+    "bd9f006f0756a4cbd249": "berakhir",
+    "b40d9233eb801f30493f": "berakhir",
+    "67adbe724ece3669e6c5": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
