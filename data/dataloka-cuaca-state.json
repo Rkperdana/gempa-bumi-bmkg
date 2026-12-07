@@ -35936,7 +35936,42 @@
       "marker_key": "630dd955c5f7227a3115"
     }
   },
-  "pending": {},
+  "pending": {
+    "295c42a3ee57f248": {
+      "key": "295c42a3ee57f248",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-08T02:02:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mappi: Mambioman Bapai, Citak-Mitak, Passue, Passue Bawah, Yakomi, Edera, Minyamur, Kabupaten Boven Digoel: Mandobo, Kabupaten Asmat: Atsj, Safan, Pantai Kasuari, Kopay, Sirets, Kabupaten Merauke: Tabonji. Potensi perluasan wilayah: Kabupaten Asmat: Der Koumur, Ayip, Fayit, Kabupaten Mappi: Obaa, Bamgi, Venaha, Ti Zain, Syahcame, Kaibar, Haju, Kabupaten Boven Digoel: Subur, Fofi, Ki, Kabupaten Merauke: Ilwayab, Kimaam.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-08T02:02:00+09:00",
+      "effective": "2026-12-08T02:15:00+09:00",
+      "expires": "2026-12-08T05:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "87341c9ab1a35664": {
+      "key": "87341c9ab1a35664",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-08T00:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Pleret, Piyungan, Kabupaten Sleman: Prambanan. Potensi perluasan wilayah: Kabupaten Bantul: Banguntapan, Sewon, Kasihan, Kabupaten Sleman: Gamping, Mlati, Depok, Berbah, Kalasan, Ngemplak, Ngaglik, Pakem, Cangkringan, Kota Yogyakarta: Tegalrejo, Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-08T00:10:00+07:00",
+      "effective": "2026-12-08T00:20:00+07:00",
+      "expires": "2026-12-08T01:50:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43234,10 +43269,15 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-08T01:00:00+08:00",
       "reason": "expired"
+    },
+    "a49c498ceb0c42b4": {
+      "region": "Gorontalo",
+      "expires": "2026-12-08T01:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T17:12:07.230501+00:00",
+  "last_checked_at": "2026-12-07T17:22:08.728877+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99899,13 +99939,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T17:11:53.105327+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-07T17:21:54.102206+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T17:12:07.230501+00:00",
-  "last_collection_at": "2026-12-07T17:12:07.230501+00:00",
+  "last_collection_attempt_at": "2026-12-07T17:22:08.728877+00:00",
+  "last_collection_at": "2026-12-07T17:22:08.728877+00:00",
   "runner_id": "47848818253",
-  "active_province_count": 11,
+  "active_province_count": 12,
   "status_updates": {
     "7faba5b206b0263a7e88": "berakhir",
     "5858ec66498014fd115c": "berakhir",
@@ -99913,7 +99953,8 @@
     "c57156c5fefe07307078": "berakhir",
     "af27584f7dc4d3e7aeb7": "berakhir",
     "ddf27c3a071de206f92e": "berakhir",
-    "0fe54637f40e1b185fd4": "berakhir"
+    "0fe54637f40e1b185fd4": "berakhir",
+    "9891d1db1a403ab4efa7": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
