@@ -35872,7 +35872,24 @@
       "marker_key": "c57156c5fefe07307078"
     }
   },
-  "pending": {},
+  "pending": {
+    "9b9f47f7067ad80f": {
+      "key": "9b9f47f7067ad80f",
+      "identifier": "2.49.0.1.360.0.2026.12.07.15.73.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261207008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 23:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BARA, BELOPA, BELOPA UTARA, GILIRENG, KAMANRE, KEERA, LAMASI TIMUR, MALANGKE, MALANGKE BARAT, PONRANG SELATAN, TELLUWANUA, WALENRANG, WALENRANG TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 02:30 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-07T23:00:00+08:00",
+      "effective": "2026-12-07T23:30:00+08:00",
+      "expires": "2026-12-08T02:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43158,7 +43175,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T16:12:10.625389+00:00",
+  "last_checked_at": "2026-12-07T16:22:10.737602+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99748,13 +99765,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T16:11:54.890927+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-07T16:21:55.474267+00:00",
+  "website_active_count": 12,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261207006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261207008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-07T16:12:10.625389+00:00",
-  "last_collection_at": "2026-12-07T16:12:10.625389+00:00",
+  "last_collection_attempt_at": "2026-12-07T16:22:10.737602+00:00",
+  "last_collection_at": "2026-12-07T16:22:10.737602+00:00",
   "runner_id": "47848818253",
   "active_province_count": 13,
   "status_updates": {
