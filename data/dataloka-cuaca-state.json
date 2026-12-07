@@ -35968,7 +35968,24 @@
       "marker_key": "5af26d3f58100655d34f"
     }
   },
-  "pending": {},
+  "pending": {
+    "37ff176ec24ebd08": {
+      "key": "37ff176ec24ebd08",
+      "identifier": "2.49.0.1.360.0.2026.12.07.17.11.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261207004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Aceh",
+      "description": "Hujan lebat disertai petir akan terjadi pada 07 December 2026, 22:37 WIB di sebagian wilayah Aceh, khususnya di PENANGGALAN, SULTAN DAULAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 01:57 WIB.",
+      "region": "Aceh",
+      "issued": "2026-12-07T22:27:00+07:00",
+      "effective": "2026-12-07T22:37:00+07:00",
+      "expires": "2026-12-08T01:57:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -43271,10 +43288,20 @@
       "region": "Gorontalo",
       "expires": "2026-12-08T01:15:00+08:00",
       "reason": "expired"
+    },
+    "f7c972da90b4f8a3": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-08T01:30:00+08:00",
+      "reason": "expired"
+    },
+    "daae7737a8d9c471": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-08T01:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-07T17:22:08.728877+00:00",
+  "last_checked_at": "2026-12-07T17:32:07.806855+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T14:03:48.053554+00:00",
@@ -99970,20 +99997,22 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T17:21:54.102206+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-07T17:31:56.415914+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T17:22:08.728877+00:00",
-  "last_collection_at": "2026-12-07T17:22:08.728877+00:00",
+  "last_collection_attempt_at": "2026-12-07T17:32:07.806855+00:00",
+  "last_collection_at": "2026-12-07T17:32:07.806855+00:00",
   "runner_id": "47848818253",
-  "active_province_count": 12,
+  "active_province_count": 10,
   "status_updates": {
     "8108d22be04f2e074cc0": "berakhir",
     "c57156c5fefe07307078": "berakhir",
     "af27584f7dc4d3e7aeb7": "berakhir",
     "ddf27c3a071de206f92e": "berakhir",
     "0fe54637f40e1b185fd4": "berakhir",
-    "9891d1db1a403ab4efa7": "berakhir"
+    "9891d1db1a403ab4efa7": "berakhir",
+    "650318949301f685562b": "berakhir",
+    "e48f61658d430d647b04": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
