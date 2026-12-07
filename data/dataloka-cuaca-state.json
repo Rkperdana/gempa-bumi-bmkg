@@ -38738,9 +38738,16 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-07T06:30:00+07:00",
       "reason": "expired"
+    },
+    "ce62f03346c395e5": {
+      "region": "Jakarta",
+      "expires": "2026-12-07T07:15:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
+  ],
   "last_checked_at": "2026-12-07T00:05:05.339464+00:00",
   "last_served": {
     "Bali": "2026-12-06T07:26:28.209999+00:00",
@@ -88976,15 +88983,21 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-07T00:04:55.276571+00:00",
+  "website_checked_at": "2026-12-07T00:14:54.584491+00:00",
   "website_active_count": 8,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-07T00:05:05.339464+00:00",
-  "last_collection_at": "2026-12-07T00:05:05.339464+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
+  ],
+  "last_collection_attempt_at": "2026-12-07T00:15:05.431007+00:00",
+  "last_collection_at": "2026-12-07T00:15:05.431007+00:00",
   "runner_id": "47708872653",
-  "active_province_count": 9,
+  "active_province_count": 7,
   "status_updates": {
-    "d03d1b32f7b99bd924bf": "berakhir"
+    "d03d1b32f7b99bd924bf": "berakhir",
+    "cca214493176c542bc3e": "berakhir",
+    "68cba405e13927931fcb": "berakhir",
+    "9f0085b8c8d1b8ca9014": "berakhir",
+    "6771a18fbe1137d47cc6": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
