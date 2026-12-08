@@ -40416,7 +40416,24 @@
       "marker_key": "52f24f51b871debe0e0c"
     }
   },
-  "pending": {},
+  "pending": {
+    "fc07bb751b12df73": {
+      "key": "fc07bb751b12df73",
+      "identifier": "2.49.0.1.360.0.2026.12.08.23.16.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 06:30 WIB di sebagian wilayah Sumatera Selatan, khususnya di BAYUNG LENCIR, CENGAL, LALAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 08:30 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-09T06:00:00+07:00",
+      "effective": "2026-12-09T06:30:00+07:00",
+      "expires": "2026-12-09T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48384,10 +48401,20 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-09T05:00:00+07:00",
       "reason": "expired"
+    },
+    "43e1363d61b3c940": {
+      "region": "Lampung",
+      "expires": "2026-12-09T06:30:00+07:00",
+      "reason": "expired"
+    },
+    "022c50be393703cf": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-09T06:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T23:24:59.125943+00:00",
+  "last_checked_at": "2026-12-08T23:35:01.377112+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -112346,14 +112373,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T23:24:58.960237+00:00",
+  "website_checked_at": "2026-12-08T23:34:59.376814+00:00",
   "website_active_count": 0,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T23:24:59.125943+00:00",
-  "last_collection_at": "2026-12-08T23:24:59.125943+00:00",
+  "last_collection_attempt_at": "2026-12-08T23:35:01.377112+00:00",
+  "last_collection_at": "2026-12-08T23:35:01.377112+00:00",
   "runner_id": "48155353159",
-  "active_province_count": 4,
-  "status_updates": {},
+  "active_province_count": 3,
+  "status_updates": {
+    "d574d0664e6585a476cf": "berakhir",
+    "38e62b374baf204fb854": "berakhir",
+    "b812553e10e0cd3e93b4": "berakhir",
+    "a94df55ea74f84ed11c9": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 628,
