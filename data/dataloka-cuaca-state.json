@@ -37639,23 +37639,6 @@
       "certainty": null,
       "sender": "BMKG"
     },
-    "f7d146d8e9e83c0b": {
-      "key": "f7d146d8e9e83c0b",
-      "identifier": "2.49.0.1.360.0.2026.12.08.04.32.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261208004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 11:15 WIB di sebagian wilayah Jawa Barat, khususnya di ANJATAN, BABAKANCIKAO, BANYUSARI, BATUJAYA, BUNGURSARI, CAMPAKA, CICANTAYAN, CIKAMPEK, CIKOLE, CILAMAYA KULON, CILAMAYA WETAN, CIPUNAGARA, CISAAT, COMPRENG, GANTAR, GUNUNG GURUH, GUNUNG PUYUH, HAURGEULIS, JAMPANG TENGAH, JATISARI, KADUDAMPIT, KARAWANG BARAT, KARAWANG TIMUR, KLARI, KOTA BARU, LEMAHABANG, MAJALAYA, PABUARAN, PAGADEN, PAGADEN BARAT, PAKISJAYA, PURWASARI, TELAGASARI, TELUKJAMBE BARAT, TELUKJAMBE TIMUR, TIRTAMULYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 14:00 WIB.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-08T11:00:00+07:00",
-      "effective": "2026-12-08T11:15:00+07:00",
-      "expires": "2026-12-08T14:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-08T12:00:00+07:00"
-    },
     "e6a50a172467ed79": {
       "key": "e6a50a172467ed79",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-08T12:45:00+07:00",
@@ -45241,6 +45224,11 @@
       "region": "Riau",
       "expires": "2026-12-08T13:00:00+07:00",
       "reason": "expired"
+    },
+    "f7d146d8e9e83c0b": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-08T14:00:00+07:00",
+      "reason": "Alert has left the active BMKG feed"
     }
   },
   "unread_urls": [],
@@ -104758,6 +104746,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 8 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.30 WIB."
         },
         "media_id": 11609
+      }
+    ],
+    "c0b0da447c5266c26254": [
+      {
+        "digest": "d128f30f6474578f6294043446e4601d01cd623a5438735aa8ef18ea9d5b37d6",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Utara, Siang (8 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 8 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 8 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.15 WITA."
+        },
+        "media_id": 11584
       }
     ]
   },
