@@ -37118,6 +37118,22 @@
       "published_at": "2026-12-08T05:13:40",
       "modified_at": "2026-12-08T05:13:40",
       "marker_key": "e0ad1cac87b284a9c1ad"
+    },
+    "60d54ad365dbbe85": {
+      "fingerprint": "8473a0dcc16a396085790a21eff2e38d2fb68a44f3723c8256c952037ee29d6a",
+      "editorial_version": 5,
+      "province_period_key": "d6f6c366e88cea22abcf",
+      "expires": "2026-12-08T12:30:00+07:00",
+      "post_id": 16116,
+      "media_id": 11587,
+      "last_wp_digest": "afa3cc312a2fc358ac737d655490215399806f1a0dc8e27e428894467d6d225e",
+      "yoast_meta_digest": "e072a307aac3ba26147459d1efca6ca7e21fefd2c3d3f7a9f872bb9e81bf21e1",
+      "status": "publish",
+      "last_payload_digest": "d465b6feaa461dfb5e9f4f0a10b5138e439a48da1309c085a3ed5d138f310ca0",
+      "link": "https://dataloka.id/berita/16116/peringatan-dini-cuaca-jakarta-8-desember-2026-siang/",
+      "published_at": "2026-12-08T05:16:12",
+      "modified_at": "2026-12-08T05:16:12",
+      "marker_key": "d6f6c366e88cea22abcf"
     }
   },
   "pending": {
@@ -37199,23 +37215,6 @@
       "issued": "2026-12-08T10:55:00+07:00",
       "effective": "2026-12-08T11:05:00+07:00",
       "expires": "2026-12-08T13:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-08T12:00:00+07:00"
-    },
-    "60d54ad365dbbe85": {
-      "key": "60d54ad365dbbe85",
-      "identifier": "2.49.0.1.360.0.2026.12.08.04.31.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 10:40 WIB di sebagian wilayah Jakarta, khususnya di CENGKARENG, CIBODAS, CILINCING, CIMANGGIS, CIRACAS, KARAWACI, KEDUNG WARINGIN, KELAPA GADING, KOJA, PADEMANGAN, PAGEDANGAN, PASAR REBO, PENJARINGAN, SAWAH BESAR, TAMAN SARI, TAMBORA, TARUMAJAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 12:30 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-08T10:30:00+07:00",
-      "effective": "2026-12-08T10:40:00+07:00",
-      "expires": "2026-12-08T12:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -45026,7 +45025,7 @@
     "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
     "Lampung": "2026-12-07T23:08:58.259385+00:00",
     "Sulawesi Selatan": "2026-12-08T05:04:55.468036+00:00",
-    "Jakarta": "2026-12-08T05:05:48.552163+00:00",
+    "Jakarta": "2026-12-08T05:16:38.939157+00:00",
     "Banten": "2026-12-08T03:37:37.527214+00:00",
     "Jawa Barat": "2026-12-08T03:06:20.544831+00:00",
     "Maluku Utara": "2026-12-08T04:31:17.972138+00:00",
@@ -103594,6 +103593,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "d6f6c366e88cea22abcf": {
+      "post_id": 16116,
+      "media_id": 11587,
+      "last_wp_digest": "afa3cc312a2fc358ac737d655490215399806f1a0dc8e27e428894467d6d225e",
+      "yoast_meta_digest": "e072a307aac3ba26147459d1efca6ca7e21fefd2c3d3f7a9f872bb9e81bf21e1",
+      "status": "publish",
+      "last_payload_digest": "d465b6feaa461dfb5e9f4f0a10b5138e439a48da1309c085a3ed5d138f310ca0",
+      "link": "https://dataloka.id/berita/16116/peringatan-dini-cuaca-jakarta-8-desember-2026-siang/",
+      "published_at": "2026-12-08T05:16:12",
+      "modified_at": "2026-12-08T05:16:12",
+      "marker_key": "d6f6c366e88cea22abcf",
+      "region": "Jakarta",
+      "day": "2026-12-08",
+      "period": "Siang",
+      "latest_key": "60d54ad365dbbe85",
+      "entries": [
+        {
+          "key": "60d54ad365dbbe85",
+          "identifier": "2.49.0.1.360.0.2026.12.08.04.31.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 10:40 WIB di sebagian wilayah Jakarta, khususnya di CENGKARENG, CIBODAS, CILINCING, CIMANGGIS, CIRACAS, KARAWACI, KEDUNG WARINGIN, KELAPA GADING, KOJA, PADEMANGAN, PAGEDANGAN, PASAR REBO, PENJARINGAN, SAWAH BESAR, TAMAN SARI, TAMBORA, TARUMAJAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 12:30 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-08T10:30:00+07:00",
+          "effective": "2026-12-08T10:40:00+07:00",
+          "expires": "2026-12-08T12:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-08T12:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -103621,16 +103656,16 @@
         "media_id": 11578
       }
     ],
-    "d6f6c366e88cea22abcf": [
+    "e17f7bb66dc7cdaa792b": [
       {
-        "digest": "afa3cc312a2fc358ac737d655490215399806f1a0dc8e27e428894467d6d225e",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Siang (8 Desember 2026)",
+        "digest": "216bb6b36048f1ce4ee396c70d5cb65a2baccade99b003b08065d38e889d9c8d",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Lampung, Siang (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 8 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 8 Desember 2026 siang. Sebanyak 17 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 8 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 8 Desember 2026 siang. Sebanyak 29 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.00 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -103661,11 +103696,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 539,
+    "created": 540,
     "updated": 806
   },
-  "last_publication_at": "2026-12-08T05:14:00.192092+00:00",
-  "last_publication_post_id": 16114,
+  "last_publication_at": "2026-12-08T05:16:38.939130+00:00",
+  "last_publication_post_id": 16116,
   "last_publish_cycle_at": "2026-12-08T05:07:21.425233+00:00",
   "last_publish_cycle": {
     "processed": 4,
