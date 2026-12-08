@@ -39920,7 +39920,24 @@
       "marker_key": "34388b30aadd3f908feb"
     }
   },
-  "pending": {},
+  "pending": {
+    "02e37a015d5b89a9": {
+      "key": "02e37a015d5b89a9",
+      "identifier": "2.49.0.1.360.0.2026.12.08.14.72.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 20:39 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BAHODOPI, BANAWA SELATAN, BUMI RAYA, BUNGKU BARAT, BUNGKU TENGAH, BUNGKU TIMUR, DANAU POSO, DOLO SELATAN, GUMBASA, KULAWI, LAGE, LEMBO, LEMBO RAYA, LINDU, LORE BARAT, LORE PIORE, LORE SELATAN, LORE TENGAH, LORE TIMUR, LORE UTARA, MARAWOLA BARAT, MORI UTARA, PAMONA BARAT, PAMONA PUSELEMBA, PAMONA SELATAN, PAMONA TENGGARA, PAMONA TIMUR, PAMONA UTARA, PARIGI SELATAN, PARIGI TENGAH, PETASIA BARAT, PINEMBANI, PIPIKORO, POSO KOTA, POSO KOTA SELATAN, POSO KOTA UTARA, POSO PESISIR, POSO PESISIR SELATAN, POSO PESISIR UTARA, RIO PAKAVA, SOYO JAYA, TOJO, TOJO BARAT, WITA PONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 23:00 WITA.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-08T20:27:00+08:00",
+      "effective": "2026-12-08T20:39:00+08:00",
+      "expires": "2026-12-08T23:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47740,6 +47757,21 @@
       "reason": "expired"
     },
     "55e37e371a598259": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-08T21:40:00+07:00",
+      "reason": "expired"
+    },
+    "89f9b37ec5419609": {
+      "region": "Papua",
+      "expires": "2026-12-08T23:42:00+09:00",
+      "reason": "expired"
+    },
+    "b0e8deaff4670c82": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-08T21:30:00+07:00",
+      "reason": "expired"
+    },
+    "e7fa483fb392ba5a": {
       "region": "Sumatera Utara",
       "expires": "2026-12-08T21:40:00+07:00",
       "reason": "expired"
@@ -111046,14 +111078,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T14:42:11.628810+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-08T14:52:09.970038+00:00",
+  "website_active_count": 13,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T14:42:28.151280+00:00",
-  "last_collection_at": "2026-12-08T14:42:28.151280+00:00",
+  "last_collection_attempt_at": "2026-12-08T14:52:26.547254+00:00",
+  "last_collection_at": "2026-12-08T14:52:26.547254+00:00",
   "runner_id": "48043980923",
   "active_province_count": 14,
   "status_updates": {
