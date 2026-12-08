@@ -36672,7 +36672,41 @@
       "marker_key": "d8868d115a1d7b309b33"
     }
   },
-  "pending": {},
+  "pending": {
+    "de98cb1d929a7605": {
+      "key": "de98cb1d929a7605",
+      "identifier": "2.49.0.1.360.0.2026.12.08.02.14.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 07:40 WIB di sebagian wilayah Riau, khususnya di BAGAN SINEMBAH, BANGKINANG, BANGKINANG KOTA, BANGKO, BANGKO PUSAKO, BATU HAMPAR, GUNUNG SAHILAN, KABUN, KAMPAR, KAMPAR KIRI HILIR, KAMPAR KIRI TENGAH, KAMPAR TIMUR, KAMPAR UTARA, KOTO KAMPAR HULU, KUBU BABUSSALAM, KUOK, LANGGAM, LOGAS TANAH DARAT, MANDAU, MANDAU, MINAS, PANGKALAN KURAS, PEKAITAN, PINGGIR, PINGGIR, PUJUD, RIMBA MELINTANG, RUMBAI, RUMBIO JAYA, SALO, SIMPANG KANAN, SINABOI, TANAH PUTIH TANJUNG MELAWAN, TANDUN, TAPUNG, TAPUNG HILIR, TAPUNG HULU, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 10:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-08T07:32:00+07:00",
+      "effective": "2026-12-08T07:40:00+07:00",
+      "expires": "2026-12-08T10:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "02259ce8b314d95d": {
+      "key": "02259ce8b314d95d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-08T10:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Barat, Tanjung Palas Tengah, Peso. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Timur, Tanjung Selor, Peso Hilir, Sekatak, Kabupaten Malinau: Malinau Selatan, Malinau Barat, Malinau Selatan Hilir, Malinau Selatan Hulu, Kabupaten Tana Tidung: Sesayap, Muruk Rian.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-08T10:40:00+08:00",
+      "effective": "2026-12-08T10:45:00+08:00",
+      "expires": "2026-12-08T12:45:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44123,7 +44157,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T02:45:59.093323+00:00",
+  "last_checked_at": "2026-12-08T02:55:56.127441+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-08T02:03:16.048472+00:00",
@@ -101940,13 +101974,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T02:45:47.997132+00:00",
+  "website_checked_at": "2026-12-08T02:55:45.680483+00:00",
   "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T02:45:59.093323+00:00",
-  "last_collection_at": "2026-12-08T02:45:59.093323+00:00",
+  "last_collection_attempt_at": "2026-12-08T02:55:56.127441+00:00",
+  "last_collection_at": "2026-12-08T02:55:56.127441+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 9,
+  "active_province_count": 10,
   "status_updates": {
     "d785d7e1235a347d36e8": "berakhir",
     "969b0d98310bfd168214": "berakhir",
