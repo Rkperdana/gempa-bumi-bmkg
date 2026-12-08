@@ -36606,26 +36606,25 @@
       "published_at": "2026-12-07T23:07:06",
       "modified_at": "2026-12-08T02:03:04",
       "marker_key": "aa768e4669ec8a6f6fc6"
+    },
+    "1c85bd535d2171c0": {
+      "fingerprint": "559be322f8352540e7b39ae4e29e5298de6995f50b1ee4e2455b2ccc7d6d0083",
+      "editorial_version": 5,
+      "province_period_key": "0b8a29bef1cec50a5b56",
+      "expires": "2026-12-08T11:25:00+07:00",
+      "post_id": 16033,
+      "media_id": 11578,
+      "last_wp_digest": "b40937458b5a4bb45f73804501237eb6d4677f3c70d35f26d0a684a82d0d06df",
+      "yoast_meta_digest": "f4531898c0aaa4cb12b04fa65994b0aba99951904005bc71a96ecc2ee5917a1f",
+      "status": "publish",
+      "last_payload_digest": "7bbc44280de100cdee7c4a96e95bb482a283f53a2b8df1adc10e6d1e50dbea3d",
+      "link": "https://dataloka.id/berita/16033/peringatan-dini-cuaca-sumatera-barat-8-desember-2026-pagi/",
+      "published_at": "2026-12-08T02:27:03",
+      "modified_at": "2026-12-08T02:27:03",
+      "marker_key": "0b8a29bef1cec50a5b56"
     }
   },
   "pending": {
-    "1c85bd535d2171c0": {
-      "key": "1c85bd535d2171c0",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-08T09:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lima Puluh Kota: Kapur Ix, Mungka, Kabupaten Kepulauan Mentawai: Pagai Selatan. Potensi perluasan wilayah: Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Bukik Barisan, Kabupaten Pasaman: Lubuk Sikaping, Panti, Mapat Tunggul, Mapat Tunggul Selatan, Kabupaten Kepulauan Mentawai: Pagai Utara, Sikakap, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-08T09:15:00+07:00",
-      "effective": "2026-12-08T09:25:00+07:00",
-      "expires": "2026-12-08T11:25:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "85ee046bace0270a": {
       "key": "85ee046bace0270a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-08T08:50:00+07:00",
@@ -44092,7 +44091,7 @@
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
     "Kalimantan Utara": "2026-12-07T15:32:59.919798+00:00",
     "Bengkulu": "2026-12-08T02:00:59.459747+00:00",
-    "Sumatera Barat": "2026-12-07T17:42:39.444245+00:00",
+    "Sumatera Barat": "2026-12-08T02:27:08.764988+00:00",
     "Jawa Timur": "2026-12-07T23:04:36.186839+00:00",
     "Aceh": "2026-12-07T23:45:01.545793+00:00",
     "Papua": "2026-12-07T14:38:44.951893+00:00",
@@ -101788,19 +101787,55 @@
         }
       ],
       "editorial_version": 5
+    },
+    "0b8a29bef1cec50a5b56": {
+      "post_id": 16033,
+      "media_id": 11578,
+      "last_wp_digest": "b40937458b5a4bb45f73804501237eb6d4677f3c70d35f26d0a684a82d0d06df",
+      "yoast_meta_digest": "f4531898c0aaa4cb12b04fa65994b0aba99951904005bc71a96ecc2ee5917a1f",
+      "status": "publish",
+      "last_payload_digest": "7bbc44280de100cdee7c4a96e95bb482a283f53a2b8df1adc10e6d1e50dbea3d",
+      "link": "https://dataloka.id/berita/16033/peringatan-dini-cuaca-sumatera-barat-8-desember-2026-pagi/",
+      "published_at": "2026-12-08T02:27:03",
+      "modified_at": "2026-12-08T02:27:03",
+      "marker_key": "0b8a29bef1cec50a5b56",
+      "region": "Sumatera Barat",
+      "day": "2026-12-08",
+      "period": "Pagi",
+      "latest_key": "1c85bd535d2171c0",
+      "entries": [
+        {
+          "key": "1c85bd535d2171c0",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-08T09:15:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sumatera Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lima Puluh Kota: Kapur Ix, Mungka, Kabupaten Kepulauan Mentawai: Pagai Selatan. Potensi perluasan wilayah: Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Bukik Barisan, Kabupaten Pasaman: Lubuk Sikaping, Panti, Mapat Tunggul, Mapat Tunggul Selatan, Kabupaten Kepulauan Mentawai: Pagai Utara, Sikakap, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori.",
+          "region": "Sumatera Barat",
+          "issued": "2026-12-08T09:15:00+07:00",
+          "effective": "2026-12-08T09:25:00+07:00",
+          "expires": "2026-12-08T11:25:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
-    "0b8a29bef1cec50a5b56": [
+    "bbcb51e57144a6860db0": [
       {
-        "digest": "b40937458b5a4bb45f73804501237eb6d4677f3c70d35f26d0a684a82d0d06df",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Barat, Pagi (8 Desember 2026)",
+        "digest": "2bd5126bcf6cb55452022136eed01ce0c1372fce66407d1625cac0043a37d1bd",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 8 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 11.25 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 8 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.20 WIB."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -101823,11 +101858,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 521,
+    "created": 522,
     "updated": 792
   },
-  "last_publication_at": "2026-12-08T02:15:53.575520+00:00",
-  "last_publication_post_id": 15983,
+  "last_publication_at": "2026-12-08T02:27:08.764961+00:00",
+  "last_publication_post_id": 16033,
   "last_publish_cycle_at": "2026-12-08T02:15:53.495775+00:00",
   "last_publish_cycle": {
     "processed": 0,
