@@ -40302,26 +40302,25 @@
       "published_at": "2026-12-08T11:05:12",
       "modified_at": "2026-12-08T21:45:58",
       "marker_key": "38e62b374baf204fb854"
-    }
-  },
-  "pending": {
+    },
     "7c3a1d45af8158ed": {
-      "key": "7c3a1d45af8158ed",
-      "identifier": "2.49.0.1.360.0.2026.12.08.21.11.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 04:15 WIB di sebagian wilayah Aceh, khususnya di ALAPAN, DARUL HIKMAH, INDRA JAYA, JAYA, PULAU BANYAK, PULAU BANYAK BARAT, PULO ACEH, SALANG, SETIA BHAKTI, SIMEULUE BARAT, SIMEULUE CUT, SIMEULUE TENGAH, SUKAJAYA, SUKAKARYA, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 08:04 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-09T04:12:00+07:00",
-      "effective": "2026-12-09T04:15:00+07:00",
+      "fingerprint": "de141969aa58fa0aa47c8f02da78de6bb45440ad32135bbee5bfc51efb67565a",
+      "editorial_version": 5,
+      "province_period_key": "304fcff295f7fcc5d029",
       "expires": "2026-12-09T08:04:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16476,
+      "media_id": 11578,
+      "last_wp_digest": "f60be9dae25f350e351310a9af81e249932cd503292be44474ac09cdf30f1c2c",
+      "yoast_meta_digest": "5c79aa1a7e7fd2f94ce2e4ebfb8376fa6caec4f50553526750341cc4943e5790",
+      "status": "publish",
+      "last_payload_digest": "9a4005dcd4bc49c0c1695ec43b9f681692e86a612f5cf80ad3049316d5217a0d",
+      "link": "https://dataloka.id/berita/16476/peringatan-dini-cuaca-aceh-8-desember-2026-malam/",
+      "published_at": "2026-12-08T11:13:48",
+      "modified_at": "2026-12-08T21:46:27",
+      "marker_key": "304fcff295f7fcc5d029"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48297,7 +48296,7 @@
     "Bengkulu": "2026-12-08T11:26:32.491884+00:00",
     "Sumatera Barat": "2026-12-08T17:24:47.370815+00:00",
     "Jawa Timur": "2026-12-08T14:03:29.676466+00:00",
-    "Aceh": "2026-12-08T16:54:50.194870+00:00",
+    "Aceh": "2026-12-08T21:46:35.594839+00:00",
     "Papua": "2026-12-08T12:53:36.902190+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-08T18:05:34.877753+00:00",
@@ -111545,18 +111544,18 @@
     "304fcff295f7fcc5d029": {
       "post_id": 16476,
       "media_id": 11578,
-      "last_wp_digest": "3698a174ed358fc18bd783d68fa75bd0acdb7871b6423b9e5b76e1dd1c791f52",
-      "yoast_meta_digest": "fc4f74b8fb1bdea72e171dd00337c39702069e06f0c41f6e0dc2fc04a266ae7b",
+      "last_wp_digest": "f60be9dae25f350e351310a9af81e249932cd503292be44474ac09cdf30f1c2c",
+      "yoast_meta_digest": "5c79aa1a7e7fd2f94ce2e4ebfb8376fa6caec4f50553526750341cc4943e5790",
       "status": "publish",
-      "last_payload_digest": "b8c2f50798802100e3ad0f3bbe610aa982ac5c2566beb5ecaaf451783421e8f1",
+      "last_payload_digest": "9a4005dcd4bc49c0c1695ec43b9f681692e86a612f5cf80ad3049316d5217a0d",
       "link": "https://dataloka.id/berita/16476/peringatan-dini-cuaca-aceh-8-desember-2026-malam/",
       "published_at": "2026-12-08T11:13:48",
-      "modified_at": "2026-12-08T21:26:00",
+      "modified_at": "2026-12-08T21:46:27",
       "marker_key": "304fcff295f7fcc5d029",
       "region": "Aceh",
       "day": "2026-12-08",
       "period": "Malam",
-      "latest_key": "e49ad50a2e21ff39",
+      "latest_key": "7c3a1d45af8158ed",
       "entries": [
         {
           "key": "96597f1c66e185fe",
@@ -111609,10 +111608,25 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "7c3a1d45af8158ed",
+          "identifier": "2.49.0.1.360.0.2026.12.08.21.11.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 04:15 WIB di sebagian wilayah Aceh, khususnya di ALAPAN, DARUL HIKMAH, INDRA JAYA, JAYA, PULAU BANYAK, PULAU BANYAK BARAT, PULO ACEH, SALANG, SETIA BHAKTI, SIMEULUE BARAT, SIMEULUE CUT, SIMEULUE TENGAH, SUKAJAYA, SUKAKARYA, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 08:04 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-09T04:12:00+07:00",
+          "effective": "2026-12-09T04:15:00+07:00",
+          "expires": "2026-12-09T08:04:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "1932010b34f55fb2e2b9": {
       "post_id": 16479,
@@ -112054,18 +112068,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "304fcff295f7fcc5d029": [
-      {
-        "digest": "f60be9dae25f350e351310a9af81e249932cd503292be44474ac09cdf30f1c2c",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Aceh, Malam (8 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 8 Desember 2026 malam. Sebanyak 15 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 08.04 WIB."
-        },
-        "media_id": 11578
-      }
     ]
   },
   "website_checked_at": "2026-12-08T21:44:58.961956+00:00",
@@ -112079,13 +112081,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 624,
-    "updated": 919
+    "updated": 920
   },
-  "last_publication_at": "2026-12-08T21:46:02.337953+00:00",
-  "last_publication_post_id": 16462,
-  "last_publish_cycle_at": "2026-12-08T21:35:00.988651+00:00",
+  "last_publication_at": "2026-12-08T21:46:35.594813+00:00",
+  "last_publication_post_id": 16476,
+  "last_publish_cycle_at": "2026-12-08T21:46:35.860166+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
