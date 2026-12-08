@@ -39038,6 +39038,22 @@
       "published_at": "2026-12-08T10:10:12",
       "modified_at": "2026-12-08T10:10:12",
       "marker_key": "6dcff5d2fb6958292557"
+    },
+    "37b0e028e0c5c257": {
+      "fingerprint": "a093be3575b65162515bfe3c71c88f2b02a88d415ba33533c43867e1127635f3",
+      "editorial_version": 5,
+      "province_period_key": "45ba4b93c211f6d099ee",
+      "expires": "2026-12-08T20:00:00+08:00",
+      "post_id": 16430,
+      "media_id": 11587,
+      "last_wp_digest": "2994c28cc74b0cd23ee50cb34b54893127564d2a449ab267876ec03480033ea7",
+      "yoast_meta_digest": "b528d873e655ac0c7a3abf642d230ee50ce2afb57db7be56e296026d4424da9e",
+      "status": "publish",
+      "last_payload_digest": "3995a551fbbf75cc2f5a04628b7802cd4e1eab048599b71ad920debf79d9f406",
+      "link": "https://dataloka.id/berita/16430/peringatan-dini-cuaca-bali-8-desember-2026-malam/",
+      "published_at": "2026-12-08T10:10:58",
+      "modified_at": "2026-12-08T10:10:58",
+      "marker_key": "45ba4b93c211f6d099ee"
     }
   },
   "pending": {
@@ -39057,24 +39073,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "37b0e028e0c5c257": {
-      "key": "37b0e028e0c5c257",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-08T17:44:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tabanan: Salemadeg Barat, Kabupaten Bangli: Susut. Potensi perluasan wilayah: Kabupaten Jembrana: Negara, Mendoyo, Pekutatan, Jembrana, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Kerambitan, Tabanan, Marga, Penebel, Baturiti, Pupuan, Kabupaten Badung: Petang, Kabupaten Gianyar: Tampaksiring, Tegallalang, Payangan, Kabupaten Klungkung: Banjarangkan, Klungkung, Kabupaten Bangli: Bangli, Tembuku, Kintamani, Kabupaten Karangasem: Rendang, Sidemen, Manggis, Abang, Bebandem, Selat, Kubu, Kabupaten Buleleng: Gerokgak, Seririt, Busungbiu, Banjar, Sukasada, Buleleng, Sawan.",
-      "region": "Bali",
-      "issued": "2026-12-08T17:44:00+08:00",
-      "effective": "2026-12-08T17:56:00+08:00",
-      "expires": "2026-12-08T20:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-08T18:00:00+08:00"
     },
     "dd39e3f1de82548e": {
       "key": "dd39e3f1de82548e",
@@ -46869,7 +46867,7 @@
   ],
   "last_checked_at": "2026-12-08T06:03:19.825486+00:00",
   "last_served": {
-    "Bali": "2026-12-08T08:48:40.384934+00:00",
+    "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T08:43:54.639294+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
@@ -108756,6 +108754,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "45ba4b93c211f6d099ee": {
+      "post_id": 16430,
+      "media_id": 11587,
+      "last_wp_digest": "2994c28cc74b0cd23ee50cb34b54893127564d2a449ab267876ec03480033ea7",
+      "yoast_meta_digest": "b528d873e655ac0c7a3abf642d230ee50ce2afb57db7be56e296026d4424da9e",
+      "status": "publish",
+      "last_payload_digest": "3995a551fbbf75cc2f5a04628b7802cd4e1eab048599b71ad920debf79d9f406",
+      "link": "https://dataloka.id/berita/16430/peringatan-dini-cuaca-bali-8-desember-2026-malam/",
+      "published_at": "2026-12-08T10:10:58",
+      "modified_at": "2026-12-08T10:10:58",
+      "marker_key": "45ba4b93c211f6d099ee",
+      "region": "Bali",
+      "day": "2026-12-08",
+      "period": "Malam",
+      "latest_key": "37b0e028e0c5c257",
+      "entries": [
+        {
+          "key": "37b0e028e0c5c257",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-08T17:44:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tabanan: Salemadeg Barat, Kabupaten Bangli: Susut. Potensi perluasan wilayah: Kabupaten Jembrana: Negara, Mendoyo, Pekutatan, Jembrana, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Kerambitan, Tabanan, Marga, Penebel, Baturiti, Pupuan, Kabupaten Badung: Petang, Kabupaten Gianyar: Tampaksiring, Tegallalang, Payangan, Kabupaten Klungkung: Banjarangkan, Klungkung, Kabupaten Bangli: Bangli, Tembuku, Kintamani, Kabupaten Karangasem: Rendang, Sidemen, Manggis, Abang, Bebandem, Selat, Kubu, Kabupaten Buleleng: Gerokgak, Seririt, Busungbiu, Banjar, Sukasada, Buleleng, Sawan.",
+          "region": "Bali",
+          "issued": "2026-12-08T17:44:00+08:00",
+          "effective": "2026-12-08T17:56:00+08:00",
+          "expires": "2026-12-08T20:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-08T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -108771,16 +108806,16 @@
         "media_id": 11587
       }
     ],
-    "45ba4b93c211f6d099ee": [
+    "63a0d2c8217afc1299fe": [
       {
-        "digest": "2994c28cc74b0cd23ee50cb34b54893127564d2a449ab267876ec03480033ea7",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Malam (8 Desember 2026)",
+        "digest": "1ea3b6e74ff69b863e235dbdc6ae321f74aa3a57962a2471298a082e2132ca5b",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Malam (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 8 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WITA."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -108864,11 +108899,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 601,
+    "created": 602,
     "updated": 864
   },
-  "last_publication_at": "2026-12-08T10:10:17.596132+00:00",
-  "last_publication_post_id": 16428,
+  "last_publication_at": "2026-12-08T10:11:05.065376+00:00",
+  "last_publication_post_id": 16430,
   "last_publish_cycle_at": "2026-12-08T09:57:02.150274+00:00",
   "last_publish_cycle": {
     "processed": 2,
