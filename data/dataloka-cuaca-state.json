@@ -39854,26 +39854,25 @@
       "published_at": "2026-12-08T11:08:10",
       "modified_at": "2026-12-08T14:03:24",
       "marker_key": "85c8a663b03f84cf638e"
-    }
-  },
-  "pending": {
+    },
     "fa2dfd47c6aeee9d": {
-      "key": "fa2dfd47c6aeee9d",
-      "identifier": "2.49.0.1.360.0.2026.12.08.13.76.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 20:00 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, BAMBAIRA, BINUANG, BONEHAU, KALUMPANG, MATAKALI, MATANGNGA, MEHALAAN, PASANGKAYU, PEDONGGA, POLEWALI, SARJO, SUMARORONG, TAPANGO, TIKKE RAYA, TOBADAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 22:30 WITA.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-08T19:30:00+08:00",
-      "effective": "2026-12-08T20:00:00+08:00",
+      "fingerprint": "c5cc1fee701bd474aef601cbc6dbdd3cde4e0f2760a9d6353f343fa4339c49e8",
+      "editorial_version": 5,
+      "province_period_key": "888c6051e6d03a9b8004",
       "expires": "2026-12-08T22:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16439,
+      "media_id": 11578,
+      "last_wp_digest": "d2e9ff4e6ce3454a3ab9431dce9eec9e3a2ede65a75b3d962afb27df34b893ea",
+      "yoast_meta_digest": "e15a5ec4b211a03ec8b3e17e1e88e85f1ba96a5a15158e74f5b95bed95346d33",
+      "status": "publish",
+      "last_payload_digest": "2f80481e615cb11a1e8db292b49b105610a70fac05b1b7e09ef1272237ee2d35",
+      "link": "https://dataloka.id/berita/16439/peringatan-dini-cuaca-sulawesi-barat-8-desember-2026-malam/",
+      "published_at": "2026-12-08T10:18:42",
+      "modified_at": "2026-12-08T14:22:55",
+      "marker_key": "888c6051e6d03a9b8004"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47705,7 +47704,7 @@
     "Gorontalo": "2026-12-08T10:13:59.180221+00:00",
     "Sulawesi Tenggara": "2026-12-08T14:03:10.056730+00:00",
     "Kalimantan Timur": "2026-12-08T13:04:05.214788+00:00",
-    "Sulawesi Barat": "2026-12-08T12:03:38.250548+00:00",
+    "Sulawesi Barat": "2026-12-08T14:22:58.770325+00:00",
     "Lampung": "2026-12-08T11:04:35.726554+00:00",
     "Sulawesi Selatan": "2026-12-08T13:03:45.978100+00:00",
     "Jakarta": "2026-12-08T05:16:38.939157+00:00",
@@ -109999,18 +109998,18 @@
     "888c6051e6d03a9b8004": {
       "post_id": 16439,
       "media_id": 11578,
-      "last_wp_digest": "9a2dbb9d709f5fa1969b9a055ee02cbda03b92d435b89cd551de2498438116d7",
-      "yoast_meta_digest": "81b9d5e967b5e243343574dc4a08579ce0252d58a34f54a1cf3e594ab3b449f4",
+      "last_wp_digest": "d2e9ff4e6ce3454a3ab9431dce9eec9e3a2ede65a75b3d962afb27df34b893ea",
+      "yoast_meta_digest": "e15a5ec4b211a03ec8b3e17e1e88e85f1ba96a5a15158e74f5b95bed95346d33",
       "status": "publish",
-      "last_payload_digest": "6a895e0dd8002ca81ac886fac77aa925b361c9bf215edf158ccf5f225097486e",
+      "last_payload_digest": "2f80481e615cb11a1e8db292b49b105610a70fac05b1b7e09ef1272237ee2d35",
       "link": "https://dataloka.id/berita/16439/peringatan-dini-cuaca-sulawesi-barat-8-desember-2026-malam/",
       "published_at": "2026-12-08T10:18:42",
-      "modified_at": "2026-12-08T12:03:34",
+      "modified_at": "2026-12-08T14:22:55",
       "marker_key": "888c6051e6d03a9b8004",
       "region": "Sulawesi Barat",
       "day": "2026-12-08",
       "period": "Malam",
-      "latest_key": "305b2fa76864b57a",
+      "latest_key": "fa2dfd47c6aeee9d",
       "entries": [
         {
           "key": "86c6335bf89e0dd1",
@@ -110046,6 +110045,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "fa2dfd47c6aeee9d",
+          "identifier": "2.49.0.1.360.0.2026.12.08.13.76.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 20:00 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, BAMBAIRA, BINUANG, BONEHAU, KALUMPANG, MATAKALI, MATANGNGA, MEHALAAN, PASANGKAYU, PEDONGGA, POLEWALI, SARJO, SUMARORONG, TAPANGO, TIKKE RAYA, TOBADAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 22:30 WITA.",
+          "region": "Sulawesi Barat",
+          "issued": "2026-12-08T19:30:00+08:00",
+          "effective": "2026-12-08T20:00:00+08:00",
+          "expires": "2026-12-08T22:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -110885,16 +110900,16 @@
         "media_id": 11587
       }
     ],
-    "888c6051e6d03a9b8004": [
+    "6dccdabecbc661e693af": [
       {
-        "digest": "d2e9ff4e6ce3454a3ab9431dce9eec9e3a2ede65a75b3d962afb27df34b893ea",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Barat, Malam (8 Desember 2026)",
+        "digest": "25b0bdc18e196ef6ef8b519575ac6ac64f7c5a4a56a648118c4c0aa2b03a5c35",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Sore (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 8 Desember 2026 malam. Sebanyak 16 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 8 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 8 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.30 WIB."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -110952,13 +110967,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 621,
-    "updated": 895
+    "updated": 896
   },
-  "last_publication_at": "2026-12-08T14:12:34.472175+00:00",
-  "last_publication_post_id": 16468,
-  "last_publish_cycle_at": "2026-12-08T14:12:34.331819+00:00",
+  "last_publication_at": "2026-12-08T14:22:58.770295+00:00",
+  "last_publication_post_id": 16439,
+  "last_publish_cycle_at": "2026-12-08T14:22:58.971402+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
