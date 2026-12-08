@@ -39984,7 +39984,41 @@
       "marker_key": "cb92cf538ede3e30537e"
     }
   },
-  "pending": {},
+  "pending": {
+    "c1d2d7d1a9c875d6": {
+      "key": "c1d2d7d1a9c875d6",
+      "identifier": "2.49.0.1.360.0.2026.12.08.14.62.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 20:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di ARUT SELATAN, BAAMANG, DANAU SEMBULUH, GUNUNG PUREI, HANAU, JABIREN, KAMIPANG, MANTANGAI, MENTAWA BARU KETAPANG, MENTAYA HILIR UTARA, PAHANDUT, PANGKALAN BANTENG, PANGKALAN LADA, SABANGAU, SEBANGAU KUALA, SERANAU, SERUYAN RAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 22:30 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-08T20:15:00+07:00",
+      "effective": "2026-12-08T20:25:00+07:00",
+      "expires": "2026-12-08T22:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9046a23645f3e958": {
+      "key": "9046a23645f3e958",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-08T21:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Kampar Kiri Hilir, Gunung Sahilan, Kabupaten Indragiri Hulu: Batang Peranap, Kabupaten Bengkalis: Bantan, Bukit Batu, Kabupaten Pelalawan: Langgam, Kabupaten Rokan Hilir: Bangko, Sinaboi, Batu Hampar, Kabupaten Siak: Pusako, Kabupaten Kuantan Singingi: Kuantan Mudik, Singingi, Singingi Hilir, Hulu Kuantan, Pucuk Rantau, Kabupaten Kepulauan Meranti: Merbau, Tasik Putri Puyu, Kota Pekanbaru: Rumbai, Tenayan Raya, Payung Sekaki, Rumbai Pesisir, Kota Dumai: Bukit Kapur, Medang Kampai. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Tambang, Siak Hulu, Kampar Kiri, Kampar Kiri Hulu, Tapung, Tapung Hilir, Rumbio Jaya, Bangkinang, Perhentian Raja, Kampar Timur, Kampar Utara, Kampar Kiri Tengah, Kabupaten Bengkalis: Siak Kecil, Kabupaten Pelalawan: Bandar Sei Kijang, Kabupaten Siak: Siak, Sungai Apit, Minas, Tualang, Kerinci Kanan, Bunga Raya, Koto Gasib, Lubuk Dalam, Sabak Auh, Mempura, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Bukit Raya, Tampan, Marpoyan Damai.",
+      "region": "Riau",
+      "issued": "2026-12-08T21:50:00+07:00",
+      "effective": "2026-12-08T22:00:00+07:00",
+      "expires": "2026-12-09T01:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47842,10 +47876,15 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-08T23:00:00+08:00",
       "reason": "expired"
+    },
+    "240e5a1e9ba6137e": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-08T23:10:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T15:02:35.819808+00:00",
+  "last_checked_at": "2026-12-08T15:12:21.845189+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -111231,15 +111270,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T15:02:19.859854+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-08T15:12:08.039553+00:00",
+  "website_active_count": 12,
   "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261208003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261208001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261208003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T15:02:35.819808+00:00",
-  "last_collection_at": "2026-12-08T15:02:35.819808+00:00",
+  "last_collection_attempt_at": "2026-12-08T15:12:21.845189+00:00",
+  "last_collection_at": "2026-12-08T15:12:21.845189+00:00",
   "runner_id": "48043980923",
   "active_province_count": 13,
   "status_updates": {
@@ -111271,7 +111310,8 @@
     "69d7e092b4becb400c20": "berakhir",
     "cb92cf538ede3e30537e": "berakhir",
     "0e776404ab62262955be": "berakhir",
-    "bd8a28b2df5b570b331f": "berakhir"
+    "bd8a28b2df5b570b331f": "berakhir",
+    "665f510b0f872945fcfd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
