@@ -39806,26 +39806,25 @@
       "published_at": "2026-12-08T11:05:12",
       "modified_at": "2026-12-08T13:42:58",
       "marker_key": "38e62b374baf204fb854"
-    }
-  },
-  "pending": {
+    },
     "a72793615ac93cc4": {
-      "key": "a72793615ac93cc4",
-      "identifier": "2.49.0.1.360.0.2026.12.08.13.35.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 19:00 WIB di sebagian wilayah Jawa Timur, khususnya di BANGILAN, CANDIPURO, GLENMORE, KALITIDU, KARANGANYAR, KASIMAN, KEDEWAN, KEDUNGDUNG, KEDUNGGALAR, MANTINGAN, NGAMBON, OMBEN, SINGGAHAN, WIDODAREN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 21:00 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-08T18:40:00+07:00",
-      "effective": "2026-12-08T19:00:00+07:00",
+      "fingerprint": "9f128274ea6874e63006cfeb3caa713d508701c57a16907379c6e9c50044622d",
+      "editorial_version": 5,
+      "province_period_key": "85c8a663b03f84cf638e",
       "expires": "2026-12-08T21:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16468,
+      "media_id": 11609,
+      "last_wp_digest": "b82fd1b93c95cf66bd39ecc3598b0f3308c7a6f969cb245e5dc2b44e093b3e4f",
+      "yoast_meta_digest": "092efeb809d57cbc14ec382e98c83a011c5d4a7d1432521cd4695441326b237c",
+      "status": "publish",
+      "last_payload_digest": "02ec5afff45fa629bd78aa64b9d2912dcb685fe8630cb82cf0e06a16f018f5c1",
+      "link": "https://dataloka.id/berita/16468/peringatan-dini-cuaca-jawa-timur-8-desember-2026-malam/",
+      "published_at": "2026-12-08T11:08:10",
+      "modified_at": "2026-12-08T13:52:59",
+      "marker_key": "85c8a663b03f84cf638e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47625,7 +47624,7 @@
     "Kalimantan Utara": "2026-12-08T04:34:37.567099+00:00",
     "Bengkulu": "2026-12-08T11:26:32.491884+00:00",
     "Sumatera Barat": "2026-12-08T13:33:06.578861+00:00",
-    "Jawa Timur": "2026-12-08T12:03:18.651378+00:00",
+    "Jawa Timur": "2026-12-08T13:53:06.457273+00:00",
     "Aceh": "2026-12-08T13:33:44.757011+00:00",
     "Papua": "2026-12-08T12:53:36.902190+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
@@ -110254,18 +110253,18 @@
     "85c8a663b03f84cf638e": {
       "post_id": 16468,
       "media_id": 11609,
-      "last_wp_digest": "71b705cd16ab08ef70352106e1bcc1204bd65a13e84da1219ac24e306e8f6455",
+      "last_wp_digest": "b82fd1b93c95cf66bd39ecc3598b0f3308c7a6f969cb245e5dc2b44e093b3e4f",
       "yoast_meta_digest": "092efeb809d57cbc14ec382e98c83a011c5d4a7d1432521cd4695441326b237c",
       "status": "publish",
-      "last_payload_digest": "868cbe85d7ab7dce48d0f7a45d126e9875878ef05df6f96bcd536a94de92159e",
+      "last_payload_digest": "02ec5afff45fa629bd78aa64b9d2912dcb685fe8630cb82cf0e06a16f018f5c1",
       "link": "https://dataloka.id/berita/16468/peringatan-dini-cuaca-jawa-timur-8-desember-2026-malam/",
       "published_at": "2026-12-08T11:08:10",
-      "modified_at": "2026-12-08T12:03:14",
+      "modified_at": "2026-12-08T13:52:59",
       "marker_key": "85c8a663b03f84cf638e",
       "region": "Jawa Timur",
       "day": "2026-12-08",
       "period": "Malam",
-      "latest_key": "cd2b955c5403af8f",
+      "latest_key": "a72793615ac93cc4",
       "entries": [
         {
           "key": "26637e4aa292f411",
@@ -110284,6 +110283,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-08T18:00:00+07:00"
+        },
+        {
+          "key": "a72793615ac93cc4",
+          "identifier": "2.49.0.1.360.0.2026.12.08.13.35.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 19:00 WIB di sebagian wilayah Jawa Timur, khususnya di BANGILAN, CANDIPURO, GLENMORE, KALITIDU, KARANGANYAR, KASIMAN, KEDEWAN, KEDUNGDUNG, KEDUNGGALAR, MANTINGAN, NGAMBON, OMBEN, SINGGAHAN, WIDODAREN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 21:00 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-08T18:40:00+07:00",
+          "effective": "2026-12-08T19:00:00+07:00",
+          "expires": "2026-12-08T21:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "cd2b955c5403af8f",
@@ -110766,16 +110781,16 @@
         "media_id": 11587
       }
     ],
-    "85c8a663b03f84cf638e": [
+    "d710c8dfceaace1ca791": [
       {
-        "digest": "b82fd1b93c95cf66bd39ecc3598b0f3308c7a6f969cb245e5dc2b44e093b3e4f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (8 Desember 2026)",
+        "digest": "75649e4864e008e933be4325f8b5cf68da6349d438ae0d6b382481b123d9d06a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Sore (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 8 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 8 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11584
       }
     ]
   },
@@ -110836,11 +110851,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 621,
-    "updated": 892
+    "updated": 893
   },
-  "last_publication_at": "2026-12-08T13:43:03.821925+00:00",
-  "last_publication_post_id": 16462,
-  "last_publish_cycle_at": "2026-12-08T13:43:03.687647+00:00",
+  "last_publication_at": "2026-12-08T13:53:06.457245+00:00",
+  "last_publication_post_id": 16468,
+  "last_publish_cycle_at": "2026-12-08T13:53:06.662050+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
