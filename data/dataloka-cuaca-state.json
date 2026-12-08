@@ -39902,27 +39902,25 @@
       "published_at": "2026-12-08T10:18:42",
       "modified_at": "2026-12-08T14:33:19",
       "marker_key": "888c6051e6d03a9b8004"
-    }
-  },
-  "pending": {
+    },
     "10fab9cf6c3d37c9": {
-      "key": "10fab9cf6c3d37c9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-08T22:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Kayan Hilir, Kayan Hulu. Potensi perluasan wilayah: Kabupaten Malinau: Sungai Boh, Kayan Selatan.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-08T22:30:00+08:00",
-      "effective": "2026-12-08T22:42:00+08:00",
+      "fingerprint": "dea7fe1bb7cf6da20dafc4db9245d5b310cf5bb0cfe178bd2bc7d41d8fb6115a",
+      "editorial_version": 5,
+      "province_period_key": "34388b30aadd3f908feb",
       "expires": "2026-12-09T01:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 16630,
+      "media_id": 11584,
+      "last_wp_digest": "4b32880278dedc1125bb33d2068ab6450280ec4ef8978fcdd22bbebcccf0a20e",
+      "yoast_meta_digest": "e75d3e72bd19cc33ae7e412c297dd4b04b6d9aec878a6b73ea9ca438bb06e56b",
+      "status": "publish",
+      "last_payload_digest": "7fb0aeaafeb0201d3ace9ca545112ec78af2db016fda497d0497bd6dc56b176e",
+      "link": "https://dataloka.id/berita/16630/peringatan-dini-cuaca-kalimantan-utara-8-desember-2026-malam/",
+      "published_at": "2026-12-08T14:43:23",
+      "modified_at": "2026-12-08T14:43:23",
+      "marker_key": "34388b30aadd3f908feb"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47756,7 +47754,7 @@
     "Sumatera Utara": "2026-12-08T14:33:04.902275+00:00",
     "Kep. Riau": "2026-12-06T08:23:55.851450+00:00",
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
-    "Kalimantan Utara": "2026-12-08T04:34:37.567099+00:00",
+    "Kalimantan Utara": "2026-12-08T14:43:29.072644+00:00",
     "Bengkulu": "2026-12-08T11:26:32.491884+00:00",
     "Sumatera Barat": "2026-12-08T13:33:06.578861+00:00",
     "Jawa Timur": "2026-12-08T14:03:29.676466+00:00",
@@ -110994,6 +110992,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "34388b30aadd3f908feb": {
+      "post_id": 16630,
+      "media_id": 11584,
+      "last_wp_digest": "4b32880278dedc1125bb33d2068ab6450280ec4ef8978fcdd22bbebcccf0a20e",
+      "yoast_meta_digest": "e75d3e72bd19cc33ae7e412c297dd4b04b6d9aec878a6b73ea9ca438bb06e56b",
+      "status": "publish",
+      "last_payload_digest": "7fb0aeaafeb0201d3ace9ca545112ec78af2db016fda497d0497bd6dc56b176e",
+      "link": "https://dataloka.id/berita/16630/peringatan-dini-cuaca-kalimantan-utara-8-desember-2026-malam/",
+      "published_at": "2026-12-08T14:43:23",
+      "modified_at": "2026-12-08T14:43:23",
+      "marker_key": "34388b30aadd3f908feb",
+      "region": "Kalimantan Utara",
+      "day": "2026-12-08",
+      "period": "Malam",
+      "latest_key": "10fab9cf6c3d37c9",
+      "entries": [
+        {
+          "key": "10fab9cf6c3d37c9",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-08T22:30:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Kayan Hilir, Kayan Hulu. Potensi perluasan wilayah: Kabupaten Malinau: Sungai Boh, Kayan Selatan.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-08T22:30:00+08:00",
+          "effective": "2026-12-08T22:42:00+08:00",
+          "expires": "2026-12-09T01:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -111009,16 +111043,16 @@
         "media_id": 11587
       }
     ],
-    "34388b30aadd3f908feb": [
+    "87071a6e0a753200f668": [
       {
-        "digest": "4b32880278dedc1125bb33d2068ab6450280ec4ef8978fcdd22bbebcccf0a20e",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (8 Desember 2026)",
+        "digest": "8e0590081491726bec7cda1d4dff8ca8feec788c8408446306c2b66bbdfbbe41",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Utara, Malam (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 8 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.00 WITA."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -111070,14 +111104,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 621,
+    "created": 622,
     "updated": 898
   },
-  "last_publication_at": "2026-12-08T14:33:24.060181+00:00",
-  "last_publication_post_id": 16439,
-  "last_publish_cycle_at": "2026-12-08T14:33:23.926571+00:00",
+  "last_publication_at": "2026-12-08T14:43:29.072585+00:00",
+  "last_publication_post_id": 16630,
+  "last_publish_cycle_at": "2026-12-08T14:43:29.277695+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
