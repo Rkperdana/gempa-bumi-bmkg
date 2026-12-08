@@ -38720,7 +38720,25 @@
       "marker_key": "c38468d6207544a6c22c"
     }
   },
-  "pending": {},
+  "pending": {
+    "408b84c9a3c485d4": {
+      "key": "408b84c9a3c485d4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-08T15:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Timur: Mentaya Hilir Utara, Kabupaten Kapuas: Tamban Catur, Kabupaten Barito Selatan: Dusun Utara, Kabupaten Barito Utara: Montallat, Kabupaten Katingan: Mendawai, Kabupaten Seruyan: Hanau, Batu Ampar, Kabupaten Murung Raya: Seribu Riam. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Mentaya Hulu, Parenggean, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Telawang, Bukit Santuai, Kabupaten Kapuas: Kapuas Timur, Kapuas Kuala, Mantangai, Timpah, Kapuas Tengah, Pasak Talawang, Bataguh, Kabupaten Barito Selatan: Karau Kuala, Dusun Selatan, Kabupaten Barito Utara: Gunung Timang, Gunung Purei, Teweh Timur, Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Kamipang, Katingan Kuala, Tasik Payawan, Kabupaten Seruyan: Seruyan Hilir, Seruyan Tengah, Danau Sembuluh, Seruyan Hilir Timur, Seruyan Raya, Danau Seluluk, Kabupaten Sukamara: Sukamara, Pantai Lunci, Kabupaten Lamandau: Bulik, Menthobi Raya, Sematu Jaya, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Rungan, Mihing Raya, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Kuala, Kahayan Tengah, Banama Tingang, Maliku, Sebangau Kuala, Kabupaten Murung Raya: Murung, Tanah Siang, Laung Tuhup, Permata Intan, Sumber Barito, Barito Tuhup Raya, Tanah Siang Selatan, Sungai Babuat, Uut Murung, Kabupaten Barito Timur: Dusun Timur, Awang, Pematang Karau, Paju Epat, Paku, Karusen Janang, Kota Palangkaraya: Rakumpit.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-08T15:45:00+07:00",
+      "effective": "2026-12-08T15:55:00+07:00",
+      "expires": "2026-12-08T18:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -46387,8 +46405,8 @@
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208003_alert.xml"
   ],
   "last_checked_at": "2026-12-08T06:03:19.825486+00:00",
   "last_served": {
@@ -107803,33 +107821,45 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T08:45:41.299865+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-08T08:55:45.711380+00:00",
+  "website_active_count": 27,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261208002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261208006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261208004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261208006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CML20261208002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261208003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261208007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261208001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261208002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T08:46:11.242611+00:00",
-  "last_collection_at": "2026-12-08T08:46:11.242611+00:00",
+  "last_collection_attempt_at": "2026-12-08T08:56:15.757342+00:00",
+  "last_collection_at": "2026-12-08T08:56:15.757342+00:00",
   "runner_id": "47997566958",
-  "active_province_count": 27,
+  "active_province_count": 28,
   "status_updates": {
     "6ea6b7fd210169c4a7b5": "berakhir",
     "e22e8c51b4bbfce0d863": "berakhir",
