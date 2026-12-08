@@ -40144,7 +40144,40 @@
       "marker_key": "6dcff5d2fb6958292557"
     }
   },
-  "pending": {},
+  "pending": {
+    "af12c4aa2f54b60b": {
+      "key": "af12c4aa2f54b60b",
+      "identifier": "2.49.0.1.360.0.2026.12.08.17.13.010",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208010_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 22:20 WIB di sebagian wilayah Sumatera Barat, khususnya di KOTO BARU, KOTO BESAR, KOTO SALAK, PADANG LAWEH, PAGAI SELATAN, PAGAI UTARA, PAUH DUO, PULAU PUNJUNG, SANGIR, SANGIR BATANG HARI, SANGIR JUJUAN, SEMBILAN KOTO, SIKAKAP, SIPORA SELATAN, SIPORA UTARA, SITIUNG, SUMPUR KUDUS, SUNGAI PAGU, SUNGAI RUMBAI, TIMPEH, TIUMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 00:20 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-08T22:10:00+07:00",
+      "effective": "2026-12-08T22:20:00+07:00",
+      "expires": "2026-12-09T00:20:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "15bec74c2fced875": {
+      "key": "15bec74c2fced875",
+      "identifier": "2.49.0.1.360.0.2026.12.08.17.62.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 22:15 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BAAMANG, BANAMA TINGANG, BUKIT BATU, CEMPAGA, CEMPAGA HULU, GUNUNG PUREI, HANAU, JABIREN, JEKAN RAYA, KAHAYAN TENGAH, KAMIPANG, KOTA BESI, MENDAWAI, MIHING RAYA, PAHANDUT, RAKUMPIT, SABANGAU, SEBANGAU KUALA, SEPANG SIMIN, SERANAU, SERUYAN RAYA, TASIK PAYAWAN, TELAWANG, TEWEH TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 00:15 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-08T22:05:00+07:00",
+      "effective": "2026-12-08T22:15:00+07:00",
+      "expires": "2026-12-09T00:15:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48054,7 +48087,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+  ],
   "last_checked_at": "2026-12-08T17:04:19.365833+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
@@ -111627,11 +111662,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T17:04:07.907030+00:00",
-  "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T17:04:19.365833+00:00",
-  "last_collection_at": "2026-12-08T17:04:19.365833+00:00",
+  "website_checked_at": "2026-12-08T17:14:04.680288+00:00",
+  "website_active_count": 8,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+  ],
+  "last_collection_attempt_at": "2026-12-08T17:14:15.300374+00:00",
+  "last_collection_at": "2026-12-08T17:14:15.300374+00:00",
   "runner_id": "48097078002",
   "active_province_count": 9,
   "status_updates": {
