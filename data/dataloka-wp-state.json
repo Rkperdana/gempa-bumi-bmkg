@@ -559,8 +559,8 @@
         "depth_km": 55.0,
         "lat": -0.76,
         "lon": 99.71,
-        "region": "Pusat gempa berada di laut 50 km barat Pariaman",
-        "potential": "",
+        "region": "49 km BaratDaya PARIAMAN-SUMBAR",
+        "potential": "Tidak berpotensi tsunami",
         "felt_info": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
         "felt": true,
         "sources": [
@@ -626,8 +626,8 @@
         "depth_km": 10.0,
         "lat": -8.37,
         "lon": 121.4,
-        "region": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
-        "potential": "",
+        "region": "35 km TimurLaut MBAY-NAGEKEO-NTT",
+        "potential": "Tidak berpotensi tsunami",
         "felt_info": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
         "felt": true,
         "sources": [
@@ -663,8 +663,8 @@
         "depth_km": 595.0,
         "lat": -6.25,
         "lon": 113.07,
-        "region": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
-        "potential": "",
+        "region": "89 km TimurLaut BANGKALAN-JATIM",
+        "potential": "Tidak berpotensi tsunami",
         "felt_info": "III Kab. Badung, II Kota Denpasar",
         "felt": true,
         "sources": [
@@ -712,7 +712,26 @@
           "gempaterkini.json"
         ]
       }
+    },
+    {
+      "key": "bca9a20702f84c",
+      "data": {
+        "key": "bca9a20702f84c",
+        "datetime": "2026-12-08T05:56:01Z",
+        "magnitude": 5.4,
+        "depth_km": 150.0,
+        "lat": -7.62,
+        "lon": 128.15,
+        "region": "71 km TimurLaut MALUKUBRTDAYA",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "-",
+        "felt": true,
+        "sources": [
+          "autogempa.json",
+          "gempaterkini.json"
+        ]
+      }
     }
   ],
-  "last_checked_at": "2026-12-08T05:58:18.776596Z"
+  "last_checked_at": "2026-12-08T06:08:18.955937Z"
 }
