@@ -37481,6 +37481,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "16d2914389ef6ef2": {
+      "key": "16d2914389ef6ef2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-08T13:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Batudaa, Batudaa Pantai, Kabupaten Boalemo: Dulupi, Tilamuta, Botumoita, Kabupaten Bone Bolango: Suwawa Timur, Pinogu. Potensi perluasan wilayah: Kabupaten Gorontalo: Danau Limboto, Limboto, Telaga, Tibawa, Boliyohuto, Telaga Biru, Bongomeme, Tolangohula, Mootilango, Pulubala, Limboto Barat, Tilango, Tabongo, Biluhu, Asparaga, Talaga Jaya, Bilato, Dungaliyo, Kabupaten Boalemo: Paguyaman, Wonosari, Mananggu, Paguyaman Pantai, Kabupaten Bone Bolango: Tapa, Kabila, Suwawa, Bonepantai, Bulango Utara, Tilongkabila, Botupingge, Kabila Bone, Bone, Bone Raya, Suwawa Selatan, Suwawa Tengah, Bulango Ulu, Bulango Selatan, Bulango Timur, Bulawa, Kabupaten Pahuwato: Popayato, Lemito, Randangan, Marisa, Paguat, Patilanggio, Taluditi, Dengilo, Buntulia, Duhiadaa, Wanggarasi, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Sumalata, Tolinggula, Biau, Kota Gorontalo: Kota Barat, Kota Selatan, Kota Utara, Dungingi, Kota Timur, Kota Tengah, Sipatana, Dumbo Raya, Hulonthalangi.",
+      "region": "Gorontalo",
+      "issued": "2026-12-08T13:10:00+08:00",
+      "effective": "2026-12-08T13:22:00+08:00",
+      "expires": "2026-12-08T15:22:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "43ff61d8598a2aef": {
+      "key": "43ff61d8598a2aef",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-08T12:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Panimbang, Carita, Kabupaten Lebak: Malingping, Gunungkencana, Cijaku, Cigemlong, Kabupaten Serang: Ciruas, Kragilan, Cikande, Kibin, Binuang, Cikeusal, Kopo, Pabuaran, Padarincang, Anyar, Cinangka, Mancak, Gunung Sari, Bandung, Kota Serang: Walantaka, Curug, Cipocok Jaya, Taktakan. Potensi perluasan wilayah: Kabupaten Pandeglang: Cibaliung, Cikeusik, Cigeulis, Angsana, Munjul, Pagelaran, Picung, Labuan, Menes, Jiput, Mandalawangi, Kaduhejo, Pandeglang, Cadasari, Cisata, Patia, Karang Tanjung, Cikedal, Sukaresmi, Sindangresmi, Pulosari, Koroncong, Majasari, Sobang, Kabupaten Lebak: Panggarangan, Bayah, Banjarsari, Sajira, Maja, Rangkasbitung, Warunggunung, Cibadak, Cibeber, Wanasalam, Curug Bitung, Cihara, Cirinten, Kabupaten Serang: Kramatwatu, Waringinkurung, Bojonegara, Pulo Ampel, Pontang, Tirtayasa, Tanara, Carenang, Petir, Tunjung Teja, Baros, Pamarayan, Jawilan, Ciomas, Lebak Wangi, Kota Cilegon: Cibeber, Cilegon, Pulomerak, Ciwandan, Jombang, Gerogol, Purwakarta, Citangkil, Kota Serang: Serang, Kasemen.",
+      "region": "Banten",
+      "issued": "2026-12-08T12:10:00+07:00",
+      "effective": "2026-12-08T12:20:00+07:00",
+      "expires": "2026-12-08T14:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -44964,7 +44998,7 @@
     "8cc191499f2b209e": {
       "region": "Jakarta",
       "expires": "2026-12-08T12:30:00+07:00",
-      "reason": "withdrawn"
+      "reason": "expired"
     },
     "b851d1cc9e9da105": {
       "region": "Lampung",
@@ -45038,7 +45072,6 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208005_alert.xml"
   ],
   "last_checked_at": "2026-12-08T04:16:11.966885+00:00",
@@ -103836,8 +103869,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T05:19:31.008168+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-08T05:29:32.438945+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261208001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208001_alert.xml",
@@ -103852,10 +103885,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261208003_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T05:19:58.790741+00:00",
-  "last_collection_at": "2026-12-08T05:19:58.790741+00:00",
+  "last_collection_attempt_at": "2026-12-08T05:30:01.058154+00:00",
+  "last_collection_at": "2026-12-08T05:30:01.058154+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 26,
+  "active_province_count": 25,
   "status_updates": {
     "0b8a29bef1cec50a5b56": "berakhir",
     "aa768e4669ec8a6f6fc6": "berakhir",
@@ -103867,7 +103900,14 @@
     "2ce1fedc730951d9c65f": "berakhir",
     "bc6af27beb18c87e8c6e": "berakhir",
     "474378d867efd5c2bc76": "berakhir",
-    "c0b0da447c5266c26254": "berakhir"
+    "c0b0da447c5266c26254": "berakhir",
+    "bbcb51e57144a6860db0": "berakhir",
+    "fa2d2417730f07e852d3": "berakhir",
+    "c6a54ae6814e9526ac62": "berakhir",
+    "0c3c3800967a1851f424": "berakhir",
+    "e0ad1cac87b284a9c1ad": "berakhir",
+    "d6f6c366e88cea22abcf": "berakhir",
+    "bc79cac2ff5020339433": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
