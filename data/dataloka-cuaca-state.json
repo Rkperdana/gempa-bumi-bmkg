@@ -38131,6 +38131,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "4f73d503a54a597e": {
+      "key": "4f73d503a54a597e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-08T15:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Pelaihari, Kintap, Batu Ampar, Bajuin, Kabupaten Kotabaru: Hampang, Kabupaten Banjar: Gambut, Aranio, Kabupaten Hulu Sungai Tengah: Batang Alai Timur, Kabupaten Hulu Sungai Utara: Amuntai Selatan, Kabupaten Tanah Bumbu: Kusan Hulu, Kabupaten Balangan: Halong, Lampihong, Kota Banjarbaru: Landasan Ulin. Potensi perluasan wilayah: Kabupaten Tanah Laut: Bati Bati, Tambang Ulang, Kabupaten Banjar: Kertak Hanyar, Sungai Tabuk, Karang Intan, Sungai Pinang, Beruntung Baru, Martapura Barat, Paramasan, Tatah Makmur, Kabupaten Tapin: Piani, Kabupaten Hulu Sungai Selatan: Loksado, Kabupaten Hulu Sungai Tengah: Batang Alai Selatan, Hantakan, Limpasu, Kabupaten Hulu Sungai Utara: Paminggir, Kabupaten Tabalong: Banua Lawas, Kelua, Tanta, Tanjung, Haruai, Murung Pudak, Muara Uya, Muara Harus, Pugaan, Upau, Bintang Ara, Kabupaten Tanah Bumbu: Mantewe, Kabupaten Balangan: Juai, Awayan, Batu Mandi, Paringin, Paringin Selatan, Tebing Tinggi, Kota Banjarbaru: Liang Anggang.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-08T15:10:00+08:00",
+      "effective": "2026-12-08T15:20:00+08:00",
+      "expires": "2026-12-08T17:20:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "362f8d12ed1b67be": {
+      "key": "362f8d12ed1b67be",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-08T14:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Banguntapan, Piyungan, Kabupaten Gunungkidul: Patuk, Semin, Kabupaten Sleman: Mlati, Depok, Berbah, Prambanan, Ngemplak, Ngaglik. Potensi perluasan wilayah: Kabupaten Kulon Progo: Girimulyo, Nanggulan, Samigaluh, Kalibawang, Kabupaten Bantul: Pleret, Sewon, Kasihan, Sedayu, Kabupaten Gunungkidul: Nglipar, Ngawen, Gedangsari, Kabupaten Sleman: Gamping, Godean, Moyudan, Minggir, Seyegan, Kalasan, Sleman, Tempel, Turi, Kota Yogyakarta: Tegalrejo, Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-08T14:05:00+07:00",
+      "effective": "2026-12-08T14:15:00+07:00",
+      "expires": "2026-12-08T16:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -45745,14 +45779,19 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-08T16:30:00+08:00",
       "reason": "withdrawn"
+    },
+    "3d4bdfe6cb0608bd": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-08T15:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261208004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261208002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261208003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261208003_alert.xml"
   ],
   "last_checked_at": "2026-12-08T06:03:19.825486+00:00",
   "last_served": {
@@ -106044,8 +106083,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T07:13:09.070290+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-08T07:24:29.901906+00:00",
+  "website_active_count": 25,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208004_alert.xml",
@@ -106076,10 +106115,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261208002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T07:13:39.171879+00:00",
-  "last_collection_at": "2026-12-08T07:13:39.171879+00:00",
+  "last_collection_attempt_at": "2026-12-08T07:24:58.848671+00:00",
+  "last_collection_at": "2026-12-08T07:24:58.848671+00:00",
   "runner_id": "47997566958",
-  "active_province_count": 26,
+  "active_province_count": 25,
   "status_updates": {
     "c0b0da447c5266c26254": "berakhir",
     "bbcb51e57144a6860db0": "berakhir",
@@ -106108,7 +106147,10 @@
     "943ffe75a7ae9507754d": "berakhir",
     "ed516d9d430dbe89b620": "berakhir",
     "eaeda233dbfd2351bddf": "berakhir",
-    "23123da3b14565ffea92": "berakhir"
+    "23123da3b14565ffea92": "berakhir",
+    "474378d867efd5c2bc76": "berakhir",
+    "61763fed4d497ea442bc": "berakhir",
+    "80fdbacda4f309d466c6": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
