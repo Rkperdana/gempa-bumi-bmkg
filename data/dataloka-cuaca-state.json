@@ -39182,6 +39182,22 @@
       "published_at": "2026-12-08T08:27:28",
       "modified_at": "2026-12-08T10:25:43",
       "marker_key": "b2dcd9599ef30bf523bb"
+    },
+    "c9001129476e6923": {
+      "fingerprint": "dcdc1f28431e41644faa07d222b6a9e746862d7a9ded83080bfc8bef328319e3",
+      "editorial_version": 5,
+      "province_period_key": "bfdbb3d9bd409e05ea1f",
+      "expires": "2026-12-08T18:30:00+07:00",
+      "post_id": 16456,
+      "media_id": 11584,
+      "last_wp_digest": "efaebba1f6f9416f9dbbe66f333046974ed927d768c82f1c38b01ef6cecc0f7d",
+      "yoast_meta_digest": "24023db4915c942540dea343c589bc210c54d90feb9faed4fc364a253455b16a",
+      "status": "publish",
+      "last_payload_digest": "34e0f5337a91a600700e90f881e14c3dbcaddaa181c0707beb009ff913625e0c",
+      "link": "https://dataloka.id/berita/16456/peringatan-dini-cuaca-diy-8-desember-2026-malam/",
+      "published_at": "2026-12-08T11:03:36",
+      "modified_at": "2026-12-08T11:03:36",
+      "marker_key": "bfdbb3d9bd409e05ea1f"
     }
   },
   "pending": {
@@ -39201,24 +39217,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "c9001129476e6923": {
-      "key": "c9001129476e6923",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-08T17:45:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Kalibawang. Potensi perluasan wilayah: Kabupaten Kulon Progo: Pengasih, Kokap, Girimulyo, Nanggulan, Samigaluh.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-08T17:45:00+07:00",
-      "effective": "2026-12-08T17:55:00+07:00",
-      "expires": "2026-12-08T18:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-08T18:00:00+07:00"
     },
     "32a63ffa6d19b015": {
       "key": "32a63ffa6d19b015",
@@ -47132,7 +47130,7 @@
     "Sulawesi Utara": "2026-12-08T10:07:09.650871+00:00",
     "Jawa Tengah": "2026-12-08T10:26:07.236528+00:00",
     "Kalimantan Selatan": "2026-12-08T07:28:04.241451+00:00",
-    "DI Yogyakarta": "2026-12-08T08:28:18.342913+00:00",
+    "DI Yogyakarta": "2026-12-08T11:03:43.598654+00:00",
     "Sumatera Selatan": "2026-12-08T10:20:54.776116+00:00",
     "Gorontalo": "2026-12-08T10:13:59.180221+00:00",
     "Sulawesi Tenggara": "2026-12-08T10:12:29.109317+00:00",
@@ -109260,6 +109258,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "bfdbb3d9bd409e05ea1f": {
+      "post_id": 16456,
+      "media_id": 11584,
+      "last_wp_digest": "efaebba1f6f9416f9dbbe66f333046974ed927d768c82f1c38b01ef6cecc0f7d",
+      "yoast_meta_digest": "24023db4915c942540dea343c589bc210c54d90feb9faed4fc364a253455b16a",
+      "status": "publish",
+      "last_payload_digest": "34e0f5337a91a600700e90f881e14c3dbcaddaa181c0707beb009ff913625e0c",
+      "link": "https://dataloka.id/berita/16456/peringatan-dini-cuaca-diy-8-desember-2026-malam/",
+      "published_at": "2026-12-08T11:03:36",
+      "modified_at": "2026-12-08T11:03:36",
+      "marker_key": "bfdbb3d9bd409e05ea1f",
+      "region": "DI Yogyakarta",
+      "day": "2026-12-08",
+      "period": "Malam",
+      "latest_key": "c9001129476e6923",
+      "entries": [
+        {
+          "key": "c9001129476e6923",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-08T17:45:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Kalibawang. Potensi perluasan wilayah: Kabupaten Kulon Progo: Pengasih, Kokap, Girimulyo, Nanggulan, Samigaluh.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-08T17:45:00+07:00",
+          "effective": "2026-12-08T17:55:00+07:00",
+          "expires": "2026-12-08T18:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-08T18:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -109275,16 +109310,16 @@
         "media_id": 11587
       }
     ],
-    "bfdbb3d9bd409e05ea1f": [
+    "d574d0664e6585a476cf": [
       {
-        "digest": "efaebba1f6f9416f9dbbe66f333046974ed927d768c82f1c38b01ef6cecc0f7d",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Malam (8 Desember 2026)",
+        "digest": "f1b38b723286a4ff2d1703dd8e2b57253c6098bd3944970588f6c6b9b7b6d9ec",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Malam (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 8 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WIB."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -109363,11 +109398,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 606,
+    "created": 607,
     "updated": 868
   },
-  "last_publication_at": "2026-12-08T10:52:54.127663+00:00",
-  "last_publication_post_id": 16333,
+  "last_publication_at": "2026-12-08T11:03:43.598588+00:00",
+  "last_publication_post_id": 16456,
   "last_publish_cycle_at": "2026-12-08T10:52:53.990662+00:00",
   "last_publish_cycle": {
     "processed": 0,
