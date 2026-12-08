@@ -38462,6 +38462,22 @@
       "published_at": "2026-12-08T08:33:02",
       "modified_at": "2026-12-08T08:33:02",
       "marker_key": "71fb7b7e777cec640ed9"
+    },
+    "03dcdef1d4473ce4": {
+      "fingerprint": "7ee9f289722073582042e1aacbda1f01406882163751006ff7a3d0cd48cfc79b",
+      "editorial_version": 5,
+      "province_period_key": "e8c187b7ffc318ad5de4",
+      "expires": "2026-12-08T18:00:00+08:00",
+      "post_id": 16348,
+      "media_id": 11609,
+      "last_wp_digest": "af5fea5d955b7ac2343fe4370eefaba48ff0c42311e311250dfab59d9bfade4a",
+      "yoast_meta_digest": "754ef46aab80fae7be99e2987f6e1f10ac710546b6d77965d8b31c31ebd96ebb",
+      "status": "publish",
+      "last_payload_digest": "c06333d64541808cd6456b5ce44f3d4ff615d534e542a0e69bd264e9ea8cd2ed",
+      "link": "https://dataloka.id/berita/16348/peringatan-dini-cuaca-sulawesi-barat-8-desember-2026-sore/",
+      "published_at": "2026-12-08T08:33:51",
+      "modified_at": "2026-12-08T08:33:51",
+      "marker_key": "e8c187b7ffc318ad5de4"
     }
   },
   "pending": {
@@ -38586,23 +38602,6 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-08T15:00:00+07:00"
-    },
-    "03dcdef1d4473ce4": {
-      "key": "03dcdef1d4473ce4",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-08T16:07:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu. Potensi perluasan wilayah: Kabupaten Pasangkayu: Pasangkayu, Pedongga, Bambaira, Sarjo.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-08T16:07:00+08:00",
-      "effective": "2026-12-08T16:19:00+08:00",
-      "expires": "2026-12-08T18:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     },
     "faca16791655634f": {
       "key": "faca16791655634f",
@@ -46385,7 +46384,7 @@
     "Gorontalo": "2026-12-08T07:07:41.847236+00:00",
     "Sulawesi Tenggara": "2026-12-08T07:36:35.391188+00:00",
     "Kalimantan Timur": "2026-12-08T07:17:17.659048+00:00",
-    "Sulawesi Barat": "2026-12-07T10:12:47.770515+00:00",
+    "Sulawesi Barat": "2026-12-08T08:33:57.826961+00:00",
     "Lampung": "2026-12-08T08:19:52.212423+00:00",
     "Sulawesi Selatan": "2026-12-08T07:21:12.386622+00:00",
     "Jakarta": "2026-12-08T05:16:38.939157+00:00",
@@ -107344,6 +107343,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "e8c187b7ffc318ad5de4": {
+      "post_id": 16348,
+      "media_id": 11609,
+      "last_wp_digest": "af5fea5d955b7ac2343fe4370eefaba48ff0c42311e311250dfab59d9bfade4a",
+      "yoast_meta_digest": "754ef46aab80fae7be99e2987f6e1f10ac710546b6d77965d8b31c31ebd96ebb",
+      "status": "publish",
+      "last_payload_digest": "c06333d64541808cd6456b5ce44f3d4ff615d534e542a0e69bd264e9ea8cd2ed",
+      "link": "https://dataloka.id/berita/16348/peringatan-dini-cuaca-sulawesi-barat-8-desember-2026-sore/",
+      "published_at": "2026-12-08T08:33:51",
+      "modified_at": "2026-12-08T08:33:51",
+      "marker_key": "e8c187b7ffc318ad5de4",
+      "region": "Sulawesi Barat",
+      "day": "2026-12-08",
+      "period": "Sore",
+      "latest_key": "03dcdef1d4473ce4",
+      "entries": [
+        {
+          "key": "03dcdef1d4473ce4",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-08T16:07:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu. Potensi perluasan wilayah: Kabupaten Pasangkayu: Pasangkayu, Pedongga, Bambaira, Sarjo.",
+          "region": "Sulawesi Barat",
+          "issued": "2026-12-08T16:07:00+08:00",
+          "effective": "2026-12-08T16:19:00+08:00",
+          "expires": "2026-12-08T18:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -107359,16 +107394,16 @@
         "media_id": 11587
       }
     ],
-    "e8c187b7ffc318ad5de4": [
+    "7d4acea7c85b8651f592": [
       {
-        "digest": "af5fea5d955b7ac2343fe4370eefaba48ff0c42311e311250dfab59d9bfade4a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Sore (8 Desember 2026)",
+        "digest": "4531a4bfb60383933128bb1a9872ab02ddeaa5352470b38c3549e5f1b7d13032",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Barat, Sore (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 8 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 8 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 8 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 8 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.00 WIB."
         },
-        "media_id": 11609
+        "media_id": null
       }
     ]
   },
@@ -107441,11 +107476,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 587,
+    "created": 588,
     "updated": 842
   },
-  "last_publication_at": "2026-12-08T08:33:11.300847+00:00",
-  "last_publication_post_id": 16345,
+  "last_publication_at": "2026-12-08T08:33:57.826939+00:00",
+  "last_publication_post_id": 16348,
   "last_publish_cycle_at": "2026-12-08T08:25:01.057255+00:00",
   "last_publish_cycle": {
     "processed": 5,
