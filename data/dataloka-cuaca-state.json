@@ -40238,26 +40238,25 @@
       "published_at": "2026-12-08T11:10:42",
       "modified_at": "2026-12-08T18:05:31",
       "marker_key": "fb22849d0ce880801bd5"
-    }
-  },
-  "pending": {
+    },
     "100bbb0289ed95ba": {
-      "key": "100bbb0289ed95ba",
-      "identifier": "2.49.0.1.360.0.2026.12.08.18.72.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 02:22 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BUNGKU SELATAN, BUNGKU UTARA, KULAWI, MENUI KEPULAUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 04:30 WITA.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-09T02:10:00+08:00",
-      "effective": "2026-12-09T02:22:00+08:00",
+      "fingerprint": "a4eaf3375f149916d198fbfce81c68aae955914dd50e4550515dc637db4d0b6e",
+      "editorial_version": 5,
+      "province_period_key": "9d8b5e6111e1505461b4",
       "expires": "2026-12-09T04:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16437,
+      "media_id": 11584,
+      "last_wp_digest": "9945da32e2d9b34ff2d0482341dce7a664bf8bb9f61a109163bc81195103dcd2",
+      "yoast_meta_digest": "bf095a49e90fd9c5a0a3cc4ed410452c3d257abcff2577e9fa7e5276b2fc94da",
+      "status": "publish",
+      "last_payload_digest": "ffd98aa05e323cfd86e324a3db0cce84af6c62500a704054c294de0f0863ce59",
+      "link": "https://dataloka.id/berita/16437/peringatan-dini-cuaca-sulawesi-tengah-8-desember-2026-malam/",
+      "published_at": "2026-12-08T10:15:31",
+      "modified_at": "2026-12-08T18:34:35",
+      "marker_key": "9d8b5e6111e1505461b4"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48202,7 +48201,7 @@
     "Papua": "2026-12-08T12:53:36.902190+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-08T18:05:34.877753+00:00",
-    "Sulawesi Tengah": "2026-12-08T15:04:17.121221+00:00",
+    "Sulawesi Tengah": "2026-12-08T18:34:40.020031+00:00",
     "Kalimantan Barat": "2026-12-08T08:21:59.083139+00:00",
     "Nusa Tenggara Barat": "2026-12-08T10:07:50.926306+00:00",
     "Kalimantan Tengah": "2026-12-08T17:25:09.575561+00:00",
@@ -110492,18 +110491,18 @@
     "9d8b5e6111e1505461b4": {
       "post_id": 16437,
       "media_id": 11584,
-      "last_wp_digest": "de5578007ddddb9c12a907c5627287e54e3b6276ccaa67970d48c48ff5495908",
-      "yoast_meta_digest": "136cf438485fafebf999e0b38a9488324233c00c071d7fbfb96cf44eccd2714e",
+      "last_wp_digest": "9945da32e2d9b34ff2d0482341dce7a664bf8bb9f61a109163bc81195103dcd2",
+      "yoast_meta_digest": "bf095a49e90fd9c5a0a3cc4ed410452c3d257abcff2577e9fa7e5276b2fc94da",
       "status": "publish",
-      "last_payload_digest": "874922a72dc7ce4b6a77322f27994b732f23180ad8e778d2e76b8dd48de9de2d",
+      "last_payload_digest": "ffd98aa05e323cfd86e324a3db0cce84af6c62500a704054c294de0f0863ce59",
       "link": "https://dataloka.id/berita/16437/peringatan-dini-cuaca-sulawesi-tengah-8-desember-2026-malam/",
       "published_at": "2026-12-08T10:15:31",
-      "modified_at": "2026-12-08T17:44:43",
+      "modified_at": "2026-12-08T18:34:35",
       "marker_key": "9d8b5e6111e1505461b4",
       "region": "Sulawesi Tengah",
       "day": "2026-12-08",
       "period": "Malam",
-      "latest_key": "0b6603796cb28d4e",
+      "latest_key": "100bbb0289ed95ba",
       "entries": [
         {
           "key": "3592d2b8dc2a7fbb",
@@ -110589,10 +110588,25 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "100bbb0289ed95ba",
+          "identifier": "2.49.0.1.360.0.2026.12.08.18.72.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 02:22 WITA di sebagian wilayah Sulawesi Tengah, khususnya di BUNGKU SELATAN, BUNGKU UTARA, KULAWI, MENUI KEPULAUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 04:30 WITA.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-09T02:10:00+08:00",
+          "effective": "2026-12-09T02:22:00+08:00",
+          "expires": "2026-12-09T04:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "888c6051e6d03a9b8004": {
       "post_id": 16439,
@@ -111887,18 +111901,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "9d8b5e6111e1505461b4": [
-      {
-        "digest": "9945da32e2d9b34ff2d0482341dce7a664bf8bb9f61a109163bc81195103dcd2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tengah, Malam (8 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 8 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 04.30 WITA."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-08T18:34:03.182065+00:00",
@@ -111912,13 +111914,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 624,
-    "updated": 916
+    "updated": 917
   },
-  "last_publication_at": "2026-12-08T18:14:10.894474+00:00",
-  "last_publication_post_id": 16474,
-  "last_publish_cycle_at": "2026-12-08T18:24:11.013148+00:00",
+  "last_publication_at": "2026-12-08T18:34:40.020007+00:00",
+  "last_publication_post_id": 16437,
+  "last_publish_cycle_at": "2026-12-08T18:34:40.226232+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
