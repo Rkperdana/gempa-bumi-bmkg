@@ -36640,7 +36640,25 @@
       "marker_key": "bbcb51e57144a6860db0"
     }
   },
-  "pending": {},
+  "pending": {
+    "e5a85fc62cb383ba": {
+      "key": "e5a85fc62cb383ba",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-08T10:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa: Kombi, Kabupaten Minahasa Utara: Likupang Timur. Potensi perluasan wilayah: Kabupaten Minahasa: Danau Tondano, Tondano Barat, Tondano Timur, Eris, Lembean Timur, Kakas, Tompaso, Remboken, Langowan Timur, Langowan Barat, Sonder, Kawangkoan, Tombulu, Tondano Utara, Langowan Selatan, Tondano Selatan, Langowan Utara, Kakas Barat, Kawangkoan Utara, Kawangkoan Barat, Tompaso Barat, Kabupaten Minahasa Selatan: Amurang, Amurang Timur, Kabupaten Minahasa Utara: Kema, Kauditan, Airmadidi, Wori, Dimembe, Likupang Barat, Kalawat, Talawaan, Likupang Selatan, Kabupaten Minahasa Tenggara: Ratahan, Pusomaen, Silian Raya, Tombatu Timur, Tombatu Utara, Pasan, Ratahan Timur, Kota Manado: Bunaken, Tuminting, Singkil, Tikala, Mapanget, Bunaken Kepulauan, Paal Dua, Kota Bitung: Madidir, Ranowulu, Aertembaga, Matuari, Girian, Maesa, Kota Tomohon: Tomohon Selatan, Tomohon Tengah, Tomohon Timur.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-08T10:20:00+08:00",
+      "effective": "2026-12-08T10:30:00+08:00",
+      "expires": "2026-12-08T13:15:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44078,10 +44096,20 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-08T09:30:00+08:00",
       "reason": "expired"
+    },
+    "125513f995b5e5b8": {
+      "region": "Kep. Bangka Belitung",
+      "expires": "2026-12-08T09:30:00+07:00",
+      "reason": "expired"
+    },
+    "139a8271418624b8": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-08T09:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T02:25:52.043399+00:00",
+  "last_checked_at": "2026-12-08T02:35:49.844089+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-08T02:03:16.048472+00:00",
@@ -101841,20 +101869,23 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T02:25:40.487171+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-08T02:35:40.431940+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T02:25:52.043399+00:00",
-  "last_collection_at": "2026-12-08T02:25:52.043399+00:00",
+  "last_collection_attempt_at": "2026-12-08T02:35:49.844089+00:00",
+  "last_collection_at": "2026-12-08T02:35:49.844089+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 10,
+  "active_province_count": 8,
   "status_updates": {
     "c57156c5fefe07307078": "berakhir",
     "96e44e9dbbbd65c52e63": "berakhir",
     "31ba42e465b000544ae8": "berakhir",
     "3ffda3413231af97d1a8": "berakhir",
     "d785d7e1235a347d36e8": "berakhir",
-    "969b0d98310bfd168214": "berakhir"
+    "969b0d98310bfd168214": "berakhir",
+    "46bd7001c7f229af4632": "berakhir",
+    "bc6af27beb18c87e8c6e": "berakhir",
+    "285833cf4c7c00551c24": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
