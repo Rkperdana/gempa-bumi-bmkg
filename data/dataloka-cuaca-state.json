@@ -36782,27 +36782,25 @@
       "published_at": "2026-12-08T03:27:29",
       "modified_at": "2026-12-08T03:27:29",
       "marker_key": "fa2d2417730f07e852d3"
-    }
-  },
-  "pending": {
+    },
     "dd58f65f3b71a22c": {
-      "key": "dd58f65f3b71a22c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-08T10:18:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Banten",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Labuan, Jiput, Carita. Potensi perluasan wilayah: Kabupaten Pandeglang: Panimbang, Pagelaran, Menes, Mandalawangi, Cisata, Patia, Cikedal, Sukaresmi, Pulosari, Kabupaten Serang: Padarincang, Anyar, Cinangka, Mancak.",
-      "region": "Banten",
-      "issued": "2026-12-08T10:18:00+07:00",
-      "effective": "2026-12-08T10:28:00+07:00",
+      "fingerprint": "e4dd9045d6050f15527e7998499144ddfc5fbec7fe6ee9e59f293f7deafd7ebc",
+      "editorial_version": 5,
+      "province_period_key": "c6a54ae6814e9526ac62",
       "expires": "2026-12-08T12:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 16073,
+      "media_id": 11587,
+      "last_wp_digest": "1c4aa51d179b293f4b12c4d39cdaf75392d633ff9161b1d7bddbc7a1719e87fc",
+      "yoast_meta_digest": "67633f9173a6d3e1f153da9ccf49b75d7f5f0bd7f8294efaf73bf1cc7ce5e0ad",
+      "status": "publish",
+      "last_payload_digest": "4851f02ac1777d636dc841e6df4781ed6cd9760a5d532c9457dea579f5610c2a",
+      "link": "https://dataloka.id/berita/16073/peringatan-dini-cuaca-banten-8-desember-2026-pagi/",
+      "published_at": "2026-12-08T03:37:32",
+      "modified_at": "2026-12-08T03:37:32",
+      "marker_key": "c6a54ae6814e9526ac62"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44293,7 +44291,7 @@
     "Lampung": "2026-12-07T23:08:58.259385+00:00",
     "Sulawesi Selatan": "2026-12-07T22:06:36.978479+00:00",
     "Jakarta": "2026-12-07T14:23:30.024121+00:00",
-    "Banten": "2026-12-07T08:33:23.138462+00:00",
+    "Banten": "2026-12-08T03:37:37.527214+00:00",
     "Jawa Barat": "2026-12-08T03:06:20.544831+00:00",
     "Maluku Utara": "2026-12-07T12:10:50.164630+00:00",
     "Maluku": "2026-12-07T10:31:20.381750+00:00",
@@ -102236,22 +102234,45 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c6a54ae6814e9526ac62": {
+      "post_id": 16073,
+      "media_id": 11587,
+      "last_wp_digest": "1c4aa51d179b293f4b12c4d39cdaf75392d633ff9161b1d7bddbc7a1719e87fc",
+      "yoast_meta_digest": "67633f9173a6d3e1f153da9ccf49b75d7f5f0bd7f8294efaf73bf1cc7ce5e0ad",
+      "status": "publish",
+      "last_payload_digest": "4851f02ac1777d636dc841e6df4781ed6cd9760a5d532c9457dea579f5610c2a",
+      "link": "https://dataloka.id/berita/16073/peringatan-dini-cuaca-banten-8-desember-2026-pagi/",
+      "published_at": "2026-12-08T03:37:32",
+      "modified_at": "2026-12-08T03:37:32",
+      "marker_key": "c6a54ae6814e9526ac62",
+      "region": "Banten",
+      "day": "2026-12-08",
+      "period": "Pagi",
+      "latest_key": "dd58f65f3b71a22c",
+      "entries": [
+        {
+          "key": "dd58f65f3b71a22c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-08T10:18:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Banten",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Labuan, Jiput, Carita. Potensi perluasan wilayah: Kabupaten Pandeglang: Panimbang, Pagelaran, Menes, Mandalawangi, Cisata, Patia, Cikedal, Sukaresmi, Pulosari, Kabupaten Serang: Padarincang, Anyar, Cinangka, Mancak.",
+          "region": "Banten",
+          "issued": "2026-12-08T10:18:00+07:00",
+          "effective": "2026-12-08T10:28:00+07:00",
+          "expires": "2026-12-08T12:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
-  "draft_intents": {
-    "c6a54ae6814e9526ac62": [
-      {
-        "digest": "1c4aa51d179b293f4b12c4d39cdaf75392d633ff9161b1d7bddbc7a1719e87fc",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Pagi (8 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 8 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 8 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.30 WIB."
-        },
-        "media_id": 11587
-      }
-    ]
-  },
+  "draft_intents": {},
   "website_checked_at": "2026-12-08T03:35:41.667351+00:00",
   "website_active_count": 12,
   "source_errors": [],
@@ -102262,12 +102283,12 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 525,
+    "created": 526,
     "updated": 799
   },
-  "last_publication_at": "2026-12-08T03:27:42.570805+00:00",
-  "last_publication_post_id": 16067,
-  "last_publish_cycle_at": "2026-12-08T03:27:42.488284+00:00",
+  "last_publication_at": "2026-12-08T03:37:37.527182+00:00",
+  "last_publication_post_id": 16073,
+  "last_publish_cycle_at": "2026-12-08T03:37:37.675081+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
