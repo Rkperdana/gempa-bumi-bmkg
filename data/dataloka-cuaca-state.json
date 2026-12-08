@@ -39664,7 +39664,59 @@
       "marker_key": "9d8b5e6111e1505461b4"
     }
   },
-  "pending": {},
+  "pending": {
+    "049acfcb3f295c9e": {
+      "key": "049acfcb3f295c9e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-08T20:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Berau: Kelay, Kabupaten Kutai Barat: Bentian Besar, Siluq Ngurai, Kabupaten Kutai Timur: Busang. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Tabang, Kabupaten Berau: Segah, Kabupaten Kutai Timur: Muara Wahau.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-08T20:50:00+08:00",
+      "effective": "2026-12-08T21:00:00+08:00",
+      "expires": "2026-12-08T23:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "de8d14facd4a9aa4": {
+      "key": "de8d14facd4a9aa4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-08T20:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pinrang: Matirro Sompe, Duampanua, Cempa, Kabupaten Tana Toraja: Makale, Rantetayo, Sangalla, Makale Utara, Sangalla Utara, Kabupaten Luwu Utara: Masamba, Rampi, Kabupaten Luwu Timur: Nuha, Towuti, Wasuponda. Potensi perluasan wilayah: Kabupaten Pinrang: Suppa, Mattiro Bulu, Watang Sawito, Patampanua, Lembang, Lansirang, Paleteang, Batu Lappa, Kabupaten Luwu Utara: Sabbang, Rongkong, Seko, Kabupaten Luwu Timur: Malili, Angkona.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-08T20:30:00+08:00",
+      "effective": "2026-12-08T21:00:00+08:00",
+      "expires": "2026-12-08T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "99b207fb9810cb06": {
+      "key": "99b207fb9810cb06",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-08T19:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Lendah, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pandak. Potensi perluasan wilayah: Kabupaten Kulon Progo: Panjatan, Galur, Sentolo, Kabupaten Bantul: Pundong, Bambanglipuro, Pajangan, Bantul, Jetis, Imogiri, Kabupaten Gunungkidul: Panggang, Saptosari, Purwosari.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-08T19:20:00+07:00",
+      "effective": "2026-12-08T19:30:00+07:00",
+      "expires": "2026-12-08T21:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47427,13 +47479,25 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-08T19:30:00+08:00",
       "reason": "expired"
+    },
+    "3330004dba6a8fd7": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-08T21:00:00+08:00",
+      "reason": "expired"
+    },
+    "e5b5076020208772": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-08T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "4c1c6393bb28c307": {
+      "region": "Aceh",
+      "expires": "2026-12-08T19:58:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml"
-  ],
-  "last_checked_at": "2026-12-08T12:22:40.140752+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-08T13:02:56.829074+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T11:44:09.103330+00:00",
@@ -110403,7 +110467,7 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T12:52:16.650921+00:00",
+  "website_checked_at": "2026-12-08T13:02:37.166566+00:00",
   "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261208002_alert.xml",
@@ -110411,22 +110475,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T12:52:35.686347+00:00",
-  "last_collection_at": "2026-12-08T12:52:35.686347+00:00",
+  "last_collection_attempt_at": "2026-12-08T13:02:56.829074+00:00",
+  "last_collection_at": "2026-12-08T13:02:56.829074+00:00",
   "runner_id": "48043980923",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "9eaa42dc3b7c55d6fdfc": "berakhir",
     "5906c97d8d53bd70ee9a": "berakhir",
@@ -110473,7 +110527,10 @@
     "35aa460db773da7f5dbc": "berakhir",
     "fb22849d0ce880801bd5": "berakhir",
     "1f1777c63d13d6802a22": "berakhir",
-    "9d8b5e6111e1505461b4": "berakhir"
+    "9d8b5e6111e1505461b4": "berakhir",
+    "18db6105f8a8be7bb739": "berakhir",
+    "304fcff295f7fcc5d029": "berakhir",
+    "1932010b34f55fb2e2b9": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
