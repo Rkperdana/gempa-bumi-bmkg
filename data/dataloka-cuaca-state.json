@@ -36608,7 +36608,42 @@
       "marker_key": "aa768e4669ec8a6f6fc6"
     }
   },
-  "pending": {},
+  "pending": {
+    "1c85bd535d2171c0": {
+      "key": "1c85bd535d2171c0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-08T09:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lima Puluh Kota: Kapur Ix, Mungka, Kabupaten Kepulauan Mentawai: Pagai Selatan. Potensi perluasan wilayah: Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Bukik Barisan, Kabupaten Pasaman: Lubuk Sikaping, Panti, Mapat Tunggul, Mapat Tunggul Selatan, Kabupaten Kepulauan Mentawai: Pagai Utara, Sikakap, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-08T09:15:00+07:00",
+      "effective": "2026-12-08T09:25:00+07:00",
+      "expires": "2026-12-08T11:25:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "85ee046bace0270a": {
+      "key": "85ee046bace0270a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-08T08:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sampang: Sampang, Camplong, Omben, Kabupaten Pamekasan: Pegantenan, Larangan, Pakong, Kadur. Potensi perluasan wilayah: Kabupaten Bangkalan: Bangkalan, Socah, Burneh, Kamal, Arosbaya, Geger, Klampis, Sepulu, Tanjung Bumi, Kokop, Kwanyar, Labang, Tanah Merah, Tragah, Blega, Modung, Konang, Galis, Kabupaten Sampang: Sreseh, Torjun, Kedungdung, Jrengik, Tambelangan, Banyuates, Robatal, Sokobanah, Ketapang, Pangarengan, Karangpenang, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Pamekasan, Proppo, Palenggaan, Waru, Batumarmar, Pasean, Kabupaten Sumenep: Bluto, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Rubaru.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-08T08:50:00+07:00",
+      "effective": "2026-12-08T09:20:00+07:00",
+      "expires": "2026-12-08T12:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44049,7 +44084,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T02:15:50.234037+00:00",
+  "last_checked_at": "2026-12-08T02:25:52.043399+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-08T02:03:16.048472+00:00",
@@ -101756,13 +101791,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T02:15:39.523315+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-08T02:25:40.487171+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T02:15:50.234037+00:00",
-  "last_collection_at": "2026-12-08T02:15:50.234037+00:00",
+  "last_collection_attempt_at": "2026-12-08T02:25:52.043399+00:00",
+  "last_collection_at": "2026-12-08T02:25:52.043399+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {
     "0e69bc0b475eaedd84ef": "berakhir",
     "aa768e4669ec8a6f6fc6": "berakhir",
