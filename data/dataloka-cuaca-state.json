@@ -40288,7 +40288,40 @@
       "marker_key": "b1e31b23c525922da78e"
     }
   },
-  "pending": {},
+  "pending": {
+    "7c3a1d45af8158ed": {
+      "key": "7c3a1d45af8158ed",
+      "identifier": "2.49.0.1.360.0.2026.12.08.21.11.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Aceh",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 04:15 WIB di sebagian wilayah Aceh, khususnya di ALAPAN, DARUL HIKMAH, INDRA JAYA, JAYA, PULAU BANYAK, PULAU BANYAK BARAT, PULO ACEH, SALANG, SETIA BHAKTI, SIMEULUE BARAT, SIMEULUE CUT, SIMEULUE TENGAH, SUKAJAYA, SUKAKARYA, TELUK DALAM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 08:04 WIB.",
+      "region": "Aceh",
+      "issued": "2026-12-09T04:12:00+07:00",
+      "effective": "2026-12-09T04:15:00+07:00",
+      "expires": "2026-12-09T08:04:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "05b627eee7330d99": {
+      "key": "05b627eee7330d99",
+      "identifier": "2.49.0.1.360.0.2026.12.08.21.16.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 04:30 WIB di sebagian wilayah Sumatera Selatan, khususnya di CENGAL. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 06:30 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-09T04:00:00+07:00",
+      "effective": "2026-12-09T04:30:00+07:00",
+      "expires": "2026-12-09T06:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48254,7 +48287,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T21:34:57.473863+00:00",
+  "last_checked_at": "2026-12-08T21:45:00.121919+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -112008,13 +112041,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T21:34:57.313243+00:00",
+  "website_checked_at": "2026-12-08T21:44:58.961956+00:00",
   "website_active_count": 0,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T21:34:57.473863+00:00",
-  "last_collection_at": "2026-12-08T21:34:57.473863+00:00",
+  "last_collection_attempt_at": "2026-12-08T21:45:00.121919+00:00",
+  "last_collection_at": "2026-12-08T21:45:00.121919+00:00",
   "runner_id": "48155353159",
-  "active_province_count": 1,
+  "active_province_count": 3,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
