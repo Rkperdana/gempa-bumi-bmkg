@@ -36736,7 +36736,42 @@
       "marker_key": "6ea6b7fd210169c4a7b5"
     }
   },
-  "pending": {},
+  "pending": {
+    "28752de10f926f28": {
+      "key": "28752de10f926f28",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-08T11:02:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Asparaga. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Boliyohuto, Telaga Biru, Tolangohula, Mootilango, Pulubala, Limboto Barat, Tabongo, Bilato, Kabupaten Boalemo: Paguyaman, Wonosari, Dulupi, Tilamuta, Mananggu, Botumoita, Paguyaman Pantai, Kabupaten Bone Bolango: Bulango Utara, Suwawa Timur, Bulango Ulu, Pinogu, Kabupaten Pahuwato: Popayato, Lemito, Randangan, Marisa, Paguat, Patilanggio, Taluditi, Dengilo, Buntulia, Duhiadaa, Wanggarasi, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Kwandang, Sumalata, Tolinggula, Monano, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-08T11:02:00+08:00",
+      "effective": "2026-12-08T11:14:00+08:00",
+      "expires": "2026-12-08T13:14:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "57ac739a1ba852f3": {
+      "key": "57ac739a1ba852f3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-08T10:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Selatan: Tukak Sadai. Potensi perluasan wilayah: Kabupaten Belitung: Tanjung Pandan, Membalong, Sijuk, Badau, Kabupaten Bangka Selatan: Toboali, Lepar Pongok, Air Gegas, Kabupaten Bangka Tengah: Lubuk Besar, Kabupaten Belitung Timur: Gantung, Dendang, Kelapa Kampit, Simpang Renggiang, Simpang Pesak.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-08T10:00:00+07:00",
+      "effective": "2026-12-08T10:05:00+07:00",
+      "expires": "2026-12-08T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44197,7 +44232,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T03:05:54.142748+00:00",
+  "last_checked_at": "2026-12-08T03:15:51.688431+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-08T02:03:16.048472+00:00",
@@ -102102,13 +102137,13 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T03:05:44.368693+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-08T03:15:40.111751+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T03:05:54.142748+00:00",
-  "last_collection_at": "2026-12-08T03:05:54.142748+00:00",
+  "last_collection_attempt_at": "2026-12-08T03:15:51.688431+00:00",
+  "last_collection_at": "2026-12-08T03:15:51.688431+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {
     "285833cf4c7c00551c24": "berakhir",
     "6ea6b7fd210169c4a7b5": "berakhir",
