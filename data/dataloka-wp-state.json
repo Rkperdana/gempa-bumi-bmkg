@@ -702,16 +702,17 @@
         "depth_km": 10.0,
         "lat": -8.26,
         "lon": 116.69,
-        "region": "31 km BaratLaut PULAUPANJANG-NTB",
-        "potential": "Tidak berpotensi tsunami",
-        "felt_info": "-",
+        "region": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
+        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "felt_info": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima",
         "felt": true,
         "sources": [
           "autogempa.json",
+          "gempadirasakan.json",
           "gempaterkini.json"
         ]
       }
     }
   ],
-  "last_checked_at": "2026-12-08T01:28:02.974358Z"
+  "last_checked_at": "2026-12-08T01:38:02.797018Z"
 }
