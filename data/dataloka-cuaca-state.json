@@ -39600,7 +39600,42 @@
       "marker_key": "fb22849d0ce880801bd5"
     }
   },
-  "pending": {},
+  "pending": {
+    "4577a84e66a9e25f": {
+      "key": "4577a84e66a9e25f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-08T20:27:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Danau Poso, Poso Kota, Poso Pesisir, Lage, Pamona Puselemba, Pamona Timur, Pamona Selatan, Lore Utara, Lore Tengah, Lore Selatan, Poso Pesisir Utara, Poso Pesisir Selatan, Pamona Barat, Poso Kota Selatan, Poso Kota Utara, Lore Barat, Lore Timur, Lore Piore, Pamona Tenggara, Pamona Utara, Kabupaten Donggala: Rio Pakava, Banawa Selatan, Pinembani, Kabupaten Morowali: Bungku Tengah, Bungku Barat, Bumi Raya, Bahodopi, Wita Ponda, Bungku Timur, Kabupaten Parigi Moutong: Parigi Selatan, Parigi Tengah, Kabupaten Tojo Una-Una: Tojo Barat, Tojo, Kabupaten Sigi: Lindu, Kulawi, Pipikoro, Gumbasa, Dolo Selatan, Marawola Barat, Kabupaten Morowali Utara: Lembo Raya, Lembo, Mori Utara, Soyo Jaya, Petasia Barat. Potensi perluasan wilayah: Kabupaten Donggala: Banawa, Labuan, Sindue, Tanantovea, Sindue Tombusabora, Banawa Tengah, Kabupaten Morowali: Bungku Selatan, Bungku Pesisir, Kabupaten Parigi Moutong: Parigi, Ampibabo, Sausu, Torue, Balinggi, Parigi Barat, Siniu, Parigi Utara, Kabupaten Tojo Una-Una: Ampana Kota, Ulubongka, Ratolindo, Kabupaten Sigi: Sigi Biromaru, Palolo, Nokilalaki, Kulawi Selatan, Tanambulava, Dolo Barat, Dolo, Kinovaro, Marawola, Kabupaten Morowali Utara: Petasia, Petasia Timur, Mori Atas, Bungku Utara, Mamosalato, Kota Palu: Palu Barat, Palu Selatan, Palu Utara, Ulujadi, Tatanga, Tawaeli, Mantikulore.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-08T20:27:00+08:00",
+      "effective": "2026-12-08T20:39:00+08:00",
+      "expires": "2026-12-08T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7c9669975a7f92c4": {
+      "key": "7c9669975a7f92c4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-08T19:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ciamis: Banjarsari, Kabupaten Pangandaran: Parigi, Langkaplancar, Padaherang, Kalipucang, Pangandaran, Sidamulih. Potensi perluasan wilayah: Kabupaten Sukabumi: Simpenan, Lengkong, Waluran, Jampang Kulon, Ciemas, Kalibunder, Surade, Cibitung, Ciracap, Pabuaran, Sagaranten, Cidolog, Cidadap, Tegal Buleud, Cimanggu, Kabupaten Cianjur: Sindangbarang, Agrabinta, Leles, Kabupaten Tasikmalaya: Cipatujah, Karangnunggal, Cikalong, Pancatengah, Cikatomas, Cibalong, Parungponteng, Bantarkalong, Bojongasih, Culamega, Sodonghilir, Salopa, Jatiwaras, Cineam, Karang Jaya, Gunung Tanjung, Kabupaten Ciamis: Cidolog, Lakbok, Pamarican, Cimaragas, Cisaga, Purwadadi, Kabupaten Pangandaran: Cijulang, Cimerak, Cigugur, Mangunjaya, Kota Banjar: Banjar, Pataruman, Purwaharja, Langensari.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-08T19:30:00+07:00",
+      "effective": "2026-12-08T19:40:00+07:00",
+      "expires": "2026-12-08T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47366,7 +47401,9 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
   ],
   "last_checked_at": "2026-12-08T12:22:40.140752+00:00",
   "last_served": {
@@ -110250,9 +110287,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T12:32:08.741921+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-08T12:42:13.043544+00:00",
+  "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261208005_alert.xml",
@@ -110263,11 +110303,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261208003_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
   ],
-  "last_collection_attempt_at": "2026-12-08T12:32:25.576407+00:00",
-  "last_collection_at": "2026-12-08T12:32:25.576407+00:00",
+  "last_collection_attempt_at": "2026-12-08T12:42:31.829648+00:00",
+  "last_collection_at": "2026-12-08T12:42:31.829648+00:00",
   "runner_id": "48043980923",
   "active_province_count": 15,
   "status_updates": {
@@ -110316,7 +110355,9 @@
     "888c6051e6d03a9b8004": "berakhir",
     "85c8a663b03f84cf638e": "berakhir",
     "35aa460db773da7f5dbc": "berakhir",
-    "fb22849d0ce880801bd5": "berakhir"
+    "fb22849d0ce880801bd5": "berakhir",
+    "1f1777c63d13d6802a22": "berakhir",
+    "9d8b5e6111e1505461b4": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
