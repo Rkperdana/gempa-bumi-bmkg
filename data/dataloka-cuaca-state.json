@@ -36704,7 +36704,42 @@
       "marker_key": "6ea6b7fd210169c4a7b5"
     }
   },
-  "pending": {},
+  "pending": {
+    "b5782b6859b9b291": {
+      "key": "b5782b6859b9b291",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-08T09:48:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kampar Kiri, Kampar Kiri Hulu, Tapung Hilir, Tapung Hulu, Koto Kampar Hulu, Kabupaten Bengkalis: Bukit Batu, Rupat, Siak Kecil, Mandau, Kabupaten Rokan Hulu: Rokan Iv Koto, Rambah, Tambusai Utara, Bonai Darussalam, Kepenuhan Hulu, Pendalian Iv Koto, Kabupaten Rokan Hilir: Bangko, Tanah Putih, Bagan Sinembah, Pujud, Tanah Putih Tanjung Melawan, Bangko Pusako, Simpang Kanan, Rantau Kopar, Pekaitan, Kubu Babussalam, Kabupaten Siak: Kandis, Kabupaten Kuantan Singingi: Singingi, Singingi Hilir, Kabupaten Kepulauan Meranti: Merbau. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Kuok, Kampar Kiri Hilir, Tapung, Salo, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Bengkalis: Bengkalis, Bantan, Mandau, Rupat Utara, Pinggir, Kabupaten Indragiri Hilir: Kuala Indragiri, Gaung Anak Serka, Mandah, Concong, Kabupaten Rokan Hulu: Ujung Batu, Tambusai, Kepenuhan, Kunto Darussalam, Rambah Samo, Rambah Hilir, Bangun Purba, Tandun, Kabun, Pagaran Tapah Darussalam, Kabupaten Rokan Hilir: Kubu, Rimba Melintang, Pasir Limau Kapas, Sinaboi, Batu Hampar, Kabupaten Siak: Sungai Apit, Minas, Sungai Mandau, Bunga Raya, Sabak Auh, Pusako, Kabupaten Kuantan Singingi: Kuantan Mudik, Logas Tanah Darat, Hulu Kuantan, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Pulaumerbau, Tasik Putri Puyu, Kota Dumai: Dumai Barat, Dumai Timur, Bukit Kapur, Sungai Sembilan, Medang Kampai, Dumai Kota, Dumai Selatan.",
+      "region": "Riau",
+      "issued": "2026-12-08T09:48:00+07:00",
+      "effective": "2026-12-08T10:00:00+07:00",
+      "expires": "2026-12-08T12:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "32367875217231eb": {
+      "key": "32367875217231eb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-08T09:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indramayu: Losarang, Pasekan, Kabupaten Subang: Blanakan, Kabupaten Karawang: Batujaya, Tirtajaya, Pedes, Cibuaya, Pakisjaya, Cilebar. Potensi perluasan wilayah: Kabupaten Indramayu: Gabuswetan, Cikedung, Lelea, Cantigi, Lohbener, Arahan, Kandanghaur, Bongas, Trisi, Patrol, Kabupaten Subang: Ciasem, Sukasari, Kabupaten Karawang: Cilamaya Wetan, Jayakerta.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-08T09:45:00+07:00",
+      "effective": "2026-12-08T10:00:00+07:00",
+      "expires": "2026-12-08T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -44152,10 +44187,20 @@
       "region": "Kalimantan Barat",
       "expires": "2026-12-08T09:30:00+07:00",
       "reason": "expired"
+    },
+    "604d62ed711ce27d": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-08T10:00:00+07:00",
+      "reason": "expired"
+    },
+    "996c40af9a76cd9e": {
+      "region": "Aceh",
+      "expires": "2026-12-08T09:56:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T02:55:56.127441+00:00",
+  "last_checked_at": "2026-12-08T03:05:54.142748+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-08T02:03:16.048472+00:00",
@@ -102025,17 +102070,20 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T02:55:45.680483+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-08T03:05:44.368693+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T02:55:56.127441+00:00",
-  "last_collection_at": "2026-12-08T02:55:56.127441+00:00",
+  "last_collection_attempt_at": "2026-12-08T03:05:54.142748+00:00",
+  "last_collection_at": "2026-12-08T03:05:54.142748+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 10,
+  "active_province_count": 8,
   "status_updates": {
     "46bd7001c7f229af4632": "berakhir",
     "bc6af27beb18c87e8c6e": "berakhir",
-    "285833cf4c7c00551c24": "berakhir"
+    "285833cf4c7c00551c24": "berakhir",
+    "6ea6b7fd210169c4a7b5": "berakhir",
+    "d785d7e1235a347d36e8": "berakhir",
+    "8ef5b0febb75a5de78f6": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
