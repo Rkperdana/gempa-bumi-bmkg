@@ -39598,6 +39598,22 @@
       "published_at": "2026-12-08T11:10:42",
       "modified_at": "2026-12-08T12:33:27",
       "marker_key": "fb22849d0ce880801bd5"
+    },
+    "d9d96925773da13b": {
+      "fingerprint": "bd4533b02d635f99b95069a1ef94d8e9e9ce535e210f86f91c8e102a07f61542",
+      "editorial_version": 5,
+      "province_period_key": "0e776404ab62262955be",
+      "expires": "2026-12-08T23:42:00+09:00",
+      "post_id": 16524,
+      "media_id": 11609,
+      "last_wp_digest": "ee032e692d938af68431b526cffe6abd583be1786bc6554e2c5ffc4b7451bb26",
+      "yoast_meta_digest": "5c38d181e175088e0ba61948650d1446eeb77f036b5b317fae29e259e2978de2",
+      "status": "publish",
+      "last_payload_digest": "6a842eeac7dca63fccfcb0a24d7a4d728b638092614bb6f10e3c81323c68e938",
+      "link": "https://dataloka.id/berita/16524/peringatan-dini-cuaca-papua-8-desember-2026-malam/",
+      "published_at": "2026-12-08T12:53:30",
+      "modified_at": "2026-12-08T12:53:30",
+      "marker_key": "0e776404ab62262955be"
     }
   },
   "pending": {
@@ -39650,23 +39666,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "d9d96925773da13b": {
-      "key": "d9d96925773da13b",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-08T21:41:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Keerom: Senggi, Towe, Kaisenar. Potensi perluasan wilayah: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Web.",
-      "region": "Papua",
-      "issued": "2026-12-08T21:41:00+09:00",
-      "effective": "2026-12-08T21:42:00+09:00",
-      "expires": "2026-12-08T23:42:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -47448,7 +47447,7 @@
     "Sumatera Barat": "2026-12-08T11:43:50.667211+00:00",
     "Jawa Timur": "2026-12-08T12:03:18.651378+00:00",
     "Aceh": "2026-12-08T11:14:00.885816+00:00",
-    "Papua": "2026-12-08T06:05:36.836691+00:00",
+    "Papua": "2026-12-08T12:53:36.902190+00:00",
     "Papua Barat": "2026-12-06T22:55:57.757735+00:00",
     "Riau": "2026-12-08T12:33:31.634270+00:00",
     "Sulawesi Tengah": "2026-12-08T12:32:52.859082+00:00",
@@ -110303,6 +110302,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "0e776404ab62262955be": {
+      "post_id": 16524,
+      "media_id": 11609,
+      "last_wp_digest": "ee032e692d938af68431b526cffe6abd583be1786bc6554e2c5ffc4b7451bb26",
+      "yoast_meta_digest": "5c38d181e175088e0ba61948650d1446eeb77f036b5b317fae29e259e2978de2",
+      "status": "publish",
+      "last_payload_digest": "6a842eeac7dca63fccfcb0a24d7a4d728b638092614bb6f10e3c81323c68e938",
+      "link": "https://dataloka.id/berita/16524/peringatan-dini-cuaca-papua-8-desember-2026-malam/",
+      "published_at": "2026-12-08T12:53:30",
+      "modified_at": "2026-12-08T12:53:30",
+      "marker_key": "0e776404ab62262955be",
+      "region": "Papua",
+      "day": "2026-12-08",
+      "period": "Malam",
+      "latest_key": "d9d96925773da13b",
+      "entries": [
+        {
+          "key": "d9d96925773da13b",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-08T21:41:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Keerom: Senggi, Towe, Kaisenar. Potensi perluasan wilayah: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Web.",
+          "region": "Papua",
+          "issued": "2026-12-08T21:41:00+09:00",
+          "effective": "2026-12-08T21:42:00+09:00",
+          "expires": "2026-12-08T23:42:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -110318,16 +110353,16 @@
         "media_id": 11587
       }
     ],
-    "0e776404ab62262955be": [
+    "bd8a28b2df5b570b331f": [
       {
-        "digest": "ee032e692d938af68431b526cffe6abd583be1786bc6554e2c5ffc4b7451bb26",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Malam (8 Desember 2026)",
+        "digest": "cc35df35fa9790876fe3c645d066a4ba1e68895a0ea8866f2d2919a1da26381f",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Selatan, Malam (8 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 8 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 8 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.42 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 8 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 8 Desember 2026 malam. Sebanyak 36 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.00 WITA."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -110405,13 +110440,13 @@
     "1f1777c63d13d6802a22": "berakhir",
     "9d8b5e6111e1505461b4": "berakhir"
   },
-  "publish_failures": 1,
+  "publish_failures": 0,
   "publication_totals": {
-    "created": 619,
+    "created": 620,
     "updated": 881
   },
-  "last_publication_at": "2026-12-08T12:33:31.972336+00:00",
-  "last_publication_post_id": 16474,
+  "last_publication_at": "2026-12-08T12:53:36.902160+00:00",
+  "last_publication_post_id": 16524,
   "last_publish_cycle_at": "2026-12-08T12:42:47.174915+00:00",
   "last_publish_cycle": {
     "processed": 0,
@@ -110420,6 +110455,5 @@
       "7c9669975a7f92c4"
     ]
   },
-  "jakarta_15701_restored": 15701,
-  "publish_retry_at": "2026-12-08T12:43:47.068769+00:00"
+  "jakarta_15701_restored": 15701
 }
