@@ -39792,7 +39792,25 @@
       "marker_key": "304fcff295f7fcc5d029"
     }
   },
-  "pending": {},
+  "pending": {
+    "da56b93285256b19": {
+      "key": "da56b93285256b19",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-08T20:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Musi Rawas: Muara Lakitan, Muara Kelingi, Kabupaten Musi Banyuasin: Sekayu, Sungai Keruh, Batang Hari Leko, Sanga Desa, Babat Toman, Keluang, Plakat Tinggi, Lawang Wetan, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal Utara. Potensi perluasan wilayah: Kabupaten Muara Enim: Muara Enim, Rambang Dangku, Gunung Megang, Lawang Kidul, Ujan Mas, Benakat, Belimbing, Kabupaten Lahat: Merapi Barat, Lahat, Kikim Timur, Gumay Talang, Merapi Timur, Kabupaten Musi Rawas: Jayaloka, Megang Sakti, Purwodadi, Bts. Ulu, Tiang Pumpung Kepungut, Sumber Harta, Tuah Negeri, Suka Karya, Kabupaten Musi Banyuasin: Lais, Sungai Lilin, Tungkal Jaya, Babat Supat, Kabupaten Banyuasin: Banyuasin Iii, Betung, Rantau Bayur, Tungkal Ilir, Suak Tapeh, Kabupaten Penukal Abab Lematang Ilir: Penukal, Abab, Tanah Abang, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Rawas Ilir, Karang Dapo, Karang Jaya, Kota Prabumulih: Prabumulih Barat.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-08T20:10:00+07:00",
+      "effective": "2026-12-08T20:40:00+07:00",
+      "expires": "2026-12-08T22:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47583,7 +47601,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T13:32:39.051959+00:00",
+  "last_checked_at": "2026-12-08T13:42:36.337558+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T11:44:09.103330+00:00",
@@ -110715,23 +110733,21 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T13:32:19.799104+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-08T13:42:14.555856+00:00",
+  "website_active_count": 18,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261208003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261208009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T13:32:39.051959+00:00",
-  "last_collection_at": "2026-12-08T13:32:39.051959+00:00",
+  "last_collection_attempt_at": "2026-12-08T13:42:36.337558+00:00",
+  "last_collection_at": "2026-12-08T13:42:36.337558+00:00",
   "runner_id": "48043980923",
-  "active_province_count": 17,
+  "active_province_count": 18,
   "status_updates": {
     "85a7926838f16fba48c3": "berakhir",
     "87c87badb6a28e2a16b6": "berakhir",
