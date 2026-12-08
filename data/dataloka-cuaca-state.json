@@ -38177,22 +38177,6 @@
     }
   },
   "pending": {
-    "ae9cf7f3b94904f4": {
-      "key": "ae9cf7f3b94904f4",
-      "identifier": "2.49.0.1.360.0.2026.12.08.05.31.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 12:31 WIB di sebagian wilayah Jakarta, khususnya di BEKASI SELATAN, CARIU, CIBINONG, CIGUDEG, CILODONG, CIMANGGIS, CIPAYUNG, CIRACAS, CISEENG, GUNUNG KALER, GUNUNG PUTRI, GUNUNG SINDUR, JAMBE, JASINGA, JATI SEMPURNA, JATIASIH, JONGGOL, KRAMATJATI, MAKASAR, MEKAR BARU, PARUNG, PARUNG PANJANG, PASAR REBO, PONDOK MELATI, RAWA LUMBU, RUMPIN, SOLEAR, SUKAMAKMUR, SUKMAJAYA, TANJUNGSARI, TAPOS, TENJO, TIGARAKSA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 15:00 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-08T12:21:00+07:00",
-      "effective": "2026-12-08T12:31:00+07:00",
-      "expires": "2026-12-08T15:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "1d759390c21ef802": {
       "key": "1d759390c21ef802",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-08T14:12:00+07:00",
@@ -45843,6 +45827,11 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-08T15:15:00+08:00",
       "reason": "expired"
+    },
+    "ae9cf7f3b94904f4": {
+      "region": "Jakarta",
+      "expires": "2026-12-08T15:00:00+07:00",
+      "reason": "Alert has left the active BMKG feed"
     }
   },
   "unread_urls": [
@@ -106291,6 +106280,18 @@
           "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
           "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 8 Desember 2026 Siang - BMKG",
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 8 Desember 2026 siang. Sebanyak 33 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.00 WIB."
+        },
+        "media_id": 11587
+      }
+    ],
+    "b0ad02bf3b703fac2334": [
+      {
+        "digest": "3ef8e92427a2be4ef59eabaa816338a1e00a4ac0d1459acb03680ed33f08e57c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Siang (8 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 8 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 8 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.30 WIB."
         },
         "media_id": 11587
       }
