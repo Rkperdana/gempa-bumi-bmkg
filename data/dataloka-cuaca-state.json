@@ -36564,6 +36564,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "b459a392e4619b38": {
+      "key": "b459a392e4619b38",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-08T07:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Tengah: Koba, Namang. Potensi perluasan wilayah: Kabupaten Belitung: Sijuk, Badau, Kabupaten Bangka Tengah: Sungai Selan, Simpang Katis, Kabupaten Belitung Timur: Manggar, Gantung, Kelapa Kampit, Damar, Simpang Renggiang.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-08T07:50:00+07:00",
+      "effective": "2026-12-08T07:55:00+07:00",
+      "expires": "2026-12-08T09:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -43983,10 +44000,25 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-08T07:30:00+07:00",
       "reason": "expired"
+    },
+    "21d9e3db2836d5b6": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "reason": "expired"
+    },
+    "24f77aa418b221ad": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "reason": "expired"
+    },
+    "556ccb66257a0a8d": {
+      "region": "Lampung",
+      "expires": "2026-12-08T08:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T00:54:21.708388+00:00",
+  "last_checked_at": "2026-12-08T01:04:23.567804+00:00",
   "last_served": {
     "Bali": "2026-12-07T15:13:16.284349+00:00",
     "Sumatera Utara": "2026-12-07T23:07:11.904356+00:00",
@@ -101495,20 +101527,25 @@
     }
   },
   "draft_intents": {},
-  "website_checked_at": "2026-12-08T00:54:11.273721+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-08T01:04:13.391489+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T00:54:21.708388+00:00",
-  "last_collection_at": "2026-12-08T00:54:21.708388+00:00",
+  "last_collection_attempt_at": "2026-12-08T01:04:23.567804+00:00",
+  "last_collection_at": "2026-12-08T01:04:23.567804+00:00",
   "runner_id": "47956352464",
-  "active_province_count": 9,
+  "active_province_count": 7,
   "status_updates": {
     "650318949301f685562b": "berakhir",
     "630dd955c5f7227a3115": "berakhir",
     "bd959b21659a9446c52f": "berakhir",
     "6ea6b7fd210169c4a7b5": "berakhir",
     "0e69bc0b475eaedd84ef": "berakhir",
-    "aa768e4669ec8a6f6fc6": "berakhir"
+    "aa768e4669ec8a6f6fc6": "berakhir",
+    "c57156c5fefe07307078": "berakhir",
+    "96e44e9dbbbd65c52e63": "berakhir",
+    "31ba42e465b000544ae8": "berakhir",
+    "3ffda3413231af97d1a8": "berakhir",
+    "d785d7e1235a347d36e8": "berakhir"
   },
   "publish_failures": 5,
   "publication_totals": {
