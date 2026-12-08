@@ -40080,7 +40080,24 @@
       "marker_key": "38e62b374baf204fb854"
     }
   },
-  "pending": {},
+  "pending": {
+    "53841e9c3664ded3": {
+      "key": "53841e9c3664ded3",
+      "identifier": "2.49.0.1.360.0.2026.12.08.15.76.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 22:30 WITA di sebagian wilayah Sulawesi Barat, khususnya di BAMBALAMOTU, BANGGAE, BARAS, BUDONG-BUDONG, KALUKKU, MAMUJU, PANGALE, PASANGKAYU, SAMPAGA, SARUDU, TOPOYO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 00:00 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-08T22:15:00+08:00",
+      "effective": "2026-12-08T22:30:00+08:00",
+      "expires": "2026-12-09T00:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47966,7 +47983,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T15:44:31.695610+00:00",
+  "last_checked_at": "2026-12-08T15:54:32.070235+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -111462,14 +111479,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T15:44:16.587001+00:00",
-  "website_active_count": 13,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208010_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208006_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-08T15:44:31.695610+00:00",
-  "last_collection_at": "2026-12-08T15:44:31.695610+00:00",
+  "website_checked_at": "2026-12-08T15:54:18.066659+00:00",
+  "website_active_count": 12,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-08T15:54:32.070235+00:00",
+  "last_collection_at": "2026-12-08T15:54:32.070235+00:00",
   "runner_id": "48097078002",
   "active_province_count": 13,
   "status_updates": {
