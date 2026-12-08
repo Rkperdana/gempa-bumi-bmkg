@@ -40096,7 +40096,25 @@
       "marker_key": "888c6051e6d03a9b8004"
     }
   },
-  "pending": {},
+  "pending": {
+    "217b0f68356cb962": {
+      "key": "217b0f68356cb962",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-08T23:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu. Potensi perluasan wilayah: Kabupaten Pasangkayu: Baras, Bulu Taba, Tikke Raya, Pedongga, Bambaira, Sarjo, Lariang.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-08T23:45:00+08:00",
+      "effective": "2026-12-09T00:00:00+08:00",
+      "expires": "2026-12-09T02:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47979,10 +47997,25 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-08T23:10:00+08:00",
       "reason": "expired"
+    },
+    "bc20669162cb9f36": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-09T00:55:00+09:00",
+      "reason": "expired"
+    },
+    "db002ae0d4f86f22": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-08T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "6cbd616d689242c2": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-09T00:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T15:54:32.070235+00:00",
+  "last_checked_at": "2026-12-08T16:04:27.603741+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -111496,13 +111529,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T15:54:18.066659+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-08T16:04:15.523319+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T15:54:32.070235+00:00",
-  "last_collection_at": "2026-12-08T15:54:32.070235+00:00",
+  "last_collection_attempt_at": "2026-12-08T16:04:27.603741+00:00",
+  "last_collection_at": "2026-12-08T16:04:27.603741+00:00",
   "runner_id": "48097078002",
-  "active_province_count": 13,
+  "active_province_count": 10,
   "status_updates": {
     "63a0d2c8217afc1299fe": "berakhir",
     "db05d8cc01084b334b13": "berakhir",
@@ -111522,7 +111555,8 @@
     "0e776404ab62262955be": "berakhir",
     "bd8a28b2df5b570b331f": "berakhir",
     "665f510b0f872945fcfd": "berakhir",
-    "f4f069cb6b9f04b75489": "berakhir"
+    "f4f069cb6b9f04b75489": "berakhir",
+    "1bf056f7a0072140a52c": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
