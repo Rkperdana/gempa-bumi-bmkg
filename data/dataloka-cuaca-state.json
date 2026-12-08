@@ -38832,7 +38832,42 @@
       "marker_key": "4a7480c270dc9d4de247"
     }
   },
-  "pending": {},
+  "pending": {
+    "1c71f34a2abab37d": {
+      "key": "1c71f34a2abab37d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-08T17:24:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Lage, Lore Utara, Lore Timur, Lore Piore, Pamona Utara, Kabupaten Donggala: Banawa, Banawa Tengah, Kabupaten Buol: Tiloan, Kabupaten Morowali: Bahodopi, Kabupaten Parigi Moutong: Torue, Kabupaten Tojo Una-Una: Ulubongka, Tojo Barat, Tojo, Kabupaten Sigi: Palolo, Nokilalaki, Lindu, Kabupaten Morowali Utara: Mori Utara. Potensi perluasan wilayah: Kabupaten Poso: Danau Poso, Poso Kota, Poso Pesisir, Pamona Puselemba, Pamona Timur, Lore Tengah, Poso Pesisir Utara, Poso Pesisir Selatan, Poso Kota Selatan, Poso Kota Utara, Pamona Tenggara, Kabupaten Banggai: Bunta, Pagimana, Toili Barat, Nuhon, Lobu, Simpang Raya, Kabupaten Donggala: Rio Pakava, Labuan, Sindue, Banawa Selatan, Tanantovea, Pinembani, Sojol Utara, Kabupaten Tolitoli: Dampal Selatan, Dampal Utara, Dondo, Basidondo, Ogodeide, Lampasio, Baolan, Galang, Kabupaten Morowali: Bungku Selatan, Menui Kepulauan, Bungku Pesisir, Bungku Timur, Kabupaten Parigi Moutong: Parigi, Moutong, Sausu, Bolano Lambunu, Parigi Selatan, Mepanga, Taopa, Balinggi, Parigi Barat, Siniu, Parigi Utara, Parigi Tengah, Bolano, Ongka Malino, Kabupaten Tojo Una-Una: Una Una, Ampana Tete, Ampana Kota, Ratolindo, Batudaka, Kabupaten Sigi: Sigi Biromaru, Kulawi, Gumbasa, Dolo Selatan, Tanambulava, Dolo Barat, Dolo, Kinovaro, Marawola, Marawola Barat, Kabupaten Morowali Utara: Lembo Raya, Lembo, Mori Atas, Soyo Jaya, Bungku Utara, Mamosalato, Kota Palu: Palu Timur, Palu Barat, Palu Selatan, Palu Utara, Ulujadi, Tatanga, Tawaeli, Mantikulore.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-08T17:24:00+08:00",
+      "effective": "2026-12-08T17:35:00+08:00",
+      "expires": "2026-12-08T20:35:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "a47bf2f254edc0fc": {
+      "key": "a47bf2f254edc0fc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-08T17:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Timur: Muara Bengkal, Bengalon, Rantau Pulung, Batu Ampar, Long Mesangat. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Muara Kaman, Kabupaten Berau: Kelay, Kabupaten Kutai Timur: Muara Wahau, Telen, Kongbeng, Sangatta Selatan, Teluk Pandan, Karangan.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-08T17:15:00+08:00",
+      "effective": "2026-12-08T17:30:00+08:00",
+      "expires": "2026-12-08T19:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -46503,12 +46538,16 @@
     }
   },
   "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261208007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261208003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CST20261208004_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208002_alert.xml"
   ],
   "last_checked_at": "2026-12-08T06:03:19.825486+00:00",
@@ -108090,8 +108129,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T09:25:44.850568+00:00",
-  "website_active_count": 22,
+  "website_checked_at": "2026-12-08T09:35:45.142873+00:00",
+  "website_active_count": 19,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208003_alert.xml",
@@ -108125,10 +108164,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208001_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T09:26:10.401663+00:00",
-  "last_collection_at": "2026-12-08T09:26:10.401663+00:00",
+  "last_collection_attempt_at": "2026-12-08T09:36:06.378841+00:00",
+  "last_collection_at": "2026-12-08T09:36:06.378841+00:00",
   "runner_id": "47997566958",
-  "active_province_count": 22,
+  "active_province_count": 19,
   "status_updates": {
     "3e512650d804c5d33d6a": "berakhir",
     "95b262bd83925c7b101e": "berakhir",
@@ -108172,7 +108211,11 @@
     "feb6f0719e781a03a168": "berakhir",
     "bc79cac2ff5020339433": "berakhir",
     "98b4a64b755f6cc9af41": "berakhir",
-    "25875fdaf2af9961f749": "berakhir"
+    "25875fdaf2af9961f749": "berakhir",
+    "85a7926838f16fba48c3": "berakhir",
+    "87c87badb6a28e2a16b6": "berakhir",
+    "d710c8dfceaace1ca791": "berakhir",
+    "71fb7b7e777cec640ed9": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
