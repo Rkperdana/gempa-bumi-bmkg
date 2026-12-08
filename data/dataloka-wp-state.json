@@ -559,8 +559,8 @@
         "depth_km": 55.0,
         "lat": -0.76,
         "lon": 99.71,
-        "region": "49 km BaratDaya PARIAMAN-SUMBAR",
-        "potential": "Tidak berpotensi tsunami",
+        "region": "Pusat gempa berada di laut 50 km barat Pariaman",
+        "potential": "",
         "felt_info": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan",
         "felt": true,
         "sources": [
@@ -582,6 +582,11 @@
         },
         "636a394f7e94157e:publish": {
           "post_id": 12003,
+          "status": "publish",
+          "media_id": 11802
+        },
+        "74ed7d94de203c7a:publish": {
+          "post_id": 16009,
           "status": "publish",
           "media_id": 11802
         }
@@ -621,8 +626,8 @@
         "depth_km": 10.0,
         "lat": -8.37,
         "lon": 121.4,
-        "region": "35 km TimurLaut MBAY-NAGEKEO-NTT",
-        "potential": "Tidak berpotensi tsunami",
+        "region": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
+        "potential": "",
         "felt_info": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai",
         "felt": true,
         "sources": [
@@ -633,6 +638,11 @@
       "published_versions": {
         "32581179c8ba162d:publish": {
           "post_id": 12837,
+          "status": "publish",
+          "media_id": 12836
+        },
+        "616a38623c7d572c:publish": {
+          "post_id": 16007,
           "status": "publish",
           "media_id": 12836
         }
@@ -653,8 +663,8 @@
         "depth_km": 595.0,
         "lat": -6.25,
         "lon": 113.07,
-        "region": "89 km TimurLaut BANGKALAN-JATIM",
-        "potential": "Tidak berpotensi tsunami",
+        "region": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
+        "potential": "",
         "felt_info": "III Kab. Badung, II Kota Denpasar",
         "felt": true,
         "sources": [
@@ -682,7 +692,26 @@
           "gempaterkini.json"
         ]
       }
+    },
+    {
+      "key": "1c578a9eb10e43",
+      "data": {
+        "key": "1c578a9eb10e43",
+        "datetime": "2026-12-08T01:03:46Z",
+        "magnitude": 5.3,
+        "depth_km": 10.0,
+        "lat": -8.26,
+        "lon": 116.69,
+        "region": "31 km BaratLaut PULAUPANJANG-NTB",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "-",
+        "felt": true,
+        "sources": [
+          "autogempa.json",
+          "gempaterkini.json"
+        ]
+      }
     }
   ],
-  "last_checked_at": "2026-12-08T01:08:02.098493Z"
+  "last_checked_at": "2026-12-08T01:18:02.858838Z"
 }
