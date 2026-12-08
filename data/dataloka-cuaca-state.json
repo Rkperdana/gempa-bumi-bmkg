@@ -37455,24 +37455,6 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-08T12:00:00+07:00"
-    },
-    "2143ccf67f623181": {
-      "key": "2143ccf67f623181",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-08T10:18:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Banten",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Labuan, Jiput, Carita. Potensi perluasan wilayah: Kabupaten Pandeglang: Panimbang, Pagelaran, Menes, Mandalawangi, Cisata, Patia, Cikedal, Sukaresmi, Pulosari, Kabupaten Serang: Padarincang, Anyar, Cinangka, Mancak.",
-      "region": "Banten",
-      "issued": "2026-12-08T10:18:00+07:00",
-      "effective": "2026-12-08T10:28:00+07:00",
-      "expires": "2026-12-08T12:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-08T12:00:00+07:00"
     }
   },
   "skipped": {
@@ -45007,6 +44989,11 @@
       "region": "Jawa Barat",
       "expires": "2026-12-08T12:00:00+07:00",
       "reason": "expired"
+    },
+    "2143ccf67f623181": {
+      "region": "Banten",
+      "expires": "2026-12-08T12:30:00+07:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [
@@ -103597,6 +103584,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 8 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 12.30 WIB."
         },
         "media_id": 11578
+      }
+    ],
+    "e0ad1cac87b284a9c1ad": [
+      {
+        "digest": "6636e82e1aa4e0969e17246d9986ddb89fc18ba06afdfbcf133ec04a5214d1f8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jabodetabek, Siang (8 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 8 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 8 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 12.30 WIB."
+        },
+        "media_id": null
       }
     ]
   },
