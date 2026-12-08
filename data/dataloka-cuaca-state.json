@@ -39634,6 +39634,39 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "e0b05d76f2f481a0": {
+      "key": "e0b05d76f2f481a0",
+      "identifier": "2.49.0.1.360.0.2026.12.08.11.73.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 19:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ALLA, ANGGERAJA, BARAKA, BUNGIN, BUNTAO, BUNTU BATU, CURIO, DUAMPANUA, ENREKANG, KAPALA PITU, KESU, LEMBANG, LIUKANG TUPABBIRING, LIUKANG TUPABBIRING UTARA, MALILI, MALUA, MAPPEDECENG, MASALLE, MASAMBA, NUHA, RAMPI, RANTEPAO, RONGKONG, SANGALLA SELATAN, SANGALLA UTARA, SANGGALANGI, SEKO, SESEAN, SESEAN SULOARA, SOPAI, SUKAMAJU, TALLUNGLIPU, TIKALA, TONDON, TOWUTI, WASUPONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 21:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-08T18:30:00+08:00",
+      "effective": "2026-12-08T19:00:00+08:00",
+      "expires": "2026-12-08T21:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "d9d96925773da13b": {
+      "key": "d9d96925773da13b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-08T21:41:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Keerom: Senggi, Towe, Kaisenar. Potensi perluasan wilayah: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Web.",
+      "region": "Papua",
+      "issued": "2026-12-08T21:41:00+09:00",
+      "effective": "2026-12-08T21:42:00+09:00",
+      "expires": "2026-12-08T23:42:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -47401,9 +47434,8 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261208004_alert.xml"
   ],
   "last_checked_at": "2026-12-08T12:22:40.140752+00:00",
   "last_served": {
@@ -110287,9 +110319,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T12:42:13.043544+00:00",
+  "website_checked_at": "2026-12-08T12:52:16.650921+00:00",
   "website_active_count": 16,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261208002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261208009_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261208007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261208008_alert.xml",
@@ -110302,13 +110337,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261208005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261208004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208004_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T12:42:31.829648+00:00",
-  "last_collection_at": "2026-12-08T12:42:31.829648+00:00",
+  "last_collection_attempt_at": "2026-12-08T12:52:35.686347+00:00",
+  "last_collection_at": "2026-12-08T12:52:35.686347+00:00",
   "runner_id": "48043980923",
-  "active_province_count": 15,
+  "active_province_count": 17,
   "status_updates": {
     "ae32e52fb9abf4d37e7d": "berakhir",
     "1e737835046b65fb6cc5": "berakhir",
