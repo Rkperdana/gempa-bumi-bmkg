@@ -39856,7 +39856,24 @@
       "marker_key": "85c8a663b03f84cf638e"
     }
   },
-  "pending": {},
+  "pending": {
+    "fa2dfd47c6aeee9d": {
+      "key": "fa2dfd47c6aeee9d",
+      "identifier": "2.49.0.1.360.0.2026.12.08.13.76.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261208003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 08 December 2026, 20:00 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, BAMBAIRA, BINUANG, BONEHAU, KALUMPANG, MATAKALI, MATANGNGA, MEHALAAN, PASANGKAYU, PEDONGGA, POLEWALI, SARJO, SUMARORONG, TAPANGO, TIKKE RAYA, TOBADAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 08 December 2026, 22:30 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-08T19:30:00+08:00",
+      "effective": "2026-12-08T20:00:00+08:00",
+      "expires": "2026-12-08T22:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -47662,7 +47679,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T14:12:30.122435+00:00",
+  "last_checked_at": "2026-12-08T14:22:29.765898+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T11:44:09.103330+00:00",
@@ -110869,18 +110886,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T14:12:11.020168+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-08T14:22:12.706697+00:00",
+  "website_active_count": 15,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261208008_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261208006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261208007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261208009_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261208003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261208005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-08T14:12:30.122435+00:00",
-  "last_collection_at": "2026-12-08T14:12:30.122435+00:00",
+  "last_collection_attempt_at": "2026-12-08T14:22:29.765898+00:00",
+  "last_collection_at": "2026-12-08T14:22:29.765898+00:00",
   "runner_id": "48043980923",
   "active_province_count": 16,
   "status_updates": {
