@@ -40688,7 +40688,25 @@
       "marker_key": "6b38916f70764485b005"
     }
   },
-  "pending": {},
+  "pending": {
+    "e06c767446cf7cf6": {
+      "key": "e06c767446cf7cf6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-09T10:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Flores Timur: Adonara Timur, Kelubagolit, Witihama, Ile Boleng, Adonara Tengah, Kabupaten Lembata: Omesuri, Buyasuri. Potensi perluasan wilayah: Kabupaten Flores Timur: Adonara Barat, Wotan Ulumando, Adonara, Kabupaten Lembata: Naga Wutung, Atadei, Ile Ape, Lebatukan, Nubatukan, Wulandoni, Ile Ape Timur.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-09T10:30:00+08:00",
+      "effective": "2026-12-09T10:45:00+08:00",
+      "expires": "2026-12-09T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48691,10 +48709,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-09T08:30:00+07:00",
       "reason": "expired"
+    },
+    "b1910944b4bc9025": {
+      "region": "Bengkulu",
+      "expires": "2026-12-09T09:43:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T02:35:56.174736+00:00",
+  "last_checked_at": "2026-12-09T02:45:57.893149+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -113058,14 +113081,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T02:35:48.766852+00:00",
+  "website_checked_at": "2026-12-09T02:45:49.423661+00:00",
   "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T02:35:56.174736+00:00",
-  "last_collection_at": "2026-12-09T02:35:56.174736+00:00",
+  "last_collection_attempt_at": "2026-12-09T02:45:57.893149+00:00",
+  "last_collection_at": "2026-12-09T02:45:57.893149+00:00",
   "runner_id": "48204689603",
   "active_province_count": 6,
-  "status_updates": {},
+  "status_updates": {
+    "54327cdc74d9a298483f": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 634,
