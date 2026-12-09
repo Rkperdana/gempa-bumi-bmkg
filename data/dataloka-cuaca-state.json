@@ -43822,25 +43822,25 @@
       "published_at": "2026-12-09T11:16:30",
       "modified_at": "2026-12-09T13:19:51",
       "marker_key": "550a41cb5946161530ac"
+    },
+    "37786957e4dc2005": {
+      "fingerprint": "a4c8024eb8b51487e988f4adada579177ee72e753bb3dc803d4db312e3f592a4",
+      "editorial_version": 5,
+      "province_period_key": "eefbfa75576a4a09e3fc",
+      "expires": "2026-12-09T20:40:00+07:00",
+      "post_id": 17329,
+      "media_id": 11587,
+      "last_wp_digest": "a28bc5484a888c2fc3bf43632349b6789ec9a462454dad8abaedc77700b18872",
+      "yoast_meta_digest": "ba9cb094391d7885fb600f7c5a67709ee3c993eb0164ff4759319c20d78f206d",
+      "status": "publish",
+      "last_payload_digest": "00d154545010bef9f1d8378f37a66fa56563df23d6394fe6586e226bfab9b11c",
+      "link": "https://dataloka.id/berita/17329/peringatan-dini-cuaca-jawa-tengah-9-desember-2026-malam/",
+      "published_at": "2026-12-09T11:11:46",
+      "modified_at": "2026-12-09T13:39:40",
+      "marker_key": "eefbfa75576a4a09e3fc"
     }
   },
   "pending": {
-    "37786957e4dc2005": {
-      "key": "37786957e4dc2005",
-      "identifier": "2.49.0.1.360.0.2026.12.09.12.33.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:40 WIB di sebagian wilayah Jawa Tengah, khususnya di GEYER, JUWANGI, KARANGRAYUNG, KEMUSU, KLEGO, TOROH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:40 WIB.",
-      "region": "Jawa Tengah",
-      "issued": "2026-12-09T18:30:00+07:00",
-      "effective": "2026-12-09T18:40:00+07:00",
-      "expires": "2026-12-09T20:40:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "bd395da2519f3d4d": {
       "key": "bd395da2519f3d4d",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T21:14:00+08:00",
@@ -52363,7 +52363,7 @@
     "Nusa Tenggara Barat": "2026-12-09T12:39:51.482082+00:00",
     "Kalimantan Tengah": "2026-12-09T12:39:32.713209+00:00",
     "Sulawesi Utara": "2026-12-09T13:09:35.034613+00:00",
-    "Jawa Tengah": "2026-12-09T12:00:37.021035+00:00",
+    "Jawa Tengah": "2026-12-09T13:39:43.916304+00:00",
     "Kalimantan Selatan": "2026-12-09T13:19:35.538438+00:00",
     "DI Yogyakarta": "2026-12-09T12:29:40.480815+00:00",
     "Sumatera Selatan": "2026-12-09T12:10:55.203350+00:00",
@@ -121260,18 +121260,18 @@
     "eefbfa75576a4a09e3fc": {
       "post_id": 17329,
       "media_id": 11587,
-      "last_wp_digest": "02ca9c81599cc54b62255c5f3b70c7b0c4c31d1176c210509d586a1d6fa20cb3",
-      "yoast_meta_digest": "7890931cbfc4a4a6a8dad1e8eb23153a7f485733e0b3f308b7be4c9dcee0ccbc",
+      "last_wp_digest": "a28bc5484a888c2fc3bf43632349b6789ec9a462454dad8abaedc77700b18872",
+      "yoast_meta_digest": "ba9cb094391d7885fb600f7c5a67709ee3c993eb0164ff4759319c20d78f206d",
       "status": "publish",
-      "last_payload_digest": "e76ec47cab8e9473ae68e28484d53b23dd36f7e580906cfb51a36555da7d99d2",
+      "last_payload_digest": "00d154545010bef9f1d8378f37a66fa56563df23d6394fe6586e226bfab9b11c",
       "link": "https://dataloka.id/berita/17329/peringatan-dini-cuaca-jawa-tengah-9-desember-2026-malam/",
       "published_at": "2026-12-09T11:11:46",
-      "modified_at": "2026-12-09T12:00:33",
+      "modified_at": "2026-12-09T13:39:40",
       "marker_key": "eefbfa75576a4a09e3fc",
       "region": "Jawa Tengah",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "0dfdae88937928f2",
+      "latest_key": "37786957e4dc2005",
       "entries": [
         {
           "key": "94bfda4f1685569b",
@@ -121307,6 +121307,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "37786957e4dc2005",
+          "identifier": "2.49.0.1.360.0.2026.12.09.12.33.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:40 WIB di sebagian wilayah Jawa Tengah, khususnya di GEYER, JUWANGI, KARANGRAYUNG, KEMUSU, KLEGO, TOROH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:40 WIB.",
+          "region": "Jawa Tengah",
+          "issued": "2026-12-09T18:30:00+07:00",
+          "effective": "2026-12-09T18:40:00+07:00",
+          "expires": "2026-12-09T20:40:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -122149,14 +122165,14 @@
         "media_id": 11587
       }
     ],
-    "eefbfa75576a4a09e3fc": [
+    "57ba66bf8eea01b0ded1": [
       {
-        "digest": "a28bc5484a888c2fc3bf43632349b6789ec9a462454dad8abaedc77700b18872",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Tengah, Malam (9 Desember 2026)",
+        "digest": "a08b275b26374765f4c5d13039a730397fbce2f0ae9e0c28b9b82a8d55665eb5",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Tengah 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 9 Desember 2026 malam. Sebanyak 6 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 20.40 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 9 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.00 WITA."
         },
         "media_id": 11587
       }
@@ -122219,10 +122235,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1024
+    "updated": 1025
   },
-  "last_publication_at": "2026-12-09T13:29:11.120080+00:00",
-  "last_publication_post_id": 17342,
+  "last_publication_at": "2026-12-09T13:39:43.916277+00:00",
+  "last_publication_post_id": 17329,
   "last_publish_cycle_at": "2026-12-09T13:29:10.960962+00:00",
   "last_publish_cycle": {
     "processed": 0,
