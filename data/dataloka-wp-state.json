@@ -758,12 +758,13 @@
         "depth_km": 10.0,
         "lat": -8.89,
         "lon": 111.44,
-        "region": "87 km Tenggara PACITAN-JATIM",
-        "potential": "Tidak berpotensi tsunami",
-        "felt_info": "-",
+        "region": "Pusat gempa berada di laut 87 km tenggara Pacitan",
+        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "felt_info": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo",
         "felt": true,
         "sources": [
           "autogempa.json",
+          "gempadirasakan.json",
           "gempaterkini.json"
         ]
       }
