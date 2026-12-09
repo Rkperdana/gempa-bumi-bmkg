@@ -41774,6 +41774,22 @@
       "published_at": "2026-12-09T06:08:08",
       "modified_at": "2026-12-09T06:08:08",
       "marker_key": "a251d55d552806f98c98"
+    },
+    "8178252b585f4015": {
+      "fingerprint": "cd71c8690deb2056f99ea5c48c3fd4658d96004e1bb966199a4eedcaa533634c",
+      "editorial_version": 5,
+      "province_period_key": "d2eb9a3f578ca9b9d897",
+      "expires": "2026-12-09T16:05:00+09:00",
+      "post_id": 17065,
+      "media_id": 11587,
+      "last_wp_digest": "408d6ed7a58229858d72dffe814752bfa17c7b716de8b73ae36766796bb69c0f",
+      "yoast_meta_digest": "fedf0951007d22e3e741e6d5a0cb4e682db72a19f96566662b2e255fe41e179a",
+      "status": "publish",
+      "last_payload_digest": "26de8e7d885c188cdf98643581d8b7c38687458703bae30d60bba18a06758161",
+      "link": "https://dataloka.id/berita/17065/peringatan-dini-cuaca-papua-9-desember-2026-sore/",
+      "published_at": "2026-12-09T06:08:55",
+      "modified_at": "2026-12-09T06:08:55",
+      "marker_key": "d2eb9a3f578ca9b9d897"
     }
   },
   "pending": {
@@ -41829,24 +41845,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "8178252b585f4015": {
-      "key": "8178252b585f4015",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-09T13:35:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Sentani Barat, Kemtuk, Ebungfao, Waibu, Kabupaten Kepulauan Yapen: Yapen Selatan, Anotaurei, Kabupaten Biak Numfor: Biak Utara, Yawosi, Andey, Kabupaten Keerom: Arso, Skanto, Kabupaten Supiori: Supiori Selatan. Potensi perluasan wilayah: Kabupaten Jayapura: Depapre, Kemtuk Gresi, Yokari, Kabupaten Kepulauan Yapen: Angkaisera, Kosiwo, Kepulauan Ambai, Windesi, Yawakukat, Kabupaten Biak Numfor: Yendidori, Samofa, Kabupaten Keerom: Waris, Senggi, Arso Timur, Arso Barat, Mannem, Kabupaten Supiori: Supiori Timur, Kota Jayapura: Heram.",
-      "region": "Papua",
-      "issued": "2026-12-09T13:35:00+09:00",
-      "effective": "2026-12-09T14:05:00+09:00",
-      "expires": "2026-12-09T16:05:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-09T15:00:00+09:00"
     },
     "a720a01f63252923": {
       "key": "a720a01f63252923",
@@ -49956,7 +49954,7 @@
     "Sumatera Barat": "2026-12-09T05:48:31.489254+00:00",
     "Jawa Timur": "2026-12-09T05:09:24.995543+00:00",
     "Aceh": "2026-12-09T05:57:56.202655+00:00",
-    "Papua": "2026-12-09T05:24:52.239165+00:00",
+    "Papua": "2026-12-09T06:09:04.957497+00:00",
     "Papua Barat": "2026-12-09T04:38:20.927892+00:00",
     "Riau": "2026-12-09T05:21:34.806730+00:00",
     "Sulawesi Tengah": "2026-12-09T04:28:09.032076+00:00",
@@ -116223,6 +116221,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "d2eb9a3f578ca9b9d897": {
+      "post_id": 17065,
+      "media_id": 11587,
+      "last_wp_digest": "408d6ed7a58229858d72dffe814752bfa17c7b716de8b73ae36766796bb69c0f",
+      "yoast_meta_digest": "fedf0951007d22e3e741e6d5a0cb4e682db72a19f96566662b2e255fe41e179a",
+      "status": "publish",
+      "last_payload_digest": "26de8e7d885c188cdf98643581d8b7c38687458703bae30d60bba18a06758161",
+      "link": "https://dataloka.id/berita/17065/peringatan-dini-cuaca-papua-9-desember-2026-sore/",
+      "published_at": "2026-12-09T06:08:55",
+      "modified_at": "2026-12-09T06:08:55",
+      "marker_key": "d2eb9a3f578ca9b9d897",
+      "region": "Papua",
+      "day": "2026-12-09",
+      "period": "Sore",
+      "latest_key": "8178252b585f4015",
+      "entries": [
+        {
+          "key": "8178252b585f4015",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-09T13:35:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Sentani Barat, Kemtuk, Ebungfao, Waibu, Kabupaten Kepulauan Yapen: Yapen Selatan, Anotaurei, Kabupaten Biak Numfor: Biak Utara, Yawosi, Andey, Kabupaten Keerom: Arso, Skanto, Kabupaten Supiori: Supiori Selatan. Potensi perluasan wilayah: Kabupaten Jayapura: Depapre, Kemtuk Gresi, Yokari, Kabupaten Kepulauan Yapen: Angkaisera, Kosiwo, Kepulauan Ambai, Windesi, Yawakukat, Kabupaten Biak Numfor: Yendidori, Samofa, Kabupaten Keerom: Waris, Senggi, Arso Timur, Arso Barat, Mannem, Kabupaten Supiori: Supiori Timur, Kota Jayapura: Heram.",
+          "region": "Papua",
+          "issued": "2026-12-09T13:35:00+09:00",
+          "effective": "2026-12-09T14:05:00+09:00",
+          "expires": "2026-12-09T16:05:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-09T15:00:00+09:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -116238,16 +116273,16 @@
         "media_id": 11587
       }
     ],
-    "d2eb9a3f578ca9b9d897": [
+    "e03f5f3957fe3e26cc0c": [
       {
-        "digest": "408d6ed7a58229858d72dffe814752bfa17c7b716de8b73ae36766796bb69c0f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Sore (9 Desember 2026)",
+        "digest": "c2e8ea2d6435e2207923a7c82bf55e528006be3b85dbb3c85076de472178cfda",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Sore (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 9 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 9 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.05 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 9 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 9 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.35 WIT."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -116287,11 +116322,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 674,
+    "created": 675,
     "updated": 961
   },
-  "last_publication_at": "2026-12-09T06:08:16.449501+00:00",
-  "last_publication_post_id": 17061,
+  "last_publication_at": "2026-12-09T06:09:04.957474+00:00",
+  "last_publication_post_id": 17065,
   "last_publish_cycle_at": "2026-12-09T05:58:59.002733+00:00",
   "last_publish_cycle": {
     "processed": 4,
