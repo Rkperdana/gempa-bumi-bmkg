@@ -44462,25 +44462,25 @@
       "published_at": "2026-12-09T11:41:02",
       "modified_at": "2026-12-09T18:22:48",
       "marker_key": "5b7cc51b3f80de0112db"
+    },
+    "dcf84d7b31a4b80b": {
+      "fingerprint": "40846d2023c97b40bef13946b6ed0d177c054138bacb398cf70a327cea76332f",
+      "editorial_version": 5,
+      "province_period_key": "5940bb27e0cc166cc3e4",
+      "expires": "2026-12-10T03:30:00+08:00",
+      "post_id": 17380,
+      "media_id": 11578,
+      "last_wp_digest": "d72809ac252e907ba3ae152e6e97c40531c44e0b8e7620afde1dfe467e3fc834",
+      "yoast_meta_digest": "7529f0d35a22803843abf7c1b8109f5f6f81681c4499240b8ca2feb701ee85c0",
+      "status": "publish",
+      "last_payload_digest": "04bf336487bda3e615e2c11429715bbf9fb9a50b352353fdfa07dee250417f3c",
+      "link": "https://dataloka.id/berita/17380/peringatan-dini-cuaca-bali-9-desember-2026-malam/",
+      "published_at": "2026-12-09T12:10:08",
+      "modified_at": "2026-12-09T18:32:25",
+      "marker_key": "5940bb27e0cc166cc3e4"
     }
   },
   "pending": {
-    "dcf84d7b31a4b80b": {
-      "key": "dcf84d7b31a4b80b",
-      "identifier": "2.49.0.1.360.0.2026.12.09.18.51.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bali",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 01:00 WITA di sebagian wilayah Bali, khususnya di MANGGIS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 03:30 WITA.",
-      "region": "Bali",
-      "issued": "2026-12-10T00:49:00+08:00",
-      "effective": "2026-12-10T01:00:00+08:00",
-      "expires": "2026-12-10T03:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "764f93b2481eda5d": {
       "key": "764f93b2481eda5d",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-10T02:10:00+08:00",
@@ -53180,7 +53180,7 @@
   ],
   "last_checked_at": "2026-12-09T18:22:05.275513+00:00",
   "last_served": {
-    "Bali": "2026-12-09T17:02:55.913007+00:00",
+    "Bali": "2026-12-09T18:32:31.734956+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
     "Kep. Riau": "2026-12-09T00:06:05.072198+00:00",
     "Kep. Bangka Belitung": "2026-12-09T08:13:08.566124+00:00",
@@ -123520,18 +123520,18 @@
     "5940bb27e0cc166cc3e4": {
       "post_id": 17380,
       "media_id": 11578,
-      "last_wp_digest": "534f811aa48175bcbe9d76ba1ed6329aac96d00f5364d947410190a6e413cdf2",
-      "yoast_meta_digest": "6561da43e87c1d180692ce5d8dcb0e8447d99e6b10da10cd6ff5f914902d9228",
+      "last_wp_digest": "d72809ac252e907ba3ae152e6e97c40531c44e0b8e7620afde1dfe467e3fc834",
+      "yoast_meta_digest": "7529f0d35a22803843abf7c1b8109f5f6f81681c4499240b8ca2feb701ee85c0",
       "status": "publish",
-      "last_payload_digest": "536bfa1060c3c4684b4c7eec1d5bcaf8a24c36b4a88f1b48344d23cc9e246e4d",
+      "last_payload_digest": "04bf336487bda3e615e2c11429715bbf9fb9a50b352353fdfa07dee250417f3c",
       "link": "https://dataloka.id/berita/17380/peringatan-dini-cuaca-bali-9-desember-2026-malam/",
       "published_at": "2026-12-09T12:10:08",
-      "modified_at": "2026-12-09T17:02:48",
+      "modified_at": "2026-12-09T18:32:25",
       "marker_key": "5940bb27e0cc166cc3e4",
       "region": "Bali",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "b1e075803c1c3df6",
+      "latest_key": "dcf84d7b31a4b80b",
       "entries": [
         {
           "key": "b7759385924144cd",
@@ -123599,6 +123599,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "dcf84d7b31a4b80b",
+          "identifier": "2.49.0.1.360.0.2026.12.09.18.51.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bali",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 01:00 WITA di sebagian wilayah Bali, khususnya di MANGGIS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 03:30 WITA.",
+          "region": "Bali",
+          "issued": "2026-12-10T00:49:00+08:00",
+          "effective": "2026-12-10T01:00:00+08:00",
+          "expires": "2026-12-10T03:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -123684,14 +123700,14 @@
         "media_id": 11587
       }
     ],
-    "5940bb27e0cc166cc3e4": [
+    "b4a98a0e3fdbeb132acc": [
       {
-        "digest": "d72809ac252e907ba3ae152e6e97c40531c44e0b8e7620afde1dfe467e3fc834",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Bali, Malam (9 Desember 2026)",
+        "digest": "ac443ed33518569e2a9e27738bfd66a008ba5a2500ed14501434e72b74d3e35e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Malam (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 9 Desember 2026 malam. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 03.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 9 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.30 WIB."
         },
         "media_id": 11578
       }
@@ -123715,10 +123731,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1064
+    "updated": 1065
   },
-  "last_publication_at": "2026-12-09T18:22:52.353737+00:00",
-  "last_publication_post_id": 17366,
+  "last_publication_at": "2026-12-09T18:32:31.734934+00:00",
+  "last_publication_post_id": 17380,
   "last_publish_cycle_at": "2026-12-09T18:22:52.251066+00:00",
   "last_publish_cycle": {
     "processed": 2,
