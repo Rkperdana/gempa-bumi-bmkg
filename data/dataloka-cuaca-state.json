@@ -43552,7 +43552,25 @@
       "marker_key": "458cec5595eef6f186fd"
     }
   },
-  "pending": {},
+  "pending": {
+    "14ffec270cf8d2fe": {
+      "key": "14ffec270cf8d2fe",
+      "identifier": "2.49.0.1.360.0.2026.12.09.10.34.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 17:48 WIB di sebagian wilayah DI Yogyakarta, khususnya di BANGUNTAPAN, DEPOK, GAMPING, GEDONGTENGEN, JETIS, KALIBAWANG, KASIHAN, NGAGLIK, NGEMPLAK, PAKEM, TEGALREJO, TEMPEL, WIROBRAJAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:00 WIB.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-09T17:41:00+07:00",
+      "effective": "2026-12-09T17:48:00+07:00",
+      "expires": "2026-12-09T20:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-09T18:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -51979,7 +51997,8 @@
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209005_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
   ],
   "last_checked_at": "2026-12-09T11:19:10.771979+00:00",
   "last_served": {
@@ -121466,7 +121485,7 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T12:08:42.330204+00:00",
+  "website_checked_at": "2026-12-09T12:18:42.982334+00:00",
   "website_active_count": 22,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209005_alert.xml",
@@ -121481,13 +121500,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209006_alert.xml"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
   ],
-  "last_collection_attempt_at": "2026-12-09T12:09:07.955055+00:00",
-  "last_collection_at": "2026-12-09T12:09:07.955055+00:00",
+  "last_collection_attempt_at": "2026-12-09T12:19:09.653607+00:00",
+  "last_collection_at": "2026-12-09T12:19:09.653607+00:00",
   "runner_id": "48289957678",
   "active_province_count": 22,
   "status_updates": {
@@ -121529,7 +121545,8 @@
     "a680426fc7f91a8ce4e1": "berakhir",
     "458cec5595eef6f186fd": "berakhir",
     "b4a98a0e3fdbeb132acc": "berakhir",
-    "202439fccfe3c24bfb3b": "berakhir"
+    "202439fccfe3c24bfb3b": "berakhir",
+    "1c6a573d99e4049fcd01": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
