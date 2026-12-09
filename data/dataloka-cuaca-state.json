@@ -44542,27 +44542,25 @@
       "published_at": "2026-12-09T10:30:15",
       "modified_at": "2026-12-09T20:12:18",
       "marker_key": "aca074776a28aba6a69e"
-    }
-  },
-  "pending": {
+    },
     "a2bae703277facd6": {
-      "key": "a2bae703277facd6",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-10T04:40:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Muara Samu. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanjung Harapan, Paser Belengkong, Tanah Grogot, Batu Engau.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-10T04:40:00+08:00",
-      "effective": "2026-12-10T04:45:00+08:00",
+      "fingerprint": "dd69426a448a3877184f63d56a2378750474c4257866600fc4b87b7c01fe10ad",
+      "editorial_version": 5,
+      "province_period_key": "57ba66bf8eea01b0ded1",
       "expires": "2026-12-10T06:15:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 17273,
+      "media_id": 11587,
+      "last_wp_digest": "13c1bf9fa39ceb3cc2fb475829ae057b70a26ba5d90924042cc00bf6be175cf7",
+      "yoast_meta_digest": "13b3524a22a253311a6207a344c2588f3515913d3caaeca5e4a6b072fea2ce65",
+      "status": "publish",
+      "last_payload_digest": "55b1377a91026de8d270282c914c1710420bb17a0fdff2c4835190db6e174432",
+      "link": "https://dataloka.id/berita/17273/peringatan-dini-cuaca-kalimantan-timur-9-desember-2026-malam/",
+      "published_at": "2026-12-09T10:12:49",
+      "modified_at": "2026-12-09T20:52:21",
+      "marker_key": "57ba66bf8eea01b0ded1"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53278,7 +53276,7 @@
     "Sumatera Selatan": "2026-12-09T14:10:15.346650+00:00",
     "Gorontalo": "2026-12-09T12:59:52.508229+00:00",
     "Sulawesi Tenggara": "2026-12-09T18:22:33.259859+00:00",
-    "Kalimantan Timur": "2026-12-09T16:09:32.829095+00:00",
+    "Kalimantan Timur": "2026-12-09T20:52:24.510880+00:00",
     "Sulawesi Barat": "2026-12-09T11:00:25.435929+00:00",
     "Lampung": "2026-12-09T14:19:56.792413+00:00",
     "Sulawesi Selatan": "2026-12-09T18:33:13.927063+00:00",
@@ -121659,18 +121657,18 @@
     "57ba66bf8eea01b0ded1": {
       "post_id": 17273,
       "media_id": 11587,
-      "last_wp_digest": "4865c4c45b3951cacad3ca610e4eb3e1bd8233438814ab0d379ad284194fac06",
-      "yoast_meta_digest": "d44d8cc6bf989537c1c01e4635aad20b4b1ba9e043363742ce73fef960de6a26",
+      "last_wp_digest": "13c1bf9fa39ceb3cc2fb475829ae057b70a26ba5d90924042cc00bf6be175cf7",
+      "yoast_meta_digest": "13b3524a22a253311a6207a344c2588f3515913d3caaeca5e4a6b072fea2ce65",
       "status": "publish",
-      "last_payload_digest": "c968d830687ffa9bf2e62176044bc0f68760cef46203467ed3944f554fd5461e",
+      "last_payload_digest": "55b1377a91026de8d270282c914c1710420bb17a0fdff2c4835190db6e174432",
       "link": "https://dataloka.id/berita/17273/peringatan-dini-cuaca-kalimantan-timur-9-desember-2026-malam/",
       "published_at": "2026-12-09T10:12:49",
-      "modified_at": "2026-12-09T18:02:27",
+      "modified_at": "2026-12-09T20:52:21",
       "marker_key": "57ba66bf8eea01b0ded1",
       "region": "Kalimantan Timur",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "1af498f4b36cf905",
+      "latest_key": "a2bae703277facd6",
       "entries": [
         {
           "key": "abe00dc6df304e20",
@@ -121740,10 +121738,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "a2bae703277facd6",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-10T04:40:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Muara Samu. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanjung Harapan, Paser Belengkong, Tanah Grogot, Batu Engau.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-10T04:40:00+08:00",
+          "effective": "2026-12-10T04:45:00+08:00",
+          "expires": "2026-12-10T06:15:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "b4d78fbdaab83bb032dd": {
       "post_id": 17275,
@@ -123849,14 +123863,14 @@
         "media_id": 11587
       }
     ],
-    "57ba66bf8eea01b0ded1": [
+    "5b7cc51b3f80de0112db": [
       {
-        "digest": "13c1bf9fa39ceb3cc2fb475829ae057b70a26ba5d90924042cc00bf6be175cf7",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (9 Desember 2026)",
+        "digest": "ad082683f8543166ff8294130bcecf6b4cd404b4724a91cff97b7f17b1758dd8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Malam (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.15 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 9 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 03.45 WIB."
         },
         "media_id": 11587
       }
@@ -123875,13 +123889,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1069
+    "updated": 1070
   },
-  "last_publication_at": "2026-12-09T20:41:58.186498+00:00",
-  "last_publication_post_id": 17298,
-  "last_publish_cycle_at": "2026-12-09T20:41:58.074810+00:00",
+  "last_publication_at": "2026-12-09T20:52:24.510858+00:00",
+  "last_publication_post_id": 17273,
+  "last_publish_cycle_at": "2026-12-09T20:52:24.673109+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
