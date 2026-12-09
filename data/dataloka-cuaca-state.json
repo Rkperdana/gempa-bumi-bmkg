@@ -41664,7 +41664,42 @@
       "marker_key": "be098af68fd33b802c1b"
     }
   },
-  "pending": {},
+  "pending": {
+    "12190be495da2a72": {
+      "key": "12190be495da2a72",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-09T12:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukamara: Pantai Lunci. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kotawaringin Lama, Kabupaten Kotawaringin Timur: Pulau Hanaut, Kabupaten Barito Selatan: Gn. Bintang Awai, Kabupaten Barito Utara: Gunung Purei, Lahei, Kabupaten Katingan: Mendawai, Katingan Kuala, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Kabupaten Pulang Pisau: Kahayan Hilir, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Tanah Siang, Laung Tuhup, Sumber Barito, Barito Tuhup Raya, Sungai Babuat, Uut Murung, Kabupaten Barito Timur: Patangkep Tutui, Awang, Dusun Tengah, Raren Batuah, Paku.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-09T12:30:00+07:00",
+      "effective": "2026-12-09T12:40:00+07:00",
+      "expires": "2026-12-09T14:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "d3e53c761581d1bc": {
+      "key": "d3e53c761581d1bc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-09T12:27:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Datar: X Koto, Batipuh, Pariangan, Kabupaten Padang Pariaman: Lubuk Alung, Batang Anai, V Koto Kampung Dalam, Sungai Garingging, Ulakan Tapakih, V Koto Timur, Kabupaten Agam: Iv Koto, Banuhampu, Sungai Pua, Malalak, Kabupaten Pasaman: Tigo Nagari, Simpang Alahan Mati, Kabupaten Kepulauan Mentawai: Siberut Selatan, Siberut Barat Daya. Potensi perluasan wilayah: Kabupaten Tanah Datar: Rambatan, Lima Kaum, Sungai Tarab, Salimpauang, Tanjuang Baru, Kabupaten Padang Pariaman: Nan Sabaris, Iv Koto Aur Malintang, Sintuak Toboh Gadang, Enam Lingkung, Kabupaten Agam: Lubuk Basung, Tanjung Raya, Matur, Ampek Angkek, Baso, Tilatang Kamang, Palupuh, Pelembayan, Ampek Nagari, Candung, Kabupaten Pasaman: Bonjol, Kabupaten Kepulauan Mentawai: Siberut Utara, Siberut Barat, Siberut Tengah, Kota Padang: Koto Tangah, Kota Padang Panjang: Padang Panjang Timur, Padang Panjang Barat, Kota Bukittinggi: Guguak Panjang, Mandiangin K. Selayan, Aur Birugo Tigo Baleh.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-09T12:27:00+07:00",
+      "effective": "2026-12-09T12:37:00+07:00",
+      "expires": "2026-12-09T15:57:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -49704,7 +49739,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
+  ],
   "last_checked_at": "2026-12-09T05:36:43.255215+00:00",
   "last_served": {
     "Bali": "2026-12-09T05:19:57.923741+00:00",
@@ -115803,8 +115840,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T05:36:14.202177+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-09T05:46:15.938846+00:00",
+  "website_active_count": 27,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209001_alert.xml",
@@ -115816,12 +115853,13 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209002_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209002_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31"
   ],
-  "last_collection_attempt_at": "2026-12-09T05:36:43.255215+00:00",
-  "last_collection_at": "2026-12-09T05:36:43.255215+00:00",
+  "last_collection_attempt_at": "2026-12-09T05:46:47.245862+00:00",
+  "last_collection_at": "2026-12-09T05:46:47.245862+00:00",
   "runner_id": "48204689603",
-  "active_province_count": 26,
+  "active_province_count": 27,
   "status_updates": {
     "4ec7ba3814b9daa320c0": "berakhir"
   },
