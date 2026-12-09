@@ -43680,7 +43680,58 @@
       "marker_key": "5980f795209cdaeccb0f"
     }
   },
-  "pending": {},
+  "pending": {
+    "e82b1b2bc73685d2": {
+      "key": "e82b1b2bc73685d2",
+      "identifier": "2.49.0.1.360.0.2026.12.09.12.35.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261209006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:50 WIB di sebagian wilayah Jawa Timur, khususnya di BRINGIN, KALITIDU, KARANGANYAR, KUNIR, MANTINGAN, MODUNG, MULYOREJO, TAMBAKREJO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 21:50 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-09T18:20:00+07:00",
+      "effective": "2026-12-09T18:50:00+07:00",
+      "expires": "2026-12-09T21:50:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "d4b8502f46a37543": {
+      "key": "d4b8502f46a37543",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-09T20:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo Utara: Anggrek. Potensi perluasan wilayah: Kabupaten Gorontalo: Tibawa, Mootilango, Pulubala, Kabupaten Bone Bolango: Bonepantai, Bone, Bone Raya, Suwawa Timur, Bulawa, Pinogu, Kabupaten Gorontalo Utara: Atinggola, Kwandang, Gentuma Raya, Tomolito, Ponelo Kepulauan, Monano, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-09T20:40:00+08:00",
+      "effective": "2026-12-09T20:50:00+08:00",
+      "expires": "2026-12-09T22:50:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "4a7772eaeef7379a": {
+      "key": "4a7772eaeef7379a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-09T19:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Telok Sebong, Kabupaten Natuna: Pulau Laut, Kota Batam: Sekupang, Bulang, Lubuk Baja, Sei Beduk, Galang, Batam Kota, Sagulung, Batu Aji. Potensi perluasan wilayah: Kabupaten Karimun: Moro, Kabupaten Natuna: Bunguran Utara.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-09T19:50:00+07:00",
+      "effective": "2026-12-09T19:55:00+07:00",
+      "expires": "2026-12-09T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52143,10 +52194,15 @@
       "region": "Aceh",
       "expires": "2026-12-09T19:42:00+07:00",
       "reason": "expired"
+    },
+    "6630146dca5f17fc": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T12:49:09.737757+00:00",
+  "last_checked_at": "2026-12-09T12:59:06.167129+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T11:27:49.985152+00:00",
@@ -121792,7 +121848,7 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T12:48:48.412144+00:00",
+  "website_checked_at": "2026-12-09T12:58:43.789283+00:00",
   "website_active_count": 19,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209004_alert.xml",
@@ -121801,10 +121857,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T12:49:09.737757+00:00",
-  "last_collection_at": "2026-12-09T12:49:09.737757+00:00",
+  "last_collection_attempt_at": "2026-12-09T12:59:06.167129+00:00",
+  "last_collection_at": "2026-12-09T12:59:06.167129+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 21,
+  "active_province_count": 22,
   "status_updates": {
     "2dfe0b318bf939270ae8": "berakhir",
     "effd5f992d4991a6a85f": "berakhir",
