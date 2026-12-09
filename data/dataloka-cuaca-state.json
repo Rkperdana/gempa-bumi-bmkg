@@ -42944,7 +42944,25 @@
       "marker_key": "e34fb086439ed69e26b6"
     }
   },
-  "pending": {},
+  "pending": {
+    "7597e4c272b65771": {
+      "key": "7597e4c272b65771",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-09T18:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotabaru: Kelumpang Hulu, Hampang, Pulaulaut Tengah, Kabupaten Banjar: Martapura, Karang Intan, Astambul, Simpang Empat, Pengaron, Sungai Pinang, Aranio, Mataraman, Martapura Barat, Sambung Makmur, Kabupaten Barito Kuala: Tamban, Alalak, Kabupaten Hulu Sungai Selatan: Loksado, Kabupaten Hulu Sungai Tengah: Batang Alai Timur, Kabupaten Tabalong: Haruai, Muara Uya, Upau, Jaro, Kabupaten Tanah Bumbu: Batu Licin, Kusan Hilir, Simpang Empat, Karang Bintang, Mantewe, Kabupaten Balangan: Juai, Halong, Kota Banjarmasin: Banjarmasin Selatan, Banjarmasin Timur, Banjarmasin Barat, Banjarmasin Utara, Banjarmasin Tengah, Kota Banjarbaru: Cempaka, Banjarbaru Utara, Banjarbaru Selatan. Potensi perluasan wilayah: Kabupaten Banjar: Kertak Hanyar, Gambut, Sungai Tabuk, Paramasan, Tatah Makmur, Kabupaten Barito Kuala: Anjir Pasar, Anjir Muara, Mandastana, Rantau Badauh, Belawang, Cerbon, Mekarsari, Jejangkit, Kabupaten Tapin: Binuang, Piani, Hatungun, Kabupaten Hulu Sungai Selatan: Padang Batung, Telaga Langsat, Kabupaten Hulu Sungai Tengah: Haruyan, Batu Benawa, Batang Alai Selatan, Batang Alai Utara, Hantakan, Limpasu, Kabupaten Tabalong: Tanta, Tanjung, Murung Pudak, Bintang Ara, Kabupaten Balangan: Batu Mandi, Paringin, Paringin Selatan, Kota Banjarbaru: Landasan Ulin, Liang Anggang.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-09T18:10:00+08:00",
+      "effective": "2026-12-09T18:20:00+08:00",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -51257,9 +51275,36 @@
       "region": "Jambi",
       "expires": "2026-12-09T17:18:00+07:00",
       "reason": "expired"
+    },
+    "e8a047fa41c54ea1": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-09T17:00:00+07:00",
+      "reason": "expired"
+    },
+    "7eda79364f8ccac8": {
+      "region": "Papua",
+      "expires": "2026-12-09T17:50:00+09:00",
+      "reason": "expired"
+    },
+    "bb011512a137d1ac": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-09T18:00:00+08:00",
+      "reason": "expired"
+    },
+    "7cbc786b4a43358a": {
+      "region": "Bengkulu",
+      "expires": "2026-12-09T15:30:00+07:00",
+      "reason": "expired"
+    },
+    "cc556530c88522ed": {
+      "region": "Maluku",
+      "expires": "2026-12-09T17:20:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+  ],
   "last_checked_at": "2026-12-09T10:19:18.789378+00:00",
   "last_served": {
     "Bali": "2026-12-09T07:10:41.397773+00:00",
@@ -119664,13 +119709,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T10:18:53.917079+00:00",
-  "website_active_count": 22,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T10:19:18.789378+00:00",
-  "last_collection_at": "2026-12-09T10:19:18.789378+00:00",
+  "website_checked_at": "2026-12-09T10:28:55.130185+00:00",
+  "website_active_count": 21,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13"
+  ],
+  "last_collection_attempt_at": "2026-12-09T10:29:18.946301+00:00",
+  "last_collection_at": "2026-12-09T10:29:18.946301+00:00",
   "runner_id": "48242662590",
-  "active_province_count": 22,
+  "active_province_count": 21,
   "status_updates": {
     "476eaeb5803387ab0343": "berakhir",
     "8247d51183fd5fe8dcb3": "berakhir",
