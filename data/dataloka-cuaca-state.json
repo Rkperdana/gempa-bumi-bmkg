@@ -41198,25 +41198,25 @@
       "published_at": "2026-12-09T04:58:16",
       "modified_at": "2026-12-09T04:58:16",
       "marker_key": "de02d9972f54eb0e963c"
+    },
+    "cddb58964b3555d7": {
+      "fingerprint": "c8d16ef49bb408f41e03a2aa93bce4472cf248714c6cb410ed196f0d3f3b4eb2",
+      "editorial_version": 5,
+      "province_period_key": "78ff40f24aac1b7a7f67",
+      "expires": "2026-12-09T15:00:00+09:00",
+      "post_id": 16944,
+      "media_id": 11584,
+      "last_wp_digest": "1194c711fae29d923dd48d3e9fe8407c28b6da1bec0c9fb3883eca672a4406c3",
+      "yoast_meta_digest": "c62a1b68f06ff73a9cd62da4d4bda1c1d86b2a58949bf0009a1d58803d07b550",
+      "status": "publish",
+      "last_payload_digest": "6dc1725d95c2fd04d0b2fed1c87eeecbdc3b6b2b7058b78854ff0be83ad46eb3",
+      "link": "https://dataloka.id/berita/16944/peringatan-dini-cuaca-papua-9-desember-2026-siang/",
+      "published_at": "2026-12-09T04:26:56",
+      "modified_at": "2026-12-09T04:58:37",
+      "marker_key": "78ff40f24aac1b7a7f67"
     }
   },
   "pending": {
-    "cddb58964b3555d7": {
-      "key": "cddb58964b3555d7",
-      "identifier": "2.49.0.1.360.0.2026.12.09.04.91.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 13:30 WIT di sebagian wilayah Papua, khususnya di ANDEY, ARSO, BIAK UTARA, EBUNGFAO, KEMTUK, SENTANI, SENTANI BARAT, SENTANI TIMUR, SKANTO, SUPIORI SELATAN, WAIBU, YAWOSI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 15:00 WIT.",
-      "region": "Papua",
-      "issued": "2026-12-09T13:00:00+09:00",
-      "effective": "2026-12-09T13:30:00+09:00",
-      "expires": "2026-12-09T15:00:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "2d3bfcce7ec11092": {
       "key": "2d3bfcce7ec11092",
       "identifier": "2.49.0.1.360.0.2026.12.09.04.75.003",
@@ -49314,7 +49314,7 @@
     "Sumatera Barat": "2026-12-08T17:24:47.370815+00:00",
     "Jawa Timur": "2026-12-09T04:39:26.636879+00:00",
     "Aceh": "2026-12-08T23:08:23.200916+00:00",
-    "Papua": "2026-12-09T04:38:39.750621+00:00",
+    "Papua": "2026-12-09T04:58:41.426173+00:00",
     "Papua Barat": "2026-12-09T04:38:20.927892+00:00",
     "Riau": "2026-12-09T04:57:34.463365+00:00",
     "Sulawesi Tengah": "2026-12-09T04:28:09.032076+00:00",
@@ -114166,18 +114166,18 @@
     "78ff40f24aac1b7a7f67": {
       "post_id": 16944,
       "media_id": 11584,
-      "last_wp_digest": "9ee550067a9d8c3b2598fb8a361eac37ac0c74093db184cec4d6088dd9e79ac7",
+      "last_wp_digest": "1194c711fae29d923dd48d3e9fe8407c28b6da1bec0c9fb3883eca672a4406c3",
       "yoast_meta_digest": "c62a1b68f06ff73a9cd62da4d4bda1c1d86b2a58949bf0009a1d58803d07b550",
       "status": "publish",
-      "last_payload_digest": "f48ce20fbe327c63e0cf7c9abe51b1f2297f097f150bacaede3b9cd471d39771",
+      "last_payload_digest": "6dc1725d95c2fd04d0b2fed1c87eeecbdc3b6b2b7058b78854ff0be83ad46eb3",
       "link": "https://dataloka.id/berita/16944/peringatan-dini-cuaca-papua-9-desember-2026-siang/",
       "published_at": "2026-12-09T04:26:56",
-      "modified_at": "2026-12-09T04:38:35",
+      "modified_at": "2026-12-09T04:58:37",
       "marker_key": "78ff40f24aac1b7a7f67",
       "region": "Papua",
       "day": "2026-12-09",
       "period": "Siang",
-      "latest_key": "ef524b924cbd4cbd",
+      "latest_key": "cddb58964b3555d7",
       "entries": [
         {
           "key": "abdde7844b256136",
@@ -114189,6 +114189,22 @@
           "region": "Papua",
           "issued": "2026-12-09T12:55:00+09:00",
           "effective": "2026-12-09T13:05:00+09:00",
+          "expires": "2026-12-09T15:00:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "cddb58964b3555d7",
+          "identifier": "2.49.0.1.360.0.2026.12.09.04.91.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 13:30 WIT di sebagian wilayah Papua, khususnya di ANDEY, ARSO, BIAK UTARA, EBUNGFAO, KEMTUK, SENTANI, SENTANI BARAT, SENTANI TIMUR, SKANTO, SUPIORI SELATAN, WAIBU, YAWOSI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 15:00 WIT.",
+          "region": "Papua",
+          "issued": "2026-12-09T13:00:00+09:00",
+          "effective": "2026-12-09T13:30:00+09:00",
           "expires": "2026-12-09T15:00:00+09:00",
           "severity": "Moderate",
           "urgency": "Immediate",
@@ -114553,16 +114569,16 @@
         "media_id": 11587
       }
     ],
-    "78ff40f24aac1b7a7f67": [
+    "eb5333e64387e44d22d9": [
       {
-        "digest": "1194c711fae29d923dd48d3e9fe8407c28b6da1bec0c9fb3883eca672a4406c3",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Siang (9 Desember 2026)",
+        "digest": "43dd93d624694cd0720acf77587f9e6f360a1ed1d8a15b7a526b8bc2198d75a5",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Siang (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 9 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 9 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.28 WITA."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -114586,10 +114602,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 652,
-    "updated": 947
+    "updated": 948
   },
-  "last_publication_at": "2026-12-09T04:58:20.976342+00:00",
-  "last_publication_post_id": 16980,
+  "last_publication_at": "2026-12-09T04:58:41.426153+00:00",
+  "last_publication_post_id": 16944,
   "last_publish_cycle_at": "2026-12-09T04:48:02.252292+00:00",
   "last_publish_cycle": {
     "processed": 2,
