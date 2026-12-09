@@ -44176,7 +44176,58 @@
       "marker_key": "5980f795209cdaeccb0f"
     }
   },
-  "pending": {},
+  "pending": {
+    "e31f99b3161701fb": {
+      "key": "e31f99b3161701fb",
+      "identifier": "2.49.0.1.360.0.2026.12.09.15.31.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 22:05 WIB di sebagian wilayah Jakarta, khususnya di BOJONGMANGU, CARIU, CIBARUSAH, JONGGOL, KLAPANUNGGAL, PEBAYURAN, SUKAMAKMUR, TANJUNGSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 01:05 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-09T21:55:00+07:00",
+      "effective": "2026-12-09T22:05:00+07:00",
+      "expires": "2026-12-10T01:05:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "4194783242d0b95e": {
+      "key": "4194783242d0b95e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-09T23:18:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karangasem: Karangasem. Potensi perluasan wilayah: Kabupaten Jembrana: Negara, Melaya, Jembrana, Kabupaten Badung: Mengwi, Kuta Utara, Kabupaten Klungkung: Dawan, Kabupaten Bangli: Kintamani, Kabupaten Karangasem: Rendang, Sidemen, Manggis, Abang, Bebandem, Selat, Kubu, Kabupaten Buleleng: Tejakula.",
+      "region": "Bali",
+      "issued": "2026-12-09T23:18:00+08:00",
+      "effective": "2026-12-09T23:20:00+08:00",
+      "expires": "2026-12-10T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "84d72607587a8265": {
+      "key": "84d72607587a8265",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-09T23:16:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa Selatan: Sinonsayang. Potensi perluasan wilayah: Kabupaten Bolaang Mongondow: Bolaang, Poigar, Bolaang Timur, Kabupaten Minahasa: Tombariri, Mandolang, Kabupaten Minahasa Selatan: Tenga, Kumelembuai, Amurang Barat, Tatapaan, Motoling Barat, Kabupaten Minahasa Utara: Wori, Likupang Barat, Likupang Timur, Likupang Selatan, Kabupaten Kep. Siau Tagulandang Biaro: Biaro, Kota Manado: Bunaken, Tuminting, Singkil, Wenang, Sario, Malalayang, Bunaken Kepulauan, Kota Bitung: Ranowulu, Aertembaga, Lembeh Utara.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-09T23:16:00+08:00",
+      "effective": "2026-12-09T23:25:00+08:00",
+      "expires": "2026-12-10T02:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52747,7 +52798,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T15:19:05.960107+00:00",
+  "last_checked_at": "2026-12-09T15:28:58.366645+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -122932,13 +122983,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T15:18:46.477321+00:00",
-  "website_active_count": 16,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T15:19:05.960107+00:00",
-  "last_collection_at": "2026-12-09T15:19:05.960107+00:00",
+  "website_checked_at": "2026-12-09T15:28:37.680610+00:00",
+  "website_active_count": 18,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261209006_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-09T15:28:58.366645+00:00",
+  "last_collection_at": "2026-12-09T15:28:58.366645+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 16,
+  "active_province_count": 19,
   "status_updates": {
     "202439fccfe3c24bfb3b": "berakhir",
     "1c6a573d99e4049fcd01": "berakhir",
