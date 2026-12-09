@@ -44994,6 +44994,22 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-10T06:00:00+07:00"
+    },
+    "8ea0d2c6ec3135c2": {
+      "key": "8ea0d2c6ec3135c2",
+      "identifier": "2.49.0.1.360.0.2026.12.09.23.21.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 06:10 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN PESISIR, SELAYAR, TELOK SEBONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 08:06 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-10T06:00:00+07:00",
+      "effective": "2026-12-10T06:10:00+07:00",
+      "expires": "2026-12-10T08:06:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -53708,10 +53724,26 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-10T07:30:00+08:00",
       "reason": "withdrawn"
+    },
+    "a865f21d6a3339f7": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-10T06:30:00+07:00",
+      "reason": "expired"
+    },
+    "bf873fbeb1d39dc0": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-10T07:30:00+08:00",
+      "reason": "expired"
+    },
+    "67a4203762b25a4a": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-10T07:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
   ],
   "last_checked_at": "2026-12-09T22:33:33.525962+00:00",
   "last_served": {
@@ -124980,19 +125012,26 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T23:23:21.620558+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-09T23:33:21.877462+00:00",
+  "website_active_count": 4,
   "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
   ],
-  "last_collection_attempt_at": "2026-12-09T23:23:56.372218+00:00",
-  "last_collection_at": "2026-12-09T23:23:56.372218+00:00",
+  "last_collection_attempt_at": "2026-12-09T23:33:55.723144+00:00",
+  "last_collection_at": "2026-12-09T23:33:55.723144+00:00",
   "runner_id": "48404608219",
-  "active_province_count": 7,
+  "active_province_count": 4,
   "status_updates": {
     "80d37543d88f351525e0": "berakhir",
     "aca074776a28aba6a69e": "berakhir",
-    "fa8b21cae5c879e2f007": "berakhir"
+    "fa8b21cae5c879e2f007": "berakhir",
+    "1c6a573d99e4049fcd01": "berakhir",
+    "eefbfa75576a4a09e3fc": "berakhir",
+    "d3d511cbd5e1aa533002": "berakhir",
+    "0d5c76883fa5d93ca8f5": "berakhir",
+    "049cf3f837311233cec6": "berakhir",
+    "976026f0ee3abbf556ce": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
