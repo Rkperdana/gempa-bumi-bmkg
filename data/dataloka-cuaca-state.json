@@ -44222,26 +44222,25 @@
       "published_at": "2026-12-09T12:50:10",
       "modified_at": "2026-12-09T15:30:08",
       "marker_key": "7e0e5319a714f22b9333"
-    }
-  },
-  "pending": {
+    },
     "a5e47de5304ce125": {
-      "key": "a5e47de5304ce125",
-      "identifier": "2.49.0.1.360.0.2026.12.09.14.62.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 20:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BASARANG, GUNUNG TIMANG, JABIREN, TEWEH TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 23:00 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-09T19:50:00+07:00",
-      "effective": "2026-12-09T20:00:00+07:00",
+      "fingerprint": "8e905aa67ba26f508944be1148562ff76979f73d451240e4a00ed29a963e9336",
+      "editorial_version": 5,
+      "province_period_key": "b4a98a0e3fdbeb132acc",
       "expires": "2026-12-09T23:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 17335,
+      "media_id": 11578,
+      "last_wp_digest": "9190ba1ef5531e5ab069d4a0d6bb79aad2ba25ea64379f001d99518723e85f64",
+      "yoast_meta_digest": "7d2c7feff3815f8c586f8d919889473d05b4eec6b3ed97ff3f78e0db3a138939",
+      "status": "publish",
+      "last_payload_digest": "4a352c6befd92ef77f3728a0a47f2a92bbd450a013c14b6e9adf9f5dc25adea8",
+      "link": "https://dataloka.id/berita/17335/peringatan-dini-cuaca-kalimantan-tengah-9-desember-2026-malam/",
+      "published_at": "2026-12-09T11:14:04",
+      "modified_at": "2026-12-09T15:39:22",
+      "marker_key": "b4a98a0e3fdbeb132acc"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52834,7 +52833,7 @@
     "Sulawesi Tengah": "2026-12-09T12:30:17.691594+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
     "Nusa Tenggara Barat": "2026-12-09T14:30:22.479935+00:00",
-    "Kalimantan Tengah": "2026-12-09T14:00:22.591698+00:00",
+    "Kalimantan Tengah": "2026-12-09T15:39:27.146769+00:00",
     "Sulawesi Utara": "2026-12-09T15:29:53.042440+00:00",
     "Jawa Tengah": "2026-12-09T13:50:24.654810+00:00",
     "Kalimantan Selatan": "2026-12-09T13:19:35.538438+00:00",
@@ -122106,18 +122105,18 @@
     "b4a98a0e3fdbeb132acc": {
       "post_id": 17335,
       "media_id": 11578,
-      "last_wp_digest": "b8de746df021089b0b50442a5663cf017ecd151565f305bdf47b025ddc027f55",
-      "yoast_meta_digest": "e7433f82dad274b5823570e0c4d043b700dafa337383d1a3e58a2eff077f3ea1",
+      "last_wp_digest": "9190ba1ef5531e5ab069d4a0d6bb79aad2ba25ea64379f001d99518723e85f64",
+      "yoast_meta_digest": "7d2c7feff3815f8c586f8d919889473d05b4eec6b3ed97ff3f78e0db3a138939",
       "status": "publish",
-      "last_payload_digest": "32e74935302debb393839b53769eec36bdd4e27b5bb071a83dc1566152fe2f2d",
+      "last_payload_digest": "4a352c6befd92ef77f3728a0a47f2a92bbd450a013c14b6e9adf9f5dc25adea8",
       "link": "https://dataloka.id/berita/17335/peringatan-dini-cuaca-kalimantan-tengah-9-desember-2026-malam/",
       "published_at": "2026-12-09T11:14:04",
-      "modified_at": "2026-12-09T14:00:17",
+      "modified_at": "2026-12-09T15:39:22",
       "marker_key": "b4a98a0e3fdbeb132acc",
       "region": "Kalimantan Tengah",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "426f84d6a6c42365",
+      "latest_key": "a5e47de5304ce125",
       "entries": [
         {
           "key": "282dab50a2cc1769",
@@ -122170,6 +122169,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "a5e47de5304ce125",
+          "identifier": "2.49.0.1.360.0.2026.12.09.14.62.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 20:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BASARANG, GUNUNG TIMANG, JABIREN, TEWEH TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 23:00 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-12-09T19:50:00+07:00",
+          "effective": "2026-12-09T20:00:00+07:00",
+          "expires": "2026-12-09T23:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -123051,14 +123066,14 @@
         "media_id": 11587
       }
     ],
-    "b4a98a0e3fdbeb132acc": [
+    "13ac43da2a7bab787f6a": [
       {
-        "digest": "9190ba1ef5531e5ab069d4a0d6bb79aad2ba25ea64379f001d99518723e85f64",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Malam (9 Desember 2026)",
+        "digest": "b00d374cd242c73856de9daf5107aa9041a5b96e2780b89c89e49d5fa364212d",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Sore (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 9 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 23.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 9 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 9 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.30 WIB."
         },
         "media_id": 11578
       }
@@ -123102,13 +123117,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1049
+    "updated": 1050
   },
-  "last_publication_at": "2026-12-09T15:30:11.815458+00:00",
-  "last_publication_post_id": 17402,
-  "last_publish_cycle_at": "2026-12-09T15:30:12.042982+00:00",
+  "last_publication_at": "2026-12-09T15:39:27.146743+00:00",
+  "last_publication_post_id": 17335,
+  "last_publish_cycle_at": "2026-12-09T15:39:27.373959+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
