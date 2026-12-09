@@ -43838,27 +43838,25 @@
       "published_at": "2026-12-09T11:11:46",
       "modified_at": "2026-12-09T13:39:40",
       "marker_key": "eefbfa75576a4a09e3fc"
-    }
-  },
-  "pending": {
+    },
     "bd395da2519f3d4d": {
-      "key": "bd395da2519f3d4d",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T21:14:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Barat: Muara Pahu, Mook Manaar Bulatn. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Muara Wis, Kabupaten Kutai Barat: Long Iram, Melak, Barong Tongkok, Damai, Linggang Bigung, Nyuatan, Tering, Sekolaq Darat.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-09T21:14:00+08:00",
-      "effective": "2026-12-09T21:30:00+08:00",
+      "fingerprint": "17e130cf827dc7e7da55fb95a8a0f4eec8b89e861d45c7edfa26dc408299abf0",
+      "editorial_version": 5,
+      "province_period_key": "57ba66bf8eea01b0ded1",
       "expires": "2026-12-09T23:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 17273,
+      "media_id": 11587,
+      "last_wp_digest": "a08b275b26374765f4c5d13039a730397fbce2f0ae9e0c28b9b82a8d55665eb5",
+      "yoast_meta_digest": "ecda7d21c9aba0deecae89725e47db55aebbc52e4b6e2bb832b3e24c7f42b46f",
+      "status": "publish",
+      "last_payload_digest": "d70cdea904c1d38e2c711bfbb8d0a681e643d253a631fb0650f8f91a85da52c9",
+      "link": "https://dataloka.id/berita/17273/peringatan-dini-cuaca-kalimantan-timur-9-desember-2026-malam/",
+      "published_at": "2026-12-09T10:12:49",
+      "modified_at": "2026-12-09T13:40:00",
+      "marker_key": "57ba66bf8eea01b0ded1"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52369,7 +52367,7 @@
     "Sumatera Selatan": "2026-12-09T12:10:55.203350+00:00",
     "Gorontalo": "2026-12-09T12:59:52.508229+00:00",
     "Sulawesi Tenggara": "2026-12-09T10:11:00.943539+00:00",
-    "Kalimantan Timur": "2026-12-09T11:30:40.987790+00:00",
+    "Kalimantan Timur": "2026-12-09T13:40:04.844049+00:00",
     "Sulawesi Barat": "2026-12-09T11:00:25.435929+00:00",
     "Lampung": "2026-12-09T11:30:20.771973+00:00",
     "Sulawesi Selatan": "2026-12-09T12:29:58.654972+00:00",
@@ -120669,18 +120667,18 @@
     "57ba66bf8eea01b0ded1": {
       "post_id": 17273,
       "media_id": 11587,
-      "last_wp_digest": "e72a2baaf461dff359387e8300f2c31b7569c59c7e7289e73b17a128285368ea",
-      "yoast_meta_digest": "61d09d3df9ce38cca3427c695834c68bff3dea0353447434da8835ddc953e85b",
+      "last_wp_digest": "a08b275b26374765f4c5d13039a730397fbce2f0ae9e0c28b9b82a8d55665eb5",
+      "yoast_meta_digest": "ecda7d21c9aba0deecae89725e47db55aebbc52e4b6e2bb832b3e24c7f42b46f",
       "status": "publish",
-      "last_payload_digest": "22b43e07101799b7370627d7737f094347b8d92e466c8a04bc71e87cc2b7c99f",
+      "last_payload_digest": "d70cdea904c1d38e2c711bfbb8d0a681e643d253a631fb0650f8f91a85da52c9",
       "link": "https://dataloka.id/berita/17273/peringatan-dini-cuaca-kalimantan-timur-9-desember-2026-malam/",
       "published_at": "2026-12-09T10:12:49",
-      "modified_at": "2026-12-09T11:30:36",
+      "modified_at": "2026-12-09T13:40:00",
       "marker_key": "57ba66bf8eea01b0ded1",
       "region": "Kalimantan Timur",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "fcee6a41aa72c250",
+      "latest_key": "bd395da2519f3d4d",
       "entries": [
         {
           "key": "abe00dc6df304e20",
@@ -120712,6 +120710,23 @@
           "issued": "2026-12-09T19:00:00+08:00",
           "effective": "2026-12-09T19:10:00+08:00",
           "expires": "2026-12-09T20:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "bd395da2519f3d4d",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T21:14:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Barat: Muara Pahu, Mook Manaar Bulatn. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Muara Wis, Kabupaten Kutai Barat: Long Iram, Melak, Barong Tongkok, Damai, Linggang Bigung, Nyuatan, Tering, Sekolaq Darat.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-09T21:14:00+08:00",
+          "effective": "2026-12-09T21:30:00+08:00",
+          "expires": "2026-12-09T23:00:00+08:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -122164,18 +122179,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "57ba66bf8eea01b0ded1": [
-      {
-        "digest": "a08b275b26374765f4c5d13039a730397fbce2f0ae9e0c28b9b82a8d55665eb5",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (9 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.00 WITA."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-09T13:38:48.796378+00:00",
@@ -122196,8 +122199,6 @@
   "runner_id": "48289957678",
   "active_province_count": 23,
   "status_updates": {
-    "a09bf31648e529222b80": "berakhir",
-    "47a6cfa6d2b31ed6de47": "berakhir",
     "b5b12c5be6c3f7eccd08": "berakhir",
     "5569fd90992263b60112": "berakhir",
     "80d37543d88f351525e0": "berakhir",
@@ -122235,13 +122236,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1025
+    "updated": 1026
   },
-  "last_publication_at": "2026-12-09T13:39:43.916277+00:00",
-  "last_publication_post_id": 17329,
-  "last_publish_cycle_at": "2026-12-09T13:29:10.960962+00:00",
+  "last_publication_at": "2026-12-09T13:40:04.844018+00:00",
+  "last_publication_post_id": 17273,
+  "last_publish_cycle_at": "2026-12-09T13:40:05.070241+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
