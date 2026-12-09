@@ -42286,26 +42286,25 @@
       "published_at": "2026-12-09T07:14:05",
       "modified_at": "2026-12-09T07:22:40",
       "marker_key": "e43dd107a58214e8b25c"
-    }
-  },
-  "pending": {
+    },
     "517c407dc33d8246": {
-      "key": "517c407dc33d8246",
-      "identifier": "2.49.0.1.360.0.2026.12.09.07.15.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261209002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jambi",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 14:17 WIB di sebagian wilayah Jambi, khususnya di BERBAK, BETARA, DANAU SIPIN, DANAU TELUK, GERAGAI, KUMPEH, MARO SEBO, MENDAHARA, MENDAHARA ULU, SERAI SERUMPUN, SUMAY, SUNGAI GELAM, TAMAN RAJO, TEBO TENGAH, TELANAIPURA, VII KOTO ILIR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 17:18 WIB.",
-      "region": "Jambi",
-      "issued": "2026-12-09T13:47:00+07:00",
-      "effective": "2026-12-09T14:17:00+07:00",
+      "fingerprint": "be1100287fc65db9bc6f93a6b4fa6e5ef8ca1892291a9cdfa4f3ceb0eed9a1c4",
+      "editorial_version": 5,
+      "province_period_key": "3caf50346ab7ba005336",
       "expires": "2026-12-09T17:18:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 17009,
+      "media_id": 11578,
+      "last_wp_digest": "4bdec0581b87b6de9e271484b9c3d7d271b974eab1dd52dfdc53690b5b49fa42",
+      "yoast_meta_digest": "85c17cd5b494b92e5ebffe1b34d8e8592a8cf6cfc3731984d7ae18339fa9beff",
+      "status": "publish",
+      "last_payload_digest": "7cbb5c52b499ace9cb9ac2323a62817bc1ecc2c816b0151274832239e5a47ae7",
+      "link": "https://dataloka.id/berita/17009/peringatan-dini-cuaca-jambi-9-desember-2026-siang/",
+      "published_at": "2026-12-09T05:18:58",
+      "modified_at": "2026-12-09T07:22:59",
+      "marker_key": "3caf50346ab7ba005336"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -50420,7 +50419,7 @@
     "Jawa Barat": "2026-12-09T06:41:44.715638+00:00",
     "Maluku Utara": "2026-12-09T06:12:11.643332+00:00",
     "Maluku": "2026-12-09T06:13:10.187214+00:00",
-    "Jambi": "2026-12-09T05:19:06.039937+00:00",
+    "Jambi": "2026-12-09T07:23:03.669381+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-09T07:22:44.752465+00:00",
     "Papua Selatan": "2026-12-07T17:23:19.770711+00:00",
@@ -116458,18 +116457,18 @@
     "3caf50346ab7ba005336": {
       "post_id": 17009,
       "media_id": 11578,
-      "last_wp_digest": "83d80a01751525af219c160bcbd517a516fa22b3fb24f6cbe9f22bc8ce1ac128",
-      "yoast_meta_digest": "46f643c2000390c5a496a7f4188ce17fd27c8e9c1f5f91778e40dfc66f1d8059",
+      "last_wp_digest": "4bdec0581b87b6de9e271484b9c3d7d271b974eab1dd52dfdc53690b5b49fa42",
+      "yoast_meta_digest": "85c17cd5b494b92e5ebffe1b34d8e8592a8cf6cfc3731984d7ae18339fa9beff",
       "status": "publish",
-      "last_payload_digest": "a47059b08f18ee591586a507194fd4df89046512cab8e0d35fc19719562b8f31",
+      "last_payload_digest": "7cbb5c52b499ace9cb9ac2323a62817bc1ecc2c816b0151274832239e5a47ae7",
       "link": "https://dataloka.id/berita/17009/peringatan-dini-cuaca-jambi-9-desember-2026-siang/",
       "published_at": "2026-12-09T05:18:58",
-      "modified_at": "2026-12-09T05:18:58",
+      "modified_at": "2026-12-09T07:22:59",
       "marker_key": "3caf50346ab7ba005336",
       "region": "Jambi",
       "day": "2026-12-09",
       "period": "Siang",
-      "latest_key": "f94c9856a6bbc74a",
+      "latest_key": "517c407dc33d8246",
       "entries": [
         {
           "key": "f94c9856a6bbc74a",
@@ -116488,6 +116487,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-09T12:00:00+07:00"
+        },
+        {
+          "key": "517c407dc33d8246",
+          "identifier": "2.49.0.1.360.0.2026.12.09.07.15.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261209002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jambi",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 14:17 WIB di sebagian wilayah Jambi, khususnya di BERBAK, BETARA, DANAU SIPIN, DANAU TELUK, GERAGAI, KUMPEH, MARO SEBO, MENDAHARA, MENDAHARA ULU, SERAI SERUMPUN, SUMAY, SUNGAI GELAM, TAMAN RAJO, TEBO TENGAH, TELANAIPURA, VII KOTO ILIR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 17:18 WIB.",
+          "region": "Jambi",
+          "issued": "2026-12-09T13:47:00+07:00",
+          "effective": "2026-12-09T14:17:00+07:00",
+          "expires": "2026-12-09T17:18:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -117483,16 +117498,16 @@
         "media_id": 11587
       }
     ],
-    "3caf50346ab7ba005336": [
+    "d75d750d71e4a6581515": [
       {
-        "digest": "4bdec0581b87b6de9e271484b9c3d7d271b974eab1dd52dfdc53690b5b49fa42",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jambi, Siang (9 Desember 2026)",
+        "digest": "ad9f6046c7d36d72220a8915070c8fe7865721f2eae7d8227dcc333f36240cc5",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Pegunungan, Siang (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 9 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 9 Desember 2026 siang. Sebanyak 16 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 17.18 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Pegunungan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Pegunungan 9 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Pegunungan 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.35 WIT."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -117516,13 +117531,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 687,
-    "updated": 980
+    "updated": 981
   },
-  "last_publication_at": "2026-12-09T07:22:44.752418+00:00",
-  "last_publication_post_id": 17165,
-  "last_publish_cycle_at": "2026-12-09T07:14:54.769559+00:00",
+  "last_publication_at": "2026-12-09T07:23:03.669352+00:00",
+  "last_publication_post_id": 17009,
+  "last_publish_cycle_at": "2026-12-09T07:23:03.840750+00:00",
   "last_publish_cycle": {
-    "processed": 6,
+    "processed": 9,
     "pending": 0,
     "failures": []
   },
