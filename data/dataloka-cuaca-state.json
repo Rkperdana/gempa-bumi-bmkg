@@ -40432,7 +40432,40 @@
       "marker_key": "b812553e10e0cd3e93b4"
     }
   },
-  "pending": {},
+  "pending": {
+    "20d7fcc838662fc4": {
+      "key": "20d7fcc838662fc4",
+      "identifier": "2.49.0.1.360.0.2026.12.09.00.71.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261208006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 08:02 WITA di sebagian wilayah Sulawesi Utara, khususnya di AERTEMBAGA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 09:30 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-09T07:51:00+08:00",
+      "effective": "2026-12-09T08:02:00+08:00",
+      "expires": "2026-12-09T09:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "76ee9240c4baa74d": {
+      "key": "76ee9240c4baa74d",
+      "identifier": "2.49.0.1.360.0.2026.12.09.00.21.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261208003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 07:00 WIB di sebagian wilayah Kep. Riau, khususnya di KUNDUR BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 08:30 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-09T06:50:00+07:00",
+      "effective": "2026-12-09T07:00:00+07:00",
+      "expires": "2026-12-09T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48413,7 +48446,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-08T23:55:01.406250+00:00",
+  "last_checked_at": "2026-12-09T00:05:00.398769+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -112391,14 +112424,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-08T23:55:00.065521+00:00",
+  "website_checked_at": "2026-12-09T00:04:59.215135+00:00",
   "website_active_count": 0,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-08T23:55:01.406250+00:00",
-  "last_collection_at": "2026-12-08T23:55:01.406250+00:00",
+  "last_collection_attempt_at": "2026-12-09T00:05:00.398769+00:00",
+  "last_collection_at": "2026-12-09T00:05:00.398769+00:00",
   "runner_id": "48155353159",
-  "active_province_count": 3,
-  "status_updates": {},
+  "active_province_count": 4,
+  "status_updates": {
+    "b1e31b23c525922da78e": "berakhir",
+    "da4f1074ded80c3c6e0f": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 628,
