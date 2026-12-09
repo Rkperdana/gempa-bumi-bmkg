@@ -40478,26 +40478,25 @@
       "published_at": "2026-12-08T23:07:35",
       "modified_at": "2026-12-09T00:35:23",
       "marker_key": "da4f1074ded80c3c6e0f"
-    }
-  },
-  "pending": {
+    },
     "021f3484c0a93ce7": {
-      "key": "021f3484c0a93ce7",
-      "identifier": "2.49.0.1.360.0.2026.12.09.00.18.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Lampung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 07:25 WIB di sebagian wilayah Lampung, khususnya di DENTE TELADAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 09:00 WIB.",
-      "region": "Lampung",
-      "issued": "2026-12-09T07:15:00+07:00",
-      "effective": "2026-12-09T07:25:00+07:00",
+      "fingerprint": "2ec1e3ba499b691322b52e31429e54dd48d25df0efac431e8dcbbcf5be5e8bc2",
+      "editorial_version": 5,
+      "province_period_key": "a94df55ea74f84ed11c9",
       "expires": "2026-12-09T09:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16856,
+      "media_id": 11584,
+      "last_wp_digest": "cdcb0734cd0d78e88cf6c7e389488575e48507e2ecfa0a3769ae9f8ce825a9e2",
+      "yoast_meta_digest": "f164bc0c7ed6631875338d5617e2f2a0256fce927a0252b9a150cc1eee6e6b3b",
+      "status": "publish",
+      "last_payload_digest": "b8cecaa5074ec883cfd6c3044eb47fe43110c22c4488d6f99a94003ed3237bcb",
+      "link": "https://dataloka.id/berita/16856/peringatan-dini-cuaca-lampung-9-desember-2026-pagi/",
+      "published_at": "2026-12-08T23:06:48",
+      "modified_at": "2026-12-09T00:45:22",
+      "marker_key": "a94df55ea74f84ed11c9"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48505,7 +48504,7 @@
     "Sulawesi Tenggara": "2026-12-08T14:03:10.056730+00:00",
     "Kalimantan Timur": "2026-12-08T13:04:05.214788+00:00",
     "Sulawesi Barat": "2026-12-08T16:04:53.944714+00:00",
-    "Lampung": "2026-12-08T23:06:54.193804+00:00",
+    "Lampung": "2026-12-09T00:45:26.876336+00:00",
     "Sulawesi Selatan": "2026-12-08T15:32:54.364695+00:00",
     "Jakarta": "2026-12-08T05:16:38.939157+00:00",
     "Banten": "2026-12-08T08:29:50.902080+00:00",
@@ -112336,18 +112335,18 @@
     "a94df55ea74f84ed11c9": {
       "post_id": 16856,
       "media_id": 11584,
-      "last_wp_digest": "a3cf9ca56e0ce219f15459aa5d02eabaf39899471c326d51e9aa6a142d6bf277",
-      "yoast_meta_digest": "2d097ffe3751f2b0cffd98662a3d8bb32a838db4756127d4e589441c17829eca",
+      "last_wp_digest": "cdcb0734cd0d78e88cf6c7e389488575e48507e2ecfa0a3769ae9f8ce825a9e2",
+      "yoast_meta_digest": "f164bc0c7ed6631875338d5617e2f2a0256fce927a0252b9a150cc1eee6e6b3b",
       "status": "publish",
-      "last_payload_digest": "e8e9a69d76783ec756438c21e67100e646430439b21597773b11d97eacf17c79",
+      "last_payload_digest": "b8cecaa5074ec883cfd6c3044eb47fe43110c22c4488d6f99a94003ed3237bcb",
       "link": "https://dataloka.id/berita/16856/peringatan-dini-cuaca-lampung-9-desember-2026-pagi/",
       "published_at": "2026-12-08T23:06:48",
-      "modified_at": "2026-12-08T23:45:24",
+      "modified_at": "2026-12-09T00:45:22",
       "marker_key": "a94df55ea74f84ed11c9",
       "region": "Lampung",
       "day": "2026-12-09",
       "period": "Pagi",
-      "latest_key": "0c94d7bac707f0f1",
+      "latest_key": "021f3484c0a93ce7",
       "entries": [
         {
           "key": "0c94d7bac707f0f1",
@@ -112365,10 +112364,25 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-09T06:00:00+07:00"
+        },
+        {
+          "key": "021f3484c0a93ce7",
+          "identifier": "2.49.0.1.360.0.2026.12.09.00.18.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Lampung",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 07:25 WIB di sebagian wilayah Lampung, khususnya di DENTE TELADAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 09:00 WIB.",
+          "region": "Lampung",
+          "issued": "2026-12-09T07:15:00+07:00",
+          "effective": "2026-12-09T07:25:00+07:00",
+          "expires": "2026-12-09T09:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "da4f1074ded80c3c6e0f": {
       "post_id": 16858,
@@ -112541,18 +112555,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "a94df55ea74f84ed11c9": [
-      {
-        "digest": "cdcb0734cd0d78e88cf6c7e389488575e48507e2ecfa0a3769ae9f8ce825a9e2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Lampung, Pagi (9 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 9 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 9 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WIB."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-09T00:45:00.075308+00:00",
@@ -112566,11 +112568,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 630,
-    "updated": 924
+    "updated": 925
   },
-  "last_publication_at": "2026-12-09T00:35:30.080107+00:00",
-  "last_publication_post_id": 16858,
-  "last_publish_cycle_at": "2026-12-09T00:35:30.268784+00:00",
+  "last_publication_at": "2026-12-09T00:45:26.876303+00:00",
+  "last_publication_post_id": 16856,
+  "last_publish_cycle_at": "2026-12-09T00:45:27.120389+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
