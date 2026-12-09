@@ -43008,7 +43008,42 @@
       "marker_key": "a09bf31648e529222b80"
     }
   },
-  "pending": {},
+  "pending": {
+    "61bb69cb623a09f8": {
+      "key": "61bb69cb623a09f8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-09T17:41:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Kalibawang, Kabupaten Bantul: Banguntapan, Kasihan, Kabupaten Sleman: Gamping, Depok, Ngemplak, Ngaglik, Tempel, Pakem, Kota Yogyakarta: Tegalrejo, Jetis, Gedongtengen, Wirobrajan. Potensi perluasan wilayah: Kabupaten Kulon Progo: Girimulyo, Nanggulan, Samigaluh, Kabupaten Bantul: Pajangan, Bantul, Jetis, Pleret, Piyungan, Sewon, Sedayu, Kabupaten Sleman: Godean, Moyudan, Minggir, Seyegan, Mlati, Berbah, Prambanan, Kalasan, Sleman, Turi, Cangkringan, Kota Yogyakarta: Gondokusuman, Danurejan, Ngampilan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-09T17:41:00+07:00",
+      "effective": "2026-12-09T17:48:00+07:00",
+      "expires": "2026-12-09T20:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ba0d920b79ab6cfa": {
+      "key": "ba0d920b79ab6cfa",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-09T17:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Timur, Kota Tanjungpinang: Tanjung Pinang Barat, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Karimun: Karimun, Meral, Tebing, Buru, Meral Barat, Kota Batam: Belakang Padang, Galang, Kota Tanjungpinang: Tanjung Pinang Timur.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-09T17:25:00+07:00",
+      "effective": "2026-12-09T17:35:00+07:00",
+      "expires": "2026-12-09T19:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -51371,13 +51406,20 @@
       "region": "Lampung",
       "expires": "2026-12-09T16:30:00+07:00",
       "reason": "expired"
+    },
+    "acf30eb117579824": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-09T17:40:00+07:00",
+      "reason": "expired"
+    },
+    "996c253175dd811a": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-09T16:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82"
-  ],
-  "last_checked_at": "2026-12-09T10:19:18.789378+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-09T10:49:18.578394+00:00",
   "last_served": {
     "Bali": "2026-12-09T07:10:41.397773+00:00",
     "Sumatera Utara": "2026-12-09T10:17:17.116078+00:00",
@@ -119879,16 +119921,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T10:38:53.602274+00:00",
+  "website_checked_at": "2026-12-09T10:48:55.112452+00:00",
   "website_active_count": 21,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
-  ],
-  "last_collection_attempt_at": "2026-12-09T10:39:17.525998+00:00",
-  "last_collection_at": "2026-12-09T10:39:17.525998+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-09T10:49:18.578394+00:00",
+  "last_collection_at": "2026-12-09T10:49:18.578394+00:00",
   "runner_id": "48242662590",
-  "active_province_count": 20,
+  "active_province_count": 21,
   "status_updates": {
     "d7f101a453336f0377fa": "berakhir",
     "33b5d40c85433d3b295a": "berakhir",
@@ -119918,7 +119957,8 @@
     "3caf50346ab7ba005336": "berakhir",
     "c142cf8ebb083ac7d543": "berakhir",
     "1ba11a1d5fad9580721a": "berakhir",
-    "a09bf31648e529222b80": "berakhir"
+    "a09bf31648e529222b80": "berakhir",
+    "47a6cfa6d2b31ed6de47": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
