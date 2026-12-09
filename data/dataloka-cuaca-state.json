@@ -44368,7 +44368,41 @@
       "marker_key": "eefbfa75576a4a09e3fc"
     }
   },
-  "pending": {},
+  "pending": {
+    "b6738132464a70a9": {
+      "key": "b6738132464a70a9",
+      "identifier": "2.49.0.1.360.0.2026.12.09.15.51.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Bali",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 23:20 WITA di sebagian wilayah Bali, khususnya di KARANGASEM. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 01:30 WITA.",
+      "region": "Bali",
+      "issued": "2026-12-09T23:18:00+08:00",
+      "effective": "2026-12-09T23:20:00+08:00",
+      "expires": "2026-12-10T01:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9c6f76212b2d999a": {
+      "key": "9c6f76212b2d999a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-09T23:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kediri: Purwoasri, Kabupaten Jombang: Sumobito, Kabupaten Tuban: Jenu, Rengel, Semanding, Kabupaten Sampang: Camplong. Potensi perluasan wilayah: Kabupaten Trenggalek: Pule, Dongko, Tugu, Karangan, Kampak, Watulimo, Bendungan, Gandusari, Trenggalek, Pogalan, Durenan, Suruh, Kabupaten Tulungagung: Kauman, Pagerwojo, Sendang, Karangrejo, Gondang, Besuki, Bandung, Kabupaten Blitar: Wates, Kabupaten Kediri: Mojo, Papar, Plemahan, Kandangan, Kunjang, Badas, Kabupaten Malang: Donomulyo, Pagak, Bantur, Sumbermanjing Wetan, Dampit, Turen, Kalipare, Gedangan, Tirtoyudo, Pagelaran, Kabupaten Banyuwangi: Purwoharjo, Tegaldlimo, Muncar, Cluring, Srono, Singojuruh, Rogojampi, Kabat, Glagah, Banyuwangi, Giri, Songgon, Sempu, Kalipuro, Licin, Kabupaten Situbondo: Banyuputih, Kabupaten Mojokerto: Trowulan, Sooko, Gedeg, Kemlagi, Kabupaten Jombang: Perak, Gudo, Ngoro, Bareng, Mojoagung, Mojowarno, Diwek, Jombang, Peterongan, Kesamben, Tembelang, Ploso, Plandaan, Kabuh, Kudu, Bandarkedungmulyo, Jogoroto, Megaluh, Ngusikan, Kabupaten Nganjuk: Ngronggot, Kertosono, Patianrowo, Baron, Tanjunganom, Gondang, Ngluyu, Lengkong, Jatikalen, Kabupaten Bojonegoro: Sugihwaras, Kedungadem, Kepohbaru, Baureno, Kanor, Sumberejo, Balen, Kapas, Bojonegoro, Temayang, Sukosewu, Kabupaten Tuban: Kenduruan, Jatirogo, Bangilan, Bancar, Tambakboyo, Singgahan, Kerek, Parengan, Montong, Soko, Merakurak, Tuban, Plumpang, Palang, Widang, Grabagan, Kabupaten Lamongan: Sukorame, Bluluk, Modo, Ngimbang, Babat, Brondong, Laren, Sambeng, Paciran, Solokuro, Kabupaten Gresik: Panceng, Ujungpangkah, Kabupaten Sampang: Torjun, Sampang, Omben, Kedungdung, Pangarengan, Karangpenang, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Pamekasan, Proppo, Palenggaan, Pegantenan, Larangan, Kadur, Kabupaten Sumenep: Guluk-Guluk, Ganding, Pragaan, Kota Mojokerto: Prajurit Kulon.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-09T23:10:00+07:00",
+      "effective": "2026-12-09T23:40:00+07:00",
+      "expires": "2026-12-10T03:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52976,9 +53010,21 @@
       "region": "Lampung",
       "expires": "2026-12-09T23:30:00+07:00",
       "reason": "expired"
+    },
+    "bb216da04dae274a": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-09T23:06:00+07:00",
+      "reason": "expired"
+    },
+    "14c4392e5114dc5d": {
+      "region": "Lampung",
+      "expires": "2026-12-09T23:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
+  ],
   "last_checked_at": "2026-12-09T16:42:18.196480+00:00",
   "last_served": {
     "Bali": "2026-12-09T15:29:26.832743+00:00",
@@ -123374,14 +123420,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T16:42:01.046244+00:00",
+  "website_checked_at": "2026-12-09T16:51:59.695684+00:00",
   "website_active_count": 15,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209008_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209008_alert.xml",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
   ],
-  "last_collection_attempt_at": "2026-12-09T16:42:18.196480+00:00",
-  "last_collection_at": "2026-12-09T16:42:18.196480+00:00",
+  "last_collection_attempt_at": "2026-12-09T16:52:18.346750+00:00",
+  "last_collection_at": "2026-12-09T16:52:18.346750+00:00",
   "runner_id": "48345796890",
   "active_province_count": 16,
   "status_updates": {
