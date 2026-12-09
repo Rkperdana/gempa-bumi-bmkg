@@ -44784,7 +44784,40 @@
       "marker_key": "fd30a14d17e370fe2feb"
     }
   },
-  "pending": {},
+  "pending": {
+    "92afecc5e39b1a18": {
+      "key": "92afecc5e39b1a18",
+      "identifier": "2.49.0.1.360.0.2026.12.09.22.62.010",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209010_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 04:30 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAHAYAN KUALA, KAPUAS HILIR, KAPUAS HULU, KAPUAS MURUNG, KAPUAS TENGAH, KAPUAS TIMUR, KARAU KUALA, KURUN, MANDAU TALAWANG, MANTANGAI, PANDIH BATU, PASAK TALAWANG, PERMATA INTAN, PULAU PETAK, SEBANGAU KUALA, TEWAH, TIMPAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 07:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T04:25:00+07:00",
+      "effective": "2026-12-10T04:30:00+07:00",
+      "expires": "2026-12-10T07:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "e0c71e17c7cfa6c4": {
+      "key": "e0c71e17c7cfa6c4",
+      "identifier": "2.49.0.1.360.0.2026.12.09.22.33.010",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209010_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 04:30 WIB di sebagian wilayah Jawa Tengah, khususnya di BANDAR, BATUR, BLADO, PETUNGKRIYONO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 06:30 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-10T04:20:00+07:00",
+      "effective": "2026-12-10T04:30:00+07:00",
+      "expires": "2026-12-10T06:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53484,7 +53517,10 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
   "last_checked_at": "2026-12-09T22:33:33.525962+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
@@ -124473,11 +124509,14 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T22:33:25.374461+00:00",
+  "website_checked_at": "2026-12-09T22:43:25.259249+00:00",
   "website_active_count": 7,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T22:33:33.525962+00:00",
-  "last_collection_at": "2026-12-09T22:33:33.525962+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+  ],
+  "last_collection_attempt_at": "2026-12-09T22:44:05.739015+00:00",
+  "last_collection_at": "2026-12-09T22:44:05.739015+00:00",
   "runner_id": "48404608219",
   "active_province_count": 7,
   "status_updates": {},
