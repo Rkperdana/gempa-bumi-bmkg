@@ -44576,7 +44576,41 @@
       "marker_key": "80d37543d88f351525e0"
     }
   },
-  "pending": {},
+  "pending": {
+    "81063a8f5b231018": {
+      "key": "81063a8f5b231018",
+      "identifier": "2.49.0.1.360.0.2026.12.09.21.73.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 02:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAJENG, BAJENG BARAT, BAROMBONG, BIRINGKANAYA, BONTOA, BONTOALA, BONTONOMPO, BONTONOMPO SELATAN, GALESONG, GALESONG SELATAN, GALESONG UTARA, LAU, MAKASAR, MAMAJANG, MANDAI, MANGKUTANA, MAPPAKASUNGGU, MARISO, MAROS BARU, MARUSU, PALANGGA, PANGKAJENE, POLOMBANGKENG UTARA, SANROBONE, TALLO, TAMALANREA, TAMALATE, TURIKALE, UJUNG PANDANG, UJUNG TANAH, WAJO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 05:30 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-10T02:10:00+08:00",
+      "effective": "2026-12-10T02:30:00+08:00",
+      "expires": "2026-12-10T05:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "77d128e7ab1a884e": {
+      "key": "77d128e7ab1a884e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-10T05:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Tengah, Bunyu, Kabupaten Nunukan: Sembakung, Sembakung Atulai, Kabupaten Tana Tidung: Sesayap Hilir, Betayau. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Utara, Tanjung Selor, Sekatak, Kota Tarakan: Tarakan Tengah, Tarakan Utara.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-10T05:00:00+08:00",
+      "effective": "2026-12-10T05:05:00+08:00",
+      "expires": "2026-12-10T07:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53272,7 +53306,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T21:03:27.105153+00:00",
+  "last_checked_at": "2026-12-09T21:13:27.423225+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123903,13 +123937,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T21:03:19.878135+00:00",
+  "website_checked_at": "2026-12-09T21:13:21.083330+00:00",
   "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T21:03:27.105153+00:00",
-  "last_collection_at": "2026-12-09T21:03:27.105153+00:00",
+  "last_collection_attempt_at": "2026-12-09T21:13:27.423225+00:00",
+  "last_collection_at": "2026-12-09T21:13:27.423225+00:00",
   "runner_id": "48404608219",
-  "active_province_count": 5,
+  "active_province_count": 6,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
