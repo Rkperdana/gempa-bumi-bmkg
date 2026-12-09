@@ -50402,9 +50402,29 @@
       "region": "Papua Barat",
       "expires": "2026-12-09T16:35:00+09:00",
       "reason": "expired"
+    },
+    "c44bee41e4bc82cc": {
+      "region": "Jakarta",
+      "expires": "2026-12-09T14:45:00+07:00",
+      "reason": "expired"
+    },
+    "9d7da3eb36cc7525": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-09T14:40:00+07:00",
+      "reason": "expired"
+    },
+    "9cf8d7ed8c8f20a6": {
+      "region": "Bali",
+      "expires": "2026-12-09T15:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209001_alert.xml"
+  ],
   "last_checked_at": "2026-12-09T07:39:21.226602+00:00",
   "last_served": {
     "Bali": "2026-12-09T07:10:41.397773+00:00",
@@ -117524,13 +117544,20 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T07:38:57.677475+00:00",
-  "website_active_count": 21,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T07:39:21.226602+00:00",
-  "last_collection_at": "2026-12-09T07:39:21.226602+00:00",
+  "website_checked_at": "2026-12-09T07:49:01.152538+00:00",
+  "website_active_count": 19,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209001_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-09T07:49:23.684990+00:00",
+  "last_collection_at": "2026-12-09T07:49:23.684990+00:00",
   "runner_id": "48242662590",
-  "active_province_count": 25,
+  "active_province_count": 22,
   "status_updates": {
     "04b30746aad6d65bb430": "berakhir",
     "d2eb9a3f578ca9b9d897": "berakhir",
@@ -117542,7 +117569,10 @@
     "87c2417f1009824abd36": "berakhir",
     "e03f5f3957fe3e26cc0c": "berakhir",
     "2716214cfef8ab9a7b40": "berakhir",
-    "13d7c30d3c6777ca4cac": "berakhir"
+    "13d7c30d3c6777ca4cac": "berakhir",
+    "8ebffe490de5d92472fd": "berakhir",
+    "294a9dc2beb440c406e8": "berakhir",
+    "8fd5ac1ed6951d572a6f": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
