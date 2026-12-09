@@ -43616,7 +43616,42 @@
       "marker_key": "162b0d54fecd1cbb55c6"
     }
   },
-  "pending": {},
+  "pending": {
+    "1d90a151effc1c49": {
+      "key": "1d90a151effc1c49",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-09T20:27:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Narmada, Gunungsari, Lingsar, Kabupaten Lombok Tengah: Kopang, Batukliang Utara, Kabupaten Lombok Timur: Terara, Sikur, Montong Gading, Pringgasela, Suwela, Kabupaten Sumbawa: Lunyuk, Moyo Hilir, Moyo Hulu, Lape, Empang, Labuhan Badas, Unter Iwes, Lopok, Kabupaten Dompu: Pekat, Kabupaten Bima: Sanggar, Tambora, Soromandi, Kabupaten Lombok Utara: Tanjung, Pemenang, Kota Bima: Rasanae Barat, Asakota. Potensi perluasan wilayah: Kabupaten Lombok Barat: Batu Layar, Kabupaten Lombok Tengah: Praya, Jonggat, Batukliang, Janapria, Pringgarata, Praya Tengah, Kabupaten Lombok Timur: Sakra, Masbagik, Sukamulia, Selong, Pringgabaya, Aikmel, Sambelia, Suralaga, Wanasaba, Sembalun, Kabupaten Sumbawa: Batu Lanteh, Sumbawa, Rhee, Moyo Utara, Tarano, Kabupaten Dompu: Dompu, Kempo, Kilo, Woja, Manggalewa, Kabupaten Bima: Bolo, Donggo, Ambalawi, Palibelo, Kabupaten Sumbawa Barat: Jereweh, Sekongkang, Maluk, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan, Kota Bima: Rasanae Timur, Raba, Mpunda.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-09T20:27:00+08:00",
+      "effective": "2026-12-09T20:30:00+08:00",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "dd92900a04badfc1": {
+      "key": "dd92900a04badfc1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-09T19:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kapuas: Kapuas Kuala, Basarang. Potensi perluasan wilayah: Kabupaten Kapuas: Selat, Kapuas Hilir, Kapuas Timur, Kapuas Barat, Mantangai, Timpah, Tamban Catur, Bataguh, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Gn. Bintang Awai, Kabupaten Barito Utara: Gunung Purei, Lahei, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Kuala, Kahayan Hilir, Maliku, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Tanah Siang, Laung Tuhup, Barito Tuhup Raya, Seribu Riam, Uut Murung, Kabupaten Barito Timur: Dusun Timur, Banua Lima, Patangkep Tutui, Awang, Dusun Tengah, Paju Epat, Raren Batuah, Paku, Karusen Janang.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-09T19:20:00+07:00",
+      "effective": "2026-12-09T19:30:00+07:00",
+      "expires": "2026-12-09T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52039,10 +52074,26 @@
       "region": "Sulawesi Barat",
       "expires": "2026-12-09T19:45:00+08:00",
       "reason": "expired"
+    },
+    "c96e1eac0df75408": {
+      "region": "Bengkulu",
+      "expires": "2026-12-09T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "2a98bacc94c2f14e": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "reason": "expired"
+    },
+    "eece21d6e2a12b23": {
+      "region": "Banten",
+      "expires": "2026-12-09T19:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209005_alert.xml"
   ],
   "last_checked_at": "2026-12-09T11:19:10.771979+00:00",
   "last_served": {
@@ -121600,8 +121651,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T12:28:47.096887+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-09T12:38:41.888165+00:00",
+  "website_active_count": 21,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209005_alert.xml",
@@ -121618,10 +121669,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261209004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T12:29:15.049638+00:00",
-  "last_collection_at": "2026-12-09T12:29:15.049638+00:00",
+  "last_collection_attempt_at": "2026-12-09T12:39:06.371899+00:00",
+  "last_collection_at": "2026-12-09T12:39:06.371899+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 24,
+  "active_province_count": 21,
   "status_updates": {
     "111a86aa534add6abd54": "berakhir",
     "b98e3236066d75b017fd": "berakhir",
@@ -121658,7 +121709,12 @@
     "458cec5595eef6f186fd": "berakhir",
     "b4a98a0e3fdbeb132acc": "berakhir",
     "202439fccfe3c24bfb3b": "berakhir",
-    "1c6a573d99e4049fcd01": "berakhir"
+    "1c6a573d99e4049fcd01": "berakhir",
+    "13ac43da2a7bab787f6a": "berakhir",
+    "57ba66bf8eea01b0ded1": "berakhir",
+    "aca074776a28aba6a69e": "berakhir",
+    "5195a6284a5a751c20c9": "berakhir",
+    "550a41cb5946161530ac": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
