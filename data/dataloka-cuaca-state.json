@@ -44110,27 +44110,25 @@
       "published_at": "2026-12-09T11:27:43",
       "modified_at": "2026-12-09T14:30:38",
       "marker_key": "bea02ac1b5efc6dfca6c"
-    }
-  },
-  "pending": {
+    },
     "1c1e3e1ead4097f7": {
-      "key": "1c1e3e1ead4097f7",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-09T21:40:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Natuna: Pulau Laut. Potensi perluasan wilayah: Kabupaten Karimun: Durai.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-09T21:40:00+07:00",
-      "effective": "2026-12-09T21:50:00+07:00",
+      "fingerprint": "3f0ef64f595e00b3aabd9c6c386a82d69a64487459fd14dade9ef8fb44bdc7d4",
+      "editorial_version": 5,
+      "province_period_key": "202439fccfe3c24bfb3b",
       "expires": "2026-12-09T23:06:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 17337,
+      "media_id": 11587,
+      "last_wp_digest": "304fd00e3e289a93708e0e1f5fb903e985607a9fadee249d49198d73b952f533",
+      "yoast_meta_digest": "cd10b0c4f2fa459d1b0e37a3e670dddb8875a085b6921bb8b7c42188d09117d4",
+      "status": "publish",
+      "last_payload_digest": "5447f4cd9f9450cfcf30dd072bd18286984c445b6c7803d6972f08cc991a81f5",
+      "link": "https://dataloka.id/berita/17337/peringatan-dini-cuaca-kepulauan-riau-9-desember-2026-malam/",
+      "published_at": "2026-12-09T11:15:00",
+      "modified_at": "2026-12-09T14:59:26",
+      "marker_key": "202439fccfe3c24bfb3b"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52692,7 +52690,7 @@
     "Papua Pegunungan": "2026-12-09T10:01:04.905729+00:00",
     "Jabodetabek": "2026-12-09T11:40:23.495922+00:00",
     "Kepulauan Bangka Belitung": "2026-12-09T06:17:38.197712+00:00",
-    "Kepulauan Riau": "2026-12-09T12:59:32.942394+00:00",
+    "Kepulauan Riau": "2026-12-09T14:59:30.253865+00:00",
     "Papua Barat Daya": "2026-12-07T03:06:28.942064+00:00"
   },
   "province_days": {
@@ -121975,18 +121973,18 @@
     "202439fccfe3c24bfb3b": {
       "post_id": 17337,
       "media_id": 11587,
-      "last_wp_digest": "0e6ea69b8a7928aa936c2e026aeb3ab1c5a49a271259dd8b61cd5f7b0157e15a",
-      "yoast_meta_digest": "05daad59843c6fb2472d4dc566cff42ab5b86300f1f237ffc3aa18e0435fe0d7",
+      "last_wp_digest": "304fd00e3e289a93708e0e1f5fb903e985607a9fadee249d49198d73b952f533",
+      "yoast_meta_digest": "cd10b0c4f2fa459d1b0e37a3e670dddb8875a085b6921bb8b7c42188d09117d4",
       "status": "publish",
-      "last_payload_digest": "185687c7d3a07a440280212e5efe3b552b1f6336d65e38c3743ea74c2515dfcb",
+      "last_payload_digest": "5447f4cd9f9450cfcf30dd072bd18286984c445b6c7803d6972f08cc991a81f5",
       "link": "https://dataloka.id/berita/17337/peringatan-dini-cuaca-kepulauan-riau-9-desember-2026-malam/",
       "published_at": "2026-12-09T11:15:00",
-      "modified_at": "2026-12-09T12:59:29",
+      "modified_at": "2026-12-09T14:59:26",
       "marker_key": "202439fccfe3c24bfb3b",
       "region": "Kepulauan Riau",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "4a7772eaeef7379a",
+      "latest_key": "1c1e3e1ead4097f7",
       "entries": [
         {
           "key": "3884333b687211bd",
@@ -122035,6 +122033,23 @@
           "issued": "2026-12-09T19:50:00+07:00",
           "effective": "2026-12-09T19:55:00+07:00",
           "expires": "2026-12-09T21:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "1c1e3e1ead4097f7",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-09T21:40:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Natuna: Pulau Laut. Potensi perluasan wilayah: Kabupaten Karimun: Durai.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-09T21:40:00+07:00",
+          "effective": "2026-12-09T21:50:00+07:00",
+          "expires": "2026-12-09T23:06:00+07:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -122765,16 +122780,16 @@
         "media_id": 11587
       }
     ],
-    "202439fccfe3c24bfb3b": [
+    "a78153710e2d29d986d4": [
       {
-        "digest": "304fd00e3e289a93708e0e1f5fb903e985607a9fadee249d49198d73b952f533",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Malam (9 Desember 2026)",
+        "digest": "ce753124c9a351fc128533bd320cefc7b97bd4ce937e49a51bd5a1e79e1bf185",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Sore (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.06 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 9 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 9 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   },
@@ -122790,7 +122805,6 @@
   "runner_id": "48289957678",
   "active_province_count": 19,
   "status_updates": {
-    "162b0d54fecd1cbb55c6": "berakhir",
     "a78153710e2d29d986d4": "berakhir",
     "9039dffa1151968a5dad": "berakhir",
     "a680426fc7f91a8ce4e1": "berakhir",
@@ -122822,13 +122836,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1042
+    "updated": 1043
   },
-  "last_publication_at": "2026-12-09T14:49:11.035585+00:00",
-  "last_publication_post_id": 17353,
-  "last_publish_cycle_at": "2026-12-09T14:49:10.876442+00:00",
+  "last_publication_at": "2026-12-09T14:59:30.253831+00:00",
+  "last_publication_post_id": 17337,
+  "last_publish_cycle_at": "2026-12-09T14:59:30.484880+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
