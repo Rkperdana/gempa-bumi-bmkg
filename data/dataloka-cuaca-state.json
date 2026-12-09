@@ -42480,7 +42480,25 @@
       "marker_key": "c142cf8ebb083ac7d543"
     }
   },
-  "pending": {},
+  "pending": {
+    "03a0fef6522a162e": {
+      "key": "03a0fef6522a162e",
+      "identifier": "2.49.0.1.360.0.2026.12.09.07.12.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 14:40 WIB di sebagian wilayah Sumatera Utara, khususnya di ADIAN KOTING, AIR BATU, AIR JOMAN, ALASA, ALASA TALUMUZOI, AMANDRAYA, ANGKOLA BARAT, ANGKOLA SANGKUNUR, ANGKOLA SELATAN, ANGKOLA TIMUR, ARAMO, BAHOROK, BANDAR HULUAN, BATANG ANGKOLA, BATANG TORU, BINJAI, BINJAI UTARA, BOSAR MALIGAS, BOTOMUZOI, BUNTU PANE, DOLOK BATU NANGGAR, DOLOK MERAWAN, DOLOK SANGGUL, DOLOK SILAU, FANAYAMA, GUNUNG SITEMBER, GUNUNGSITOLI IDANOI, HAMPARAN PERAK, HARIAN, HILIMEGAI, HILISERANGKAI, JUHAR, KABANJAHE, KAMPUNG RAKYAT, KERAJAAN, KOLANG, KOTA KISARAN BARAT, KOTA KISARAN TIMUR, KUALA, KUTALIMBARU, LABUHAN DELI, LAHUSA, LAUBALENG, LOLOFITU MOI, MA'U, MANDREHE, MANDREHE UTARA, MANIAMOLO, MAZINO, MAZO, MEDAN AREA, MEDAN BARAT, MEDAN DELI, MEDAN DENAI, MEDAN HELVETIA, MEDAN MARELAN, MEDAN TIMUR, MUARA BATANG GADIS, MUARA BATANG TORU, MUNTE, NAMOHALU ESIWA, ONAN GANJANG, ONOLALU, PADANGSIDIMPUAN ANGKOLA JULU, PADANGSIDIMPUAN BATUNADUA, PADANGSIDIMPUAN HUTAIMBARU, PADANGSIDIMPUAN SELATAN, PADANGSIDIMPUAN TENGGARA, PADANGSIDIMPUAN UTARA, PAGARAN, PAHAE JAE, PAHAE JULU, PALIPI, PANGARIBUAN, PANGKATAN, PARBULUAN, PARLILITAN, PARMONANGAN, PASARIBU TOBING, PERGETTENG GETTENG SENGKUT, POLLUNG, PULAU RAKYAT, PULO BANDRING, PURBA TUA, RAWANG PANCA ARGA, SALAK, SAYUR MATINGGI, SEI BINGEI, SEI DADAP, SETIA JANJI, SIATAS BARITA, SIBABANGUN, SIBOLANGIT, SIBORONG-BORONG, SIEMPAT NEMPU HULU, SIEMPAT RUBE, SIJAMAPOLANG, SILOU KAHEAN, SIMANGUMBAN, SIMPANG EMPAT, SIPAHUTAR, SIPOHOLON, SITAHUIS, SITELU TALI URANG JEHE, SITELU TALI URANG JULU, SITOLU ORI, SOGAE'ADU, SOMAMBAWA, SORKAM, SORKAM BARAT, SOSOR GADONG, SUKA BANGUN, SUMBUL, SUNGGAL, SUSUA, TANAH PINEM, TAPIAN NAULI, TARABINTANG, TARUTUNG, TINADA, TUGALA OYO, UJUNG PADANG, ULU MORO'O, ULUNOYO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 17:40 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-09T14:10:00+07:00",
+      "effective": "2026-12-09T14:40:00+07:00",
+      "expires": "2026-12-09T17:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-09T15:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -50648,6 +50666,26 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-09T17:00:00+08:00",
       "reason": "expired"
+    },
+    "5dcf7abd0a56449b": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-09T16:30:00+08:00",
+      "reason": "expired"
+    },
+    "814c44d2e8bd3bae": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-09T17:00:00+08:00",
+      "reason": "expired"
+    },
+    "23df51d9875786b4": {
+      "region": "Bengkulu",
+      "expires": "2026-12-09T15:30:00+07:00",
+      "reason": "expired"
+    },
+    "e11df9e157d96466": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-09T16:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
@@ -50661,10 +50699,7 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209003_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209003_alert.xml"
   ],
   "last_checked_at": "2026-12-09T07:39:21.226602+00:00",
   "last_served": {
@@ -118204,7 +118239,7 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T09:18:57.273900+00:00",
+  "website_checked_at": "2026-12-09T09:28:57.398357+00:00",
   "website_active_count": 3,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261209003_alert.xml",
@@ -118217,15 +118252,12 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209001_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T09:19:00.960372+00:00",
-  "last_collection_at": "2026-12-09T09:19:00.960372+00:00",
+  "last_collection_attempt_at": "2026-12-09T09:29:01.082072+00:00",
+  "last_collection_at": "2026-12-09T09:29:01.082072+00:00",
   "runner_id": "48242662590",
-  "active_province_count": 6,
+  "active_province_count": 7,
   "status_updates": {
     "05baca4c1790e2e5488c": "berakhir",
     "aa811ae92f13e46e7864": "berakhir",
