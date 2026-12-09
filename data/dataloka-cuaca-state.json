@@ -49947,12 +49947,17 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-09T14:15:00+08:00",
       "reason": "expired"
+    },
+    "168cbd9f1f7c6c0e": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-09T14:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209003_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209003_alert.xml"
   ],
   "last_checked_at": "2026-12-09T05:36:43.255215+00:00",
   "last_served": {
@@ -116485,10 +116490,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T06:16:26.892400+00:00",
-  "website_active_count": 29,
+  "website_checked_at": "2026-12-09T06:19:03.933801+00:00",
+  "website_active_count": 28,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261209002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261209003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209003_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261209001_alert.xml",
@@ -116496,6 +116506,7 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209002_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CML20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209002_alert.xml",
@@ -116503,16 +116514,14 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261209001_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T06:17:00.987250+00:00",
-  "last_collection_at": "2026-12-09T06:17:00.987250+00:00",
-  "runner_id": "48204689603",
-  "active_province_count": 29,
+  "last_collection_attempt_at": "2026-12-09T06:19:35.310873+00:00",
+  "last_collection_at": "2026-12-09T06:19:35.310873+00:00",
+  "runner_id": "48242662590",
+  "active_province_count": 28,
   "status_updates": {
     "235700d174a3951ee276": "berakhir",
     "31842f6a57a96138593e": "berakhir"
