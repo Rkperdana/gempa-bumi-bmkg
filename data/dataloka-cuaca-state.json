@@ -40640,7 +40640,42 @@
       "marker_key": "da4f1074ded80c3c6e0f"
     }
   },
-  "pending": {},
+  "pending": {
+    "eeea4a98917efcd7": {
+      "key": "eeea4a98917efcd7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T10:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Muara Badak, Kabupaten Kutai Barat: Linggang Bigung, Nyuatan, Kota Balikpapan: Balikpapan Tengah, Balikpapan Kota. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Anggana, Samboja, Muara Jawa, Sanga Sanga, Kabupaten Penajam Paser Utara: Penajam, Kabupaten Mahakam Ulu: Long Hubung, Laham, Kota Balikpapan: Balikpapan Timur, Balikpapan Barat, Balikpapan Utara, Balikpapan Selatan, Kota Samarinda: Palaran, Sambutan.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-09T10:15:00+08:00",
+      "effective": "2026-12-09T10:20:00+08:00",
+      "expires": "2026-12-09T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ed34081ae041188b": {
+      "key": "ed34081ae041188b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-09T10:04:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa Utara: Likupang Timur. Potensi perluasan wilayah: Kabupaten Minahasa: Kombi, Kabupaten Minahasa Utara: Kema, Wori, Dimembe, Likupang Barat, Talawaan, Likupang Selatan, Kabupaten Kep. Siau Tagulandang Biaro: Biaro, Kota Manado: Mapanget, Bunaken Kepulauan, Kota Bitung: Lembeh Selatan, Madidir, Ranowulu, Aertembaga, Girian, Maesa, Lembeh Utara.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-09T10:04:00+08:00",
+      "effective": "2026-12-09T10:16:00+08:00",
+      "expires": "2026-12-09T12:16:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48646,7 +48681,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T02:15:50.846445+00:00",
+  "last_checked_at": "2026-12-09T02:25:55.406828+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -112922,13 +112957,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T02:15:46.886354+00:00",
-  "website_active_count": 3,
+  "website_checked_at": "2026-12-09T02:25:49.118719+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T02:15:50.846445+00:00",
-  "last_collection_at": "2026-12-09T02:15:50.846445+00:00",
+  "last_collection_attempt_at": "2026-12-09T02:25:55.406828+00:00",
+  "last_collection_at": "2026-12-09T02:25:55.406828+00:00",
   "runner_id": "48204689603",
-  "active_province_count": 3,
+  "active_province_count": 5,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
