@@ -44560,7 +44560,25 @@
       "marker_key": "57ba66bf8eea01b0ded1"
     }
   },
-  "pending": {},
+  "pending": {
+    "36e3669c230a56a3": {
+      "key": "36e3669c230a56a3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-10T04:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Konawe: Pondidaha, Sampara, Besulutu, Bondoala, Amonggedo, Kapoiala, Lalonggasumeeto, Morosi, Anggalomoare, Kabupaten Konawe Selatan: Moramo, Ranomeeto Barat, Kabupaten Konawe Utara: Lembo, Sawa, Motui, Kota Kendari: Mandonga, Poasia, Abeli, Puuwatu, Nambo. Potensi perluasan wilayah: Kabupaten Konawe: Unaaha, Wawotobi, Soropia, Wonggeduku, Anggaberi, Meluhu, Konawe, Wonggeduku Barat, Anggotoa, Kabupaten Konawe Selatan: Landono, Konda, Ranomeeto, Moramo Utara, Sabulakoa, Kabupaten Konawe Utara: Molawe, Lasolo, Wawolesea, Kota Kendari: Kendari, Baruga, Kendari Barat, Wua-Wua, Kadia, Kambu.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-10T04:40:00+08:00",
+      "effective": "2026-12-10T05:00:00+08:00",
+      "expires": "2026-12-10T07:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53248,10 +53266,15 @@
       "region": "Jambi",
       "expires": "2026-12-10T03:45:00+07:00",
       "reason": "expired"
+    },
+    "0abe3c2b16ce09d7": {
+      "region": "Bali",
+      "expires": "2026-12-10T05:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T20:51:55.626377+00:00",
+  "last_checked_at": "2026-12-09T21:01:56.238825+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123865,14 +123888,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T20:51:49.747457+00:00",
+  "website_checked_at": "2026-12-09T21:01:49.783502+00:00",
   "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T20:51:55.626377+00:00",
-  "last_collection_at": "2026-12-09T20:51:55.626377+00:00",
+  "last_collection_attempt_at": "2026-12-09T21:01:56.238825+00:00",
+  "last_collection_at": "2026-12-09T21:01:56.238825+00:00",
   "runner_id": "48345796890",
   "active_province_count": 5,
-  "status_updates": {},
+  "status_updates": {
+    "5940bb27e0cc166cc3e4": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
