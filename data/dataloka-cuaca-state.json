@@ -44352,7 +44352,25 @@
       "marker_key": "7e0e5319a714f22b9333"
     }
   },
-  "pending": {},
+  "pending": {
+    "6014febd512e5df4": {
+      "key": "6014febd512e5df4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-09T23:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boyolali: Cepogo, Musuk, Boyolali, Kemusu, Wonosegoro, Juwangi, Kabupaten Grobogan: Kedungjati, Kabupaten Rembang: Gunem, Sale, Sarang, Sedan, Pamotan, Pancur, Kragan, Sluke, Lasem, Kabupaten Semarang: Suruh, Pabelan, Bancak. Potensi perluasan wilayah: Perairan: Waduk Kedungombo, Kabupaten Banjarnegara: Purwanegara, Bawang, Pagedongan, Kabupaten Kebumen: Puring, Petanahan, Klirong, Alian, Kebumen, Pejagoan, Sruweng, Adimulyo, Kuwarasan, Sempor, Gombong, Karanganyar, Karanggayam, Sadang, Karangsambung, Kabupaten Purworejo: Purwodadi, Bagelen, Kaligesing, Purworejo, Banyuurip, Bayan, Pituruh, Gebang, Loano, Bener, Kabupaten Wonosobo: Wadaslintang, Kaliwiro, Kabupaten Magelang: Salaman, Borobudur, Ngluwar, Salam, Srumbung, Muntilan, Mungkid, Mertoyudan, Tempuran, Kajoran, Bandongan, Grabag, Secang, Windusari, Kabupaten Boyolali: Selo, Ampel, Mojosongo, Teras, Simo, Karanggede, Klego, Andong, Kabupaten Klaten: Polanharjo, Karanganom, Tulung, Jatinom, Ngawen, Kabupaten Sragen: Miri, Sumberlawang, Kabupaten Grobogan: Karangrayung, Penawangan, Toroh, Geyer, Klambu, Godong, Gubug, Tegowanu, Tanggungharjo, Kabupaten Blora: Jepon, Blora, Bogorejo, Kabupaten Rembang: Bulu, Sulang, Kaliori, Rembang, Kabupaten Pati: Sukolilo, Juwana, Pati, Gembong, Tlogowungu, Wedarijaksa, Margoyoso, Gunungwungkal, Cluwak, Tayu, Dukuhseti, Trangkil, Kabupaten Kudus: Undaan, Kabupaten Jepara: Kedung, Pecangaan, Welahan, Mayong, Batealit, Jepara, Tahunan, Nalumsari, Kalinyamatan, Pakis Aji, Kabupaten Demak: Mranggen, Karangawen, Guntur, Sayung, Karangtengah, Wonosalam, Dempet, Gajah, Karanganyar, Mijen, Demak, Bonang, Wedung, Kebonagung, Kabupaten Semarang: Getasan, Tengaran, Susukan, Tuntang, Bringin, Pringapus, Kaliwungu, Kabupaten Temanggung: Pringsurat, Kranggan, Kota Magelang: Magelang Selatan, Magelang Utara, Magelang Tengah, Kota Salatiga: Sidorejo, Tingkir, Argomulyo, Sidomukti, Kota Semarang: Semarang Tengah, Semarang Utara, Semarang Timur, Gayamsari, Genuk, Pedurungan, Semarang Selatan, Candisari, Gajahmungkur, Tembalang, Banyumanik, Gunungpati, Semarang Barat, Ngaliyan, Tugu.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-09T23:30:00+07:00",
+      "effective": "2026-12-09T23:40:00+07:00",
+      "expires": "2026-12-10T01:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52963,7 +52981,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T16:32:15.219829+00:00",
+  "last_checked_at": "2026-12-09T16:42:18.196480+00:00",
   "last_served": {
     "Bali": "2026-12-09T15:29:26.832743+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123339,13 +123357,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T16:31:57.883330+00:00",
-  "website_active_count": 14,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T16:32:15.219829+00:00",
-  "last_collection_at": "2026-12-09T16:32:15.219829+00:00",
+  "website_checked_at": "2026-12-09T16:42:01.046244+00:00",
+  "website_active_count": 15,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261209004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209008_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-09T16:42:18.196480+00:00",
+  "last_collection_at": "2026-12-09T16:42:18.196480+00:00",
   "runner_id": "48345796890",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {
     "6833e9c452ebf89fcca9": "berakhir",
     "1465f479f9f4aad3c587": "berakhir",
