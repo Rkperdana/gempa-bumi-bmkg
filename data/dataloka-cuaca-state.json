@@ -43824,7 +43824,41 @@
       "marker_key": "550a41cb5946161530ac"
     }
   },
-  "pending": {},
+  "pending": {
+    "37786957e4dc2005": {
+      "key": "37786957e4dc2005",
+      "identifier": "2.49.0.1.360.0.2026.12.09.12.33.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:40 WIB di sebagian wilayah Jawa Tengah, khususnya di GEYER, JUWANGI, KARANGRAYUNG, KEMUSU, KLEGO, TOROH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:40 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-09T18:30:00+07:00",
+      "effective": "2026-12-09T18:40:00+07:00",
+      "expires": "2026-12-09T20:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "bd395da2519f3d4d": {
+      "key": "bd395da2519f3d4d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T21:14:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kutai Barat: Muara Pahu, Mook Manaar Bulatn. Potensi perluasan wilayah: Kabupaten Kutai Kartanegara: Muara Wis, Kabupaten Kutai Barat: Long Iram, Melak, Barong Tongkok, Damai, Linggang Bigung, Nyuatan, Tering, Sekolaq Darat.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-09T21:14:00+08:00",
+      "effective": "2026-12-09T21:30:00+08:00",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52302,10 +52336,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-09T22:05:00+09:00",
       "reason": "expired"
+    },
+    "04907b010b7c17c4": {
+      "region": "Jakarta",
+      "expires": "2026-12-09T20:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T13:29:06.222443+00:00",
+  "last_checked_at": "2026-12-09T13:39:14.925125+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T11:27:49.985152+00:00",
@@ -122111,23 +122150,23 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T13:28:39.438455+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-09T13:38:48.796378+00:00",
+  "website_active_count": 22,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261209005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261209006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209009_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261209007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209006_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261209005_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261209007_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T13:29:06.222443+00:00",
-  "last_collection_at": "2026-12-09T13:29:06.222443+00:00",
+  "last_collection_attempt_at": "2026-12-09T13:39:14.925125+00:00",
+  "last_collection_at": "2026-12-09T13:39:14.925125+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 24,
+  "active_province_count": 23,
   "status_updates": {
     "a09bf31648e529222b80": "berakhir",
     "47a6cfa6d2b31ed6de47": "berakhir",
@@ -122161,7 +122200,9 @@
     "05041412899c1d4306bd": "berakhir",
     "ff6e51da8de06e491a45": "berakhir",
     "e34fb086439ed69e26b6": "berakhir",
-    "5980f795209cdaeccb0f": "berakhir"
+    "5980f795209cdaeccb0f": "berakhir",
+    "4d1c21b22a7831e3e508": "berakhir",
+    "7e0e5319a714f22b9333": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
