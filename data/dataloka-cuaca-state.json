@@ -44334,26 +44334,25 @@
       "published_at": "2026-12-09T11:17:48",
       "modified_at": "2026-12-09T16:32:58",
       "marker_key": "05041412899c1d4306bd"
-    }
-  },
-  "pending": {
+    },
     "40b972782db1ca60": {
-      "key": "40b972782db1ca60",
-      "identifier": "2.49.0.1.360.0.2026.12.09.16.31.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 23:05 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOJONG GEDE, CABANGBUNGIN, CIBINONG, CIKARANG PUSAT, CIKARANG TIMUR, CIKARANG UTARA, CILEUNGSI, CILODONG, CIPAYUNG, DRAMAGA, GUNUNG PUTRI, JONGGOL, KARANG BAHAGIA, KEDUNG WARINGIN, KEMANG, KLAPANUNGGAL, PANCORAN MAS, PARUNG, RANCA BUNGUR, SAWANGAN, SUKAMAKMUR, TAJURHALANG, TANAH SAREAL. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 03:00 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-09T22:55:00+07:00",
-      "effective": "2026-12-09T23:05:00+07:00",
+      "fingerprint": "d98f2011676183c90717beaf28a6f0cb157178c6c76e1668b1806d914443ee9f",
+      "editorial_version": 5,
+      "province_period_key": "7e0e5319a714f22b9333",
       "expires": "2026-12-10T03:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 17402,
+      "media_id": 11587,
+      "last_wp_digest": "dfb1d3aa5af1f0606f2493c6ecbaa98c157aaa4c6d22128e904b20e7691c0136",
+      "yoast_meta_digest": "4047362f2a67d960ec7b1e032a45c2f603d7420d335bbe0e406a6261caf35264",
+      "status": "publish",
+      "last_payload_digest": "d49d63445316e01a44348546b4114f027dcb763df80292919b868920a4d0c6b4",
+      "link": "https://dataloka.id/berita/17402/peringatan-dini-cuaca-jakarta-9-desember-2026-malam/",
+      "published_at": "2026-12-09T12:50:10",
+      "modified_at": "2026-12-09T16:33:19",
+      "marker_key": "7e0e5319a714f22b9333"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52993,7 +52992,7 @@
     "Sulawesi Barat": "2026-12-09T11:00:25.435929+00:00",
     "Lampung": "2026-12-09T14:19:56.792413+00:00",
     "Sulawesi Selatan": "2026-12-09T16:32:43.668567+00:00",
-    "Jakarta": "2026-12-09T15:30:11.815483+00:00",
+    "Jakarta": "2026-12-09T16:33:23.578245+00:00",
     "Banten": "2026-12-09T11:15:49.901043+00:00",
     "Jawa Barat": "2026-12-09T15:49:31.217210+00:00",
     "Maluku Utara": "2026-12-09T11:31:01.785871+00:00",
@@ -123260,18 +123259,18 @@
     "7e0e5319a714f22b9333": {
       "post_id": 17402,
       "media_id": 11587,
-      "last_wp_digest": "28a29e9c537f152ee4f23f5211912d26bac41b08184e75e83a64f1ddf5258b24",
-      "yoast_meta_digest": "2aeb7df2ee52bfbd227fdeba606dc311f70a31ceb49d7307cbda859783316d27",
+      "last_wp_digest": "dfb1d3aa5af1f0606f2493c6ecbaa98c157aaa4c6d22128e904b20e7691c0136",
+      "yoast_meta_digest": "4047362f2a67d960ec7b1e032a45c2f603d7420d335bbe0e406a6261caf35264",
       "status": "publish",
-      "last_payload_digest": "a8aad2d7edf9b6c1a35e1332727d39690a7edf8a2308a36078dfc6abaeb67b66",
+      "last_payload_digest": "d49d63445316e01a44348546b4114f027dcb763df80292919b868920a4d0c6b4",
       "link": "https://dataloka.id/berita/17402/peringatan-dini-cuaca-jakarta-9-desember-2026-malam/",
       "published_at": "2026-12-09T12:50:10",
-      "modified_at": "2026-12-09T15:30:08",
+      "modified_at": "2026-12-09T16:33:19",
       "marker_key": "7e0e5319a714f22b9333",
       "region": "Jakarta",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "e31f99b3161701fb",
+      "latest_key": "40b972782db1ca60",
       "entries": [
         {
           "key": "04907b010b7c17c4",
@@ -123304,6 +123303,22 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "40b972782db1ca60",
+          "identifier": "2.49.0.1.360.0.2026.12.09.16.31.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 23:05 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOJONG GEDE, CABANGBUNGIN, CIBINONG, CIKARANG PUSAT, CIKARANG TIMUR, CIKARANG UTARA, CILEUNGSI, CILODONG, CIPAYUNG, DRAMAGA, GUNUNG PUTRI, JONGGOL, KARANG BAHAGIA, KEDUNG WARINGIN, KEMANG, KLAPANUNGGAL, PANCORAN MAS, PARUNG, RANCA BUNGUR, SAWANGAN, SUKAMAKMUR, TAJURHALANG, TANAH SAREAL. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 03:00 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-09T22:55:00+07:00",
+          "effective": "2026-12-09T23:05:00+07:00",
+          "expires": "2026-12-10T03:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -123322,16 +123337,16 @@
         "media_id": 11587
       }
     ],
-    "7e0e5319a714f22b9333": [
+    "9c3a0ba189f7cad56b23": [
       {
-        "digest": "dfb1d3aa5af1f0606f2493c6ecbaa98c157aaa4c6d22128e904b20e7691c0136",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Malam (9 Desember 2026)",
+        "digest": "3c68314b602a9aa94ece4eb6c87bef7e96faed05acfd43345aadfea9b9822ac9",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Malam (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 9 Desember 2026 malam. Sebanyak 24 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 03.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 9 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11584
       }
     ]
   },
@@ -123343,7 +123358,6 @@
   "runner_id": "48345796890",
   "active_province_count": 15,
   "status_updates": {
-    "bea02ac1b5efc6dfca6c": "berakhir",
     "9c3a0ba189f7cad56b23": "berakhir",
     "6833e9c452ebf89fcca9": "berakhir",
     "1465f479f9f4aad3c587": "berakhir",
@@ -123362,13 +123376,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
-    "updated": 1056
+    "updated": 1057
   },
-  "last_publication_at": "2026-12-09T16:33:03.265819+00:00",
-  "last_publication_post_id": 17345,
-  "last_publish_cycle_at": "2026-12-09T16:22:17.365805+00:00",
+  "last_publication_at": "2026-12-09T16:33:23.578223+00:00",
+  "last_publication_post_id": 17402,
+  "last_publish_cycle_at": "2026-12-09T16:33:23.747047+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 3,
     "pending": 0,
     "failures": []
   },
