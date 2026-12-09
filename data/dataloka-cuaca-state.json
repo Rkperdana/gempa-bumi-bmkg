@@ -52897,9 +52897,21 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-09T23:00:00+07:00",
       "reason": "expired"
+    },
+    "281ee8a9a26fd84a": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-10T00:20:00+08:00",
+      "reason": "expired"
+    },
+    "637f2cf78ef0cf9c": {
+      "region": "Aceh",
+      "expires": "2026-12-09T23:21:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209007_alert.xml"
+  ],
   "last_checked_at": "2026-12-09T16:12:21.138545+00:00",
   "last_served": {
     "Bali": "2026-12-09T15:29:26.832743+00:00",
@@ -123224,16 +123236,18 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T16:12:03.212466+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-09T16:21:57.660088+00:00",
+  "website_active_count": 13,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209007_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261209006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209008_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T16:12:21.138545+00:00",
-  "last_collection_at": "2026-12-09T16:12:21.138545+00:00",
+  "last_collection_attempt_at": "2026-12-09T16:22:13.617818+00:00",
+  "last_collection_at": "2026-12-09T16:22:13.617818+00:00",
   "runner_id": "48345796890",
-  "active_province_count": 16,
+  "active_province_count": 13,
   "status_updates": {
     "7e0e5319a714f22b9333": "berakhir",
     "47a6cfa6d2b31ed6de47": "berakhir",
@@ -123249,7 +123263,9 @@
     "162b0d54fecd1cbb55c6": "berakhir",
     "eefbfa75576a4a09e3fc": "berakhir",
     "458cec5595eef6f186fd": "berakhir",
-    "202439fccfe3c24bfb3b": "berakhir"
+    "202439fccfe3c24bfb3b": "berakhir",
+    "1c6a573d99e4049fcd01": "berakhir",
+    "05041412899c1d4306bd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
