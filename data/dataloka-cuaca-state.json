@@ -44846,27 +44846,25 @@
       "published_at": "2026-12-09T22:06:47",
       "modified_at": "2026-12-09T22:54:18",
       "marker_key": "fd30a14d17e370fe2feb"
-    }
-  },
-  "pending": {
+    },
     "5f82611986d8a18f": {
-      "key": "5f82611986d8a18f",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-10T05:43:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Kabupaten Bangka Barat: Jebus. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Koba, Lubuk Besar, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Kelapa, Parittiga.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-10T05:43:00+07:00",
-      "effective": "2026-12-10T05:53:00+07:00",
+      "fingerprint": "3161edbf5550a6f14cbbaa9eac6e15ba681b3029246d592e65c51e905cb8cd82",
+      "editorial_version": 5,
+      "province_period_key": "99bff21eb59f41601187",
       "expires": "2026-12-10T07:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 17664,
+      "media_id": 11578,
+      "last_wp_digest": "350dd7b15f2c5d4d01acc554f376bcf0896d067be289d3e75830b09eef22c0c9",
+      "yoast_meta_digest": "64b91475654b2942617c1d8a9cb8fe417aed6c59f4739f17a29590935b8f71b1",
+      "status": "publish",
+      "last_payload_digest": "b680518ae22a4ace91768c95ed6360ea4f375aaefbf5094c395b400344ed36d8",
+      "link": "https://dataloka.id/berita/17664/peringatan-dini-cuaca-kep-bangka-belitung-9-desember-2026-malam/",
+      "published_at": "2026-12-09T22:12:27",
+      "modified_at": "2026-12-09T22:54:58",
+      "marker_key": "99bff21eb59f41601187"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53609,7 +53607,7 @@
     "Papua Selatan": "2026-12-07T17:23:19.770711+00:00",
     "Papua Pegunungan": "2026-12-09T10:01:04.905729+00:00",
     "Jabodetabek": "2026-12-09T16:10:09.123602+00:00",
-    "Kepulauan Bangka Belitung": "2026-12-09T22:12:41.809680+00:00",
+    "Kepulauan Bangka Belitung": "2026-12-09T22:55:02.573456+00:00",
     "Kepulauan Riau": "2026-12-09T14:59:30.253865+00:00",
     "Papua Barat Daya": "2026-12-07T03:06:28.942064+00:00"
   },
@@ -124574,18 +124572,18 @@
     "99bff21eb59f41601187": {
       "post_id": 17664,
       "media_id": 11578,
-      "last_wp_digest": "c2c4295a7565b2a05763360969c2130133740e76f706dbad79104114cc437b41",
+      "last_wp_digest": "350dd7b15f2c5d4d01acc554f376bcf0896d067be289d3e75830b09eef22c0c9",
       "yoast_meta_digest": "64b91475654b2942617c1d8a9cb8fe417aed6c59f4739f17a29590935b8f71b1",
       "status": "publish",
-      "last_payload_digest": "a5dae707be68386da78c722e52ccafb75b3393a1512ffd313f9ef7171012e8f1",
+      "last_payload_digest": "b680518ae22a4ace91768c95ed6360ea4f375aaefbf5094c395b400344ed36d8",
       "link": "https://dataloka.id/berita/17664/peringatan-dini-cuaca-kep-bangka-belitung-9-desember-2026-malam/",
       "published_at": "2026-12-09T22:12:27",
-      "modified_at": "2026-12-09T22:12:27",
+      "modified_at": "2026-12-09T22:54:58",
       "marker_key": "99bff21eb59f41601187",
       "region": "Kepulauan Bangka Belitung",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "84d89df0c4a8980a",
+      "latest_key": "5f82611986d8a18f",
       "entries": [
         {
           "key": "84d89df0c4a8980a",
@@ -124598,6 +124596,23 @@
           "region": "Kepulauan Bangka Belitung",
           "issued": "2026-12-10T04:50:00+07:00",
           "effective": "2026-12-10T05:00:00+07:00",
+          "expires": "2026-12-10T07:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "5f82611986d8a18f",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-10T05:43:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Kabupaten Bangka Barat: Jebus. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Koba, Lubuk Besar, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Kelapa, Parittiga.",
+          "region": "Kepulauan Bangka Belitung",
+          "issued": "2026-12-10T05:43:00+07:00",
+          "effective": "2026-12-10T05:53:00+07:00",
           "expires": "2026-12-10T07:00:00+07:00",
           "severity": null,
           "urgency": null,
@@ -124620,18 +124635,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "99bff21eb59f41601187": [
-      {
-        "digest": "350dd7b15f2c5d4d01acc554f376bcf0896d067be289d3e75830b09eef22c0c9",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Malam (9 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 07.00 WIB."
-        },
-        "media_id": 11578
-      }
     ]
   },
   "website_checked_at": "2026-12-09T22:53:26.466307+00:00",
@@ -124647,11 +124650,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 746,
-    "updated": 1080
+    "updated": 1081
   },
-  "last_publication_at": "2026-12-09T22:54:26.398279+00:00",
-  "last_publication_post_id": 17655,
-  "last_publish_cycle_at": "2026-12-09T22:44:54.939890+00:00",
+  "last_publication_at": "2026-12-09T22:55:02.573426+00:00",
+  "last_publication_post_id": 17664,
+  "last_publish_cycle_at": "2026-12-09T22:55:02.815283+00:00",
   "last_publish_cycle": {
     "processed": 2,
     "pending": 0,
