@@ -40944,7 +40944,42 @@
       "marker_key": "b812553e10e0cd3e93b4"
     }
   },
-  "pending": {},
+  "pending": {
+    "4fc267fd9a9c3483": {
+      "key": "4fc267fd9a9c3483",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-09T12:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boalemo: Botumoita, Kabupaten Bone Bolango: Bulawa. Potensi perluasan wilayah: Kabupaten Gorontalo: Telaga, Boliyohuto, Telaga Biru, Tolangohula, Asparaga, Bilato, Kabupaten Boalemo: Paguyaman, Wonosari, Dulupi, Tilamuta, Mananggu, Paguyaman Pantai, Kabupaten Bone Bolango: Tapa, Suwawa, Bonepantai, Bulango Utara, Tilongkabila, Bone, Bone Raya, Suwawa Timur, Suwawa Selatan, Suwawa Tengah, Bulango Ulu, Bulango Timur, Pinogu, Kabupaten Pahuwato: Popayato, Randangan, Marisa, Paguat, Patilanggio, Taluditi, Dengilo, Buntulia, Duhiadaa, Wanggarasi, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Sumalata, Tolinggula, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-09T12:00:00+08:00",
+      "effective": "2026-12-09T12:10:00+08:00",
+      "expires": "2026-12-09T14:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "9a427ceb1614e8c7": {
+      "key": "9a427ceb1614e8c7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-09T11:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Toapaya, Kabupaten Karimun: Kundur, Durai, Ungar, Kabupaten Natuna: Midai, Serasan, Subi, Serasan Timur, Suak Midai, Kabupaten Lingga: Lingga, Senayang, Lingga Utara, Lingga Timur, Kabupaten Kepulauan Anambas: Siantan Timur. Potensi perluasan wilayah: Kabupaten Bintan: Gunung Kijang, Bintan Timur, Kabupaten Kepulauan Anambas: Siantan Selatan, Kota Tanjungpinang: Tanjung Pinang Timur.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-09T11:00:00+07:00",
+      "effective": "2026-12-09T11:10:00+07:00",
+      "expires": "2026-12-09T13:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48969,7 +49004,10 @@
       "reason": "BMKG website bulletin is not currently active"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209001_alert.xml"
+  ],
   "last_checked_at": "2026-12-09T04:06:11.038825+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
@@ -113765,11 +113803,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T04:05:59.529593+00:00",
+  "website_checked_at": "2026-12-09T04:15:57.148935+00:00",
   "website_active_count": 10,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T04:06:11.038825+00:00",
-  "last_collection_at": "2026-12-09T04:06:11.038825+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209001_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-09T04:16:11.006467+00:00",
+  "last_collection_at": "2026-12-09T04:16:11.006467+00:00",
   "runner_id": "48204689603",
   "active_province_count": 10,
   "status_updates": {},
