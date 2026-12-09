@@ -40606,27 +40606,25 @@
       "published_at": "2026-12-09T00:56:09",
       "modified_at": "2026-12-09T01:08:44",
       "marker_key": "235700d174a3951ee276"
-    }
-  },
-  "pending": {
+    },
     "8e49f9d0867a5dbd": {
-      "key": "8e49f9d0867a5dbd",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-09T08:33:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bengkulu",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Utara: Pulau Enggano. Potensi perluasan wilayah: Kabupaten Bengkulu Utara: Putri Hijau.",
-      "region": "Bengkulu",
-      "issued": "2026-12-09T08:33:00+07:00",
-      "effective": "2026-12-09T08:43:00+07:00",
+      "fingerprint": "3a6279ff4cc75ee8ce3e4da97b9b005eb4b297f1c51002d52cbde611d6973989",
+      "editorial_version": 5,
+      "province_period_key": "54327cdc74d9a298483f",
       "expires": "2026-12-09T09:43:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 16897,
+      "media_id": 11587,
+      "last_wp_digest": "328c28b4c24bb36f3e98237ceebbe5f07a6c51da65e554d434b0f90c1e891a8a",
+      "yoast_meta_digest": "f384ad953c8ba02a232923edf0085fdfca49a60ab82226022db38165425739d3",
+      "status": "publish",
+      "last_payload_digest": "e0032d2d4df91e61180819dfb5e164374d62f8083ed62ddef706519d7feb3216",
+      "link": "https://dataloka.id/berita/16897/peringatan-dini-cuaca-bengkulu-9-desember-2026-pagi/",
+      "published_at": "2026-12-09T01:46:52",
+      "modified_at": "2026-12-09T01:46:52",
+      "marker_key": "54327cdc74d9a298483f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48639,7 +48637,7 @@
     "Kep. Riau": "2026-12-09T00:06:05.072198+00:00",
     "Kep. Bangka Belitung": "2026-12-07T06:20:17.458178+00:00",
     "Kalimantan Utara": "2026-12-09T01:08:48.727712+00:00",
-    "Bengkulu": "2026-12-08T11:26:32.491884+00:00",
+    "Bengkulu": "2026-12-09T01:46:58.015489+00:00",
     "Sumatera Barat": "2026-12-08T17:24:47.370815+00:00",
     "Jawa Timur": "2026-12-08T14:03:29.676466+00:00",
     "Aceh": "2026-12-08T23:08:23.200916+00:00",
@@ -112837,6 +112835,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "54327cdc74d9a298483f": {
+      "post_id": 16897,
+      "media_id": 11587,
+      "last_wp_digest": "328c28b4c24bb36f3e98237ceebbe5f07a6c51da65e554d434b0f90c1e891a8a",
+      "yoast_meta_digest": "f384ad953c8ba02a232923edf0085fdfca49a60ab82226022db38165425739d3",
+      "status": "publish",
+      "last_payload_digest": "e0032d2d4df91e61180819dfb5e164374d62f8083ed62ddef706519d7feb3216",
+      "link": "https://dataloka.id/berita/16897/peringatan-dini-cuaca-bengkulu-9-desember-2026-pagi/",
+      "published_at": "2026-12-09T01:46:52",
+      "modified_at": "2026-12-09T01:46:52",
+      "marker_key": "54327cdc74d9a298483f",
+      "region": "Bengkulu",
+      "day": "2026-12-09",
+      "period": "Pagi",
+      "latest_key": "8e49f9d0867a5dbd",
+      "entries": [
+        {
+          "key": "8e49f9d0867a5dbd",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-09T08:33:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bengkulu",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Utara: Pulau Enggano. Potensi perluasan wilayah: Kabupaten Bengkulu Utara: Putri Hijau.",
+          "region": "Bengkulu",
+          "issued": "2026-12-09T08:33:00+07:00",
+          "effective": "2026-12-09T08:43:00+07:00",
+          "expires": "2026-12-09T09:43:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -112852,16 +112886,16 @@
         "media_id": 11587
       }
     ],
-    "54327cdc74d9a298483f": [
+    "f5b0c3479f3b1dff8316": [
       {
-        "digest": "328c28b4c24bb36f3e98237ceebbe5f07a6c51da65e554d434b0f90c1e891a8a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bengkulu, Pagi (9 Desember 2026)",
+        "digest": "352ccaeba93ff91e8bcaa2d310d40c1c75b25fce568bfb63259c80b12d56ab09",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Utara, Pagi (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 9 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 9 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 09.43 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 9 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 9 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 09.30 WITA."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -112877,14 +112911,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 631,
+    "created": 632,
     "updated": 931
   },
-  "last_publication_at": "2026-12-09T01:35:59.797467+00:00",
-  "last_publication_post_id": 16876,
-  "last_publish_cycle_at": "2026-12-09T01:35:59.692279+00:00",
+  "last_publication_at": "2026-12-09T01:46:58.015466+00:00",
+  "last_publication_post_id": 16897,
+  "last_publish_cycle_at": "2026-12-09T01:46:58.164368+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
