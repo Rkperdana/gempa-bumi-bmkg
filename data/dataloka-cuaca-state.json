@@ -40462,26 +40462,25 @@
       "published_at": "2026-12-09T00:06:57",
       "modified_at": "2026-12-09T00:06:57",
       "marker_key": "f5b0c3479f3b1dff8316"
-    }
-  },
-  "pending": {
+    },
     "178972734a82717f": {
-      "key": "178972734a82717f",
-      "identifier": "2.49.0.1.360.0.2026.12.09.00.62.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 07:10 WIB di sebagian wilayah Kalimantan Tengah, khususnya di DANAU SEMBULUH, LAMANDAU, MANDAU TALAWANG, SERUYAN HILIR, SERUYAN HILIR TIMUR, SUMBER BARITO, TELUK SAMPIT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 09:00 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-09T07:05:00+07:00",
-      "effective": "2026-12-09T07:10:00+07:00",
+      "fingerprint": "8b8eea9ac588e87c9d340cd6a77e670243c6bbd65331cf15c1115054597b1039",
+      "editorial_version": 5,
+      "province_period_key": "da4f1074ded80c3c6e0f",
       "expires": "2026-12-09T09:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 16858,
+      "media_id": 11587,
+      "last_wp_digest": "3a11d3fcb17e5772d8df4e4aaeee0312c03888c0d494069089ec6a859b65d589",
+      "yoast_meta_digest": "05cedd9e33260504c073bf615e2343746ff666d76c301d39411a4f562f0e77db",
+      "status": "publish",
+      "last_payload_digest": "d640908531110cce2eee8887a4d767a48c920ca06fbf0881ca5196f96a076965",
+      "link": "https://dataloka.id/berita/16858/peringatan-dini-cuaca-kalimantan-tengah-9-desember-2026-pagi/",
+      "published_at": "2026-12-08T23:07:35",
+      "modified_at": "2026-12-09T00:35:23",
+      "marker_key": "da4f1074ded80c3c6e0f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48479,7 +48478,7 @@
     "Sulawesi Tengah": "2026-12-08T18:34:40.020031+00:00",
     "Kalimantan Barat": "2026-12-08T08:21:59.083139+00:00",
     "Nusa Tenggara Barat": "2026-12-08T10:07:50.926306+00:00",
-    "Kalimantan Tengah": "2026-12-08T23:07:40.044262+00:00",
+    "Kalimantan Tengah": "2026-12-09T00:35:30.080132+00:00",
     "Sulawesi Utara": "2026-12-09T00:07:01.989379+00:00",
     "Jawa Tengah": "2026-12-08T11:14:53.567698+00:00",
     "Kalimantan Selatan": "2026-12-08T18:05:13.714038+00:00",
@@ -112357,18 +112356,18 @@
     "da4f1074ded80c3c6e0f": {
       "post_id": 16858,
       "media_id": 11587,
-      "last_wp_digest": "da07559473d9cdea4e16c89c16b720a35b03dc18223408e5027c49caec2a2479",
-      "yoast_meta_digest": "9032ac3dc46ffcc0f427050a776abf02fac59a30ae6b74d7def5a41344c84172",
+      "last_wp_digest": "3a11d3fcb17e5772d8df4e4aaeee0312c03888c0d494069089ec6a859b65d589",
+      "yoast_meta_digest": "05cedd9e33260504c073bf615e2343746ff666d76c301d39411a4f562f0e77db",
       "status": "publish",
-      "last_payload_digest": "032ee1b8ac26d4cde85c1b12c457b74a7ef43b26e158a0ac21b7f65fefac8e50",
+      "last_payload_digest": "d640908531110cce2eee8887a4d767a48c920ca06fbf0881ca5196f96a076965",
       "link": "https://dataloka.id/berita/16858/peringatan-dini-cuaca-kalimantan-tengah-9-desember-2026-pagi/",
       "published_at": "2026-12-08T23:07:35",
-      "modified_at": "2026-12-09T00:07:59",
+      "modified_at": "2026-12-09T00:35:23",
       "marker_key": "da4f1074ded80c3c6e0f",
       "region": "Kalimantan Tengah",
       "day": "2026-12-09",
       "period": "Pagi",
-      "latest_key": "94cd43db1261d434",
+      "latest_key": "178972734a82717f",
       "entries": [
         {
           "key": "94cd43db1261d434",
@@ -112386,10 +112385,25 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-09T06:00:00+07:00"
+        },
+        {
+          "key": "178972734a82717f",
+          "identifier": "2.49.0.1.360.0.2026.12.09.00.62.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 07:10 WIB di sebagian wilayah Kalimantan Tengah, khususnya di DANAU SEMBULUH, LAMANDAU, MANDAU TALAWANG, SERUYAN HILIR, SERUYAN HILIR TIMUR, SUMBER BARITO, TELUK SAMPIT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 09:00 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-12-09T07:05:00+07:00",
+          "effective": "2026-12-09T07:10:00+07:00",
+          "expires": "2026-12-09T09:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "52f24f51b871debe0e0c": {
       "post_id": 16860,
@@ -112510,18 +112524,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "da4f1074ded80c3c6e0f": [
-      {
-        "digest": "3a11d3fcb17e5772d8df4e4aaeee0312c03888c0d494069089ec6a859b65d589",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Pagi (9 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 9 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 9 Desember 2026 pagi. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WIB."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-09T00:35:00.262719+00:00",
@@ -112535,13 +112537,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 630,
-    "updated": 923
+    "updated": 924
   },
-  "last_publication_at": "2026-12-09T00:07:02.322097+00:00",
-  "last_publication_post_id": 16870,
-  "last_publish_cycle_at": "2026-12-09T00:25:02.486145+00:00",
+  "last_publication_at": "2026-12-09T00:35:30.080107+00:00",
+  "last_publication_post_id": 16858,
+  "last_publish_cycle_at": "2026-12-09T00:35:30.268784+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
