@@ -44224,7 +44224,24 @@
       "marker_key": "7e0e5319a714f22b9333"
     }
   },
-  "pending": {},
+  "pending": {
+    "a5e47de5304ce125": {
+      "key": "a5e47de5304ce125",
+      "identifier": "2.49.0.1.360.0.2026.12.09.14.62.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 20:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BASARANG, GUNUNG TIMANG, JABIREN, TEWEH TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 23:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-09T19:50:00+07:00",
+      "effective": "2026-12-09T20:00:00+07:00",
+      "expires": "2026-12-09T23:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52792,10 +52809,15 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-09T23:00:00+08:00",
       "reason": "expired"
+    },
+    "71cafc207bdb4b50": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-09T22:15:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T15:28:58.366645+00:00",
+  "last_checked_at": "2026-12-09T15:38:55.191872+00:00",
   "last_served": {
     "Bali": "2026-12-09T15:29:26.832743+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123030,13 +123052,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T15:28:37.680610+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-09T15:38:35.057362+00:00",
+  "website_active_count": 17,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261209007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261209006_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T15:28:58.366645+00:00",
-  "last_collection_at": "2026-12-09T15:28:58.366645+00:00",
+  "last_collection_attempt_at": "2026-12-09T15:38:55.191872+00:00",
+  "last_collection_at": "2026-12-09T15:38:55.191872+00:00",
   "runner_id": "48289957678",
   "active_province_count": 19,
   "status_updates": {
