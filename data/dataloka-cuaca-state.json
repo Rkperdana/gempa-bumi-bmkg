@@ -44544,7 +44544,25 @@
       "marker_key": "aca074776a28aba6a69e"
     }
   },
-  "pending": {},
+  "pending": {
+    "a2bae703277facd6": {
+      "key": "a2bae703277facd6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-10T04:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Muara Samu. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanjung Harapan, Paser Belengkong, Tanah Grogot, Batu Engau.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-10T04:40:00+08:00",
+      "effective": "2026-12-10T04:45:00+08:00",
+      "expires": "2026-12-10T06:15:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53227,10 +53245,15 @@
       "region": "Jawa Timur",
       "expires": "2026-12-10T03:40:00+07:00",
       "reason": "expired"
+    },
+    "557a55ba53c8b74b": {
+      "region": "Jambi",
+      "expires": "2026-12-10T03:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T20:41:54.647765+00:00",
+  "last_checked_at": "2026-12-09T20:51:55.626377+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123827,14 +123850,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T20:41:48.788392+00:00",
+  "website_checked_at": "2026-12-09T20:51:49.747457+00:00",
   "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T20:41:54.647765+00:00",
-  "last_collection_at": "2026-12-09T20:41:54.647765+00:00",
+  "last_collection_attempt_at": "2026-12-09T20:51:55.626377+00:00",
+  "last_collection_at": "2026-12-09T20:51:55.626377+00:00",
   "runner_id": "48345796890",
   "active_province_count": 5,
-  "status_updates": {},
+  "status_updates": {
+    "5b7cc51b3f80de0112db": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 739,
