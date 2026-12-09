@@ -41710,25 +41710,25 @@
       "published_at": "2026-12-09T05:57:49",
       "modified_at": "2026-12-09T05:57:49",
       "marker_key": "effd5f992d4991a6a85f"
+    },
+    "4535948c1e0151ce": {
+      "fingerprint": "9b9d934f98f18af4b102b22704924aa2f68110da365b711d2bad3e6a1c715b9c",
+      "editorial_version": 5,
+      "province_period_key": "ede3a0d68055c6370b43",
+      "expires": "2026-12-09T15:00:00+09:00",
+      "post_id": 16942,
+      "media_id": 11587,
+      "last_wp_digest": "4c762dddeb1604f5281aab47630bfc5c2530fd5a9971fa077df55173fcda15b2",
+      "yoast_meta_digest": "4c392d4252887347aa00269ebe222771d1ebd3a28a99d1a4b63bbcbad9de82fd",
+      "status": "publish",
+      "last_payload_digest": "6ec31ca6b3af95e8e01ffbb9cd044f8009ca0db0b42c5810e23fe5c589017b1a",
+      "link": "https://dataloka.id/berita/16942/peringatan-dini-cuaca-maluku-utara-9-desember-2026-siang/",
+      "published_at": "2026-12-09T04:09:57",
+      "modified_at": "2026-12-09T05:58:11",
+      "marker_key": "ede3a0d68055c6370b43"
     }
   },
   "pending": {
-    "4535948c1e0151ce": {
-      "key": "4535948c1e0151ce",
-      "identifier": "2.49.0.1.360.0.2026.12.09.04.82.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261209001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 13:00 WIT di sebagian wilayah Maluku Utara, khususnya di GANE BARAT, MOROTAI SELATAN, OBI SELATAN, PATANI BARAT, TABARU, TOBELO TENGAH, WASILE SELATAN, WASILE TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 15:00 WIT.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-09T12:45:00+09:00",
-      "effective": "2026-12-09T13:00:00+09:00",
-      "expires": "2026-12-09T15:00:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "1692618758450335": {
       "key": "1692618758450335",
       "identifier": "2.49.0.1.360.0.2026.12.09.04.16.001",
@@ -49839,7 +49839,7 @@
     "Jakarta": "2026-12-09T05:37:44.118656+00:00",
     "Banten": "2026-12-09T05:28:53.719692+00:00",
     "Jawa Barat": "2026-12-09T05:12:46.843722+00:00",
-    "Maluku Utara": "2026-12-09T04:10:06.805292+00:00",
+    "Maluku Utara": "2026-12-09T05:58:14.869391+00:00",
     "Maluku": "2026-12-09T05:27:53.770949+00:00",
     "Jambi": "2026-12-09T05:19:06.039937+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
@@ -114527,18 +114527,18 @@
     "ede3a0d68055c6370b43": {
       "post_id": 16942,
       "media_id": 11587,
-      "last_wp_digest": "800d9bd32400d6c0c7a01fee4623c6ff05016ce5dc0838c60d630cf0ccf750c8",
-      "yoast_meta_digest": "0becd2b82cc2481a07f8dd842b7540fedca83d0ece321a0be8ff72fe388984e9",
+      "last_wp_digest": "4c762dddeb1604f5281aab47630bfc5c2530fd5a9971fa077df55173fcda15b2",
+      "yoast_meta_digest": "4c392d4252887347aa00269ebe222771d1ebd3a28a99d1a4b63bbcbad9de82fd",
       "status": "publish",
-      "last_payload_digest": "d3b6f947fda1e721386f403bda33a92d4a3133b5197b43c53248eaf0b9f86baa",
+      "last_payload_digest": "6ec31ca6b3af95e8e01ffbb9cd044f8009ca0db0b42c5810e23fe5c589017b1a",
       "link": "https://dataloka.id/berita/16942/peringatan-dini-cuaca-maluku-utara-9-desember-2026-siang/",
       "published_at": "2026-12-09T04:09:57",
-      "modified_at": "2026-12-09T04:09:57",
+      "modified_at": "2026-12-09T05:58:11",
       "marker_key": "ede3a0d68055c6370b43",
       "region": "Maluku Utara",
       "day": "2026-12-09",
       "period": "Siang",
-      "latest_key": "0476244243474fb1",
+      "latest_key": "4535948c1e0151ce",
       "entries": [
         {
           "key": "0476244243474fb1",
@@ -114556,6 +114556,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "4535948c1e0151ce",
+          "identifier": "2.49.0.1.360.0.2026.12.09.04.82.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261209001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 13:00 WIT di sebagian wilayah Maluku Utara, khususnya di GANE BARAT, MOROTAI SELATAN, OBI SELATAN, PATANI BARAT, TABARU, TOBELO TENGAH, WASILE SELATAN, WASILE TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 15:00 WIT.",
+          "region": "Maluku Utara",
+          "issued": "2026-12-09T12:45:00+09:00",
+          "effective": "2026-12-09T13:00:00+09:00",
+          "expires": "2026-12-09T15:00:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -116013,16 +116029,16 @@
         "media_id": 11587
       }
     ],
-    "ede3a0d68055c6370b43": [
+    "05baca4c1790e2e5488c": [
       {
-        "digest": "4c762dddeb1604f5281aab47630bfc5c2530fd5a9971fa077df55173fcda15b2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Maluku Utara, Siang (9 Desember 2026)",
+        "digest": "adce571a9c063bc295f20475493f9b790519b149c4f27b39c44b5ba807643e2a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Siang (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 9 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 9 Desember 2026 siang. Sebanyak 8 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 9 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.00 WIB."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -116057,10 +116073,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 673,
-    "updated": 958
+    "updated": 959
   },
-  "last_publication_at": "2026-12-09T05:57:56.202632+00:00",
-  "last_publication_post_id": 17046,
+  "last_publication_at": "2026-12-09T05:58:14.869368+00:00",
+  "last_publication_post_id": 16942,
   "last_publish_cycle_at": "2026-12-09T05:48:31.640083+00:00",
   "last_publish_cycle": {
     "processed": 2,
