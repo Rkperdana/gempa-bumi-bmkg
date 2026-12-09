@@ -44144,7 +44144,42 @@
       "marker_key": "4d1c21b22a7831e3e508"
     }
   },
-  "pending": {},
+  "pending": {
+    "b2a7af74362d5e0d": {
+      "key": "b2a7af74362d5e0d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-09T22:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wolo, Iwoimendaa, Kabupaten Konawe: Meluhu, Amonggedo, Lalonggasumeeto, Kabupaten Konawe Selatan: Konda, Moramo, Moramo Utara, Wolasi, Baito, Kabupaten Kolaka Utara: Wawo, Kabupaten Konawe Utara: Lembo, Sawa, Motui, Kota Kendari: Mandonga, Baruga, Kendari Barat, Wua-Wua, Kadia, Puuwatu, Kambu. Potensi perluasan wilayah: Kabupaten Konawe: Wawotobi, Pondidaha, Sampara, Wonggeduku, Besulutu, Bondoala, Anggaberi, Kapoiala, Morosi, Anggalomoare, Wonggeduku Barat, Anggotoa, Kabupaten Konawe Selatan: Landono, Ranomeeto, Mowila, Buke, Ranomeeto Barat, Sabulakoa, Kabupaten Kolaka Utara: Lasusua, Rante Angin, Kodeoha, Ngapa, Lambai, Watunohu, Katoi, Tiwu, Kabupaten Konawe Utara: Asera, Lasolo, Wawolesea, Kabupaten Kolaka Timur: Ueesi, Kota Kendari: Poasia, Abeli, Nambo.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-09T22:40:00+08:00",
+      "effective": "2026-12-09T23:10:00+08:00",
+      "expires": "2026-12-10T01:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "25088d0ddd8a03e7": {
+      "key": "25088d0ddd8a03e7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-09T21:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok: Gunung Talang, Bukit Sundi, Ix Koto Sungai Lasi, Kubung, X Koto Singkarak, X Koto Diatas, Kabupaten Sijunjung: Kamang Baru, Kabupaten Pasaman: Rao Utara, Kota Solok: Lubuk Sikarah, Tanjung Harapan. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Pantai Cermin, Lembah Gumanti, Payung Sekaki, Lembang Jaya, Junjung Sirih, Hiliran Gumanti, Tigo Lurah, Danau Kembar, Kabupaten Pesisir Selatan: Koto Xi Tarusan, Lunang, Iv Nagari Bayang Utara, Silaut, Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Lubuak Tarok, Koto Vii, Sumpur Kudus, Kupitan, Kabupaten Tanah Datar: X Koto, Batipuh, Rambatan, Tanjung Emas, Batipuah Selatan, Kabupaten Padang Pariaman: Lubuk Alung, Batang Anai, 2 X 11 Kayu Tanam, Kabupaten Lima Puluh Kota: Pangkalan Koto Baru, Kapur Ix, Kabupaten Pasaman: Lubuk Sikaping, Panti, Mapat Tunggul, Duo Koto, Rao, Mapat Tunggul Selatan, Padang Gelugur, Rao Selatan, Kabupaten Kepulauan Mentawai: Pagai Selatan, Kabupaten Dharmasraya: Sembilan Koto, Asam Jujuhan, Kabupaten Solok Selatan: Sangir, Sungai Pagu, Koto Parik Gadang Diateh, Sangir Jujuan, Sangir Batang Hari, Pauh Duo, Sangir Balai Janggo, Kabupaten Pasaman Barat: Talamau, Kota Padang: Padang Selatan, Padang Timur, Padang Barat, Padang Utara, Bungus Teluk Kabung, Lubuk Begalung, Lubuk Kilangan, Pauh, Kuranji, Nanggalo, Koto Tangah, Kota Sawahlunto: Lembah Segar, Barangin, Silungkang, Talawi.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-09T21:55:00+07:00",
+      "effective": "2026-12-09T22:10:00+07:00",
+      "expires": "2026-12-10T00:10:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52697,10 +52732,25 @@
       "region": "Papua Barat",
       "expires": "2026-12-09T23:27:00+09:00",
       "reason": "expired"
+    },
+    "a2f76d786c0ea26f": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-09T22:15:00+07:00",
+      "reason": "expired"
+    },
+    "15bcc44e369b640e": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "4d3c5c50643cc81a": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T15:08:59.927094+00:00",
+  "last_checked_at": "2026-12-09T15:19:05.960107+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -122852,13 +122902,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T15:08:41.923358+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-09T15:18:46.477321+00:00",
+  "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T15:08:59.927094+00:00",
-  "last_collection_at": "2026-12-09T15:08:59.927094+00:00",
+  "last_collection_attempt_at": "2026-12-09T15:19:05.960107+00:00",
+  "last_collection_at": "2026-12-09T15:19:05.960107+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {
     "458cec5595eef6f186fd": "berakhir",
     "b4a98a0e3fdbeb132acc": "berakhir",
