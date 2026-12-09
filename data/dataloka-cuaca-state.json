@@ -43550,27 +43550,25 @@
       "published_at": "2026-12-09T11:13:18",
       "modified_at": "2026-12-09T12:10:51",
       "marker_key": "458cec5595eef6f186fd"
-    }
-  },
-  "pending": {
+    },
     "14ffec270cf8d2fe": {
-      "key": "14ffec270cf8d2fe",
-      "identifier": "2.49.0.1.360.0.2026.12.09.10.34.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 17:48 WIB di sebagian wilayah DI Yogyakarta, khususnya di BANGUNTAPAN, DEPOK, GAMPING, GEDONGTENGEN, JETIS, KALIBAWANG, KASIHAN, NGAGLIK, NGEMPLAK, PAKEM, TEGALREJO, TEMPEL, WIROBRAJAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:00 WIB.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-09T17:41:00+07:00",
-      "effective": "2026-12-09T17:48:00+07:00",
+      "fingerprint": "742588be379b99da6459884cf29e61833dd0bbcb230e580d3ddff24692978d57",
+      "editorial_version": 5,
+      "province_period_key": "6833e9c452ebf89fcca9",
       "expires": "2026-12-09T20:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-09T18:00:00+07:00"
+      "post_id": 17351,
+      "media_id": 11584,
+      "last_wp_digest": "ffbc654b49366d4f69184a6cfe4fc2f8225cae1638edb357025935bf76642f11",
+      "yoast_meta_digest": "afebc6a1a5deb42d6f8cf49aeb0ba9c49ecd02f486ca26478bcb7a86e9fc43c6",
+      "status": "publish",
+      "last_payload_digest": "459bb23c17a7c3fa4bdb8925babf085f277ecacfc2bb204ef59144a759605ad5",
+      "link": "https://dataloka.id/berita/17351/peringatan-dini-cuaca-diy-9-desember-2026-malam/",
+      "published_at": "2026-12-09T11:27:00",
+      "modified_at": "2026-12-09T12:19:33",
+      "marker_key": "6833e9c452ebf89fcca9"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52021,7 +52019,7 @@
     "Sulawesi Utara": "2026-12-09T11:41:43.470685+00:00",
     "Jawa Tengah": "2026-12-09T12:00:37.021035+00:00",
     "Kalimantan Selatan": "2026-12-09T10:30:21.442524+00:00",
-    "DI Yogyakarta": "2026-12-09T11:27:08.167822+00:00",
+    "DI Yogyakarta": "2026-12-09T12:19:37.894504+00:00",
     "Sumatera Selatan": "2026-12-09T12:10:55.203350+00:00",
     "Gorontalo": "2026-12-09T10:12:02.728004+00:00",
     "Sulawesi Tenggara": "2026-12-09T10:11:00.943539+00:00",
@@ -121254,19 +121252,36 @@
     "6833e9c452ebf89fcca9": {
       "post_id": 17351,
       "media_id": 11584,
-      "last_wp_digest": "394b246d826b444df15d83f6c2f26477a6f2d0f17ed8372451c2405c417abb63",
+      "last_wp_digest": "ffbc654b49366d4f69184a6cfe4fc2f8225cae1638edb357025935bf76642f11",
       "yoast_meta_digest": "afebc6a1a5deb42d6f8cf49aeb0ba9c49ecd02f486ca26478bcb7a86e9fc43c6",
       "status": "publish",
-      "last_payload_digest": "fa06b31d68a5a15177094fee3acfdb5ea0c9cc5575dfd97d3c945b255d2c7341",
+      "last_payload_digest": "459bb23c17a7c3fa4bdb8925babf085f277ecacfc2bb204ef59144a759605ad5",
       "link": "https://dataloka.id/berita/17351/peringatan-dini-cuaca-diy-9-desember-2026-malam/",
       "published_at": "2026-12-09T11:27:00",
-      "modified_at": "2026-12-09T11:27:00",
+      "modified_at": "2026-12-09T12:19:33",
       "marker_key": "6833e9c452ebf89fcca9",
       "region": "DI Yogyakarta",
       "day": "2026-12-09",
       "period": "Malam",
-      "latest_key": "fb5c48104a6a4d4c",
+      "latest_key": "14ffec270cf8d2fe",
       "entries": [
+        {
+          "key": "14ffec270cf8d2fe",
+          "identifier": "2.49.0.1.360.0.2026.12.09.10.34.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 17:48 WIB di sebagian wilayah DI Yogyakarta, khususnya di BANGUNTAPAN, DEPOK, GAMPING, GEDONGTENGEN, JETIS, KALIBAWANG, KASIHAN, NGAGLIK, NGEMPLAK, PAKEM, TEGALREJO, TEMPEL, WIROBRAJAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:00 WIB.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-09T17:41:00+07:00",
+          "effective": "2026-12-09T17:48:00+07:00",
+          "expires": "2026-12-09T20:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-09T18:00:00+07:00"
+        },
         {
           "key": "fb5c48104a6a4d4c",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-09T17:41:00+07:00",
@@ -121484,16 +121499,16 @@
         "media_id": 11587
       }
     ],
-    "6833e9c452ebf89fcca9": [
+    "1a855a665fba2b964582": [
       {
-        "digest": "ffbc654b49366d4f69184a6cfe4fc2f8225cae1638edb357025935bf76642f11",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Malam (9 Desember 2026)",
+        "digest": "21ef52ead96d6eaa691dd206938194c2f552fa6ae2d311876f7acf4730d37952",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Sore (9 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 9 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 9 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 9 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 9 Desember 2026 sore. Sebanyak 13 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -121519,7 +121534,6 @@
   "runner_id": "48289957678",
   "active_province_count": 22,
   "status_updates": {
-    "e34fb086439ed69e26b6": "berakhir",
     "1a855a665fba2b964582": "berakhir",
     "b9d07886f2af2f8ff26a": "berakhir",
     "5a6ccc2df4566e7d4ff2": "berakhir",
@@ -121563,13 +121577,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 738,
-    "updated": 1008
+    "updated": 1009
   },
-  "last_publication_at": "2026-12-09T12:10:55.580514+00:00",
-  "last_publication_post_id": 17333,
-  "last_publish_cycle_at": "2026-12-09T12:10:55.428240+00:00",
+  "last_publication_at": "2026-12-09T12:19:37.894476+00:00",
+  "last_publication_post_id": 17351,
+  "last_publish_cycle_at": "2026-12-09T12:19:38.117944+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
