@@ -40897,23 +40897,6 @@
     }
   },
   "pending": {
-    "83e008e311807c70": {
-      "key": "83e008e311807c70",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-09T12:55:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Sentani Barat, Kemtuk, Ebungfao, Waibu, Kabupaten Keerom: Arso, Skanto. Potensi perluasan wilayah: Kabupaten Jayapura: Depapre, Kemtuk Gresi, Yokari, Kabupaten Keerom: Waris, Senggi, Arso Timur, Arso Barat, Mannem, Kota Jayapura: Heram.",
-      "region": "Papua",
-      "issued": "2026-12-09T12:55:00+09:00",
-      "effective": "2026-12-09T13:05:00+09:00",
-      "expires": "2026-12-09T15:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "5ac0319bee7379e9": {
       "key": "5ac0319bee7379e9",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-09T11:05:00+08:00",
@@ -48985,6 +48968,11 @@
       "region": "Gorontalo",
       "expires": "2026-12-09T13:00:00+08:00",
       "reason": "BMKG list and detail validity periods disagree"
+    },
+    "83e008e311807c70": {
+      "region": "Papua",
+      "expires": "2026-12-09T15:00:00+09:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [],
@@ -113689,6 +113677,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.00 WIT."
         },
         "media_id": 11584
+      }
+    ],
+    "be098af68fd33b802c1b": [
+      {
+        "digest": "8a1bcae35e090e0f1223775a55bbb2667853e80d1c23455af29386ad2eaa6a2e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Siang (9 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 9 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.00 WITA."
+        },
+        "media_id": null
       }
     ]
   },
