@@ -44400,7 +44400,42 @@
       "marker_key": "101d505d55adb1549f0d"
     }
   },
-  "pending": {},
+  "pending": {
+    "e543cb88d3d1d63d": {
+      "key": "e543cb88d3d1d63d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-10T00:55:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Gerung, Sekotong, Kabupaten Lombok Utara: Pemenang. Potensi perluasan wilayah: Kabupaten Lombok Barat: Kediri, Narmada, Labuapi, Gunungsari, Lingsar, Lembar, Batu Layar, Kuripan, Kabupaten Lombok Tengah: Jonggat, Praya Barat, Pringgarata, Praya Barat Daya, Kabupaten Lombok Utara: Tanjung, Kota Mataram: Ampenan, Mataram, Cakranegara, Sekarbela, Selaparang, Sandubaya.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-10T00:55:00+08:00",
+      "effective": "2026-12-10T01:00:00+08:00",
+      "expires": "2026-12-10T04:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "b1e075803c1c3df6": {
+      "key": "b1e075803c1c3df6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-10T00:49:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karangasem: Manggis. Potensi perluasan wilayah: Kabupaten Jembrana: Mendoyo, Pekutatan, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Salemadeg Barat, Kerambitan, Tabanan, Kediri, Marga, Penebel, Baturiti, Pupuan, Kabupaten Badung: Kuta, Mengwi, Abiansemal, Petang, Kuta Selatan, Kuta Utara, Kabupaten Gianyar: Sukawati, Blahbatuh, Gianyar, Tampaksiring, Ubud, Tegallalang, Payangan, Kabupaten Klungkung: Nusa Penida, Banjarangkan, Klungkung, Dawan, Kabupaten Bangli: Susut, Bangli, Tembuku, Kintamani, Kabupaten Karangasem: Rendang, Sidemen, Karangasem, Abang, Bebandem, Selat, Kubu, Kabupaten Buleleng: Seririt, Busungbiu, Tejakula, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
+      "region": "Bali",
+      "issued": "2026-12-10T00:49:00+08:00",
+      "effective": "2026-12-10T01:00:00+08:00",
+      "expires": "2026-12-10T03:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53018,12 +53053,15 @@
       "region": "Lampung",
       "expires": "2026-12-09T23:30:00+07:00",
       "reason": "expired"
+    },
+    "52ee219b7f4e573e": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-10T01:00:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
-  ],
-  "last_checked_at": "2026-12-09T16:42:18.196480+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-09T17:02:21.786076+00:00",
   "last_served": {
     "Bali": "2026-12-09T16:52:45.830134+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123452,17 +123490,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T16:51:59.695684+00:00",
-  "website_active_count": 15,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209008_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
-  ],
-  "last_collection_attempt_at": "2026-12-09T16:52:18.346750+00:00",
-  "last_collection_at": "2026-12-09T16:52:18.346750+00:00",
+  "website_checked_at": "2026-12-09T17:02:03.109426+00:00",
+  "website_active_count": 14,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-09T17:02:21.786076+00:00",
+  "last_collection_at": "2026-12-09T17:02:21.786076+00:00",
   "runner_id": "48345796890",
-  "active_province_count": 16,
+  "active_province_count": 15,
   "status_updates": {
     "5569fd90992263b60112": "berakhir",
     "e0a1940b950360997565": "berakhir",
@@ -123472,7 +123506,8 @@
     "458cec5595eef6f186fd": "berakhir",
     "202439fccfe3c24bfb3b": "berakhir",
     "1c6a573d99e4049fcd01": "berakhir",
-    "05041412899c1d4306bd": "berakhir"
+    "05041412899c1d4306bd": "berakhir",
+    "80d37543d88f351525e0": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
