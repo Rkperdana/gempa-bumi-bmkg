@@ -41888,7 +41888,25 @@
       "marker_key": "4ec7ba3814b9daa320c0"
     }
   },
-  "pending": {},
+  "pending": {
+    "1da0d2429cf1e102": {
+      "key": "1da0d2429cf1e102",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-09T12:57:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Mendo Barat, Kabupaten Belitung: Membalong, Badau, Kabupaten Bangka Selatan: Air Gegas, Simpang Rimba, Payung, Kabupaten Bangka Tengah: Sungai Selan, Lubuk Besar. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Bakam, Riau Silip, Puding Besar, Kabupaten Belitung: Tanjung Pandan, Selat Nasik, Sijuk, Kabupaten Bangka Selatan: Toboali, Pulaubesar, Kabupaten Bangka Tengah: Koba, Pangkalan Baru, Simpang Katis, Namang, Kabupaten Bangka Barat: Simpang Teritip, Jebus, Kelapa, Tempilang, Parittiga, Kabupaten Belitung Timur: Dendang, Kelapa Kampit, Simpang Renggiang, Kota Pangkalpinang: Rangkui, Gerunggang.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-09T12:57:00+07:00",
+      "effective": "2026-12-09T13:10:00+07:00",
+      "expires": "2026-12-09T15:10:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -49926,12 +49944,17 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-09T13:30:00+08:00",
       "reason": "expired"
+    },
+    "21aed7272236ff44": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-09T14:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261209001_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261209005_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209003_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
   ],
   "last_checked_at": "2026-12-09T05:36:43.255215+00:00",
   "last_served": {
@@ -116446,8 +116469,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T06:06:24.360402+00:00",
-  "website_active_count": 30,
+  "website_checked_at": "2026-12-09T06:16:26.892400+00:00",
+  "website_active_count": 29,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261209001_alert.xml",
@@ -116468,15 +116491,17 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261209003_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261209001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209002_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
   ],
-  "last_collection_attempt_at": "2026-12-09T06:07:00.973990+00:00",
-  "last_collection_at": "2026-12-09T06:07:00.973990+00:00",
+  "last_collection_attempt_at": "2026-12-09T06:17:00.987250+00:00",
+  "last_collection_at": "2026-12-09T06:17:00.987250+00:00",
   "runner_id": "48204689603",
-  "active_province_count": 30,
+  "active_province_count": 29,
   "status_updates": {
     "ede3a0d68055c6370b43": "berakhir",
-    "05baca4c1790e2e5488c": "berakhir"
+    "05baca4c1790e2e5488c": "berakhir",
+    "235700d174a3951ee276": "berakhir",
+    "31842f6a57a96138593e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
