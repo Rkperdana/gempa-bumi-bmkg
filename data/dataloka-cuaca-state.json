@@ -43648,7 +43648,41 @@
       "marker_key": "a09bf31648e529222b80"
     }
   },
-  "pending": {},
+  "pending": {
+    "04907b010b7c17c4": {
+      "key": "04907b010b7c17c4",
+      "identifier": "2.49.0.1.360.0.2026.12.09.12.31.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:35 WIB di sebagian wilayah Jakarta, khususnya di BOGOR TENGAH, BOGOR UTARA, BOJONGMANGU, CIKARANG PUSAT, CISARUA, SUKARAJA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:30 WIB.",
+      "region": "Jakarta",
+      "issued": "2026-12-09T18:25:00+07:00",
+      "effective": "2026-12-09T18:35:00+07:00",
+      "expires": "2026-12-09T20:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "591ac88d9c5741c8": {
+      "key": "591ac88d9c5741c8",
+      "identifier": "2.49.0.1.360.0.2026.12.09.10.13.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261209004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 18:00 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, AUR BIRUGO TIGO BALEH, BANUHAMPU, BATANG ANAI, BATANG KAPAS, BAYANG, BONJOL, BUNGUS TELUK KABUNG, DUO KOTO, GUGUAK, GUGUAK PANJANG, GUNUNGTULEH, HARAU, HILIRAN GUMANTI, IV JURAI, IV KOTO, IV NAGARI BAYANG UTARA, KINALI, KOTO BALINGKA, KOTO BESAR, KOTO TANGAH, KOTO XI TARUSAN, KUBUNG, KURANJI, LAREH SAGO HALABAN, LEMBAH GUMANTI, LEMBAH MELINTANG, LINTAU BUO, LUBUK ALUNG, LUBUK BEGALUNG, LUBUK KILANGAN, LUBUK SIKAPING, LUBUK SIKARAH, LUHAK NAN DUO, MALALAK, MANDIANGIN K. SELAYAN, MATUR, MUNGKA, NAN SABARIS, NANGGALO, PADANG BARAT, PADANG GELUGUR, PADANG SELATAN, PADANG TIMUR, PADANG UTARA, PANGKALAN KOTO BARU, PANTAI CERMIN, PANTI, PARIAMAN SELATAN, PASAMAN, PAUH, PAYAKUMBUH TIMUR, PULAU PUNJUNG, RANAH BATAHAN, SANGIR BATANG HARI, SIMPANG ALAHAN MATI, SUNGAI PUA, SUNGAIAUR, SUNGAIBEREMAS, SUTERA, TALAMAU, TANJUNG GADANG, TANJUNG RAYA, TIGO NAGARI, ULAKAN TAPAKIH, X KOTO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 20:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-09T17:20:00+07:00",
+      "effective": "2026-12-09T18:00:00+07:00",
+      "expires": "2026-12-09T20:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-09T18:00:00+07:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52086,13 +52120,35 @@
       "region": "Banten",
       "expires": "2026-12-09T19:30:00+07:00",
       "reason": "expired"
+    },
+    "9c07838fc777aab1": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "reason": "expired"
+    },
+    "73ddaaa3d966e63d": {
+      "region": "Bengkulu",
+      "expires": "2026-12-09T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "515e13c5bdee5a30": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "reason": "expired"
+    },
+    "faca31bb977b0e21": {
+      "region": "Banten",
+      "expires": "2026-12-09T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "a19c7e55968c7b5b": {
+      "region": "Aceh",
+      "expires": "2026-12-09T19:42:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209005_alert.xml"
-  ],
-  "last_checked_at": "2026-12-09T11:19:10.771979+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-09T12:49:09.737757+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T11:27:49.985152+00:00",
@@ -121684,26 +121740,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T12:38:41.888165+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-09T12:48:48.412144+00:00",
+  "website_active_count": 19,
   "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209004_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209006_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBL20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261209007_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261209006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261209004_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261209003_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261209005_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261209004_alert.xml"
+    "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261209006_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209004_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T12:39:06.371899+00:00",
-  "last_collection_at": "2026-12-09T12:39:06.371899+00:00",
+  "last_collection_attempt_at": "2026-12-09T12:49:09.737757+00:00",
+  "last_collection_at": "2026-12-09T12:49:09.737757+00:00",
   "runner_id": "48289957678",
   "active_province_count": 21,
   "status_updates": {
@@ -121745,7 +121792,8 @@
     "57ba66bf8eea01b0ded1": "berakhir",
     "aca074776a28aba6a69e": "berakhir",
     "5195a6284a5a751c20c9": "berakhir",
-    "550a41cb5946161530ac": "berakhir"
+    "550a41cb5946161530ac": "berakhir",
+    "05041412899c1d4306bd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
