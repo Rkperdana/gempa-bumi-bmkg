@@ -44816,7 +44816,58 @@
       "marker_key": "b4a98a0e3fdbeb132acc"
     }
   },
-  "pending": {},
+  "pending": {
+    "d234d6672ed09ae8": {
+      "key": "d234d6672ed09ae8",
+      "identifier": "2.49.0.1.360.0.2026.12.09.22.63.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261209007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 06:10 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALALAK, ALUH ALUH, ANJIR MUARA, ANJIR PASAR, ARANIO, BAKUMPAI, BANJARMASIN BARAT, BARAMBAI, BATANG ALAI TIMUR, BELAWANG, BINUANG, CANDI LARAS UTARA, CERBON, HALONG, JUAI, KARANG INTAN, MARABAHAN, MATARAMAN, MEKARSARI, PENGARON, RANTAU BADAUH, SIMPANG EMPAT, SUNGAIDURIAN, TAMBAN, TAPIN TENGAH, TEBING TINGGI, WANARAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 09:00 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-10T06:00:00+08:00",
+      "effective": "2026-12-10T06:10:00+08:00",
+      "expires": "2026-12-10T09:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "db594d149b59844e": {
+      "key": "db594d149b59844e",
+      "identifier": "2.49.0.1.360.0.2026.12.09.22.63.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261209006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 04:00 WITA di sebagian wilayah Kalimantan Selatan, khususnya di AMUNTAI SELATAN, AMUNTAI UTARA, ARANIO, ASTAMBUL, AWAYAN, BABIRIK, BANJANG, BANJARBARU SELATAN, BANUA LAWAS, BATANG ALAI UTARA, BATU MANDI, CEMPAKA, DAHA BARAT, DAHA UTARA, JORONG, KARANG INTAN, KINTAP, LAMPIHONG, MARTAPURA TIMUR, PANDAWAN, PARINGIN SELATAN, SIMPANG EMPAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 07:00 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-10T03:50:00+08:00",
+      "effective": "2026-12-10T04:00:00+08:00",
+      "expires": "2026-12-10T07:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-10T06:00:00+08:00"
+    },
+    "5f82611986d8a18f": {
+      "key": "5f82611986d8a18f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-10T05:43:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Kabupaten Bangka Barat: Jebus. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Koba, Lubuk Besar, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Kelapa, Parittiga.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-10T05:43:00+07:00",
+      "effective": "2026-12-10T05:53:00+07:00",
+      "expires": "2026-12-10T07:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53517,8 +53568,7 @@
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63"
   ],
   "last_checked_at": "2026-12-09T22:33:33.525962+00:00",
   "last_served": {
@@ -124540,14 +124590,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T22:43:25.259249+00:00",
+  "website_checked_at": "2026-12-09T22:53:26.466307+00:00",
   "website_active_count": 7,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63"
   ],
-  "last_collection_attempt_at": "2026-12-09T22:44:05.739015+00:00",
-  "last_collection_at": "2026-12-09T22:44:05.739015+00:00",
+  "last_collection_attempt_at": "2026-12-09T22:53:51.530953+00:00",
+  "last_collection_at": "2026-12-09T22:53:51.530953+00:00",
   "runner_id": "48404608219",
   "active_province_count": 7,
   "status_updates": {},
