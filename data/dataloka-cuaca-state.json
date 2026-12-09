@@ -44016,7 +44016,41 @@
       "marker_key": "458cec5595eef6f186fd"
     }
   },
-  "pending": {},
+  "pending": {
+    "27b86fffd61e5a21": {
+      "key": "27b86fffd61e5a21",
+      "identifier": "2.49.0.1.360.0.2026.12.09.13.73.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 09 December 2026, 20:20 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ALLA, BACUKIKI, BACUKIKI BARAT, BALUSU, BAROKO, BARRU, BIRINGKANAYA, BONTOALA, BONTOMARANNU, BUNGORO, CURIO, GANDANGBATU SILLANAN, LABAKKANG, LALABATA, LILIRAJA, LILIRILAU, MAKASAR, MAMAJANG, MANDALLE, MANGGALA, MARANG, MARIORIWAWO, MARISO, MASALLE, MENGKENDEK, MINASA TENE, MONCONG LOE, NUHA, PANAKUKKANG, PANGKAJENE, PATTALASANG, PUJANANTING, RAPPOCINI, SEGERI, SOMBA UPU, SOREANG, SUPPA, TALLO, TAMALANREA, TAMALATE, TANETE RIAJA, TANETE RILAU, TOWUTI, UJUNG, UJUNG PANDANG, UJUNG TANAH, WAJO, WASUPONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 09 December 2026, 22:20 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-09T19:50:00+08:00",
+      "effective": "2026-12-09T20:20:00+08:00",
+      "expires": "2026-12-09T22:20:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "fd7d943ccffe7266": {
+      "key": "fd7d943ccffe7266",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-09T21:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanggamus: Cukuh Balak, Pematang Sawa, Kabupaten Pesawaran: Padang Cermin, Marga Punduh, Way Ratai. Potensi perluasan wilayah: Kabupaten Tanggamus: Kota Agung, Wonosobo, Semaka, Klumbayan, Kota Agung Barat, Kota Agung Timur, Limau, Bulok, Klumbayan Barat, Kabupaten Pesawaran: Gedong Tataan, Way Lima, Punduh Pidada, Kedondong, Way Khilau, Teluk Pandan, Kabupaten Pringsewu: Pardasuka, Kabupaten Pesisir Barat: Bengkunat Belimbing, Kota Bandar Lampung: Telukbetung Barat, Telukbetung Utara, Kemiling, Telukbetung Timur.",
+      "region": "Lampung",
+      "issued": "2026-12-09T21:00:00+07:00",
+      "effective": "2026-12-09T21:10:00+07:00",
+      "expires": "2026-12-09T23:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -122523,7 +122557,7 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T14:08:39.504664+00:00",
+  "website_checked_at": "2026-12-09T14:18:42.265769+00:00",
   "website_active_count": 19,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261209005_alert.xml",
@@ -122538,10 +122572,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209007_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261209005_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-09T14:09:01.743969+00:00",
-  "last_collection_at": "2026-12-09T14:09:01.743969+00:00",
+  "last_collection_attempt_at": "2026-12-09T14:19:04.650464+00:00",
+  "last_collection_at": "2026-12-09T14:19:04.650464+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 19,
+  "active_province_count": 20,
   "status_updates": {
     "e0a1940b950360997565": "berakhir",
     "b4d78fbdaab83bb032dd": "berakhir",
