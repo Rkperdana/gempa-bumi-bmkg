@@ -44512,7 +44512,25 @@
       "marker_key": "1c6a573d99e4049fcd01"
     }
   },
-  "pending": {},
+  "pending": {
+    "89efcc98cb243837": {
+      "key": "89efcc98cb243837",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-10T02:32:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Abiansemal. Potensi perluasan wilayah: Kabupaten Tabanan: Kerambitan, Tabanan, Kediri, Marga, Baturiti, Kabupaten Badung: Kuta, Mengwi, Petang, Kuta Selatan, Kuta Utara, Kabupaten Gianyar: Sukawati, Ubud, Payangan, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
+      "region": "Bali",
+      "issued": "2026-12-10T02:32:00+08:00",
+      "effective": "2026-12-10T02:35:00+08:00",
+      "expires": "2026-12-10T05:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53172,10 +53190,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
-  ],
-  "last_checked_at": "2026-12-09T18:22:05.275513+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-09T18:42:02.912276+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:32:31.734956+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -123733,14 +123749,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T18:31:53.477912+00:00",
+  "website_checked_at": "2026-12-09T18:41:51.576701+00:00",
   "website_active_count": 9,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261209005_alert.xml",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51"
-  ],
-  "last_collection_attempt_at": "2026-12-09T18:32:03.779298+00:00",
-  "last_collection_at": "2026-12-09T18:32:03.779298+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-09T18:42:02.912276+00:00",
+  "last_collection_at": "2026-12-09T18:42:02.912276+00:00",
   "runner_id": "48345796890",
   "active_province_count": 10,
   "status_updates": {
