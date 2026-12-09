@@ -40624,7 +40624,25 @@
       "marker_key": "54327cdc74d9a298483f"
     }
   },
-  "pending": {},
+  "pending": {
+    "520b948ba9bab525": {
+      "key": "520b948ba9bab525",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-09T08:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Seruyan: Danau Sembuluh. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Kabupaten Barito Utara: Lahei, Kabupaten Seruyan: Seruyan Hilir, Hanau, Seruyan Raya, Kabupaten Sukamara: Pantai Lunci, Kabupaten Murung Raya: Seribu Riam, Uut Murung.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-09T08:50:00+07:00",
+      "effective": "2026-12-09T09:00:00+07:00",
+      "expires": "2026-12-09T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -48630,7 +48648,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T01:55:58.231774+00:00",
+  "last_checked_at": "2026-12-09T02:05:51.661045+00:00",
   "last_served": {
     "Bali": "2026-12-08T10:11:05.065396+00:00",
     "Sumatera Utara": "2026-12-08T15:04:37.551423+00:00",
@@ -112888,14 +112906,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T01:55:52.357242+00:00",
-  "website_active_count": 4,
+  "website_checked_at": "2026-12-09T02:05:46.170249+00:00",
+  "website_active_count": 3,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T01:55:58.231774+00:00",
-  "last_collection_at": "2026-12-09T01:55:58.231774+00:00",
+  "last_collection_attempt_at": "2026-12-09T02:05:51.661045+00:00",
+  "last_collection_at": "2026-12-09T02:05:51.661045+00:00",
   "runner_id": "48204689603",
-  "active_province_count": 4,
-  "status_updates": {},
+  "active_province_count": 3,
+  "status_updates": {
+    "a94df55ea74f84ed11c9": "berakhir",
+    "da4f1074ded80c3c6e0f": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 632,
