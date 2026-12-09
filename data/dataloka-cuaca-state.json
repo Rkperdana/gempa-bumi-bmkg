@@ -40955,24 +40955,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-09T12:00:00+08:00"
     },
-    "e6a06a55cbb42e35": {
-      "key": "e6a06a55cbb42e35",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-09T10:45:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Buntulia. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Boliyohuto, Telaga Biru, Tolangohula, Mootilango, Limboto Barat, Asparaga, Kabupaten Boalemo: Mananggu, Botumoita, Kabupaten Bone Bolango: Bulango Utara, Bone, Bone Raya, Suwawa Timur, Bulango Ulu, Kabupaten Pahuwato: Randangan, Marisa, Paguat, Patilanggio, Taluditi, Dengilo, Duhiadaa, Wanggarasi, Popayato Barat, Kabupaten Gorontalo Utara: Sumalata, Sumalata Timur.",
-      "region": "Gorontalo",
-      "issued": "2026-12-09T10:45:00+08:00",
-      "effective": "2026-12-09T11:00:00+08:00",
-      "expires": "2026-12-09T13:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-09T12:00:00+08:00"
-    },
     "ffd8992646d451bb": {
       "key": "ffd8992646d451bb",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-09T10:30:00+07:00",
@@ -49003,6 +48985,11 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-09T11:00:00+07:00",
       "reason": "expired"
+    },
+    "e6a06a55cbb42e35": {
+      "region": "Gorontalo",
+      "expires": "2026-12-09T13:00:00+08:00",
+      "reason": "BMKG list and detail validity periods disagree"
     }
   },
   "unread_urls": [],
@@ -113585,6 +113572,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.00 WITA."
         },
         "media_id": 11578
+      }
+    ],
+    "bf77684b337e092240c2": [
+      {
+        "digest": "48c736a531046a032297ceca00ebe41c2898adf98733cc49b1a3d812bbdd3669",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Siang (9 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 9 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 9 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.15 WITA."
+        },
+        "media_id": null
       }
     ]
   },
