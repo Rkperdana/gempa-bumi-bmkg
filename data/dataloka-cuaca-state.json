@@ -44128,7 +44128,25 @@
       "marker_key": "202439fccfe3c24bfb3b"
     }
   },
-  "pending": {},
+  "pending": {
+    "9e5fe0086aa75051": {
+      "key": "9e5fe0086aa75051",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-09T21:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Jonggol, Cariu, Sukamakmur, Klapanunggal, Tanjungsari, Kabupaten Bekasi: Pebayuran, Cibarusah, Bojongmangu. Potensi perluasan wilayah: Kota Jakarta Selatan: Jagakarsa, Kota Jakarta Timur: Pasar Rebo, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Cileungsi, Parung, Kemang, Bojong Gede, Ciampea, Cisarua, Megamendung, Ciomas, Dramaga, Ranca Bungur, Tajurhalang, Kabupaten Bekasi: Sukawangi, Tambelang, Tambun Utara, Tambun Selatan, Cibitung, Cikarang Barat, Cikarang Utara, Karang Bahagia, Cikarang Timur, Kedung Waringin, Sukakarya, Sukatani, Cabangbungin, Setu, Cikarang Selatan, Cikarang Pusat, Serang Baru, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Timur, Rawa Lumbu, Bantar Gebang, Jatiasih, Jati Sempurna, Mustika Jaya, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Limo, Sukmajaya, Beji, Cipayung, Cilodong, Cinere, Tapos, Bojongsari.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-09T21:55:00+07:00",
+      "effective": "2026-12-09T22:05:00+07:00",
+      "expires": "2026-12-10T01:05:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -52646,10 +52664,45 @@
       "region": "Papua Barat",
       "expires": "2026-12-09T23:27:00+09:00",
       "reason": "expired"
+    },
+    "6dcb02565a8d00bb": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "d938c7738a6ea71c": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "4973494d35f38af1": {
+      "region": "Gorontalo",
+      "expires": "2026-12-09T22:50:00+08:00",
+      "reason": "expired"
+    },
+    "16d97a13c04aaecb": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-09T22:00:00+07:00",
+      "reason": "expired"
+    },
+    "9178ccdd8467b6fb": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "217de7d0b466f273": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-09T23:00:00+08:00",
+      "reason": "expired"
+    },
+    "063e0909962b624b": {
+      "region": "Papua Barat",
+      "expires": "2026-12-09T23:27:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T14:59:03.832247+00:00",
+  "last_checked_at": "2026-12-09T15:08:59.927094+00:00",
   "last_served": {
     "Bali": "2026-12-09T12:10:15.574603+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -122782,17 +122835,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T14:58:41.460643+00:00",
-  "website_active_count": 19,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261209006_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261209008_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261209007_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-09T14:59:03.832247+00:00",
-  "last_collection_at": "2026-12-09T14:59:03.832247+00:00",
+  "website_checked_at": "2026-12-09T15:08:41.923358+00:00",
+  "website_active_count": 15,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-09T15:08:59.927094+00:00",
+  "last_collection_at": "2026-12-09T15:08:59.927094+00:00",
   "runner_id": "48289957678",
-  "active_province_count": 19,
+  "active_province_count": 15,
   "status_updates": {
     "9039dffa1151968a5dad": "berakhir",
     "a680426fc7f91a8ce4e1": "berakhir",
@@ -122819,7 +122868,9 @@
     "5b7cc51b3f80de0112db": "berakhir",
     "5940bb27e0cc166cc3e4": "berakhir",
     "5569fd90992263b60112": "berakhir",
-    "e0a1940b950360997565": "berakhir"
+    "e0a1940b950360997565": "berakhir",
+    "b4d78fbdaab83bb032dd": "berakhir",
+    "162b0d54fecd1cbb55c6": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
