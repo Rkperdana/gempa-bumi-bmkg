@@ -43339,6 +43339,40 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-09T18:00:00+07:00"
+    },
+    "71def753346b101c": {
+      "key": "71def753346b101c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-09T19:56:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Moskona Selatan, Moskona Utara, Masyeta, Moskona Barat, Moskona Timur, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas. Potensi perluasan wilayah: Kabupaten Teluk Bintuni: Merdey, Aranday, Biscoop, Tomu, Kamundan, Weriagar, Meyado, Kabupaten Teluk Wondama: Rasiei, Kuri Wamesa, Kabupaten Kaimana: Kaimana, Yamor.",
+      "region": "Papua Barat",
+      "issued": "2026-12-09T19:56:00+09:00",
+      "effective": "2026-12-09T20:09:00+09:00",
+      "expires": "2026-12-09T23:27:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "fcee6a41aa72c250": {
+      "key": "fcee6a41aa72c250",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-09T19:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Muara Komam, Muara Samu, Kabupaten Kutai Kartanegara: Kenohan, Kembang Janggut, Tabang, Muara Wis, Kabupaten Berau: Kelay, Tabalar, Kabupaten Kutai Barat: Melak, Barong Tongkok, Damai, Muara Lawa, Muara Pahu, Bentian Besar, Nyuatan, Mook Manaar Bulatn, Sekolaq Darat, Kabupaten Kutai Timur: Muara Wahau, Karangan. Potensi perluasan wilayah: Kabupaten Kutai Barat: Long Iram, Linggang Bigung, Tering, Kabupaten Mahakam Ulu: Long Hubung.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-09T19:00:00+08:00",
+      "effective": "2026-12-09T19:10:00+08:00",
+      "expires": "2026-12-09T20:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -51726,7 +51760,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-09T11:09:20.769147+00:00",
+  "last_checked_at": "2026-12-09T11:19:10.771979+00:00",
   "last_served": {
     "Bali": "2026-12-09T07:10:41.397773+00:00",
     "Sumatera Utara": "2026-12-09T11:00:43.453042+00:00",
@@ -120707,12 +120741,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T11:08:52.645458+00:00",
+  "website_checked_at": "2026-12-09T11:18:42.949937+00:00",
   "website_active_count": 24,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-09T11:09:20.769147+00:00",
-  "last_collection_at": "2026-12-09T11:09:20.769147+00:00",
-  "runner_id": "48242662590",
+  "last_collection_attempt_at": "2026-12-09T11:19:10.771979+00:00",
+  "last_collection_at": "2026-12-09T11:19:10.771979+00:00",
+  "runner_id": "48289957678",
   "active_province_count": 24,
   "status_updates": {
     "ff6e51da8de06e491a45": "berakhir",
@@ -120741,7 +120775,9 @@
     "1ba11a1d5fad9580721a": "berakhir",
     "a09bf31648e529222b80": "berakhir",
     "47a6cfa6d2b31ed6de47": "berakhir",
-    "b5b12c5be6c3f7eccd08": "berakhir"
+    "b5b12c5be6c3f7eccd08": "berakhir",
+    "5569fd90992263b60112": "berakhir",
+    "80d37543d88f351525e0": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
