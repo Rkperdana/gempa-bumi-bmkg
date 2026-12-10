@@ -48368,7 +48368,41 @@
       "marker_key": "e562098d0f54a1a57e52"
     }
   },
-  "pending": {},
+  "pending": {
+    "5c5dc3c27532f0fa": {
+      "key": "5c5dc3c27532f0fa",
+      "identifier": "2.49.0.1.360.0.2026.12.10.10.91.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261210004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 19:50 WIT di sebagian wilayah Papua, khususnya di ANDEY, BIAK UTARA, YAWOSI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 21:00 WIT.",
+      "region": "Papua",
+      "issued": "2026-12-10T19:25:00+09:00",
+      "effective": "2026-12-10T19:50:00+09:00",
+      "expires": "2026-12-10T21:00:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7dd61f6f6cd4bed4": {
+      "key": "7dd61f6f6cd4bed4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-10T17:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Kluet Tengah, Trumon Timur, Kabupaten Aceh Tenggara: Badar, Darul Hasanah, Ketambe, Tanoh Alas, Kabupaten Aceh Barat: Kaway Xvi, Sungai Mas, Pante Ceureumen, Woyla Timur, Panton Reu, Kabupaten Aceh Besar: Kota Cot Glie, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kabupaten Aceh Jaya: Teunom, Krueng Sabee, Panga, Kabupaten Nagan Raya: Kuala, Seunagan, Suka Makmue, Tadu Raya, Kabupaten Aceh Tamiang: Tamiang Hulu, Tenggulun, Kota Subulussalam: Simpang Kiri, Penanggalan, Rundeng, Sultan Daulat, Longkib. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Meukek, Samadua, Sawang, Tapaktuan, Trumon, Pasi Raja, Kluet Timur, Bakongan Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Sigala-Gala, Bambel, Babul Makmur, Lawe Bulan, Bukit Tusam, Semadam, Babul Rahmah, Deleng Pokhkisen, Lawe Sumur, Leuser, Kabupaten Aceh Timur: Serbajadi, Simpang Jernih, Kabupaten Aceh Barat: Johan Pahwalan, Woyla, Bubon, Meureubo, Woyla Barat, Kabupaten Aceh Besar: Lhoknga, Indrapuri, Sukamakmur, Kota Jantho, Leupung, Kabupaten Pidie: Tangse, Mane, Kabupaten Gayo Lues: Pining, Puteri Betung, Dabun Gelang, Kabupaten Aceh Jaya: Setia Bhakti, Sampoiniet, Jaya, Indra Jaya, Darul Hikmah, Pasie Raya, Kabupaten Nagan Raya: Seunagan Timur, Beutong, Darul Makmur, Kuala Pesisir.",
+      "region": "Aceh",
+      "issued": "2026-12-10T17:30:00+07:00",
+      "effective": "2026-12-10T17:40:00+07:00",
+      "expires": "2026-12-10T20:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57314,7 +57348,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T10:34:03.329478+00:00",
+  "last_checked_at": "2026-12-10T10:44:04.129264+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T10:36:30.870486+00:00",
@@ -133974,13 +134008,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T10:33:34.324312+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-10T10:43:34.039191+00:00",
+  "website_active_count": 26,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T10:34:03.329478+00:00",
-  "last_collection_at": "2026-12-10T10:34:03.329478+00:00",
+  "last_collection_attempt_at": "2026-12-10T10:44:04.129264+00:00",
+  "last_collection_at": "2026-12-10T10:44:04.129264+00:00",
   "runner_id": "48490240546",
-  "active_province_count": 27,
+  "active_province_count": 29,
   "status_updates": {
     "a117ca5149609da4a8d0": "berakhir",
     "d1ff2b46037817655351": "berakhir",
