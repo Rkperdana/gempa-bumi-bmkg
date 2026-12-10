@@ -47491,23 +47491,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-10T15:00:00+07:00"
     },
-    "9ae38ea6f122efb4": {
-      "key": "9ae38ea6f122efb4",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-10T16:15:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Asparaga, Kabupaten Boalemo: Wonosari, Kabupaten Pahuwato: Randangan. Potensi perluasan wilayah: Kabupaten Boalemo: Dulupi, Tilamuta, Botumoita, Kabupaten Bone Bolango: Bonepantai, Bone, Bone Raya, Suwawa Timur, Bulawa, Pinogu, Kabupaten Pahuwato: Popayato, Lemito, Patilanggio, Taluditi, Duhiadaa, Wanggarasi, Popayato Timur, Popayato Barat, Kabupaten Gorontalo Utara: Sumalata, Tolinggula, Sumalata Timur.",
-      "region": "Gorontalo",
-      "issued": "2026-12-10T16:15:00+08:00",
-      "effective": "2026-12-10T16:30:00+08:00",
-      "expires": "2026-12-10T18:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "9f4b577653f97973": {
       "key": "9f4b577653f97973",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-10T15:15:00+07:00",
@@ -56429,6 +56412,11 @@
       "region": "Kalimantan Selatan",
       "expires": "2026-12-10T16:30:00+08:00",
       "reason": "expired"
+    },
+    "9ae38ea6f122efb4": {
+      "region": "Gorontalo",
+      "expires": "2026-12-10T18:30:00+08:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [],
@@ -131937,10 +131925,10 @@
   },
   "last_publication_at": "2026-12-10T08:50:26.953799+00:00",
   "last_publication_post_id": 18087,
-  "last_publish_cycle_at": "2026-12-10T08:41:12.307685+00:00",
+  "last_publish_cycle_at": "2026-12-10T08:50:46.798110+00:00",
   "last_publish_cycle": {
-    "processed": 4,
-    "pending": 9,
+    "processed": 5,
+    "pending": 5,
     "failures": []
   },
   "jakarta_15701_restored": 15701
