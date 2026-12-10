@@ -48784,7 +48784,42 @@
       "marker_key": "053c9f805670015a992e"
     }
   },
-  "pending": {},
+  "pending": {
+    "9b90e0b7e4d5bd0f": {
+      "key": "9b90e0b7e4d5bd0f",
+      "identifier": "2.49.0.1.360.0.2026.12.10.11.62.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261210005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 17:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di LAUNG TUHUP, MANDAU TALAWANG, SUMBER BARITO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 19:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T16:50:00+07:00",
+      "effective": "2026-12-10T17:00:00+07:00",
+      "expires": "2026-12-10T19:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-10T18:00:00+07:00"
+    },
+    "933730b5ee658a86": {
+      "key": "933730b5ee658a86",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-10T18:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Musi Banyuasin: Sekayu, Lais, Batang Hari Leko, Sungai Lilin, Bayung Lencir, Tungkal Jaya, Babat Supat, Kabupaten Penukal Abab Lematang Ilir: Penukal Utara. Potensi perluasan wilayah: Kabupaten Ogan Komering Ulu: Ulu Ogan, Kabupaten Muara Enim: Tanjung Agung, Gelumbang, Semende Darat Laut, Semende Darat Tengah, Semende Darat Ulu, Sungai Rotan, Lembak, Benakat, Muara Belida, Kabupaten Lahat: Tanjungsakti Pumu, Jarai, Kota Agung, Pulaupinang, Merapi Barat, Lahat, Pajar Bulan, Mulak Ulu, Kikim Selatan, Kikim Timur, Pseksu, Gumay Talang, Pagar Gunung, Tanjung Sakti Pumi, Gumay Ulu, Merapi Selatan, Tanjungtebat, Muarapayang, Sukamerindu, Kabupaten Musi Rawas: Muara Lakitan, Muara Kelingi, Bts. Ulu, Kabupaten Musi Banyuasin: Sungai Keruh, Sanga Desa, Babat Toman, Keluang, Plakat Tinggi, Lalan, Lawang Wetan, Kabupaten Banyuasin: Banyuasin Iii, Betung, Rantau Bayur, Tungkal Ilir, Suak Tapeh, Sembawa, Kabupaten Ogan Ilir: Indralaya Utara, Kabupaten Empat Lawang: Muara Pinang, Pendopo, Lintang Kanan, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal, Abab, Tanah Abang, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Rawas Ilir, Karang Dapo, Kota Pagar Alam: Pagar Alam Utara, Pagar Alam Selatan, Dempo Utara, Dempo Selatan, Dempo Tengah.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-10T18:15:00+07:00",
+      "effective": "2026-12-10T18:45:00+07:00",
+      "expires": "2026-12-10T20:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57769,7 +57804,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
   "last_checked_at": "2026-12-10T11:44:51.857774+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
@@ -135216,12 +135253,14 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T11:44:28.458013+00:00",
-  "website_active_count": 20,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T11:44:51.857774+00:00",
-  "last_collection_at": "2026-12-10T11:44:51.857774+00:00",
-  "runner_id": "48490240546",
+  "website_checked_at": "2026-12-10T11:47:17.370163+00:00",
+  "website_active_count": 21,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
+  "last_collection_attempt_at": "2026-12-10T11:47:41.675643+00:00",
+  "last_collection_at": "2026-12-10T11:47:41.675643+00:00",
+  "runner_id": "48538745604",
   "active_province_count": 23,
   "status_updates": {
     "189c9ee2d1fdbaa826f0": "berakhir",
