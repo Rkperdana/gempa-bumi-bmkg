@@ -49952,7 +49952,25 @@
       "marker_key": "d864e19fe10a679f41f9"
     }
   },
-  "pending": {},
+  "pending": {
+    "fe8dbe37cd89dd98": {
+      "key": "fe8dbe37cd89dd98",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-11T03:21:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo Utara: Sumalata Timur. Potensi perluasan wilayah: Kabupaten Gorontalo Utara: Sumalata, Monano.",
+      "region": "Gorontalo",
+      "issued": "2026-12-11T03:21:00+08:00",
+      "effective": "2026-12-11T03:33:00+08:00",
+      "expires": "2026-12-11T05:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59070,10 +59088,20 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-11T02:20:00+07:00",
       "reason": "expired"
+    },
+    "de801a93a37572d6": {
+      "region": "Papua Barat",
+      "expires": "2026-12-11T04:30:00+09:00",
+      "reason": "expired"
+    },
+    "a044f2fc0c5ef8d7": {
+      "region": "Lampung",
+      "expires": "2026-12-11T02:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T19:29:48.433702+00:00",
+  "last_checked_at": "2026-12-10T19:39:51.523395+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -137868,14 +137896,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T19:29:33.472570+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-10T19:39:38.240875+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T19:29:48.433702+00:00",
-  "last_collection_at": "2026-12-10T19:29:48.433702+00:00",
+  "last_collection_attempt_at": "2026-12-10T19:39:51.523395+00:00",
+  "last_collection_at": "2026-12-10T19:39:51.523395+00:00",
   "runner_id": "48595387621",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "0c839ddbb15136f1f225": "berakhir",
+    "820b4a769875cdf642c9": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
