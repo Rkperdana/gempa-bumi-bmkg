@@ -48062,6 +48062,22 @@
       "published_at": "2026-12-10T10:06:31",
       "modified_at": "2026-12-10T10:06:31",
       "marker_key": "d0cbafb5bf992c2926c6"
+    },
+    "1f8f0e225605bc00": {
+      "fingerprint": "0a291610669eb9196bda88bada8aada9ffb61b0c3c33958da3ec19ddc4374687",
+      "editorial_version": 5,
+      "province_period_key": "e6b5e5e11e4c7448f825",
+      "expires": "2026-12-10T18:30:00+08:00",
+      "post_id": 18209,
+      "media_id": 11584,
+      "last_wp_digest": "b70f68bf3e4974ca49e9d234704db5948798a6f32ac094534cf636ed87893c8c",
+      "yoast_meta_digest": "c58dc85ad68afb2ce7250362aae21f48498229faa660a7a64c41262206bdc33b",
+      "status": "publish",
+      "last_payload_digest": "676175cfa6a516a57f8b92917c82a68ebb50af058f8b0bfcbcea4b8e0b3073a1",
+      "link": "https://dataloka.id/berita/18209/peringatan-dini-cuaca-sulawesi-barat-10-desember-2026-malam/",
+      "published_at": "2026-12-10T10:07:45",
+      "modified_at": "2026-12-10T10:07:45",
+      "marker_key": "e6b5e5e11e4c7448f825"
     }
   },
   "pending": {
@@ -48128,24 +48144,6 @@
       "issued": "2026-12-10T17:21:00+08:00",
       "effective": "2026-12-10T17:33:00+08:00",
       "expires": "2026-12-10T20:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T18:00:00+08:00"
-    },
-    "1f8f0e225605bc00": {
-      "key": "1f8f0e225605bc00",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-10T17:04:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Polewali Mandar: Tutar, Balanipa, Allu, Kabupaten Majene: Sendana, Ulumanda, Tammerodo Sendana. Potensi perluasan wilayah: Kabupaten Mamuju: Tapalang, Kabupaten Mamasa: Mambi, Aralle, Kabupaten Polewali Mandar: Tinambung, Campalagian, Wonomulyo, Tapango, Mapilli, Luyo, Limboro, Matakali, Bulo, Kabupaten Majene: Banggae, Pamboang, Malunda, Tubo Sendana, Banggae Timur.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-10T17:04:00+08:00",
-      "effective": "2026-12-10T17:34:00+08:00",
-      "expires": "2026-12-10T18:30:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -57165,7 +57163,7 @@
     "Gorontalo": "2026-12-10T09:14:27.354724+00:00",
     "Sulawesi Tenggara": "2026-12-10T09:30:05.411626+00:00",
     "Kalimantan Timur": "2026-12-10T10:05:35.770771+00:00",
-    "Sulawesi Barat": "2026-12-10T09:54:11.588599+00:00",
+    "Sulawesi Barat": "2026-12-10T10:07:56.884747+00:00",
     "Lampung": "2026-12-10T08:54:58.983190+00:00",
     "Sulawesi Selatan": "2026-12-10T09:13:27.768169+00:00",
     "Jakarta": "2026-12-10T09:36:07.649111+00:00",
@@ -133307,6 +133305,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "e6b5e5e11e4c7448f825": {
+      "post_id": 18209,
+      "media_id": 11584,
+      "last_wp_digest": "b70f68bf3e4974ca49e9d234704db5948798a6f32ac094534cf636ed87893c8c",
+      "yoast_meta_digest": "c58dc85ad68afb2ce7250362aae21f48498229faa660a7a64c41262206bdc33b",
+      "status": "publish",
+      "last_payload_digest": "676175cfa6a516a57f8b92917c82a68ebb50af058f8b0bfcbcea4b8e0b3073a1",
+      "link": "https://dataloka.id/berita/18209/peringatan-dini-cuaca-sulawesi-barat-10-desember-2026-malam/",
+      "published_at": "2026-12-10T10:07:45",
+      "modified_at": "2026-12-10T10:07:45",
+      "marker_key": "e6b5e5e11e4c7448f825",
+      "region": "Sulawesi Barat",
+      "day": "2026-12-10",
+      "period": "Malam",
+      "latest_key": "1f8f0e225605bc00",
+      "entries": [
+        {
+          "key": "1f8f0e225605bc00",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-10T17:04:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Polewali Mandar: Tutar, Balanipa, Allu, Kabupaten Majene: Sendana, Ulumanda, Tammerodo Sendana. Potensi perluasan wilayah: Kabupaten Mamuju: Tapalang, Kabupaten Mamasa: Mambi, Aralle, Kabupaten Polewali Mandar: Tinambung, Campalagian, Wonomulyo, Tapango, Mapilli, Luyo, Limboro, Matakali, Bulo, Kabupaten Majene: Banggae, Pamboang, Malunda, Tubo Sendana, Banggae Timur.",
+          "region": "Sulawesi Barat",
+          "issued": "2026-12-10T17:04:00+08:00",
+          "effective": "2026-12-10T17:34:00+08:00",
+          "expires": "2026-12-10T18:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-10T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -133334,16 +133369,16 @@
         "media_id": 11584
       }
     ],
-    "e6b5e5e11e4c7448f825": [
+    "cfceccb3223e042d83f6": [
       {
-        "digest": "b70f68bf3e4974ca49e9d234704db5948798a6f32ac094534cf636ed87893c8c",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Malam (10 Desember 2026)",
+        "digest": "c2f86fb32fe7fbaa50683a53b2bb0431e5a0ea35503e81f374647d67ca951fed",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Malam (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 10 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -133412,11 +133447,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 833,
+    "created": 834,
     "updated": 1194
   },
-  "last_publication_at": "2026-12-10T10:06:41.654535+00:00",
-  "last_publication_post_id": 18206,
+  "last_publication_at": "2026-12-10T10:07:56.884722+00:00",
+  "last_publication_post_id": 18209,
   "last_publish_cycle_at": "2026-12-10T09:55:21.633537+00:00",
   "last_publish_cycle": {
     "processed": 4,
