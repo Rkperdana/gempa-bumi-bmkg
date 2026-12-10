@@ -47438,6 +47438,22 @@
       "published_at": "2026-12-10T08:16:04",
       "modified_at": "2026-12-10T08:48:41",
       "marker_key": "01aeb758e2b2d86eb527"
+    },
+    "020b219c604858cd": {
+      "fingerprint": "857c757ad8e657cde724314bfb5be94b36fc1aead8e86cded3ce2d282c20e01b",
+      "editorial_version": 5,
+      "province_period_key": "a41026dc47ef02aaf4af",
+      "expires": "2026-12-10T17:00:00+07:00",
+      "post_id": 18102,
+      "media_id": 11578,
+      "last_wp_digest": "fb809071f56b86c20f88b5ce61d65cbde503f0bca962d6751a46271d2e7ec144",
+      "yoast_meta_digest": "02cf72042a52ec3719347bdc8ed08f9bae872764fab9f0594f018c9c1029f27f",
+      "status": "publish",
+      "last_payload_digest": "bc018a9cc41b46d796c37e45233b7bbd0326f5dccf8651e3168476cc8eed3bc5",
+      "link": "https://dataloka.id/berita/18102/peringatan-dini-cuaca-kepulauan-riau-10-desember-2026-sore/",
+      "published_at": "2026-12-10T08:33:51",
+      "modified_at": "2026-12-10T08:49:33",
+      "marker_key": "a41026dc47ef02aaf4af"
     }
   },
   "pending": {
@@ -47543,23 +47559,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "020b219c604858cd": {
-      "key": "020b219c604858cd",
-      "identifier": "2.49.0.1.360.0.2026.12.10.08.21.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261210003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 14:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BUNGURAN BARAT, BUNGURAN BATUBI, LINGGA, LINGGA TIMUR, LINGGA UTARA, MORO, SAGULUNG, SENAYANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 17:00 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-10T14:13:00+07:00",
-      "effective": "2026-12-10T14:23:00+07:00",
-      "expires": "2026-12-10T17:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-10T15:00:00+07:00"
     },
     "ffc76d34dc112c0c": {
       "key": "ffc76d34dc112c0c",
@@ -56438,7 +56437,7 @@
   "last_served": {
     "Bali": "2026-12-10T07:33:11.062729+00:00",
     "Sumatera Utara": "2026-12-10T08:30:25.148162+00:00",
-    "Kep. Riau": "2026-12-10T00:05:15.110803+00:00",
+    "Kep. Riau": "2026-12-10T08:49:50.659901+00:00",
     "Kep. Bangka Belitung": "2026-12-10T04:25:46.021166+00:00",
     "Kalimantan Utara": "2026-12-10T07:24:24.370685+00:00",
     "Bengkulu": "2026-12-10T08:22:58.495587+00:00",
@@ -131595,19 +131594,36 @@
     "a41026dc47ef02aaf4af": {
       "post_id": 18102,
       "media_id": 11578,
-      "last_wp_digest": "2b19cd8bf9904f47deed46a96e1e91e6afd6c10eea61784d8265f838e296c2d9",
+      "last_wp_digest": "fb809071f56b86c20f88b5ce61d65cbde503f0bca962d6751a46271d2e7ec144",
       "yoast_meta_digest": "02cf72042a52ec3719347bdc8ed08f9bae872764fab9f0594f018c9c1029f27f",
       "status": "publish",
-      "last_payload_digest": "9ed4b50bc6bf23435721710da01e550457926e586e2844d638419380e69d6bef",
+      "last_payload_digest": "bc018a9cc41b46d796c37e45233b7bbd0326f5dccf8651e3168476cc8eed3bc5",
       "link": "https://dataloka.id/berita/18102/peringatan-dini-cuaca-kepulauan-riau-10-desember-2026-sore/",
       "published_at": "2026-12-10T08:33:51",
-      "modified_at": "2026-12-10T08:33:51",
+      "modified_at": "2026-12-10T08:49:33",
       "marker_key": "a41026dc47ef02aaf4af",
-      "region": "Kepulauan Riau",
+      "region": "Kep. Riau",
       "day": "2026-12-10",
       "period": "Sore",
-      "latest_key": "f0e65b215281c739",
+      "latest_key": "020b219c604858cd",
       "entries": [
+        {
+          "key": "020b219c604858cd",
+          "identifier": "2.49.0.1.360.0.2026.12.10.08.21.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261210003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 14:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BUNGURAN BARAT, BUNGURAN BATUBI, LINGGA, LINGGA TIMUR, LINGGA UTARA, MORO, SAGULUNG, SENAYANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 17:00 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-10T14:13:00+07:00",
+          "effective": "2026-12-10T14:23:00+07:00",
+          "expires": "2026-12-10T17:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-10T15:00:00+07:00"
+        },
         {
           "key": "f0e65b215281c739",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-10T14:13:00+07:00",
@@ -131838,16 +131854,16 @@
         "media_id": 11584
       }
     ],
-    "a41026dc47ef02aaf4af": [
+    "be261ce2ff321ffc8410": [
       {
-        "digest": "fb809071f56b86c20f88b5ce61d65cbde503f0bca962d6751a46271d2e7ec144",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Sore (10 Desember 2026)",
+        "digest": "1ee1087f86ef0367ea91aa36797c489a253e4a001ae4cfb296511e6d13ed8c09",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Sore (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 10 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 10 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 10 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 10 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.20 WIB."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -131901,10 +131917,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 827,
-    "updated": 1161
+    "updated": 1162
   },
-  "last_publication_at": "2026-12-10T08:48:48.567562+00:00",
-  "last_publication_post_id": 18085,
+  "last_publication_at": "2026-12-10T08:49:50.659876+00:00",
+  "last_publication_post_id": 18102,
   "last_publish_cycle_at": "2026-12-10T08:41:12.307685+00:00",
   "last_publish_cycle": {
     "processed": 4,
