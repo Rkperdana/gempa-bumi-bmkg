@@ -49966,27 +49966,25 @@
       "published_at": "2026-12-10T10:12:38",
       "modified_at": "2026-12-10T19:40:17",
       "marker_key": "516d125438372e77f113"
-    }
-  },
-  "pending": {
+    },
     "aa9efdda088ec023": {
-      "key": "aa9efdda088ec023",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-11T02:30:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Lampung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Way Kanan: Kasui, Banjit, Rebang Tangkas, Gunung Labuhan. Potensi perluasan wilayah: Kabupaten Lampung Barat: Danau Ranau, Sekincau, Batu Ketulis, Lumbok Seminung, Kabupaten Lampung Utara: Bukit Kemuning, Abung Tinggi, Kabupaten Lampung Timur: Labuhan Maringgai, Way Jepara, Bandar Sribhawono, Mataram Baru, Melinting, Gunung Pelindung, Braja Selebah, Kabupaten Way Kanan: Blambangan Umpu, Baradatu, Way Tuba, Kabupaten Pesisir Barat: Lemong.",
-      "region": "Lampung",
-      "issued": "2026-12-11T02:30:00+07:00",
-      "effective": "2026-12-11T02:40:00+07:00",
+      "fingerprint": "1ef21791ade3dfab4289f83fe85c6f8e7554e5e7e20beee93ee18d71bf9d2f73",
+      "editorial_version": 5,
+      "province_period_key": "820b4a769875cdf642c9",
       "expires": "2026-12-11T05:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18312,
+      "media_id": 11609,
+      "last_wp_digest": "37609f06dbe19385fae15bdd42e21617667fe842dcf86a38a426b12e0e51512d",
+      "yoast_meta_digest": "1bd8a4af61b3ade10380690b2345a775e0d98aefff432695c4f383a36e41c62d",
+      "status": "publish",
+      "last_payload_digest": "ec567aee66095f8af91d198468531cc217f189366d440b6fc50f3a5cb994281a",
+      "link": "https://dataloka.id/berita/18312/peringatan-dini-cuaca-lampung-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:17:23",
+      "modified_at": "2026-12-10T19:50:20",
+      "marker_key": "820b4a769875cdf642c9"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59144,7 +59142,7 @@
     "Sulawesi Tenggara": "2026-12-10T15:37:47.823947+00:00",
     "Kalimantan Timur": "2026-12-10T10:05:35.770771+00:00",
     "Sulawesi Barat": "2026-12-10T14:17:55.538110+00:00",
-    "Lampung": "2026-12-10T16:50:20.999248+00:00",
+    "Lampung": "2026-12-10T19:50:25.401915+00:00",
     "Sulawesi Selatan": "2026-12-10T15:07:47.366572+00:00",
     "Jakarta": "2026-12-10T11:11:54.877233+00:00",
     "Banten": "2026-12-10T12:49:14.199644+00:00",
@@ -137065,18 +137063,18 @@
     "820b4a769875cdf642c9": {
       "post_id": 18312,
       "media_id": 11609,
-      "last_wp_digest": "e1283594ce1d399be9f25d8642bc8b00910f662be2dd5815d978f3dea67a7a24",
-      "yoast_meta_digest": "16a796cfbf0861d482f98eaa18e3d1b6fa8c8db32051207406c9e21909355f28",
+      "last_wp_digest": "37609f06dbe19385fae15bdd42e21617667fe842dcf86a38a426b12e0e51512d",
+      "yoast_meta_digest": "1bd8a4af61b3ade10380690b2345a775e0d98aefff432695c4f383a36e41c62d",
       "status": "publish",
-      "last_payload_digest": "b3fb760884a4fdb4523fc186a152acbf0ece78a42bbfee2e30da02d23899c751",
+      "last_payload_digest": "ec567aee66095f8af91d198468531cc217f189366d440b6fc50f3a5cb994281a",
       "link": "https://dataloka.id/berita/18312/peringatan-dini-cuaca-lampung-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:17:23",
-      "modified_at": "2026-12-10T19:41:10",
+      "modified_at": "2026-12-10T19:50:20",
       "marker_key": "820b4a769875cdf642c9",
       "region": "Lampung",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "a19aacc58e78acb3",
+      "latest_key": "aa9efdda088ec023",
       "entries": [
         {
           "key": "3780459a9d82e41a",
@@ -137178,10 +137176,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "aa9efdda088ec023",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-11T02:30:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Lampung",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Way Kanan: Kasui, Banjit, Rebang Tangkas, Gunung Labuhan. Potensi perluasan wilayah: Kabupaten Lampung Barat: Danau Ranau, Sekincau, Batu Ketulis, Lumbok Seminung, Kabupaten Lampung Utara: Bukit Kemuning, Abung Tinggi, Kabupaten Lampung Timur: Labuhan Maringgai, Way Jepara, Bandar Sribhawono, Mataram Baru, Melinting, Gunung Pelindung, Braja Selebah, Kabupaten Way Kanan: Blambangan Umpu, Baradatu, Way Tuba, Kabupaten Pesisir Barat: Lemong.",
+          "region": "Lampung",
+          "issued": "2026-12-11T02:30:00+07:00",
+          "effective": "2026-12-11T02:40:00+07:00",
+          "expires": "2026-12-11T05:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "5754d660e6ada8459b81": {
       "post_id": 18314,
@@ -137928,18 +137942,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "820b4a769875cdf642c9": [
-      {
-        "digest": "37609f06dbe19385fae15bdd42e21617667fe842dcf86a38a426b12e0e51512d",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Malam (10 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.00 WIB."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-10T19:49:38.773260+00:00",
@@ -137953,11 +137955,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
-    "updated": 1286
+    "updated": 1287
   },
-  "last_publication_at": "2026-12-10T19:40:21.669290+00:00",
-  "last_publication_post_id": 18222,
-  "last_publish_cycle_at": "2026-12-10T19:40:21.541648+00:00",
+  "last_publication_at": "2026-12-10T19:50:25.401894+00:00",
+  "last_publication_post_id": 18312,
+  "last_publish_cycle_at": "2026-12-10T19:50:25.604299+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
