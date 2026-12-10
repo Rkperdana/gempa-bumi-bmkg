@@ -50080,7 +50080,57 @@
       "marker_key": "db7ee5ab7fe03db2fc05"
     }
   },
-  "pending": {},
+  "pending": {
+    "71352e8eddaefaa3": {
+      "key": "71352e8eddaefaa3",
+      "identifier": "2.49.0.1.360.0.2026.12.10.21.13.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261210009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 04:52 WIB di sebagian wilayah Sumatera Barat, khususnya di AKABILURU, AMPEK ANGKEK, BASO, CANDUNG, KAMANG BARU, KAMANG MAGEK, LAMPOSI TIGO NAGORI, PAYAKUMBUH, PAYAKUMBUH BARAT, PAYAKUMBUH UTARA, SALIMPAUANG, SIJUNJUNG, SITUJUAH LIMO NAGARI, SUMPUR KUDUS, TANJUANG BARU, TANJUNG GADANG, TILATANG KAMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 07:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-11T04:42:00+07:00",
+      "effective": "2026-12-11T04:52:00+07:00",
+      "expires": "2026-12-11T07:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "2296c5cbeeca25b1": {
+      "key": "2296c5cbeeca25b1",
+      "identifier": "2.49.0.1.360.0.2026.12.10.21.74.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261210008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 06:00 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di BATALAIWARU, BATUKARA, BINONGKO, DURUKA, KABAENA, KABAENA BARAT, KABAENA SELATAN, KABAENA UTARA, KABANGKA, KABAWO, KALEDUPA, KALEDUPA SELATAN, KAMBOWA, KAPONTORI, KATOBU, KONTU KOWUNA, KUSAMBI, LASALEPA, LAWA, MAGINTI, MALIGANO, MAROBO, NAPABALANO, NAPANO KUSAMBI, PARIGI, PASI KOLAGA, PASIR PUTIH, SAWERIGADI, TIWORO KEPULAUAN, TIWORO SELATAN, TIWORO TENGAH, TIWORO UTARA, TOGO BINONGKO, TOMIA, TOMIA TIMUR, TONGKUNO, WADAGA, WAKORUMBA SELATAN, WANGI WANGI SELATAN, WATOPUTE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 08:00 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-11T05:30:00+08:00",
+      "effective": "2026-12-11T06:00:00+08:00",
+      "expires": "2026-12-11T08:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "f796693d19acac76": {
+      "key": "f796693d19acac76",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-11T05:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Malinau: Malinau Utara, Kabupaten Nunukan: Lumbis, Kabupaten Tana Tidung: Sesayap Hilir, Betayau. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Timur, Tanjung Palas Tengah, Sekatak, Kabupaten Malinau: Mentarang, Bahau Hulu, Mentarang Hulu, Sungai Tubu, Kabupaten Nunukan: Krayan Selatan, Lumbis Ogong, Krayan Tengah, Kabupaten Tana Tidung: Sesayap, Muruk Rian.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-11T05:40:00+08:00",
+      "effective": "2026-12-11T05:45:00+08:00",
+      "expires": "2026-12-11T08:45:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59223,10 +59273,15 @@
       "region": "Aceh",
       "expires": "2026-12-11T04:32:00+07:00",
       "reason": "expired"
+    },
+    "2a763b0ccdbbbf7e": {
+      "region": "Papua Selatan",
+      "expires": "2026-12-11T06:50:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T21:41:52.095150+00:00",
+  "last_checked_at": "2026-12-10T21:51:57.583366+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138201,14 +138256,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T21:41:42.990433+00:00",
+  "website_checked_at": "2026-12-10T21:51:47.780273+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T21:41:52.095150+00:00",
-  "last_collection_at": "2026-12-10T21:41:52.095150+00:00",
+  "last_collection_attempt_at": "2026-12-10T21:51:57.583366+00:00",
+  "last_collection_at": "2026-12-10T21:51:57.583366+00:00",
   "runner_id": "48652264584",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "5ac8c17eb65a6fce32de": "berakhir",
+    "ef1196bdd807407350db": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 862,
