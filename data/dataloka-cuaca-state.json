@@ -49872,7 +49872,42 @@
       "marker_key": "66d7d1c7f25c88a3712e"
     }
   },
-  "pending": {},
+  "pending": {
+    "993c6c87f90eaf12": {
+      "key": "993c6c87f90eaf12",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-11T02:25:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas, Bomberay, Mbahamdandara, Tomage, Kabupaten Kaimana: Buruway, Kambrau, Teluk Arguni Bawah. Potensi perluasan wilayah: Kabupaten Fakfak: Fak-Fak, Kokas, Fak-Fak Tengah, Kramongmongga, Pariwari, Fakfak Timur Tengah, Arguni, Kayauni, Kabupaten Teluk Bintuni: Fafurwar, Sumuri, Aroba.",
+      "region": "Papua Barat",
+      "issued": "2026-12-11T02:25:00+09:00",
+      "effective": "2026-12-11T02:30:00+09:00",
+      "expires": "2026-12-11T04:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7f66b648a3ab94a4": {
+      "key": "7f66b648a3ab94a4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-11T02:19:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Ulilin, Kabupaten Boven Digoel: Mandobo, Jair, Arimop, Iniyandit, Sesnuk, Mindiptana, Kombut. Potensi perluasan wilayah: Kabupaten Merauke: Muting, Kaptel, Elikobal, Kabupaten Mappi: Obaa, Mambioman Bapai, Bamgi, Venaha, Ti Zain, Citak-Mitak, Passue, Passue Bawah, Syahcame, Yakomi, Kaibar, Assue, Edera, Haju, Kabupaten Boven Digoel: Waropko, Subur, Kouh, Fofi, Kawagit, Ninati, Kombay, Bomakia, Ambatkwi, Firiwage, Manggelum, Yaniruma, Ki, Kabupaten Asmat: Kolf Braza, Suator.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-11T02:19:00+09:00",
+      "effective": "2026-12-11T02:32:00+09:00",
+      "expires": "2026-12-11T06:50:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58960,10 +58995,15 @@
       "region": "Jawa Barat",
       "expires": "2026-12-11T00:10:00+07:00",
       "reason": "expired"
+    },
+    "17a29b749cd61069": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-11T01:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T17:29:55.276923+00:00",
+  "last_checked_at": "2026-12-10T17:39:58.767094+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T14:58:35.709210+00:00",
@@ -137646,13 +137686,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T17:29:38.334734+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-10T17:39:40.047458+00:00",
+  "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T17:29:55.276923+00:00",
-  "last_collection_at": "2026-12-10T17:29:55.276923+00:00",
+  "last_collection_attempt_at": "2026-12-10T17:39:58.767094+00:00",
+  "last_collection_at": "2026-12-10T17:39:58.767094+00:00",
   "runner_id": "48595387621",
-  "active_province_count": 15,
+  "active_province_count": 16,
   "status_updates": {
     "820b4a769875cdf642c9": "berakhir",
     "5754d660e6ada8459b81": "berakhir",
@@ -137665,7 +137705,8 @@
     "058430acd52d2e54f211": "berakhir",
     "d864e19fe10a679f41f9": "berakhir",
     "edcc2c70221f5bd334a5": "berakhir",
-    "84d1143ff7e43c50502a": "berakhir"
+    "84d1143ff7e43c50502a": "berakhir",
+    "5e4db45cd804ce81fe27": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
