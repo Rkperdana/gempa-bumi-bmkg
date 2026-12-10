@@ -47558,6 +47558,56 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "9b339b13dea089af": {
+      "key": "9b339b13dea089af",
+      "identifier": "2.49.0.1.360.0.2026.12.10.08.75.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261210005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 16:30 WITA di sebagian wilayah Gorontalo, khususnya di ASPARAGA, RANDANGAN, WONOSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 18:30 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-10T16:15:00+08:00",
+      "effective": "2026-12-10T16:30:00+08:00",
+      "expires": "2026-12-10T18:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "c8ecbe02ae973564": {
+      "key": "c8ecbe02ae973564",
+      "identifier": "2.49.0.1.360.0.2026.12.10.07.73.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261210003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 14:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAEBUNTA, BANTAENG, BARUPPU, BINAMU, BONTOHARU, BONTOMANAI, BONTOMATENE, BONTORAMBA, BONTOSIKUYU, BUKI, BUNTAO, BUNTU PEPASAN, CINA, EREMERASA, GANTARANG KEKE, GANTORANG, GILIRENG, KEERA, KINDANG, LAROMPONG, LAROMPONG SELATAN, MAPPAK, MARE, MASAMBA, MUNGKAJANG, PAJUKUKANG, PATIMPENG, PITUMPANUA, PONRE, RAMPI, RONGKONG, SABBANG, SAJOANGING, SALOMEKKO, SANGALLA, SANGALLA UTARA, SEKO, SIMBUANG, SINOA, TAMALATEA, TOMPO BULU, TONRA, TURATEA, ULUERE, WARA BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 17:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-10T14:00:00+08:00",
+      "effective": "2026-12-10T14:30:00+08:00",
+      "expires": "2026-12-10T17:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-10T15:00:00+08:00"
+    },
+    "fbf2316c73cd35ca": {
+      "key": "fbf2316c73cd35ca",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-10T15:37:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Kundur, Kundur Barat, Kota Batam: Batu Ampar, Sekupang, Lubuk Baja, Batu Aji, Kota Tanjungpinang: Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Gunung Kijang, Kabupaten Natuna: Bunguran Barat, Bunguran Utara, Bunguran Batubi, Kabupaten Lingga: Lingga, Senayang, Lingga Utara, Lingga Timur, Kota Batam: Belakang Padang, Kota Tanjungpinang: Tanjung Pinang Timur, Tanjung Pinang Kota.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-10T15:37:00+07:00",
+      "effective": "2026-12-10T15:47:00+07:00",
+      "expires": "2026-12-10T18:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -56417,10 +56467,15 @@
       "region": "Gorontalo",
       "expires": "2026-12-10T18:30:00+08:00",
       "reason": "BMKG website bulletin is not currently active"
+    },
+    "d5466a5094eba1ae": {
+      "region": "Gorontalo",
+      "expires": "2026-12-10T16:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T08:42:37.981704+00:00",
+  "last_checked_at": "2026-12-10T08:52:37.107608+00:00",
   "last_served": {
     "Bali": "2026-12-10T07:33:11.062729+00:00",
     "Sumatera Utara": "2026-12-10T08:30:25.148162+00:00",
@@ -131871,11 +131926,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T08:42:04.603416+00:00",
-  "website_active_count": 29,
+  "website_checked_at": "2026-12-10T08:52:03.548479+00:00",
+  "website_active_count": 28,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T08:42:37.981704+00:00",
-  "last_collection_at": "2026-12-10T08:42:37.981704+00:00",
+  "last_collection_attempt_at": "2026-12-10T08:52:37.107608+00:00",
+  "last_collection_at": "2026-12-10T08:52:37.107608+00:00",
   "runner_id": "48490240546",
   "active_province_count": 31,
   "status_updates": {
@@ -131916,7 +131971,9 @@
     "ffe15d01eb3607993a42": "berakhir",
     "e562098d0f54a1a57e52": "berakhir",
     "80a535010e57e5ed58f4": "berakhir",
-    "402334a5885c08766942": "berakhir"
+    "402334a5885c08766942": "berakhir",
+    "a468d5813589a5bc762f": "berakhir",
+    "ae4f182384a34bc88263": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
