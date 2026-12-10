@@ -48768,7 +48768,24 @@
       "marker_key": "23b8c17041ec3bf9d0cb"
     }
   },
-  "pending": {},
+  "pending": {
+    "2cb0fa43969bb911": {
+      "key": "2cb0fa43969bb911",
+      "identifier": "2.49.0.1.360.0.2026.12.10.11.16.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261210005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 18:45 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BAYUNG LENCIR, LAIS, PENUKAL UTARA, SEKAYU, SUNGAI LILIN, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 20:45 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-10T18:15:00+07:00",
+      "effective": "2026-12-10T18:45:00+07:00",
+      "expires": "2026-12-10T20:45:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57741,12 +57758,20 @@
       "region": "Jawa Timur",
       "expires": "2026-12-10T18:30:00+07:00",
       "reason": "expired"
+    },
+    "84f0d12d0a27ee01": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-10T18:40:00+07:00",
+      "reason": "expired"
+    },
+    "13c899d919411e19": {
+      "region": "Maluku",
+      "expires": "2026-12-10T20:40:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
-  ],
-  "last_checked_at": "2026-12-10T11:24:53.855340+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-10T11:44:51.857774+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T11:28:24.214766+00:00",
@@ -135174,15 +135199,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T11:34:34.496439+00:00",
-  "website_active_count": 22,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
-  ],
-  "last_collection_attempt_at": "2026-12-10T11:34:59.487008+00:00",
-  "last_collection_at": "2026-12-10T11:34:59.487008+00:00",
+  "website_checked_at": "2026-12-10T11:44:28.458013+00:00",
+  "website_active_count": 20,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-10T11:44:51.857774+00:00",
+  "last_collection_at": "2026-12-10T11:44:51.857774+00:00",
   "runner_id": "48490240546",
-  "active_province_count": 24,
+  "active_province_count": 23,
   "status_updates": {
     "b793cc06d9d02d071eae": "berakhir",
     "c05da5d01e5d4c43208a": "berakhir",
@@ -135246,7 +135269,9 @@
     "cfceccb3223e042d83f6": "berakhir",
     "84d1143ff7e43c50502a": "berakhir",
     "5626c9b4f8307fd2de57": "berakhir",
-    "a78e2337e49d01c2770a": "berakhir"
+    "a78e2337e49d01c2770a": "berakhir",
+    "a900ba105eb4c3f85c91": "berakhir",
+    "053c9f805670015a992e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
