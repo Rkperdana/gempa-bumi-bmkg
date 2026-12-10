@@ -45392,7 +45392,57 @@
       "marker_key": "2c70665f8680d9240924"
     }
   },
-  "pending": {},
+  "pending": {
+    "9e54c882906e9aab": {
+      "key": "9e54c882906e9aab",
+      "identifier": "2.49.0.1.360.0.2026.12.10.03.53.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261210002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 10:20 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di DEMON PAGONG, LARANTUKA, LEBATUKAN, OMESURI, PANTAR TENGAH, TALIBURA, WULANDONI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 12:30 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-10T09:50:00+08:00",
+      "effective": "2026-12-10T10:20:00+08:00",
+      "expires": "2026-12-10T12:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "82117b88f8c09e6d": {
+      "key": "82117b88f8c09e6d",
+      "identifier": "2.49.0.1.360.0.2026.12.10.03.62.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261210001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 09:00 WIB di sebagian wilayah Kalimantan Tengah, khususnya di DUSUN UTARA, GUNUNG TIMANG, JABIREN, KAPUAS BARAT, KAPUAS HILIR, KAPUAS MURUNG, KAPUAS TIMUR, KARAU KUALA, MONTALLAT, PULAU PETAK, SELAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 11:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T08:50:00+07:00",
+      "effective": "2026-12-10T09:00:00+07:00",
+      "expires": "2026-12-10T11:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a8821412d0f316b6": {
+      "key": "a8821412d0f316b6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-10T11:34:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Lingsar, Kabupaten Lombok Tengah: Batukliang Utara, Kabupaten Dompu: Pekat, Kabupaten Bima: Wera. Potensi perluasan wilayah: Kabupaten Lombok Barat: Narmada, Gunungsari, Batu Layar, Kabupaten Lombok Tengah: Batukliang, Pringgarata, Kopang, Kabupaten Lombok Timur: Sikur, Montong Gading, Kabupaten Bima: Wawo, Ambalawi, Tambora, Kabupaten Lombok Utara: Tanjung, Gangga, Kayangan, Bayan, Pemenang, Kota Mataram: Ampenan, Cakranegara, Selaparang, Sandubaya, Kota Bima: Rasanae Timur, Raba.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-10T11:34:00+08:00",
+      "effective": "2026-12-10T11:40:00+08:00",
+      "expires": "2026-12-10T13:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -54132,7 +54182,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
   "last_checked_at": "2026-12-10T03:35:05.257571+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
@@ -125959,11 +126011,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T03:34:50.318455+00:00",
-  "website_active_count": 11,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T03:35:05.257571+00:00",
-  "last_collection_at": "2026-12-10T03:35:05.257571+00:00",
+  "website_checked_at": "2026-12-10T03:44:51.579257+00:00",
+  "website_active_count": 10,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
+  "last_collection_attempt_at": "2026-12-10T03:45:03.112612+00:00",
+  "last_collection_at": "2026-12-10T03:45:03.112612+00:00",
   "runner_id": "48452190371",
   "active_province_count": 11,
   "status_updates": {},
