@@ -44993,23 +44993,53 @@
     }
   },
   "pending": {
-    "8a7a42e3ef8d1537": {
-      "key": "8a7a42e3ef8d1537",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-10T05:43:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Kabupaten Bangka Barat: Jebus. Potensi perluasan wilayah: Kabupaten Bangka: Riau Silip, Kabupaten Bangka Tengah: Koba, Lubuk Besar, Kabupaten Bangka Barat: Mentok, Simpang Teritip, Kelapa, Parittiga.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-10T05:43:00+07:00",
-      "effective": "2026-12-10T05:53:00+07:00",
-      "expires": "2026-12-10T07:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T06:00:00+07:00"
+    "e5049f54021a0675": {
+      "key": "e5049f54021a0675",
+      "identifier": "2.49.0.1.360.0.2026.12.10.00.62.011",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209011_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 07:04 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANUA LIMA, BASARANG, BATAGUH, DADAHUP, DUSUN SELATAN, JABIREN, KAHAYAN KUALA, KAPUAS HILIR, KAPUAS TIMUR, KATINGAN KUALA, KURUN, MANTANGAI, MIHING RAYA, MONTALLAT, MURUNG, SELAT, TEWEH SELATAN, TEWEH TENGAH, TIMPAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 09:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T06:54:00+07:00",
+      "effective": "2026-12-10T07:04:00+07:00",
+      "expires": "2026-12-10T09:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7bb275aab8f38158": {
+      "key": "7bb275aab8f38158",
+      "identifier": "2.49.0.1.360.0.2026.12.10.00.19.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261209006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 07:00 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di SIMPANG TERITIP. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 09:00 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-10T06:50:00+07:00",
+      "effective": "2026-12-10T07:00:00+07:00",
+      "expires": "2026-12-10T09:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "ed3586f93b24068f": {
+      "key": "ed3586f93b24068f",
+      "identifier": "2.49.0.1.360.0.2026.12.10.00.21.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261209008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 06:58 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN PESISIR, TELUK BINTAN, TOAPAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 08:04 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-10T06:48:00+07:00",
+      "effective": "2026-12-10T06:58:00+07:00",
+      "expires": "2026-12-10T08:04:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -53739,10 +53769,16 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-10T07:30:00+08:00",
       "reason": "expired"
+    },
+    "8a7a42e3ef8d1537": {
+      "region": "Kepulauan Bangka Belitung",
+      "expires": "2026-12-10T07:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
   ],
   "last_checked_at": "2026-12-09T22:33:33.525962+00:00",
   "last_served": {
@@ -125027,13 +125063,14 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-09T23:53:20.521169+00:00",
+  "website_checked_at": "2026-12-10T00:03:19.786984+00:00",
   "website_active_count": 3,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
   ],
-  "last_collection_attempt_at": "2026-12-09T23:53:28.579239+00:00",
-  "last_collection_at": "2026-12-09T23:53:28.579239+00:00",
+  "last_collection_attempt_at": "2026-12-10T00:03:52.101326+00:00",
+  "last_collection_at": "2026-12-10T00:03:52.101326+00:00",
   "runner_id": "48404608219",
   "active_province_count": 4,
   "status_updates": {
@@ -125045,7 +125082,11 @@
     "d3d511cbd5e1aa533002": "berakhir",
     "0d5c76883fa5d93ca8f5": "berakhir",
     "049cf3f837311233cec6": "berakhir",
-    "976026f0ee3abbf556ce": "berakhir"
+    "976026f0ee3abbf556ce": "berakhir",
+    "b4a98a0e3fdbeb132acc": "berakhir",
+    "99bff21eb59f41601187": "berakhir",
+    "99ce045d3f979ad064d8": "berakhir",
+    "2c70665f8680d9240924": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
