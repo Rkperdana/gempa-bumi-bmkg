@@ -49680,7 +49680,25 @@
       "marker_key": "5e4db45cd804ce81fe27"
     }
   },
-  "pending": {},
+  "pending": {
+    "ef244f43c0362a5d": {
+      "key": "ef244f43c0362a5d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-10T23:15:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Konawe: Routa, Kabupaten Konawe Utara: Asera, Wiwirano, Oheo, Landawe, Kota Kendari: Kendari, Abeli, Nambo. Potensi perluasan wilayah: Kabupaten Konawe: Soropia, Kabupaten Muna: Napabalano, Kabangka, Kabupaten Bombana: Kabaena Timur, Mata Oleo, Kabaena Tengah, Kep. Masaloka Raya, Rumbia Tengah, Kabupaten Konawe Utara: Langgikima, Lasolo Kepulauan, Kabupaten Buton Utara: Kulisusu Utara, Wakorumba Utara, Kabupaten Muna Barat: Tiworo Selatan, Maginti, Tiworo Tengah, Kabupaten Buton Tengah: Mawasangka Timur, Mawasangka Tengah, Mawasangka, Kota Kendari: Poasia, Kendari Barat.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-10T23:15:00+08:00",
+      "effective": "2026-12-10T23:30:00+08:00",
+      "expires": "2026-12-11T02:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58738,10 +58756,15 @@
       "region": "Sulawesi Barat",
       "expires": "2026-12-10T23:20:00+08:00",
       "reason": "expired"
+    },
+    "45a4747d611f7c00": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-10T23:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T15:27:14.743373+00:00",
+  "last_checked_at": "2026-12-10T15:37:19.100391+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T14:58:35.709210+00:00",
@@ -137202,13 +137225,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T15:26:58.630296+00:00",
+  "website_checked_at": "2026-12-10T15:37:03.053271+00:00",
   "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T15:27:14.743373+00:00",
-  "last_collection_at": "2026-12-10T15:27:14.743373+00:00",
+  "last_collection_attempt_at": "2026-12-10T15:37:19.100391+00:00",
+  "last_collection_at": "2026-12-10T15:37:19.100391+00:00",
   "runner_id": "48538745604",
-  "active_province_count": 15,
+  "active_province_count": 14,
   "status_updates": {
     "308a81d97bc5e5b7e352": "berakhir",
     "d0cbafb5bf992c2926c6": "berakhir",
@@ -137245,7 +137268,8 @@
     "57dea12cc08d8c988225": "berakhir",
     "b71d3d99ae7141797f2e": "berakhir",
     "058430acd52d2e54f211": "berakhir",
-    "d864e19fe10a679f41f9": "berakhir"
+    "d864e19fe10a679f41f9": "berakhir",
+    "edcc2c70221f5bd334a5": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
