@@ -49470,26 +49470,25 @@
       "published_at": "2026-12-10T11:04:54",
       "modified_at": "2026-12-10T13:48:38",
       "marker_key": "84d1143ff7e43c50502a"
-    }
-  },
-  "pending": {
+    },
     "c224317180dbc8ce": {
-      "key": "c224317180dbc8ce",
-      "identifier": "2.49.0.1.360.0.2026.12.10.13.32.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261210009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 20:50 WIB di sebagian wilayah Jawa Barat, khususnya di CIBALONG, CIPAKU, CIPATUJAH, LANGKAPLANCAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 00:10 WIB.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-10T20:40:00+07:00",
-      "effective": "2026-12-10T20:50:00+07:00",
+      "fingerprint": "a2b24732d005a95a8f0f252d35a9f8a08624a9cbb773ccbc46891e4bb01210c8",
+      "editorial_version": 5,
+      "province_period_key": "058430acd52d2e54f211",
       "expires": "2026-12-11T00:10:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 18323,
+      "media_id": 11584,
+      "last_wp_digest": "374b70858f59b788b56e2ee5f0f2ad5c4bc1337f76b1cf895b44af03ffe794e0",
+      "yoast_meta_digest": "60877c313d59169482ac103af9ae1064fc1f862c487698c1b087e7d7e1551b93",
+      "status": "publish",
+      "last_payload_digest": "2b0dc0fb819650e81d971d80aaaca831d6527a05f6ded7d0eb9a4402d7d5f9cf",
+      "link": "https://dataloka.id/berita/18323/peringatan-dini-cuaca-jawa-barat-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:29:46",
+      "modified_at": "2026-12-10T13:49:00",
+      "marker_key": "058430acd52d2e54f211"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58566,7 +58565,7 @@
     "Sulawesi Selatan": "2026-12-10T13:48:20.362444+00:00",
     "Jakarta": "2026-12-10T11:11:54.877233+00:00",
     "Banten": "2026-12-10T12:49:14.199644+00:00",
-    "Jawa Barat": "2026-12-10T12:49:53.354734+00:00",
+    "Jawa Barat": "2026-12-10T13:49:04.269173+00:00",
     "Maluku Utara": "2026-12-10T12:50:36.687394+00:00",
     "Maluku": "2026-12-10T09:09:06.166231+00:00",
     "Jambi": "2026-12-10T13:48:43.904126+00:00",
@@ -136516,18 +136515,18 @@
     "058430acd52d2e54f211": {
       "post_id": 18323,
       "media_id": 11584,
-      "last_wp_digest": "f30dc6868a004d8e256f177e076b01e839c86b6b62a7b41921d878cbb2f09ff7",
-      "yoast_meta_digest": "a0b5f4833fa62d39826700e23d028c6385a798ecad04201bf7f93516f4edd67c",
+      "last_wp_digest": "374b70858f59b788b56e2ee5f0f2ad5c4bc1337f76b1cf895b44af03ffe794e0",
+      "yoast_meta_digest": "60877c313d59169482ac103af9ae1064fc1f862c487698c1b087e7d7e1551b93",
       "status": "publish",
-      "last_payload_digest": "cf7908d1b76276a3431df171cdbc95a97bdf3e09a1972f30cc389c0a9d5a60e3",
+      "last_payload_digest": "2b0dc0fb819650e81d971d80aaaca831d6527a05f6ded7d0eb9a4402d7d5f9cf",
       "link": "https://dataloka.id/berita/18323/peringatan-dini-cuaca-jawa-barat-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:29:46",
-      "modified_at": "2026-12-10T12:49:49",
+      "modified_at": "2026-12-10T13:49:00",
       "marker_key": "058430acd52d2e54f211",
       "region": "Jawa Barat",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "dc6d73c2310c52e4",
+      "latest_key": "c224317180dbc8ce",
       "entries": [
         {
           "key": "dc6d73c2310c52e4",
@@ -136563,6 +136562,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-10T18:00:00+07:00"
+        },
+        {
+          "key": "c224317180dbc8ce",
+          "identifier": "2.49.0.1.360.0.2026.12.10.13.32.009",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261210009_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 20:50 WIB di sebagian wilayah Jawa Barat, khususnya di CIBALONG, CIPAKU, CIPATUJAH, LANGKAPLANCAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 00:10 WIB.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-10T20:40:00+07:00",
+          "effective": "2026-12-10T20:50:00+07:00",
+          "expires": "2026-12-11T00:10:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -136754,16 +136769,16 @@
         "media_id": 11584
       }
     ],
-    "058430acd52d2e54f211": [
+    "fdba392596d9f232aa2f": [
       {
-        "digest": "374b70858f59b788b56e2ee5f0f2ad5c4bc1337f76b1cf895b44af03ffe794e0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Barat, Malam (10 Desember 2026)",
+        "digest": "e2bd7c532e9a13b14b8ac39e2426b4c2dc43f1511547a3fc8a192937b85f1141",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Bangka Belitung, Siang (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 10 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.10 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 10 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.10 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -136837,13 +136852,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 859,
-    "updated": 1256
+    "updated": 1257
   },
-  "last_publication_at": "2026-12-10T13:48:43.904100+00:00",
-  "last_publication_post_id": 18292,
-  "last_publish_cycle_at": "2026-12-10T13:38:19.375647+00:00",
+  "last_publication_at": "2026-12-10T13:49:04.269148+00:00",
+  "last_publication_post_id": 18323,
+  "last_publish_cycle_at": "2026-12-10T13:49:04.534688+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 4,
     "pending": 0,
     "failures": []
   },
