@@ -50192,7 +50192,25 @@
       "marker_key": "5754d660e6ada8459b81"
     }
   },
-  "pending": {},
+  "pending": {
+    "40029ee4a41dd091": {
+      "key": "40029ee4a41dd091",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-11T05:14:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Barat: Arut Selatan. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Seruyan: Seruyan Tengah, Hanau, Danau Seluluk, Batu Ampar, Suling Tambun, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Pantai Lunci, Permata Kecubung, Kabupaten Lamandau: Lamandau, Delang, Bulik, Bulik Timur, Menthobi Raya, Sematu Jaya, Belantikan Raya, Batang Kawa.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-11T05:14:00+07:00",
+      "effective": "2026-12-11T05:20:00+07:00",
+      "expires": "2026-12-11T07:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59343,7 +59361,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T22:11:51.042274+00:00",
+  "last_checked_at": "2026-12-10T22:21:53.347628+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138496,13 +138514,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T22:11:39.957409+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-10T22:21:41.236098+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T22:11:51.042274+00:00",
-  "last_collection_at": "2026-12-10T22:11:51.042274+00:00",
+  "last_collection_attempt_at": "2026-12-10T22:21:53.347628+00:00",
+  "last_collection_at": "2026-12-10T22:21:53.347628+00:00",
   "runner_id": "48652264584",
-  "active_province_count": 7,
+  "active_province_count": 8,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
