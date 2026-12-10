@@ -45216,7 +45216,41 @@
       "marker_key": "976026f0ee3abbf556ce"
     }
   },
-  "pending": {},
+  "pending": {
+    "62460ccd052c66d3": {
+      "key": "62460ccd052c66d3",
+      "identifier": "2.49.0.1.360.0.2026.12.10.02.74.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261210001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 10:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AERE, ANGGABERI, ASERA, BARUGA, BONEGUNU, KAMBU, KOLONO TIMUR, LAINEA, LAMBUYA, LATAMBAGA, MAGINTI, MORAMO, MORAMO UTARA, MOWEWE, POASIA, POMALAA, SAMATURU, TANGGETADA, TINONDO, TIWORO TENGAH, WAWONII BARAT, WAWONII SELATAN, WAWONII TENGGARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 12:30 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-10T10:00:00+08:00",
+      "effective": "2026-12-10T10:30:00+08:00",
+      "expires": "2026-12-10T12:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a3797dc0c54e8a68": {
+      "key": "a3797dc0c54e8a68",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-10T09:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Alor: Pantar Tengah, Kabupaten Flores Timur: Larantuka, Demon Pagong, Kabupaten Sikka: Talibura, Kabupaten Lembata: Lebatukan, Omesuri, Wulandoni. Potensi perluasan wilayah: Kabupaten Flores Timur: Wulanggitang, Titehena, Ile Mandiri, Lewolema, Kabupaten Sikka: Waigete, Waiblama, Mapitara, Kabupaten Lembata: Naga Wutung, Atadei, Ile Ape, Nubatukan, Ile Ape Timur.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-10T09:50:00+08:00",
+      "effective": "2026-12-10T10:20:00+08:00",
+      "expires": "2026-12-10T12:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53957,7 +53991,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T02:14:47.285986+00:00",
+  "last_checked_at": "2026-12-10T02:24:54.557826+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125543,13 +125577,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T02:14:39.597698+00:00",
-  "website_active_count": 6,
+  "website_checked_at": "2026-12-10T02:24:46.287060+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T02:14:47.285986+00:00",
-  "last_collection_at": "2026-12-10T02:14:47.285986+00:00",
+  "last_collection_attempt_at": "2026-12-10T02:24:54.557826+00:00",
+  "last_collection_at": "2026-12-10T02:24:54.557826+00:00",
   "runner_id": "48452190371",
-  "active_province_count": 6,
+  "active_province_count": 8,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
