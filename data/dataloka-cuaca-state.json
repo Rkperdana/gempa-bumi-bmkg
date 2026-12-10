@@ -49936,7 +49936,25 @@
       "marker_key": "56ffe145a78f051e5e71"
     }
   },
-  "pending": {},
+  "pending": {
+    "3cad06485ef0303d": {
+      "key": "3cad06485ef0303d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-11T02:01:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Trumon, Kabupaten Simeulue: Simeulue Timur, Teupah Selatan, Teupah Tengah, Kabupaten Aceh Singkil: Pulau Banyak, Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Singkohor, Kuala Baru, Pulau Banyak Barat, Kota Subulussalam: Rundeng, Longkib. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Tapaktuan, Pasi Raja, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Babul Makmur, Bukit Tusam, Semadam, Babul Rahmah, Tanoh Alas, Leuser, Kabupaten Simeulue: Simeulue Tengah, Salang, Teupah Barat, Teluk Dalam, Simeulue Barat, Alapan, Simeulue Cut, Kabupaten Aceh Singkil: Suro Makmur, Kota Subulussalam: Simpang Kiri, Penanggalan, Sultan Daulat.",
+      "region": "Aceh",
+      "issued": "2026-12-11T02:01:00+07:00",
+      "effective": "2026-12-11T02:11:00+07:00",
+      "expires": "2026-12-11T04:32:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59049,10 +59067,15 @@
       "region": "Aceh",
       "expires": "2026-12-11T01:32:00+07:00",
       "reason": "expired"
+    },
+    "2398c8d9542bc32b": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-11T02:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T19:19:45.909130+00:00",
+  "last_checked_at": "2026-12-10T19:29:48.433702+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -137830,14 +137853,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T19:19:31.116203+00:00",
+  "website_checked_at": "2026-12-10T19:29:33.472570+00:00",
   "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T19:19:45.909130+00:00",
-  "last_collection_at": "2026-12-10T19:19:45.909130+00:00",
+  "last_collection_attempt_at": "2026-12-10T19:29:48.433702+00:00",
+  "last_collection_at": "2026-12-10T19:29:48.433702+00:00",
   "runner_id": "48595387621",
   "active_province_count": 12,
-  "status_updates": {},
+  "status_updates": {
+    "053c9f805670015a992e": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
