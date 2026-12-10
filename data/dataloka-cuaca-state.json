@@ -45152,7 +45152,25 @@
       "marker_key": "dc2e963e1a64b06bad22"
     }
   },
-  "pending": {},
+  "pending": {
+    "0759101653c10a33": {
+      "key": "0759101653c10a33",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-10T08:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kapuas: Selat, Kapuas Hilir, Kapuas Timur, Kapuas Barat, Pulau Petak, Kapuas Murung, Kabupaten Barito Selatan: Karau Kuala, Dusun Utara, Kabupaten Barito Utara: Montallat, Gunung Timang, Kabupaten Pulang Pisau: Jabiren. Potensi perluasan wilayah: Kabupaten Kotawaringin Timur: Cempaga, Pulau Hanaut, Teluk Sampit, Seranau, Kabupaten Kapuas: Kapuas Kuala, Basarang, Mantangai, Timpah, Kapuas Tengah, Kapuas Hulu, Tamban Catur, Pasak Talawang, Mandau Talawang, Dadahup, Bataguh, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Gn. Bintang Awai, Dusun Selatan, Kabupaten Barito Utara: Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Kamipang, Katingan Hilir, Tewang Sangalang Garing, Pulau Malan, Katingan Tengah, Sanaman Mantikei, Mendawai, Katingan Kuala, Tasik Payawan, Kabupaten Seruyan: Seruyan Hilir, Seruyan Hilir Timur, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Kahayan Hulu Utara, Rungan, Manuhing, Mihing Raya, Damang Batu, Rungan Hulu, Mahuning Raya, Rungan Barat, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Kuala, Kahayan Tengah, Banama Tingang, Kahayan Hilir, Maliku, Sebangau Kuala, Kabupaten Murung Raya: Murung, Tanah Siang, Laung Tuhup, Permata Intan, Barito Tuhup Raya, Tanah Siang Selatan, Uut Murung, Kabupaten Barito Timur: Dusun Timur, Banua Lima, Patangkep Tutui, Awang, Dusun Tengah, Pematang Karau, Paju Epat, Raren Batuah, Paku, Karusen Janang, Kota Palangkaraya: Pahandut, Bukit Batu, Jekan Raya, Sabangau, Rakumpit.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T08:50:00+07:00",
+      "effective": "2026-12-10T09:00:00+07:00",
+      "expires": "2026-12-10T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53893,7 +53911,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T01:54:48.766879+00:00",
+  "last_checked_at": "2026-12-10T02:04:45.128559+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125392,14 +125410,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T01:54:43.318172+00:00",
+  "website_checked_at": "2026-12-10T02:04:40.171156+00:00",
   "website_active_count": 4,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T01:54:48.766879+00:00",
-  "last_collection_at": "2026-12-10T01:54:48.766879+00:00",
+  "last_collection_attempt_at": "2026-12-10T02:04:45.128559+00:00",
+  "last_collection_at": "2026-12-10T02:04:45.128559+00:00",
   "runner_id": "48452190371",
-  "active_province_count": 5,
-  "status_updates": {},
+  "active_province_count": 4,
+  "status_updates": {
+    "99ce045d3f979ad064d8": "berakhir",
+    "2c70665f8680d9240924": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 752,
