@@ -45328,7 +45328,43 @@
       "marker_key": "dc2e963e1a64b06bad22"
     }
   },
-  "pending": {},
+  "pending": {
+    "3d5a425afea8b45b": {
+      "key": "3d5a425afea8b45b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-10T11:00:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Yapen Selatan, Angkaisera, Anotaurei, Yawakukat, Kabupaten Biak Numfor: Biak Kota, Biak Utara, Biak Timur, Biak Barat, Yendidori, Samofa, Andey, Swandiwe, Kota Jayapura: Jayapura Utara, Jayapura Selatan. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani, Sentani Timur, Kemtuk, Ebungfao, Raveni Rara, Kabupaten Kepulauan Yapen: Yapen Barat, Yapen Timur, Kosiwo, Teluk Ampimoi, Kepulauan Ambai, Kabupaten Biak Numfor: Warsa, Oridek, Kota Jayapura: Abepura, Heram.",
+      "region": "Papua",
+      "issued": "2026-12-10T11:00:00+09:00",
+      "effective": "2026-12-10T11:10:00+09:00",
+      "expires": "2026-12-10T13:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-10T12:00:00+09:00"
+    },
+    "469f1561181a61c6": {
+      "key": "469f1561181a61c6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-10T10:52:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanjung Harapan, Kabupaten Kutai Kartanegara: Samboja, Muara Jawa, Kabupaten Berau: Tabalar, Kabupaten Penajam Paser Utara: Penajam, Waru, Kota Balikpapan: Balikpapan Timur, Kota Samarinda: Samarinda Utara, Sungai Pinang. Potensi perluasan wilayah: Kabupaten Paser: Paser Belengkong, Long Kali, Kabupaten Kutai Kartanegara: Loa Kulu, Loa Janan, Anggana, Muara Badak, Tenggarong, Sebulu, Sanga Sanga, Tenggarong Seberang, Kabupaten Berau: Biatan, Kabupaten Kutai Barat: Bongan, Kabupaten Penajam Paser Utara: Babulu, Sepaku, Kota Balikpapan: Balikpapan Barat, Balikpapan Utara, Balikpapan Tengah, Balikpapan Selatan, Balikpapan Kota, Kota Samarinda: Palaran, Samarinda Seberang, Samarinda Ulu, Samarinda Ilir, Sungai Kunjang, Sambutan, Samarinda Kota, Loa Janan Ilir.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-10T10:52:00+08:00",
+      "effective": "2026-12-10T10:55:00+08:00",
+      "expires": "2026-12-10T13:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -54069,7 +54105,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T02:55:04.349587+00:00",
+  "last_checked_at": "2026-12-10T03:05:05.215580+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125808,14 +125844,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T02:54:53.915840+00:00",
-  "website_active_count": 9,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261210002_alert.xml",
-    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261210001_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-10T02:55:04.349587+00:00",
-  "last_collection_at": "2026-12-10T02:55:04.349587+00:00",
+  "website_checked_at": "2026-12-10T03:04:52.158093+00:00",
+  "website_active_count": 10,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-10T03:05:05.215580+00:00",
+  "last_collection_at": "2026-12-10T03:05:05.215580+00:00",
   "runner_id": "48452190371",
   "active_province_count": 10,
   "status_updates": {},
