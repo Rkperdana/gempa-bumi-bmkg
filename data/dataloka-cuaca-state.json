@@ -48880,7 +48880,25 @@
       "marker_key": "66d7d1c7f25c88a3712e"
     }
   },
-  "pending": {},
+  "pending": {
+    "435c27de5d4fc937": {
+      "key": "435c27de5d4fc937",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-10T19:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gunungkidul: Playen, Panggang, Semanu, Saptosari. Potensi perluasan wilayah: Kabupaten Kulon Progo: Galur, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Jetis, Imogiri, Dlingo, Pleret, Kabupaten Gunungkidul: Wonosari, Nglipar, Patuk, Paliyan, Tepus, Karangmojo, Ponjong, Rongkop, Semin, Ngawen, Girisubo, Tanjungsari, Purwosari.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-10T19:05:00+07:00",
+      "effective": "2026-12-10T19:10:00+07:00",
+      "expires": "2026-12-10T21:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57863,10 +57881,15 @@
       "region": "Maluku",
       "expires": "2026-12-10T20:40:00+09:00",
       "reason": "expired"
+    },
+    "c27af2624e2b3b4e": {
+      "region": "Gorontalo",
+      "expires": "2026-12-10T20:10:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T12:07:19.043147+00:00",
+  "last_checked_at": "2026-12-10T12:17:20.640357+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T11:28:24.214766+00:00",
@@ -135439,11 +135462,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T12:06:57.081277+00:00",
+  "website_checked_at": "2026-12-10T12:16:59.679531+00:00",
   "website_active_count": 18,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T12:07:19.043147+00:00",
-  "last_collection_at": "2026-12-10T12:07:19.043147+00:00",
+  "last_collection_attempt_at": "2026-12-10T12:17:20.640357+00:00",
+  "last_collection_at": "2026-12-10T12:17:20.640357+00:00",
   "runner_id": "48538745604",
   "active_province_count": 19,
   "status_updates": {
@@ -135511,7 +135534,8 @@
     "bcef1689b748f89b6c13": "berakhir",
     "e5e640511f1a9cb19cd4": "berakhir",
     "ff5288d5fe1546e6710f": "berakhir",
-    "a779b07efa9a8be20c6a": "berakhir"
+    "a779b07efa9a8be20c6a": "berakhir",
+    "516d125438372e77f113": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
