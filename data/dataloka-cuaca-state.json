@@ -48766,26 +48766,25 @@
       "published_at": "2026-12-10T10:16:16",
       "modified_at": "2026-12-10T11:36:05",
       "marker_key": "23b8c17041ec3bf9d0cb"
-    }
-  },
-  "pending": {
+    },
     "2cb0fa43969bb911": {
-      "key": "2cb0fa43969bb911",
-      "identifier": "2.49.0.1.360.0.2026.12.10.11.16.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261210005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 18:45 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BAYUNG LENCIR, LAIS, PENUKAL UTARA, SEKAYU, SUNGAI LILIN, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 20:45 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-10T18:15:00+07:00",
-      "effective": "2026-12-10T18:45:00+07:00",
+      "fingerprint": "424a799fd04d6f4511ab657953cbd378e948e59b020ba2910e527034b2a16470",
+      "editorial_version": 5,
+      "province_period_key": "053c9f805670015a992e",
       "expires": "2026-12-10T20:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 18300,
+      "media_id": 11584,
+      "last_wp_digest": "2a15ed2fb6011360242a22e50fc721611cccf8b6d280178b05e8880a119bd021",
+      "yoast_meta_digest": "01b6e61164f10c0f0ffafa0af22587e0a5285bde8e3ad5c938b6e6cfcf107cad",
+      "status": "publish",
+      "last_payload_digest": "98f1271866be9298b7fadeba0a10f8a0a9862819481a1ba03e58032f5ea234b4",
+      "link": "https://dataloka.id/berita/18300/peringatan-dini-cuaca-sumatera-selatan-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:09:42",
+      "modified_at": "2026-12-10T11:45:16",
+      "marker_key": "053c9f805670015a992e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57793,7 +57792,7 @@
     "Jawa Tengah": "2026-12-10T11:32:09.244070+00:00",
     "Kalimantan Selatan": "2026-12-10T07:11:35.614516+00:00",
     "DI Yogyakarta": "2026-12-10T11:08:05.455814+00:00",
-    "Sumatera Selatan": "2026-12-10T11:35:30.806506+00:00",
+    "Sumatera Selatan": "2026-12-10T11:45:21.822494+00:00",
     "Gorontalo": "2026-12-10T10:26:21.970294+00:00",
     "Sulawesi Tenggara": "2026-12-10T11:36:09.348380+00:00",
     "Kalimantan Timur": "2026-12-10T10:05:35.770771+00:00",
@@ -134716,18 +134715,18 @@
     "053c9f805670015a992e": {
       "post_id": 18300,
       "media_id": 11584,
-      "last_wp_digest": "2a6397114bf8dc259ac96472d2f9573ef9f2259a5ed57209b6d3076bd7ce844d",
-      "yoast_meta_digest": "59dfb7c3bc9ba7306565c7b9104c2493efcc38a641a3e074431200d549f484cd",
+      "last_wp_digest": "2a15ed2fb6011360242a22e50fc721611cccf8b6d280178b05e8880a119bd021",
+      "yoast_meta_digest": "01b6e61164f10c0f0ffafa0af22587e0a5285bde8e3ad5c938b6e6cfcf107cad",
       "status": "publish",
-      "last_payload_digest": "2ed43e29195dc5ba4cb5f1e77002ac7bc6a9e93a73ecfe8b85ec124442d0abce",
+      "last_payload_digest": "98f1271866be9298b7fadeba0a10f8a0a9862819481a1ba03e58032f5ea234b4",
       "link": "https://dataloka.id/berita/18300/peringatan-dini-cuaca-sumatera-selatan-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:09:42",
-      "modified_at": "2026-12-10T11:35:27",
+      "modified_at": "2026-12-10T11:45:16",
       "marker_key": "053c9f805670015a992e",
       "region": "Sumatera Selatan",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "9a462e6a9b814e52",
+      "latest_key": "2cb0fa43969bb911",
       "entries": [
         {
           "key": "67a474eecef44968",
@@ -134763,6 +134762,22 @@
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-10T18:00:00+07:00"
+        },
+        {
+          "key": "2cb0fa43969bb911",
+          "identifier": "2.49.0.1.360.0.2026.12.10.11.16.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261210005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 18:45 WIB di sebagian wilayah Sumatera Selatan, khususnya di BABAT SUPAT, BATANG HARI LEKO, BAYUNG LENCIR, LAIS, PENUKAL UTARA, SEKAYU, SUNGAI LILIN, TUNGKAL JAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 20:45 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-10T18:15:00+07:00",
+          "effective": "2026-12-10T18:45:00+07:00",
+          "expires": "2026-12-10T20:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -135198,14 +135213,14 @@
         "media_id": 11584
       }
     ],
-    "053c9f805670015a992e": [
+    "b793cc06d9d02d071eae": [
       {
-        "digest": "2a15ed2fb6011360242a22e50fc721611cccf8b6d280178b05e8880a119bd021",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Malam (10 Desember 2026)",
+        "digest": "036e6518c9761171870788267a38b20eb05ffc9c28e55eda2306e067c359e4aa",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 10 Desember 2026 malam. Sebanyak 8 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 20.45 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 10 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.00 WITA."
         },
         "media_id": 11584
       }
@@ -135288,13 +135303,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 857,
-    "updated": 1214
+    "updated": 1215
   },
-  "last_publication_at": "2026-12-10T11:36:09.769432+00:00",
-  "last_publication_post_id": 18228,
-  "last_publish_cycle_at": "2026-12-10T11:36:09.601589+00:00",
+  "last_publication_at": "2026-12-10T11:45:21.822463+00:00",
+  "last_publication_post_id": 18300,
+  "last_publish_cycle_at": "2026-12-10T11:45:22.079191+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
