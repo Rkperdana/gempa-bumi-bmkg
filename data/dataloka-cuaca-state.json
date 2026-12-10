@@ -50032,7 +50032,43 @@
       "marker_key": "516d125438372e77f113"
     }
   },
-  "pending": {},
+  "pending": {
+    "b486694498fab7e1": {
+      "key": "b486694498fab7e1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-11T03:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kampar Kiri, Kampar Kiri Hulu, Kabupaten Kuantan Singingi: Kuantan Mudik. Potensi perluasan wilayah: Kabupaten Kampar: Gunung Sahilan, Koto Kampar Hulu, Kabupaten Indragiri Hilir: Kuala Indragiri, Kateman, Tanah Merah, Pelangiran, Teluk Belengkong, Pulau Burung, Concong, Kabupaten Rokan Hulu: Rokan Iv Koto, Pendalian Iv Koto, Kabupaten Rokan Hilir: Kubu, Bangko, Pasir Limau Kapas, Sinaboi, Pekaitan, Kubu Babussalam, Kabupaten Kuantan Singingi: Singingi, Gunungtoar, Singingi Hilir, Hulu Kuantan, Pucuk Rantau.",
+      "region": "Riau",
+      "issued": "2026-12-11T03:55:00+07:00",
+      "effective": "2026-12-11T04:00:00+07:00",
+      "expires": "2026-12-11T06:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "e6fd9aebc49efdce": {
+      "key": "e6fd9aebc49efdce",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-11T02:19:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Ulilin, Kabupaten Boven Digoel: Mandobo, Jair, Arimop, Iniyandit, Sesnuk, Mindiptana, Kombut. Potensi perluasan wilayah: Kabupaten Merauke: Muting, Kaptel, Elikobal, Kabupaten Mappi: Obaa, Mambioman Bapai, Bamgi, Venaha, Ti Zain, Citak-Mitak, Passue, Passue Bawah, Syahcame, Yakomi, Kaibar, Assue, Edera, Haju, Kabupaten Boven Digoel: Waropko, Subur, Kouh, Fofi, Kawagit, Ninati, Kombay, Bomakia, Ambatkwi, Firiwage, Manggelum, Yaniruma, Ki, Kabupaten Asmat: Kolf Braza, Suator.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-11T02:19:00+09:00",
+      "effective": "2026-12-11T02:32:00+09:00",
+      "expires": "2026-12-11T06:50:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-11T06:00:00+09:00"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59168,7 +59204,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T20:59:39.901578+00:00",
+  "last_checked_at": "2026-12-10T21:09:36.146573+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138051,14 +138087,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T20:59:30.634078+00:00",
+  "website_checked_at": "2026-12-10T21:09:25.917805+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T20:59:39.901578+00:00",
-  "last_collection_at": "2026-12-10T20:59:39.901578+00:00",
+  "last_collection_attempt_at": "2026-12-10T21:09:36.146573+00:00",
+  "last_collection_at": "2026-12-10T21:09:36.146573+00:00",
   "runner_id": "48595387621",
   "active_province_count": 8,
-  "status_updates": {},
+  "status_updates": {
+    "a779b07efa9a8be20c6a": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
