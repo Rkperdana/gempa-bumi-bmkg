@@ -45577,24 +45577,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "204c7eccc328df2a": {
-      "key": "204c7eccc328df2a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71:2026-12-10T10:37:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/71",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Minahasa: Eris, Kabupaten Kepulauan Talaud: Gemeh, Kota Bitung: Ranowulu. Potensi perluasan wilayah: Kabupaten Minahasa: Danau Tondano, Tondano Barat, Tondano Timur, Kombi, Lembean Timur, Kakas, Tompaso, Remboken, Langowan Timur, Langowan Barat, Sonder, Kawangkoan, Pineleng, Tombulu, Tombariri, Tondano Utara, Langowan Selatan, Tondano Selatan, Langowan Utara, Kakas Barat, Kawangkoan Utara, Kawangkoan Barat, Mandolang, Tombariri Timur, Tompaso Barat, Kabupaten Kepulauan Talaud: Essang, Nanusa, Tampan' Amma, Beo Utara, Essang Selatan, Kabupaten Minahasa Selatan: Amurang, Tumpaan, Tareran, Amurang Barat, Amurang Timur, Tatapaan, Suluun Tareran, Kabupaten Minahasa Utara: Kema, Kauditan, Airmadidi, Wori, Dimembe, Likupang Barat, Likupang Timur, Kalawat, Talawaan, Likupang Selatan, Kabupaten Kep. Siau Tagulandang Biaro: Biaro, Kabupaten Bolaang Mongondow Selatan: Posigadan, Kota Manado: Bunaken, Tuminting, Singkil, Tikala, Wanea, Mapanget, Malalayang, Bunaken Kepulauan, Paal Dua, Kota Bitung: Lembeh Selatan, Madidir, Aertembaga, Matuari, Girian, Maesa, Lembeh Utara, Kota Tomohon: Tomohon Selatan, Tomohon Tengah, Tomohon Utara, Tomohon Barat, Tomohon Timur.",
-      "region": "Sulawesi Utara",
-      "issued": "2026-12-10T10:37:00+08:00",
-      "effective": "2026-12-10T10:40:00+08:00",
-      "expires": "2026-12-10T13:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T12:00:00+08:00"
     }
   },
   "skipped": {
@@ -54344,6 +54326,11 @@
       "region": "Papua",
       "expires": "2026-12-10T13:00:00+09:00",
       "reason": "expired"
+    },
+    "204c7eccc328df2a": {
+      "region": "Sulawesi Utara",
+      "expires": "2026-12-10T13:00:00+08:00",
+      "reason": "BMKG list and detail validity periods disagree"
     }
   },
   "unread_urls": [],
@@ -126302,6 +126289,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.00 WITA."
         },
         "media_id": 11584
+      }
+    ],
+    "63c815db313e2214020e": [
+      {
+        "digest": "d669241285fe623b85251801779055f4ee65b6682bf6aba24732ac7fc79aecf5",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Siang (10 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 10 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.00 WITA."
+        },
+        "media_id": null
       }
     ]
   },
