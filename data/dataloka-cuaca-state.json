@@ -49246,26 +49246,25 @@
       "published_at": "2026-12-10T11:16:23",
       "modified_at": "2026-12-10T12:52:50",
       "marker_key": "56ffe145a78f051e5e71"
-    }
-  },
-  "pending": {
+    },
     "2813235806634b5e": {
-      "key": "2813235806634b5e",
-      "identifier": "2.49.0.1.360.0.2026.12.10.12.14.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261210004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 19:30 WIB di sebagian wilayah Riau, khususnya di BATANG CENAKU, BATANG GANGSAL, KAMPAR KIRI HULU, LANGGAM, LOGAS TANAH DARAT, PANGEAN, PANGKALAN KURAS, PERANAP, RAKIT KULIM, SENTAJO RAYA, SIBERIDA, TELUK MERANTI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 22:00 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-10T19:20:00+07:00",
-      "effective": "2026-12-10T19:30:00+07:00",
+      "fingerprint": "da6fe81e372b4d63aeade96140b9144dbafa069987fa2474b0ff7bebaddea556",
+      "editorial_version": 5,
+      "province_period_key": "a779b07efa9a8be20c6a",
       "expires": "2026-12-10T22:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 18308,
+      "media_id": 11609,
+      "last_wp_digest": "11254b877e3e14f02b94f05e4776b63cf515c58ce56b005d0579cffe1470e2a4",
+      "yoast_meta_digest": "44aead58d6b3e1aba4d191cebc6bf959646fe12720bf2e5d413bfc6df5c65892",
+      "status": "publish",
+      "last_payload_digest": "e0c2e973e2d42ef8a802279e17999063bb8f8003d5a4f4f427bca1010234a1fa",
+      "link": "https://dataloka.id/berita/18308/peringatan-dini-cuaca-riau-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:15:19",
+      "modified_at": "2026-12-10T12:53:12",
+      "marker_key": "a779b07efa9a8be20c6a"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58305,7 +58304,7 @@
     "Aceh": "2026-12-10T12:50:17.065880+00:00",
     "Papua": "2026-12-10T10:54:34.344730+00:00",
     "Papua Barat": "2026-12-10T10:27:02.373344+00:00",
-    "Riau": "2026-12-10T12:38:19.808797+00:00",
+    "Riau": "2026-12-10T12:53:16.053235+00:00",
     "Sulawesi Tengah": "2026-12-10T10:18:19.562235+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
     "Nusa Tenggara Barat": "2026-12-10T10:20:02.867742+00:00",
@@ -135622,18 +135621,18 @@
     "a779b07efa9a8be20c6a": {
       "post_id": 18308,
       "media_id": 11609,
-      "last_wp_digest": "5b8b1c63079b9d1e77e4cb063f3c4791e9a625e9548306b77977d6f39d0b1082",
+      "last_wp_digest": "11254b877e3e14f02b94f05e4776b63cf515c58ce56b005d0579cffe1470e2a4",
       "yoast_meta_digest": "44aead58d6b3e1aba4d191cebc6bf959646fe12720bf2e5d413bfc6df5c65892",
       "status": "publish",
-      "last_payload_digest": "6eecceb19cf8ce33f6803367d763763ef0b8628c36bf87fc57ae0721529bf51c",
+      "last_payload_digest": "e0c2e973e2d42ef8a802279e17999063bb8f8003d5a4f4f427bca1010234a1fa",
       "link": "https://dataloka.id/berita/18308/peringatan-dini-cuaca-riau-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:15:19",
-      "modified_at": "2026-12-10T12:38:15",
+      "modified_at": "2026-12-10T12:53:12",
       "marker_key": "a779b07efa9a8be20c6a",
       "region": "Riau",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "e6ae3d90ff3a34c7",
+      "latest_key": "2813235806634b5e",
       "entries": [
         {
           "key": "3db71460f5549ae8",
@@ -135652,6 +135651,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-10T18:00:00+07:00"
+        },
+        {
+          "key": "2813235806634b5e",
+          "identifier": "2.49.0.1.360.0.2026.12.10.12.14.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261210004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 19:30 WIB di sebagian wilayah Riau, khususnya di BATANG CENAKU, BATANG GANGSAL, KAMPAR KIRI HULU, LANGGAM, LOGAS TANAH DARAT, PANGEAN, PANGKALAN KURAS, PERANAP, RAKIT KULIM, SENTAJO RAYA, SIBERIDA, TELUK MERANTI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 22:00 WIB.",
+          "region": "Riau",
+          "issued": "2026-12-10T19:20:00+07:00",
+          "effective": "2026-12-10T19:30:00+07:00",
+          "expires": "2026-12-10T22:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "e6ae3d90ff3a34c7",
@@ -136248,14 +136263,14 @@
         "media_id": 11584
       }
     ],
-    "a779b07efa9a8be20c6a": [
+    "a468d5813589a5bc762f": [
       {
-        "digest": "11254b877e3e14f02b94f05e4776b63cf515c58ce56b005d0579cffe1470e2a4",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Malam (10 Desember 2026)",
+        "digest": "0d30300f4d3fc00d88735b29b456ecd78243d51d0b6a9882203794255deb6a3a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Gorontalo, Siang (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 10 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.45 WITA."
         },
         "media_id": 11609
       }
@@ -136356,13 +136371,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 858,
-    "updated": 1243
+    "updated": 1244
   },
-  "last_publication_at": "2026-12-10T12:52:54.884613+00:00",
-  "last_publication_post_id": 18310,
-  "last_publish_cycle_at": "2026-12-10T12:38:39.886862+00:00",
+  "last_publication_at": "2026-12-10T12:53:16.053209+00:00",
+  "last_publication_post_id": 18308,
+  "last_publish_cycle_at": "2026-12-10T12:53:16.322388+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 16,
     "pending": 0,
     "failures": []
   },
