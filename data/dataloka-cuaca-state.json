@@ -46513,6 +46513,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "e937edf8cecc9869": {
+      "key": "e937edf8cecc9869",
+      "identifier": "2.49.0.1.360.0.2026.12.10.04.53.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261210003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 11:45 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ADONARA TIMUR, ALOR BARAT LAUT, ALOR SELATAN, AMABI OEFETO TIMUR, AMANUBAN SELATAN, ATADEI, ILE BOLENG, KUPANG BARAT, LEBATUKAN, LOBALAIN, MATARU, NEKAMESE, NOEBEBA, OMESURI, PANTAR, PANTAR BARAT, PANTAR BARU LAUT, PANTAR TENGAH, PANTAR TIMUR, PUREMAN, ROTE BARAT DAYA, ROTE BARAT LAUT, ROTE TENGAH, TALIBURA, WAIBLAMA, WAIGETE, WULANDONI, WULANGGITANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 14:30 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-10T11:20:00+08:00",
+      "effective": "2026-12-10T11:45:00+08:00",
+      "expires": "2026-12-10T14:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-10T12:00:00+08:00"
+    },
+    "8b8813063955d0cc": {
+      "key": "8b8813063955d0cc",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-10T13:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Cibaliung, Cikeusik, Jiput, Mandalawangi, Cimanuk, Mekarjaya, Pulosari, Sobang, Kabupaten Lebak: Wanasalam, Kabupaten Serang: Ciomas, Padarincang. Potensi perluasan wilayah: Kabupaten Pandeglang: Sumur, Cimanggu, Cigeulis, Panimbang, Pagelaran, Labuan, Menes, Saketi, Cipeucang, Kaduhejo, Banjar, Pandeglang, Cadasari, Cisata, Karang Tanjung, Cikedal, Cibitung, Carita, Koroncong, Majasari, Kabupaten Lebak: Malingping, Panggarangan, Bayah, Cimarga, Sajira, Maja, Rangkasbitung, Warunggunung, Cijaku, Cikulur, Cibadak, Cibeber, Cilograng, Curug Bitung, Kalanganyar, Cihara, Cigemlong, Kabupaten Serang: Petir, Tunjung Teja, Pamarayan, Kopo, Jawilan, Anyar, Cinangka, Mancak, Kota Cilegon: Pulomerak, Ciwandan, Gerogol, Purwakarta, Citangkil.",
+      "region": "Banten",
+      "issued": "2026-12-10T13:00:00+07:00",
+      "effective": "2026-12-10T13:20:00+07:00",
+      "expires": "2026-12-10T15:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -55288,7 +55322,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261210003_alert.xml"
+  ],
   "last_checked_at": "2026-12-10T06:15:32.299875+00:00",
   "last_served": {
     "Bali": "2026-12-10T05:28:07.862653+00:00",
@@ -128999,8 +129035,8 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T06:15:00.417338+00:00",
-  "website_active_count": 28,
+  "website_checked_at": "2026-12-10T06:25:02.646709+00:00",
+  "website_active_count": 26,
   "source_errors": [
     "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261210001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261210002_alert.xml",
@@ -129010,10 +129046,10 @@
     "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261210001_alert.xml",
     "https://www.bmkg.go.id/alerts/nowcast/id/CST20261210002_alert.xml"
   ],
-  "last_collection_attempt_at": "2026-12-10T06:15:32.299875+00:00",
-  "last_collection_at": "2026-12-10T06:15:32.299875+00:00",
+  "last_collection_attempt_at": "2026-12-10T06:25:31.696356+00:00",
+  "last_collection_at": "2026-12-10T06:25:31.696356+00:00",
   "runner_id": "48452190371",
-  "active_province_count": 28,
+  "active_province_count": 27,
   "status_updates": {
     "2acd28f627e6a564191d": "berakhir",
     "fa8b21cae5c879e2f007": "berakhir",
@@ -129025,7 +129061,9 @@
     "99ce045d3f979ad064d8": "berakhir",
     "2c255e7273fa5ab69441": "berakhir",
     "f0f9aedfad0257faaa68": "berakhir",
-    "db942b0212480da78dca": "berakhir"
+    "db942b0212480da78dca": "berakhir",
+    "2c70665f8680d9240924": "berakhir",
+    "00cc916124c06533e31b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
