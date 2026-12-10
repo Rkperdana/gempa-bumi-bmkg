@@ -48270,26 +48270,25 @@
       "published_at": "2026-12-10T08:02:18",
       "modified_at": "2026-12-10T10:27:34",
       "marker_key": "e562098d0f54a1a57e52"
-    }
-  },
-  "pending": {
+    },
     "0d587cd791a5943d": {
-      "key": "0d587cd791a5943d",
-      "identifier": "2.49.0.1.360.0.2026.12.10.10.17.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261210002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bengkulu",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 19:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR PADANG, BATIK NAU, MALIN DEMAN, MARGA SAKTI SEBELAT, NAPAL PUTIH, SEMIDANG ALAS, SUNGAI RUMBAI, ULOK KUPAI, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 20:10 WIB.",
-      "region": "Bengkulu",
-      "issued": "2026-12-10T16:39:00+07:00",
-      "effective": "2026-12-10T19:00:00+07:00",
+      "fingerprint": "6e8cde5a55cba936e6ac1678d85d1df2ebac284614f955c6db11488c52f9bd86",
+      "editorial_version": 5,
+      "province_period_key": "103dec368a36ae270fc8",
       "expires": "2026-12-10T20:10:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 18092,
+      "media_id": 11584,
+      "last_wp_digest": "c6b886c19a53c61e0e54f036294929c8d483e9184ef17d84e8a46783eace41a1",
+      "yoast_meta_digest": "5e8a9e7b79607a0bb443df216f4c7b1c4c0d01ed0def2dc4f54250a6858d4ab3",
+      "status": "publish",
+      "last_payload_digest": "9ba9fe2715224c1c3d5d4cc0d219671aec422b687e098fb0403c6d07716f7804",
+      "link": "https://dataloka.id/berita/18092/peringatan-dini-cuaca-bengkulu-10-desember-2026-sore/",
+      "published_at": "2026-12-10T08:22:49",
+      "modified_at": "2026-12-10T10:28:28",
+      "marker_key": "103dec368a36ae270fc8"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -57227,7 +57226,7 @@
     "Kep. Riau": "2026-12-10T08:49:50.659901+00:00",
     "Kep. Bangka Belitung": "2026-12-10T04:25:46.021166+00:00",
     "Kalimantan Utara": "2026-12-10T07:24:24.370685+00:00",
-    "Bengkulu": "2026-12-10T08:22:58.495587+00:00",
+    "Bengkulu": "2026-12-10T10:28:34.993472+00:00",
     "Sumatera Barat": "2026-12-10T10:24:48.862833+00:00",
     "Jawa Timur": "2026-12-10T09:35:40.587652+00:00",
     "Aceh": "2026-12-10T08:46:08.816453+00:00",
@@ -132644,18 +132643,18 @@
     "103dec368a36ae270fc8": {
       "post_id": 18092,
       "media_id": 11584,
-      "last_wp_digest": "31a1f1fc9741ec2cbc9841136a2d2d6bc9b66af78e862f947b4ec913bf14c796",
-      "yoast_meta_digest": "1eaecae0cbe4fb9ed2eb450797eae93af78eac4bbaec06de4615f0bfc8b99d49",
+      "last_wp_digest": "c6b886c19a53c61e0e54f036294929c8d483e9184ef17d84e8a46783eace41a1",
+      "yoast_meta_digest": "5e8a9e7b79607a0bb443df216f4c7b1c4c0d01ed0def2dc4f54250a6858d4ab3",
       "status": "publish",
-      "last_payload_digest": "d1a973e01f052152235aeb8644aeece759a080f5dae64dda27fb17ddaf0c41c8",
+      "last_payload_digest": "9ba9fe2715224c1c3d5d4cc0d219671aec422b687e098fb0403c6d07716f7804",
       "link": "https://dataloka.id/berita/18092/peringatan-dini-cuaca-bengkulu-10-desember-2026-sore/",
       "published_at": "2026-12-10T08:22:49",
-      "modified_at": "2026-12-10T08:22:49",
+      "modified_at": "2026-12-10T10:28:28",
       "marker_key": "103dec368a36ae270fc8",
       "region": "Bengkulu",
       "day": "2026-12-10",
       "period": "Sore",
-      "latest_key": "221f4e9dc4e4f9d8",
+      "latest_key": "0d587cd791a5943d",
       "entries": [
         {
           "key": "221f4e9dc4e4f9d8",
@@ -132674,6 +132673,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-10T15:00:00+07:00"
+        },
+        {
+          "key": "0d587cd791a5943d",
+          "identifier": "2.49.0.1.360.0.2026.12.10.10.17.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261210002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bengkulu",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 19:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR PADANG, BATIK NAU, MALIN DEMAN, MARGA SAKTI SEBELAT, NAPAL PUTIH, SEMIDANG ALAS, SUNGAI RUMBAI, ULOK KUPAI, ULU TALO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 20:10 WIB.",
+          "region": "Bengkulu",
+          "issued": "2026-12-10T16:39:00+07:00",
+          "effective": "2026-12-10T19:00:00+07:00",
+          "expires": "2026-12-10T20:10:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -133774,14 +133789,14 @@
         "media_id": 11584
       }
     ],
-    "103dec368a36ae270fc8": [
+    "ffd8f6d303c3f2bca0b5": [
       {
-        "digest": "c6b886c19a53c61e0e54f036294929c8d483e9184ef17d84e8a46783eace41a1",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Bengkulu, Sore (10 Desember 2026)",
+        "digest": "6285fa940b8ed2c5f7defac17dbbc979340f2c77e8d4d3dd4785a9c6daaed5ee",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Siang (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 10 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 10 Desember 2026 sore. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 20.10 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 10 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 10 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.00 WITA."
         },
         "media_id": 11584
       }
@@ -133856,17 +133871,15 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 840,
-    "updated": 1200
+    "updated": 1201
   },
-  "last_publication_at": "2026-12-10T10:27:44.854448+00:00",
-  "last_publication_post_id": 18071,
-  "last_publish_cycle_at": "2026-12-10T10:21:25.303813+00:00",
+  "last_publication_at": "2026-12-10T10:28:34.993439+00:00",
+  "last_publication_post_id": 18092,
+  "last_publish_cycle_at": "2026-12-10T10:28:35.239664+00:00",
   "last_publish_cycle": {
-    "processed": 4,
-    "pending": 3,
-    "failures": [
-      "b248786e0fd1dd67"
-    ]
+    "processed": 6,
+    "pending": 0,
+    "failures": []
   },
   "jakarta_15701_restored": 15701
 }
