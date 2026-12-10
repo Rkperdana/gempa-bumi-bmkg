@@ -49312,7 +49312,25 @@
       "marker_key": "516d125438372e77f113"
     }
   },
-  "pending": {},
+  "pending": {
+    "0d13ff0834650465": {
+      "key": "0d13ff0834650465",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-10T20:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Timor Tengah Selatan: Amanuban Timur, Polen, Kabupaten Timor Tengah Utara: Biboki Selatan, Noemuti, Biboki Tan Pah, Kabupaten Sikka: Waigete, Waiblama, Mapitara. Potensi perluasan wilayah: Kabupaten Timor Tengah Selatan: Amanatun Selatan, Amanatun Utara, Boking, Toianas, Nunkolo, Oenino, Kok Baun, Noebana, Santian, Fautmolo, Fatukopa, Kabupaten Timor Tengah Utara: Kota Kefamenanu, Biboki Utara, Biboki Anleu, Insana, Insana Utara, Noemuti Timur, Miomaffo Tengah, Musi, Bikomi Selatan, Bikomi Tengah, Bikomi Nilulat, Insana Fafinesu, Insana Barat, Insana Tengah, Biboki Moenleu, Biboki Feotleu, Kabupaten Sikka: Lela, Nita, Alok, Nelle, Kewapante, Bola, Alok Barat, Alok Timur, Koting, Hewokloang, Kangae, Doreng, Kabupaten Malaka: Malaka Tengah, Malaka Barat, Wewiku, Weliman, Rinhat, Io Kufeu, Sasitamean, Laenmanen, Botin Leobele.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-10T20:35:00+08:00",
+      "effective": "2026-12-10T21:05:00+08:00",
+      "expires": "2026-12-10T23:05:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58318,7 +58336,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T12:57:33.443116+00:00",
+  "last_checked_at": "2026-12-10T13:07:21.405228+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T12:49:32.033284+00:00",
@@ -136345,13 +136363,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T12:57:10.484762+00:00",
+  "website_checked_at": "2026-12-10T13:06:57.976873+00:00",
   "website_active_count": 20,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T12:57:33.443116+00:00",
-  "last_collection_at": "2026-12-10T12:57:33.443116+00:00",
+  "last_collection_attempt_at": "2026-12-10T13:07:21.405228+00:00",
+  "last_collection_at": "2026-12-10T13:07:21.405228+00:00",
   "runner_id": "48538745604",
-  "active_province_count": 21,
+  "active_province_count": 20,
   "status_updates": {
     "ddd49b2a4e56e5d0f43f": "berakhir",
     "b92f691d41aac332b255": "berakhir",
@@ -136410,7 +136428,8 @@
     "a779b07efa9a8be20c6a": "berakhir",
     "516d125438372e77f113": "berakhir",
     "820b4a769875cdf642c9": "berakhir",
-    "5754d660e6ada8459b81": "berakhir"
+    "5754d660e6ada8459b81": "berakhir",
+    "bd56bb35e3617da0c00f": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
