@@ -49710,27 +49710,25 @@
       "published_at": "2026-12-10T11:17:23",
       "modified_at": "2026-12-10T16:37:37",
       "marker_key": "820b4a769875cdf642c9"
-    }
-  },
-  "pending": {
+    },
     "7780f6c8c82b3445": {
-      "key": "7780f6c8c82b3445",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-11T00:18:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Banggai: Bualemo, Balantak Utara, Kabupaten Morowali: Bungku Tengah, Bungku Selatan, Menui Kepulauan, Bungku Pesisir. Potensi perluasan wilayah: Kabupaten Banggai: Lamala, Balantak, Pagimana, Masama, Luwuk Timur, Balantak Selatan, Luwuk Utara, Mantoh, Kabupaten Morowali: Bungku Barat, Bumi Raya, Bahodopi, Wita Ponda, Bungku Timur.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-11T00:18:00+08:00",
-      "effective": "2026-12-11T00:30:00+08:00",
+      "fingerprint": "3081a6b2c118602d0f55b0304d9b3eb1bf56ecb2ec114a94d93e344cebe41d56",
+      "editorial_version": 5,
+      "province_period_key": "acf6e402c7013e2e5189",
       "expires": "2026-12-11T04:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18232,
+      "media_id": 11584,
+      "last_wp_digest": "6799596e1546683b25473433df33f7978c98b26f9c7fd93dd76a14157c713b23",
+      "yoast_meta_digest": "4d69722aa56c28d143d505cbc68a833389af11a62e835e59ee1e4c3f0467d729",
+      "status": "publish",
+      "last_payload_digest": "9ae0fe3f088793b2a6f0b7d08e082a3290c989de43e1ff9144d7b7d2b0236ff5",
+      "link": "https://dataloka.id/berita/18232/peringatan-dini-cuaca-sulawesi-tengah-10-desember-2026-malam/",
+      "published_at": "2026-12-10T10:18:06",
+      "modified_at": "2026-12-10T16:38:05",
+      "marker_key": "acf6e402c7013e2e5189"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58822,7 +58820,7 @@
     "Papua": "2026-12-10T10:54:34.344730+00:00",
     "Papua Barat": "2026-12-10T10:27:02.373344+00:00",
     "Riau": "2026-12-10T14:58:14.342273+00:00",
-    "Sulawesi Tengah": "2026-12-10T10:18:19.562235+00:00",
+    "Sulawesi Tengah": "2026-12-10T16:38:11.319657+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
     "Nusa Tenggara Barat": "2026-12-10T10:20:02.867742+00:00",
     "Kalimantan Tengah": "2026-12-10T14:58:56.670089+00:00",
@@ -135815,18 +135813,18 @@
     "acf6e402c7013e2e5189": {
       "post_id": 18232,
       "media_id": 11584,
-      "last_wp_digest": "1deb7d772eda3fa167ad657eb2122f110a3d386983906cecaeff28fc92244dd1",
-      "yoast_meta_digest": "2e218619debcf82b7b93234a2f4323fa028137e1bb1da7f7a5b1a4f3393bd9a3",
+      "last_wp_digest": "6799596e1546683b25473433df33f7978c98b26f9c7fd93dd76a14157c713b23",
+      "yoast_meta_digest": "4d69722aa56c28d143d505cbc68a833389af11a62e835e59ee1e4c3f0467d729",
       "status": "publish",
-      "last_payload_digest": "e28d377759be2892620d8874b64c581d593bcc0c96593ff014c7301bb49ded03",
+      "last_payload_digest": "9ae0fe3f088793b2a6f0b7d08e082a3290c989de43e1ff9144d7b7d2b0236ff5",
       "link": "https://dataloka.id/berita/18232/peringatan-dini-cuaca-sulawesi-tengah-10-desember-2026-malam/",
       "published_at": "2026-12-10T10:18:06",
-      "modified_at": "2026-12-10T10:18:06",
+      "modified_at": "2026-12-10T16:38:05",
       "marker_key": "acf6e402c7013e2e5189",
       "region": "Sulawesi Tengah",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "dc1566a31aac722a",
+      "latest_key": "7780f6c8c82b3445",
       "entries": [
         {
           "key": "dc1566a31aac722a",
@@ -135845,6 +135843,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-10T18:00:00+08:00"
+        },
+        {
+          "key": "7780f6c8c82b3445",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-11T00:18:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Banggai: Bualemo, Balantak Utara, Kabupaten Morowali: Bungku Tengah, Bungku Selatan, Menui Kepulauan, Bungku Pesisir. Potensi perluasan wilayah: Kabupaten Banggai: Lamala, Balantak, Pagimana, Masama, Luwuk Timur, Balantak Selatan, Luwuk Utara, Mantoh, Kabupaten Morowali: Bungku Barat, Bumi Raya, Bahodopi, Wita Ponda, Bungku Timur.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-11T00:18:00+08:00",
+          "effective": "2026-12-11T00:30:00+08:00",
+          "expires": "2026-12-11T04:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -137311,16 +137326,16 @@
         "media_id": 11584
       }
     ],
-    "acf6e402c7013e2e5189": [
+    "5626c9b4f8307fd2de57": [
       {
-        "digest": "6799596e1546683b25473433df33f7978c98b26f9c7fd93dd76a14157c713b23",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Malam (10 Desember 2026)",
+        "digest": "6d06d9234d1e0b8090a266fe4f690170191e3b7706843663ec575777dcb44056",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Timur, Malam (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 10 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 10 Desember 2026 malam. Sebanyak 154 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -137334,7 +137349,6 @@
   "runner_id": "48538745604",
   "active_province_count": 12,
   "status_updates": {
-    "84d1143ff7e43c50502a": "berakhir",
     "5626c9b4f8307fd2de57": "berakhir",
     "a78e2337e49d01c2770a": "berakhir",
     "a900ba105eb4c3f85c91": "berakhir",
@@ -137363,13 +137377,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 859,
-    "updated": 1271
+    "updated": 1272
   },
-  "last_publication_at": "2026-12-10T16:37:48.430889+00:00",
-  "last_publication_post_id": 18312,
-  "last_publish_cycle_at": "2026-12-10T16:27:14.611527+00:00",
+  "last_publication_at": "2026-12-10T16:38:11.319630+00:00",
+  "last_publication_post_id": 18232,
+  "last_publish_cycle_at": "2026-12-10T16:38:11.602235+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
