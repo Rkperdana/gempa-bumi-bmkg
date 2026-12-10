@@ -49664,7 +49664,25 @@
       "marker_key": "56ffe145a78f051e5e71"
     }
   },
-  "pending": {},
+  "pending": {
+    "cadb33cff3d3bf4c": {
+      "key": "cadb33cff3d3bf4c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-10T22:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Takalar: Galesong Utara, Kabupaten Gowa: Parangloe, Barombong, Pattalasang, Kabupaten Maros: Tanralili, Simbang, Tompobulu, Moncong Loe, Kabupaten Pangkajene Dan Kepulauan: Bungoro, Labakkang, Marang, Segeri, Mandalle, Kabupaten Barru: Tanete Riaja, Tanete Rilau, Barru, Soppeng Riaja, Mallusetasi, Balusu, Kabupaten Luwu: Ponrang, Kamanre, Ponrang Selatan, Kabupaten Luwu Utara: Sabbang, Rongkong, Kabupaten Toraja Utara: Rantepao, Sesean, Nanggala, Sa'Dan, Sanggalangi, Tikala, Balusu, Tallunglipu, Buntu Pepasan, Baruppu, Kesu, Tondon, Bangkelekila, Rantebua, Sesean Suloara, Kapala Pitu, Kota Makassar: Mariso, Mamajang, Makasar, Ujung Pandang, Wajo, Bontoala, Tallo, Ujung Tanah, Panakukkang, Tamalate, Rappocini, Tamalanrea. Potensi perluasan wilayah: Kabupaten Takalar: Polombangkeng Utara, Galesong Selatan, Galesong, Kabupaten Gowa: Bontonompo, Bajeng, Bontomarannu, Palangga, Somba Upu, Bungaya, Manuju, Bontonompo Selatan, Bajeng Barat, Kabupaten Bone: Tellulimpoe, Kabupaten Maros: Mandai, Bantimurung, Maros Baru, Bontoa, Marusu, Cenrana, Lau, Turikale, Kabupaten Pangkajene Dan Kepulauan: Pangkajene, Balocci, Minasa Tene, Tondong Tallasa, Kabupaten Barru: Pujananting, Kabupaten Soppeng: Lalabata, Marioriawa, Donri Donri, Kabupaten Pinrang: Suppa, Kabupaten Luwu: Basse Sangtempe, Larompong, Suli, Bajo, Bua Ponrang, Walenrang, Belopa, Bua, Latimojong, Belopa Utara, Walenrang Barat, Walenrang Utara, Suli Barat, Bajo Barat, Basse Sangtempe Utara, Kabupaten Tana Toraja: Saluputi, Bittuang, Makale, Rantetayo, Mengkendek, Sangalla, Rembon, Makale Utara, Masanda, Sangalla Selatan, Sangalla Utara, Kurra, Kabupaten Toraja Utara: Rindingallo, Buntao, Sopai, Dende' Piongan Napo, Awan Rante Karua, Kota Makassar: Biringkanaya, Manggala, Kota Pare Pare: Bacukiki, Ujung, Soreang, Bacukiki Barat, Kota Palopo: Wara, Wara Utara, Wara Selatan, Wara Timur, Wara Barat, Sendana, Mungkajang.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-10T22:35:00+08:00",
+      "effective": "2026-12-10T23:05:00+08:00",
+      "expires": "2026-12-11T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58712,10 +58730,15 @@
       "region": "Lampung",
       "expires": "2026-12-10T21:30:00+07:00",
       "reason": "expired"
+    },
+    "24b288f812a993ee": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-10T23:05:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T14:57:26.779987+00:00",
+  "last_checked_at": "2026-12-10T15:07:17.223048+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T14:58:35.709210+00:00",
@@ -137153,13 +137176,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T14:57:01.898792+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-10T15:06:57.065781+00:00",
+  "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T14:57:26.779987+00:00",
-  "last_collection_at": "2026-12-10T14:57:26.779987+00:00",
+  "last_collection_attempt_at": "2026-12-10T15:07:17.223048+00:00",
+  "last_collection_at": "2026-12-10T15:07:17.223048+00:00",
   "runner_id": "48538745604",
-  "active_province_count": 18,
+  "active_province_count": 16,
   "status_updates": {
     "be261ce2ff321ffc8410": "berakhir",
     "f6bd27aceed2a50751c8": "berakhir",
