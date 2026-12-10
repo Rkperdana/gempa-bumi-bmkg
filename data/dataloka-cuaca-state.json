@@ -45168,7 +45168,59 @@
       "marker_key": "99ce045d3f979ad064d8"
     }
   },
-  "pending": {},
+  "pending": {
+    "8dd8a9142883c8e1": {
+      "key": "8dd8a9142883c8e1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-10T11:00:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Yapen Selatan, Angkaisera, Anotaurei, Yawakukat, Kabupaten Biak Numfor: Biak Kota, Biak Utara, Biak Timur, Biak Barat, Yendidori, Samofa, Andey, Swandiwe, Kota Jayapura: Jayapura Utara, Jayapura Selatan. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani, Sentani Timur, Kemtuk, Ebungfao, Raveni Rara, Kabupaten Kepulauan Yapen: Yapen Barat, Yapen Timur, Kosiwo, Teluk Ampimoi, Kepulauan Ambai, Kabupaten Biak Numfor: Warsa, Oridek, Kota Jayapura: Abepura, Heram.",
+      "region": "Papua",
+      "issued": "2026-12-10T11:00:00+09:00",
+      "effective": "2026-12-10T11:10:00+09:00",
+      "expires": "2026-12-10T13:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "631173d48298b487": {
+      "key": "631173d48298b487",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-10T09:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pati: Cluwak, Tayu, Dukuhseti, Kabupaten Jepara: Keling, Kembang, Donorojo. Potensi perluasan wilayah: Kabupaten Banjarnegara: Wanayasa, Kabupaten Pati: Gembong, Tlogowungu, Margoyoso, Gunungwungkal, Trangkil, Kabupaten Kudus: Gebog, Dawe, Kabupaten Jepara: Kedung, Pecangaan, Mayong, Batealit, Jepara, Mlonggo, Bangsri, Tahunan, Nalumsari, Kalinyamatan, Pakis Aji, Kabupaten Batang: Wonotunggal, Bandar, Blado, Tulis, Kabupaten Pekalongan: Paninggaran, Lebakbarang, Petungkriyono, Talun, Doro, Karanganyar, Kajen, Sragi, Bojong, Wonopringgo, Kabupaten Pemalang: Belik, Bantarbolang, Randudongkal, Pemalang, Taman, Kabupaten Tegal: Jatinegara, Kedungbanteng, Pangkah, Talang, Dukuhturi, Tarub, Kramat, Suradadi, Warureja, Kota Tegal: Tegal Barat, Tegal Timur, Tegal Selatan.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-10T09:00:00+07:00",
+      "effective": "2026-12-10T09:10:00+07:00",
+      "expires": "2026-12-10T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "6df51e4b0a43dbd0": {
+      "key": "6df51e4b0a43dbd0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-10T08:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Sangkapura. Potensi perluasan wilayah: Kabupaten Gresik: Tambak.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-10T08:55:00+07:00",
+      "effective": "2026-12-10T09:05:00+07:00",
+      "expires": "2026-12-10T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53909,7 +53961,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T02:04:45.128559+00:00",
+  "last_checked_at": "2026-12-10T02:14:47.285986+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125426,13 +125478,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T02:04:40.171156+00:00",
-  "website_active_count": 4,
+  "website_checked_at": "2026-12-10T02:14:39.597698+00:00",
+  "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T02:04:45.128559+00:00",
-  "last_collection_at": "2026-12-10T02:04:45.128559+00:00",
+  "last_collection_attempt_at": "2026-12-10T02:14:47.285986+00:00",
+  "last_collection_at": "2026-12-10T02:14:47.285986+00:00",
   "runner_id": "48452190371",
-  "active_province_count": 4,
+  "active_province_count": 6,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
