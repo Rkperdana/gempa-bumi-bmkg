@@ -50062,27 +50062,25 @@
       "published_at": "2026-12-10T11:15:19",
       "modified_at": "2026-12-10T21:11:04",
       "marker_key": "a779b07efa9a8be20c6a"
-    }
-  },
-  "pending": {
+    },
     "e7a98f98f79a91e8": {
-      "key": "e7a98f98f79a91e8",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-11T04:15:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Meral Barat, Kabupaten Kepulauan Anambas: Siantan, Siantan Timur, Siantan Selatan. Potensi perluasan wilayah: Kabupaten Natuna: Bunguran Utara, Kabupaten Kepulauan Anambas: Palmatak, Jemaja Timur, Jemaja.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-11T04:15:00+07:00",
-      "effective": "2026-12-11T04:25:00+07:00",
+      "fingerprint": "8767c52d38624274e567f23d813837e4b07172a78517d5fce0797cef44378b3d",
+      "editorial_version": 5,
+      "province_period_key": "db7ee5ab7fe03db2fc05",
       "expires": "2026-12-11T06:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18685,
+      "media_id": 11578,
+      "last_wp_digest": "5a132cccb0d0e1d053f4a4c33303e296c51c5be6413fc96b618c3f164970dc21",
+      "yoast_meta_digest": "72fb661c2111b6e6c94e73a6ba3a03f2db16f8e19c465e1166cc4d1b5ec21fe8",
+      "status": "publish",
+      "last_payload_digest": "b26e9d5049ece915231e63cad05d0721d80d28c71129d38639e43fa59c7fc461",
+      "link": "https://dataloka.id/berita/18685/peringatan-dini-cuaca-kepulauan-riau-10-desember-2026-malam/",
+      "published_at": "2026-12-10T21:30:39",
+      "modified_at": "2026-12-10T21:30:39",
+      "marker_key": "db7ee5ab7fe03db2fc05"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59264,7 +59262,7 @@
     "Papua Pegunungan": "2026-12-09T10:01:04.905729+00:00",
     "Jabodetabek": "2026-12-10T11:10:48.892520+00:00",
     "Kepulauan Bangka Belitung": "2026-12-10T08:50:26.953832+00:00",
-    "Kepulauan Riau": "2026-12-10T08:57:03.389302+00:00",
+    "Kepulauan Riau": "2026-12-10T21:30:46.073907+00:00",
     "Papua Barat Daya": "2026-12-10T09:07:09.857577+00:00"
   },
   "province_days": {
@@ -138132,6 +138130,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "db7ee5ab7fe03db2fc05": {
+      "post_id": 18685,
+      "media_id": 11578,
+      "last_wp_digest": "5a132cccb0d0e1d053f4a4c33303e296c51c5be6413fc96b618c3f164970dc21",
+      "yoast_meta_digest": "72fb661c2111b6e6c94e73a6ba3a03f2db16f8e19c465e1166cc4d1b5ec21fe8",
+      "status": "publish",
+      "last_payload_digest": "b26e9d5049ece915231e63cad05d0721d80d28c71129d38639e43fa59c7fc461",
+      "link": "https://dataloka.id/berita/18685/peringatan-dini-cuaca-kepulauan-riau-10-desember-2026-malam/",
+      "published_at": "2026-12-10T21:30:39",
+      "modified_at": "2026-12-10T21:30:39",
+      "marker_key": "db7ee5ab7fe03db2fc05",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-10",
+      "period": "Malam",
+      "latest_key": "e7a98f98f79a91e8",
+      "entries": [
+        {
+          "key": "e7a98f98f79a91e8",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-11T04:15:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Meral Barat, Kabupaten Kepulauan Anambas: Siantan, Siantan Timur, Siantan Selatan. Potensi perluasan wilayah: Kabupaten Natuna: Bunguran Utara, Kabupaten Kepulauan Anambas: Palmatak, Jemaja Timur, Jemaja.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-11T04:15:00+07:00",
+          "effective": "2026-12-11T04:25:00+07:00",
+          "expires": "2026-12-11T06:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -138159,16 +138193,16 @@
         "media_id": 11584
       }
     ],
-    "db7ee5ab7fe03db2fc05": [
+    "b71d3d99ae7141797f2e": [
       {
-        "digest": "5a132cccb0d0e1d053f4a4c33303e296c51c5be6413fc96b618c3f164970dc21",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Malam (10 Desember 2026)",
+        "digest": "72dbedc97fc536005a52f635a955c9d94abf206a4b1fd9bba3dba9ff4eff687e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Utara, Malam (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Utara 10 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Utara 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.20 WIB."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -138184,14 +138218,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 861,
+    "created": 862,
     "updated": 1291
   },
-  "last_publication_at": "2026-12-10T21:11:08.634579+00:00",
-  "last_publication_post_id": 18308,
-  "last_publish_cycle_at": "2026-12-10T21:19:41.390494+00:00",
+  "last_publication_at": "2026-12-10T21:30:46.073884+00:00",
+  "last_publication_post_id": 18685,
+  "last_publish_cycle_at": "2026-12-10T21:30:46.300801+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
