@@ -49584,7 +49584,24 @@
       "marker_key": "5754d660e6ada8459b81"
     }
   },
-  "pending": {},
+  "pending": {
+    "aa37a2c9d245d148": {
+      "key": "aa37a2c9d245d148",
+      "identifier": "2.49.0.1.360.0.2026.12.10.14.12.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261210004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 21:50 WIB di sebagian wilayah Sumatera Utara, khususnya di AJIBATA, ANDAM DEWI, ANGKOLA BARAT, ANGKOLA SANGKUNUR, ANGKOLA SELATAN, ANGKOLA TIMUR, ARSE, BADIRI, BAHOROK, BALIGE, BARUS, BARUS UTARA, BATAHAN, BATANG ANGKOLA, BATANG ONANG, BATANG SERANGAN, BATANG TORU, BAWOLATO, BERAMPU, BESITANG, BONATUA LUNASI, DANAU TOBA, DOLOK PANRIBUAN, DOLOK SANGGUL, GIRSANG SIPANGAN BOLON, HARIAN, HATONDUHAN, HULU SIHAPAS, JORLANG HATARAN, KERAJAAN, LAHUSA, LINGGA BAYU, LINTONG NIHUTA, LUMBAN JULU, LUMUT, MANDUAMAS, MARANCAR, MUARA, MUARA BATANG GADIS, MUARA BATANG TORU, NATAL, PADANG BOLAK JULU, PADANGSIDIMPUAN ANGKOLA JULU, PADANGSIDIMPUAN BATUNADUA, PADANGSIDIMPUAN HUTAIMBARU, PADANGSIDIMPUAN SELATAN, PADANGSIDIMPUAN TENGGARA, PADANGSIDIMPUAN UTARA, PAGINDAR, PAHAE JAE, PAHAE JULU, PAKKAT, PANGARIBUAN, PARANGINAN, PARLILITAN, PEMATANG SIDAMANIK, PERGETTENG GETTENG SENGKUT, PINANGSORI, POLLUNG, PULAU-PULAU BATU TIMUR, PURBA TUA, RANTO BAEK, SAIPAR DOLOK HOLE, SALAK, SAYUR MATINGGI, SEI LEPAN, SIABU, SIANJAR MULA MULA, SIBABANGUN, SIBORONG-BORONG, SIDAMANIK, SIDUA'ORI, SIEMPAT RUBE, SILAHISABUNGAN, SIMANGUMBAN, SINUNUKAN, SIPAHUTAR, SIPIROK, SIRANDORUNG, SITELU TALI URANG JEHE, SITELU TALI URANG JULU, SITIO-TIO, SOMAMBAWA, SOSOPAN, SOSOR GADONG, SUKA BANGUN, SUMBUL, TAMPAHAN, TANO TOMBANGAN ANGKOLA, TARABINTANG, TINADA, ULUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 00:50 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-10T21:20:00+07:00",
+      "effective": "2026-12-10T21:50:00+07:00",
+      "expires": "2026-12-11T00:50:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58627,10 +58644,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-10T20:45:00+07:00",
       "reason": "expired"
+    },
+    "ad76168a8024d734": {
+      "region": "Lampung",
+      "expires": "2026-12-10T21:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T14:27:18.565308+00:00",
+  "last_checked_at": "2026-12-10T14:37:16.693190+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T12:49:32.033284+00:00",
@@ -136978,11 +137000,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T14:26:57.524406+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-10T14:36:56.969912+00:00",
+  "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T14:27:18.565308+00:00",
-  "last_collection_at": "2026-12-10T14:27:18.565308+00:00",
+  "last_collection_attempt_at": "2026-12-10T14:37:16.693190+00:00",
+  "last_collection_at": "2026-12-10T14:37:16.693190+00:00",
   "runner_id": "48538745604",
   "active_province_count": 17,
   "status_updates": {
