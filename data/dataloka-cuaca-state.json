@@ -45312,7 +45312,24 @@
       "marker_key": "59aebe9790dfb7cc77ba"
     }
   },
-  "pending": {},
+  "pending": {
+    "40b81398acb6937e": {
+      "key": "40b81398acb6937e",
+      "identifier": "2.49.0.1.360.0.2026.12.10.02.64.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261210001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 09:45 WITA di sebagian wilayah Kalimantan Timur, khususnya di ANGGANA, BATU ENGAU, BIATAN, TANJUNG HARAPAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 12:00 WITA.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-10T09:44:00+08:00",
+      "effective": "2026-12-10T09:45:00+08:00",
+      "expires": "2026-12-10T12:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -54053,7 +54070,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T02:44:58.189285+00:00",
+  "last_checked_at": "2026-12-10T02:55:04.349587+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125776,11 +125793,14 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T02:44:46.145713+00:00",
-  "website_active_count": 10,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T02:44:58.189285+00:00",
-  "last_collection_at": "2026-12-10T02:44:58.189285+00:00",
+  "website_checked_at": "2026-12-10T02:54:53.915840+00:00",
+  "website_active_count": 9,
+  "source_errors": [
+    "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261210002_alert.xml",
+    "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261210001_alert.xml"
+  ],
+  "last_collection_attempt_at": "2026-12-10T02:55:04.349587+00:00",
+  "last_collection_at": "2026-12-10T02:55:04.349587+00:00",
   "runner_id": "48452190371",
   "active_province_count": 10,
   "status_updates": {},
