@@ -45120,7 +45120,41 @@
       "marker_key": "59aebe9790dfb7cc77ba"
     }
   },
-  "pending": {},
+  "pending": {
+    "0c5e1eb4566a3bb1": {
+      "key": "0c5e1eb4566a3bb1",
+      "identifier": "2.49.0.1.360.0.2026.12.10.01.62.011",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261209011_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 07:04 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BANUA LIMA, BASARANG, BATAGUH, DADAHUP, DUSUN SELATAN, JABIREN, KAHAYAN KUALA, KAPUAS HILIR, KAPUAS TIMUR, KATINGAN KUALA, KURUN, MANTANGAI, MIHING RAYA, MONTALLAT, MURUNG, SELAT, TEWEH SELATAN, TEWEH TENGAH, TIMPAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 09:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-10T06:54:00+07:00",
+      "effective": "2026-12-10T07:04:00+07:00",
+      "expires": "2026-12-10T09:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "41d79969c7bf9c82": {
+      "key": "41d79969c7bf9c82",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-10T09:44:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanjung Harapan, Batu Engau, Kabupaten Kutai Kartanegara: Anggana, Kabupaten Berau: Biatan. Potensi perluasan wilayah: Kabupaten Paser: Paser Belengkong, Tanah Grogot, Kabupaten Kutai Kartanegara: Muara Badak, Muara Jawa.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-10T09:44:00+08:00",
+      "effective": "2026-12-10T09:45:00+08:00",
+      "expires": "2026-12-10T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -53861,7 +53895,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T01:43:22.965715+00:00",
+  "last_checked_at": "2026-12-10T01:53:28.232631+00:00",
   "last_served": {
     "Bali": "2026-12-09T18:42:32.128801+00:00",
     "Sumatera Utara": "2026-12-09T14:30:47.833754+00:00",
@@ -125328,13 +125362,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T01:43:16.661461+00:00",
+  "website_checked_at": "2026-12-10T01:53:22.849491+00:00",
   "website_active_count": 4,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T01:43:22.965715+00:00",
-  "last_collection_at": "2026-12-10T01:43:22.965715+00:00",
+  "last_collection_attempt_at": "2026-12-10T01:53:28.232631+00:00",
+  "last_collection_at": "2026-12-10T01:53:28.232631+00:00",
   "runner_id": "48404608219",
-  "active_province_count": 4,
+  "active_province_count": 5,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
