@@ -50016,7 +50016,25 @@
       "marker_key": "5626c9b4f8307fd2de57"
     }
   },
-  "pending": {},
+  "pending": {
+    "1515f05440445863": {
+      "key": "1515f05440445863",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-11T04:31:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Tolangohula. Potensi perluasan wilayah: Kabupaten Gorontalo: Boliyohuto, Mootilango, Pulubala, Asparaga, Kabupaten Gorontalo Utara: Anggrek, Sumalata, Monano, Biau, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-11T04:31:00+08:00",
+      "effective": "2026-12-11T04:43:00+08:00",
+      "expires": "2026-12-11T06:33:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59144,10 +59162,15 @@
       "region": "Lampung",
       "expires": "2026-12-11T02:30:00+07:00",
       "reason": "expired"
+    },
+    "8f9aa2a16682f302": {
+      "region": "Jambi",
+      "expires": "2026-12-11T03:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T20:39:39.087980+00:00",
+  "last_checked_at": "2026-12-10T20:49:41.298238+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138012,14 +138035,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T20:39:28.524024+00:00",
+  "website_checked_at": "2026-12-10T20:49:30.952563+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T20:39:39.087980+00:00",
-  "last_collection_at": "2026-12-10T20:39:39.087980+00:00",
+  "last_collection_attempt_at": "2026-12-10T20:49:41.298238+00:00",
+  "last_collection_at": "2026-12-10T20:49:41.298238+00:00",
   "runner_id": "48595387621",
-  "active_province_count": 9,
-  "status_updates": {},
+  "active_province_count": 8,
+  "status_updates": {
+    "84d1143ff7e43c50502a": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
