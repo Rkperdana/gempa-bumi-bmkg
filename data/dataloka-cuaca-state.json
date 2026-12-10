@@ -50064,7 +50064,25 @@
       "marker_key": "a779b07efa9a8be20c6a"
     }
   },
-  "pending": {},
+  "pending": {
+    "e7a98f98f79a91e8": {
+      "key": "e7a98f98f79a91e8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-11T04:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Meral Barat, Kabupaten Kepulauan Anambas: Siantan, Siantan Timur, Siantan Selatan. Potensi perluasan wilayah: Kabupaten Natuna: Bunguran Utara, Kabupaten Kepulauan Anambas: Palmatak, Jemaja Timur, Jemaja.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-11T04:15:00+07:00",
+      "effective": "2026-12-11T04:25:00+07:00",
+      "expires": "2026-12-11T06:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59197,10 +59215,15 @@
       "region": "Jambi",
       "expires": "2026-12-11T03:45:00+07:00",
       "reason": "expired"
+    },
+    "a72cf040ab476f13": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-11T04:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T21:19:37.172842+00:00",
+  "last_checked_at": "2026-12-10T21:29:38.306526+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138137,14 +138160,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T21:19:26.548233+00:00",
+  "website_checked_at": "2026-12-10T21:29:28.072340+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T21:19:37.172842+00:00",
-  "last_collection_at": "2026-12-10T21:19:37.172842+00:00",
+  "last_collection_attempt_at": "2026-12-10T21:29:38.306526+00:00",
+  "last_collection_at": "2026-12-10T21:29:38.306526+00:00",
   "runner_id": "48595387621",
   "active_province_count": 8,
-  "status_updates": {},
+  "status_updates": {
+    "b71d3d99ae7141797f2e": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 861,
