@@ -47547,6 +47547,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "020b219c604858cd": {
+      "key": "020b219c604858cd",
+      "identifier": "2.49.0.1.360.0.2026.12.10.08.21.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261210003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 14:23 WIB di sebagian wilayah Kep. Riau, khususnya di BATU AJI, BUNGURAN BARAT, BUNGURAN BATUBI, LINGGA, LINGGA TIMUR, LINGGA UTARA, MORO, SAGULUNG, SENAYANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 17:00 WIB.",
+      "region": "Kep. Riau",
+      "issued": "2026-12-10T14:13:00+07:00",
+      "effective": "2026-12-10T14:23:00+07:00",
+      "expires": "2026-12-10T17:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-10T15:00:00+07:00"
+    },
+    "ffc76d34dc112c0c": {
+      "key": "ffc76d34dc112c0c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-10T17:25:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Amahai, Seram Utara, Tehoru, Saparua, Pulau Haruku, Salahutu, Seram Utara Barat, Teluk Elpaputih, Telutih, Saparua Timur, Kabupaten Buru: Waeapo, Batabual, Lolong Guba, Waelata, Teluk Kaiely, Kabupaten Seram Bagian Timur: Seram Timur, Werinama, Siwalalat, Kilmury, Kian Darat, Siritaun Wida Timur, Kabupaten Seram Bagian Barat: Kairatu, Amalatu, Inamosol, Kairatu Barat, Elpaputih, Kabupaten Maluku Barat Daya: Pulau-Pulau Babar, Pulau-Pulau Babar Timur, Pulau Masela, Kabupaten Buru Selatan: Waesama, Kota Ambon: Leitimur Selatan. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Teon Nila Serua, Leihitu, Nusa Laut, Kota Masohi, Leihitu Barat, Seram Utara Timur Seti, Seram Utara Timur Kobi, Kabupaten Buru: Namlea, Air Buaya, Waplau, Fena Leisela, Lilialy, Kabupaten Seram Bagian Timur: Bula, Pulau Gorom, Tutuk Tolu, Pulau Panjang, Gorom Timur, Bula Barat, Teluk Waru, Kabupaten Seram Bagian Barat: Taniwel, Taniwel Timur, Seram Barat, Kabupaten Kepulauan Aru: Aru Selatan, Aru Tengah, Aru Tengah Selatan, Aru Selatan Timur, Aru Selatan Utara, Kabupaten Maluku Barat Daya: Wetar, Dawelor Dawera, Pulau Wetang, Wetar Utara, Wetar Barat, Wetar Timur, Pulau-Pulau Terselatan, Kisar Utara, Kabupaten Buru Selatan: Namrole, Kepala Madan, Leksula, Fena Fafan, Ambalau, Kota Ambon: Nusaniwe, Sirimau, Baguala, Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-10T17:25:00+09:00",
+      "effective": "2026-12-10T17:40:00+09:00",
+      "expires": "2026-12-10T20:40:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -56396,10 +56430,15 @@
       "region": "Maluku",
       "expires": "2026-12-10T17:15:00+09:00",
       "reason": "expired"
+    },
+    "ce1d593e434cdb13": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-10T16:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T08:31:46.666688+00:00",
+  "last_checked_at": "2026-12-10T08:42:37.981704+00:00",
   "last_served": {
     "Bali": "2026-12-10T07:33:11.062729+00:00",
     "Sumatera Utara": "2026-12-10T08:30:25.148162+00:00",
@@ -131714,13 +131753,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T08:31:11.696262+00:00",
+  "website_checked_at": "2026-12-10T08:42:04.603416+00:00",
   "website_active_count": 29,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T08:31:46.666688+00:00",
-  "last_collection_at": "2026-12-10T08:31:46.666688+00:00",
+  "last_collection_attempt_at": "2026-12-10T08:42:37.981704+00:00",
+  "last_collection_at": "2026-12-10T08:42:37.981704+00:00",
   "runner_id": "48490240546",
-  "active_province_count": 30,
+  "active_province_count": 31,
   "status_updates": {
     "6cae6d3a27dc61da3b32": "berakhir",
     "99ce045d3f979ad064d8": "berakhir",
