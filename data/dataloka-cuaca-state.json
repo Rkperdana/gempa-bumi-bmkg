@@ -45406,25 +45406,25 @@
       "published_at": "2026-12-09T23:16:39",
       "modified_at": "2026-12-10T03:45:28",
       "marker_key": "99ce045d3f979ad064d8"
+    },
+    "9e54c882906e9aab": {
+      "fingerprint": "e7fac614994306932f535d755051cda18439bdc751f5607dc358d816806791da",
+      "editorial_version": 5,
+      "province_period_key": "c2c1ce903fdc45a0b22c",
+      "expires": "2026-12-10T12:30:00+08:00",
+      "post_id": 17839,
+      "media_id": 11584,
+      "last_wp_digest": "eca121e7b8294e5eadc2b6cdb5ae2af98a73ae71fec0a4fdbfccd419164200d1",
+      "yoast_meta_digest": "9d16639c87c92056cc87993f839307b8e04bd4268370ffa05c92f736be64803a",
+      "status": "publish",
+      "last_payload_digest": "d22d93781f377fe3cb98c765c9d716ea5fa8f1d31baee5bfbb0046103a8e35b0",
+      "link": "https://dataloka.id/berita/17839/peringatan-dini-cuaca-nusa-tenggara-timur-10-desember-2026-pagi/",
+      "published_at": "2026-12-10T02:25:57",
+      "modified_at": "2026-12-10T03:45:48",
+      "marker_key": "c2c1ce903fdc45a0b22c"
     }
   },
   "pending": {
-    "9e54c882906e9aab": {
-      "key": "9e54c882906e9aab",
-      "identifier": "2.49.0.1.360.0.2026.12.10.03.53.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261210002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 10:20 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di DEMON PAGONG, LARANTUKA, LEBATUKAN, OMESURI, PANTAR TENGAH, TALIBURA, WULANDONI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 12:30 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-10T09:50:00+08:00",
-      "effective": "2026-12-10T10:20:00+08:00",
-      "expires": "2026-12-10T12:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "a8821412d0f316b6": {
       "key": "a8821412d0f316b6",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-10T11:34:00+08:00",
@@ -54221,7 +54221,7 @@
     "Maluku": "2026-12-09T06:13:10.187214+00:00",
     "Jambi": "2026-12-09T18:22:52.089820+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-10T02:26:02.927242+00:00",
+    "Nusa Tenggara Timur": "2026-12-10T03:45:53.965200+00:00",
     "Papua Selatan": "2026-12-07T17:23:19.770711+00:00",
     "Papua Pegunungan": "2026-12-09T10:01:04.905729+00:00",
     "Jabodetabek": "2026-12-09T16:10:09.123602+00:00",
@@ -125906,19 +125906,35 @@
     "c2c1ce903fdc45a0b22c": {
       "post_id": 17839,
       "media_id": 11584,
-      "last_wp_digest": "4194523814a545cf0a162f31c79d56f6ecf5591702a62443068cfce6ce1c2fd7",
+      "last_wp_digest": "eca121e7b8294e5eadc2b6cdb5ae2af98a73ae71fec0a4fdbfccd419164200d1",
       "yoast_meta_digest": "9d16639c87c92056cc87993f839307b8e04bd4268370ffa05c92f736be64803a",
       "status": "publish",
-      "last_payload_digest": "5391e15a6e06288a288a5638c75475436be8a0e75bd63b4e1a92492161523536",
+      "last_payload_digest": "d22d93781f377fe3cb98c765c9d716ea5fa8f1d31baee5bfbb0046103a8e35b0",
       "link": "https://dataloka.id/berita/17839/peringatan-dini-cuaca-nusa-tenggara-timur-10-desember-2026-pagi/",
       "published_at": "2026-12-10T02:25:57",
-      "modified_at": "2026-12-10T02:25:57",
+      "modified_at": "2026-12-10T03:45:48",
       "marker_key": "c2c1ce903fdc45a0b22c",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-10",
       "period": "Pagi",
-      "latest_key": "a3797dc0c54e8a68",
+      "latest_key": "9e54c882906e9aab",
       "entries": [
+        {
+          "key": "9e54c882906e9aab",
+          "identifier": "2.49.0.1.360.0.2026.12.10.03.53.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261210002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 10:20 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di DEMON PAGONG, LARANTUKA, LEBATUKAN, OMESURI, PANTAR TENGAH, TALIBURA, WULANDONI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 12:30 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-10T09:50:00+08:00",
+          "effective": "2026-12-10T10:20:00+08:00",
+          "expires": "2026-12-10T12:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "a3797dc0c54e8a68",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-10T09:50:00+08:00",
@@ -126026,16 +126042,16 @@
         "media_id": 11587
       }
     ],
-    "c2c1ce903fdc45a0b22c": [
+    "6cae6d3a27dc61da3b32": [
       {
-        "digest": "eca121e7b8294e5eadc2b6cdb5ae2af98a73ae71fec0a4fdbfccd419164200d1",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Pagi (10 Desember 2026)",
+        "digest": "44d365c4b412aaa7b55fc1d270618a63e668baac27f07613688cadb78199a868",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Pagi (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 10 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 10 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 10 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 10 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.40 WITA."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -126052,10 +126068,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 756,
-    "updated": 1105
+    "updated": 1106
   },
-  "last_publication_at": "2026-12-10T03:45:33.419493+00:00",
-  "last_publication_post_id": 17682,
+  "last_publication_at": "2026-12-10T03:45:53.965175+00:00",
+  "last_publication_post_id": 17839,
   "last_publish_cycle_at": "2026-12-10T03:35:08.684442+00:00",
   "last_publish_cycle": {
     "processed": 0,
