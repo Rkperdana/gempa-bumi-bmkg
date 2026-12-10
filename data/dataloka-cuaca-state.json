@@ -49696,7 +49696,41 @@
       "marker_key": "23b8c17041ec3bf9d0cb"
     }
   },
-  "pending": {},
+  "pending": {
+    "fcc9051701515aff": {
+      "key": "fcc9051701515aff",
+      "identifier": "2.49.0.1.360.0.2026.12.10.16.18.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261210006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 21:50 WIB di sebagian wilayah Lampung, khususnya di BANJIT, BARADATU, GUNUNG LABUHAN, KEBUN TEBU, NEGERI AGUNG, PADANG CERMIN, PEMATANG SAWA, SEKINCAU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 10 December 2026, 23:40 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-10T21:40:00+07:00",
+      "effective": "2026-12-10T21:50:00+07:00",
+      "expires": "2026-12-10T23:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7780f6c8c82b3445": {
+      "key": "7780f6c8c82b3445",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-11T00:18:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Banggai: Bualemo, Balantak Utara, Kabupaten Morowali: Bungku Tengah, Bungku Selatan, Menui Kepulauan, Bungku Pesisir. Potensi perluasan wilayah: Kabupaten Banggai: Lamala, Balantak, Pagimana, Masama, Luwuk Timur, Balantak Selatan, Luwuk Utara, Mantoh, Kabupaten Morowali: Bungku Barat, Bumi Raya, Bahodopi, Wita Ponda, Bungku Timur.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-11T00:18:00+08:00",
+      "effective": "2026-12-11T00:30:00+08:00",
+      "expires": "2026-12-11T04:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58764,9 +58798,16 @@
       "region": "Gorontalo",
       "expires": "2026-12-10T23:51:00+08:00",
       "reason": "expired"
+    },
+    "c2c6c9abd5d1cf1d": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-10T23:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
   "last_checked_at": "2026-12-10T16:27:07.460528+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
@@ -137255,11 +137296,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T16:26:53.117538+00:00",
+  "website_checked_at": "2026-12-10T16:36:55.099196+00:00",
   "website_active_count": 12,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T16:27:07.460528+00:00",
-  "last_collection_at": "2026-12-10T16:27:07.460528+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
+  "last_collection_attempt_at": "2026-12-10T16:37:09.894152+00:00",
+  "last_collection_at": "2026-12-10T16:37:09.894152+00:00",
   "runner_id": "48538745604",
   "active_province_count": 12,
   "status_updates": {
