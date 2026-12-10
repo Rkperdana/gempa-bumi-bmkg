@@ -49918,27 +49918,25 @@
       "published_at": "2026-12-10T11:28:09",
       "modified_at": "2026-12-10T18:30:22",
       "marker_key": "b71d3d99ae7141797f2e"
-    }
-  },
-  "pending": {
+    },
     "0a035109ac5fb445": {
-      "key": "0a035109ac5fb445",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-11T02:05:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Barat: Arut Selatan, Kabupaten Lamandau: Menthobi Raya. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Pantai Lunci, Permata Kecubung, Kabupaten Lamandau: Lamandau, Delang, Bulik, Bulik Timur, Sematu Jaya, Belantikan Raya, Batang Kawa.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-11T02:05:00+07:00",
-      "effective": "2026-12-11T02:10:00+07:00",
+      "fingerprint": "270fb261ab5f2349e883b563dc615b2a2565fc918d6730fb7046674e93671994",
+      "editorial_version": 5,
+      "province_period_key": "56ffe145a78f051e5e71",
       "expires": "2026-12-11T05:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18310,
+      "media_id": 11584,
+      "last_wp_digest": "8cbd74cb9fb5bf16eb6eb0fedcf16fe7289c68e093c77be2105aa8830ab19d2d",
+      "yoast_meta_digest": "a72a3692ddf084d74ae0f20b8db9f679a8593ca3aef3331056141d6adb78a8f1",
+      "status": "publish",
+      "last_payload_digest": "fa2e1ab459d7dcd8d9a12340de2168252358b8a3246299b8da1b30f51609649a",
+      "link": "https://dataloka.id/berita/18310/peringatan-dini-cuaca-kalimantan-tengah-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:16:23",
+      "modified_at": "2026-12-10T19:20:13",
+      "marker_key": "56ffe145a78f051e5e71"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59071,7 +59069,7 @@
     "Sulawesi Tengah": "2026-12-10T16:38:11.319657+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
     "Nusa Tenggara Barat": "2026-12-10T10:20:02.867742+00:00",
-    "Kalimantan Tengah": "2026-12-10T14:58:56.670089+00:00",
+    "Kalimantan Tengah": "2026-12-10T19:20:18.719427+00:00",
     "Sulawesi Utara": "2026-12-10T17:30:44.491431+00:00",
     "Jawa Tengah": "2026-12-10T13:38:19.109721+00:00",
     "Kalimantan Selatan": "2026-12-10T07:11:35.614516+00:00",
@@ -136863,18 +136861,18 @@
     "56ffe145a78f051e5e71": {
       "post_id": 18310,
       "media_id": 11584,
-      "last_wp_digest": "f7ad29cb279c8f6ee1fb794c38dab7d1888936c394a17df1b666b600db399d67",
-      "yoast_meta_digest": "88200f7d57d7ab4af41b9c29ab1b920dd13deda1b668838f7ed58b260e821988",
+      "last_wp_digest": "8cbd74cb9fb5bf16eb6eb0fedcf16fe7289c68e093c77be2105aa8830ab19d2d",
+      "yoast_meta_digest": "a72a3692ddf084d74ae0f20b8db9f679a8593ca3aef3331056141d6adb78a8f1",
       "status": "publish",
-      "last_payload_digest": "2abfda5f9f18bc5f099ee32144ec79dbc543c5579468c283f729ba8ae805dd35",
+      "last_payload_digest": "fa2e1ab459d7dcd8d9a12340de2168252358b8a3246299b8da1b30f51609649a",
       "link": "https://dataloka.id/berita/18310/peringatan-dini-cuaca-kalimantan-tengah-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:16:23",
-      "modified_at": "2026-12-10T18:40:48",
+      "modified_at": "2026-12-10T19:20:13",
       "marker_key": "56ffe145a78f051e5e71",
       "region": "Kalimantan Tengah",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "1cb4e79675ab1c0f",
+      "latest_key": "0a035109ac5fb445",
       "entries": [
         {
           "key": "8088bb12662e8caf",
@@ -136960,10 +136958,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "0a035109ac5fb445",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-11T02:05:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Barat: Arut Selatan, Kabupaten Lamandau: Menthobi Raya. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Pantai Lunci, Permata Kecubung, Kabupaten Lamandau: Lamandau, Delang, Bulik, Bulik Timur, Sematu Jaya, Belantikan Raya, Batang Kawa.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-12-11T02:05:00+07:00",
+          "effective": "2026-12-11T02:10:00+07:00",
+          "expires": "2026-12-11T05:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "820b4a769875cdf642c9": {
       "post_id": 18312,
@@ -137814,18 +137828,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "56ffe145a78f051e5e71": [
-      {
-        "digest": "8cbd74cb9fb5bf16eb6eb0fedcf16fe7289c68e093c77be2105aa8830ab19d2d",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Malam (10 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.00 WIB."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-10T19:19:31.116203+00:00",
@@ -137839,13 +137841,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
-    "updated": 1283
+    "updated": 1284
   },
-  "last_publication_at": "2026-12-10T19:09:50.885731+00:00",
-  "last_publication_post_id": 18321,
-  "last_publish_cycle_at": "2026-12-10T19:09:50.752678+00:00",
+  "last_publication_at": "2026-12-10T19:20:18.719401+00:00",
+  "last_publication_post_id": 18310,
+  "last_publish_cycle_at": "2026-12-10T19:20:18.917887+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
