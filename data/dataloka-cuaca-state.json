@@ -49998,27 +49998,25 @@
       "published_at": "2026-12-10T10:12:38",
       "modified_at": "2026-12-10T20:40:06",
       "marker_key": "516d125438372e77f113"
-    }
-  },
-  "pending": {
+    },
     "a211a094e5d9853a": {
-      "key": "a211a094e5d9853a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-11T03:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Kalianget, Talango, Saronggi, Gili Ginting, Batang Batang, Batu Putih, Dungkek, Gapura, Gayam, Nonggunong, Ra\"As. Potensi perluasan wilayah: Kabupaten Gresik: Sangkapura, Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Manding, Bluto, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batuan.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-11T03:00:00+07:00",
-      "effective": "2026-12-11T03:30:00+07:00",
+      "fingerprint": "eb712d034e837c2ab563122d95cfded18c9f33d29377dc832feff8255913f9b3",
+      "editorial_version": 5,
+      "province_period_key": "5626c9b4f8307fd2de57",
       "expires": "2026-12-11T06:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18296,
+      "media_id": 11609,
+      "last_wp_digest": "49dcaa5baac3b150123d4cdad165dc9244d8caedcb541da38da42e31fa578e62",
+      "yoast_meta_digest": "bf4216c680b557903688cac266288a19607b628dd58d9275017342cfb4469943",
+      "status": "publish",
+      "last_payload_digest": "8a71a428172371eba0b9d5a3a9fdb072ec575c1c8d895d0a229eac1e9c54d2e4",
+      "link": "https://dataloka.id/berita/18296/peringatan-dini-cuaca-jawa-timur-10-desember-2026-malam/",
+      "published_at": "2026-12-10T11:06:48",
+      "modified_at": "2026-12-10T20:40:28",
+      "marker_key": "5626c9b4f8307fd2de57"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59158,7 +59156,7 @@
     "Kalimantan Utara": "2026-12-10T17:20:39.080870+00:00",
     "Bengkulu": "2026-12-10T17:31:04.769852+00:00",
     "Sumatera Barat": "2026-12-10T17:20:18.993857+00:00",
-    "Jawa Timur": "2026-12-10T12:38:39.619066+00:00",
+    "Jawa Timur": "2026-12-10T20:40:32.403419+00:00",
     "Aceh": "2026-12-10T19:30:32.069589+00:00",
     "Papua": "2026-12-10T10:54:34.344730+00:00",
     "Papua Barat": "2026-12-10T17:41:35.435504+00:00",
@@ -136550,18 +136548,18 @@
     "5626c9b4f8307fd2de57": {
       "post_id": 18296,
       "media_id": 11609,
-      "last_wp_digest": "6d06d9234d1e0b8090a266fe4f690170191e3b7706843663ec575777dcb44056",
-      "yoast_meta_digest": "63a9c7951211a1731a59aaf26e5797547e44fdc9e2efd5e69534f693db46098f",
+      "last_wp_digest": "49dcaa5baac3b150123d4cdad165dc9244d8caedcb541da38da42e31fa578e62",
+      "yoast_meta_digest": "bf4216c680b557903688cac266288a19607b628dd58d9275017342cfb4469943",
       "status": "publish",
-      "last_payload_digest": "b4d6d326caee50e381e3e45309a07d8d78e945db279546259d8deb0abcbad141",
+      "last_payload_digest": "8a71a428172371eba0b9d5a3a9fdb072ec575c1c8d895d0a229eac1e9c54d2e4",
       "link": "https://dataloka.id/berita/18296/peringatan-dini-cuaca-jawa-timur-10-desember-2026-malam/",
       "published_at": "2026-12-10T11:06:48",
-      "modified_at": "2026-12-10T16:38:42",
+      "modified_at": "2026-12-10T20:40:28",
       "marker_key": "5626c9b4f8307fd2de57",
       "region": "Jawa Timur",
       "day": "2026-12-10",
       "period": "Malam",
-      "latest_key": "51cac56ab121d17e",
+      "latest_key": "a211a094e5d9853a",
       "entries": [
         {
           "key": "2bc0bdbb93a7420e",
@@ -136613,10 +136611,26 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "a211a094e5d9853a",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-11T03:00:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Kalianget, Talango, Saronggi, Gili Ginting, Batang Batang, Batu Putih, Dungkek, Gapura, Gayam, Nonggunong, Ra\"As. Potensi perluasan wilayah: Kabupaten Gresik: Sangkapura, Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Manding, Bluto, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batuan.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-11T03:00:00+07:00",
+          "effective": "2026-12-11T03:30:00+07:00",
+          "expires": "2026-12-11T06:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "a78e2337e49d01c2770a": {
       "post_id": 18298,
@@ -137996,18 +138010,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "5626c9b4f8307fd2de57": [
-      {
-        "digest": "49dcaa5baac3b150123d4cdad165dc9244d8caedcb541da38da42e31fa578e62",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (10 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.00 WIB."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-10T20:39:28.524024+00:00",
@@ -138021,13 +138023,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 860,
-    "updated": 1288
+    "updated": 1289
   },
-  "last_publication_at": "2026-12-10T20:40:12.244228+00:00",
-  "last_publication_post_id": 18222,
-  "last_publish_cycle_at": "2026-12-10T20:29:43.503314+00:00",
+  "last_publication_at": "2026-12-10T20:40:32.403396+00:00",
+  "last_publication_post_id": 18296,
+  "last_publish_cycle_at": "2026-12-10T20:40:32.603802+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
