@@ -48078,6 +48078,22 @@
       "published_at": "2026-12-10T10:07:45",
       "modified_at": "2026-12-10T10:07:45",
       "marker_key": "e6b5e5e11e4c7448f825"
+    },
+    "3cf0b593324eaff9": {
+      "fingerprint": "e27b42d95bd8d52675655f2c808fbd869520a232c2b31f36dcde1cc34dd0fe7e",
+      "editorial_version": 5,
+      "province_period_key": "cfceccb3223e042d83f6",
+      "expires": "2026-12-10T19:00:00+08:00",
+      "post_id": 18214,
+      "media_id": 11578,
+      "last_wp_digest": "c2f86fb32fe7fbaa50683a53b2bb0431e5a0ea35503e81f374647d67ca951fed",
+      "yoast_meta_digest": "8ee95c672006f4c6b5b7b1f5a402d1c43ce33dc0324497b5fcc6666db69c7459",
+      "status": "publish",
+      "last_payload_digest": "72d9299306ce1ad956fe808b946cb5d41a0d5d143393053ee6bb9b6a9711bd01",
+      "link": "https://dataloka.id/berita/18214/peringatan-dini-cuaca-bali-10-desember-2026-malam/",
+      "published_at": "2026-12-10T10:09:11",
+      "modified_at": "2026-12-10T10:09:11",
+      "marker_key": "cfceccb3223e042d83f6"
     }
   },
   "pending": {
@@ -48144,24 +48160,6 @@
       "issued": "2026-12-10T17:21:00+08:00",
       "effective": "2026-12-10T17:33:00+08:00",
       "expires": "2026-12-10T20:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T18:00:00+08:00"
-    },
-    "3cf0b593324eaff9": {
-      "key": "3cf0b593324eaff9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-10T16:54:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Klungkung: Nusa Penida. Potensi perluasan wilayah: Kabupaten Badung: Kuta Selatan, Kabupaten Karangasem: Manggis, Karangasem, Abang, Bebandem, Selat.",
-      "region": "Bali",
-      "issued": "2026-12-10T16:54:00+08:00",
-      "effective": "2026-12-10T17:00:00+08:00",
-      "expires": "2026-12-10T19:00:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -57139,7 +57137,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-12-10T10:03:42.781742+00:00",
   "last_served": {
-    "Bali": "2026-12-10T09:10:41.150857+00:00",
+    "Bali": "2026-12-10T10:09:18.868644+00:00",
     "Sumatera Utara": "2026-12-10T08:30:25.148162+00:00",
     "Kep. Riau": "2026-12-10T08:49:50.659901+00:00",
     "Kep. Bangka Belitung": "2026-12-10T04:25:46.021166+00:00",
@@ -133342,6 +133340,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "cfceccb3223e042d83f6": {
+      "post_id": 18214,
+      "media_id": 11578,
+      "last_wp_digest": "c2f86fb32fe7fbaa50683a53b2bb0431e5a0ea35503e81f374647d67ca951fed",
+      "yoast_meta_digest": "8ee95c672006f4c6b5b7b1f5a402d1c43ce33dc0324497b5fcc6666db69c7459",
+      "status": "publish",
+      "last_payload_digest": "72d9299306ce1ad956fe808b946cb5d41a0d5d143393053ee6bb9b6a9711bd01",
+      "link": "https://dataloka.id/berita/18214/peringatan-dini-cuaca-bali-10-desember-2026-malam/",
+      "published_at": "2026-12-10T10:09:11",
+      "modified_at": "2026-12-10T10:09:11",
+      "marker_key": "cfceccb3223e042d83f6",
+      "region": "Bali",
+      "day": "2026-12-10",
+      "period": "Malam",
+      "latest_key": "3cf0b593324eaff9",
+      "entries": [
+        {
+          "key": "3cf0b593324eaff9",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-10T16:54:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Klungkung: Nusa Penida. Potensi perluasan wilayah: Kabupaten Badung: Kuta Selatan, Kabupaten Karangasem: Manggis, Karangasem, Abang, Bebandem, Selat.",
+          "region": "Bali",
+          "issued": "2026-12-10T16:54:00+08:00",
+          "effective": "2026-12-10T17:00:00+08:00",
+          "expires": "2026-12-10T19:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-10T18:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -133369,16 +133404,16 @@
         "media_id": 11584
       }
     ],
-    "cfceccb3223e042d83f6": [
+    "5e4db45cd804ce81fe27": [
       {
-        "digest": "c2f86fb32fe7fbaa50683a53b2bb0431e5a0ea35503e81f374647d67ca951fed",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Malam (10 Desember 2026)",
+        "digest": "a875159469b9f331c07a03d7561f3a7d4fa2255c5837f528fdc695e9c34c472a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 10 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   },
@@ -133447,11 +133482,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 834,
+    "created": 835,
     "updated": 1194
   },
-  "last_publication_at": "2026-12-10T10:07:56.884722+00:00",
-  "last_publication_post_id": 18209,
+  "last_publication_at": "2026-12-10T10:09:18.868615+00:00",
+  "last_publication_post_id": 18214,
   "last_publish_cycle_at": "2026-12-10T09:55:21.633537+00:00",
   "last_publish_cycle": {
     "processed": 4,
