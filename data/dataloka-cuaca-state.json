@@ -49984,7 +49984,41 @@
       "marker_key": "820b4a769875cdf642c9"
     }
   },
-  "pending": {},
+  "pending": {
+    "36cd66dd04864f53": {
+      "key": "36cd66dd04864f53",
+      "identifier": "2.49.0.1.360.0.2026.12.10.20.75.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261210009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 03:33 WITA di sebagian wilayah Gorontalo, khususnya di SUMALATA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 05:00 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-11T03:21:00+08:00",
+      "effective": "2026-12-11T03:33:00+08:00",
+      "expires": "2026-12-11T05:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a211a094e5d9853a": {
+      "key": "a211a094e5d9853a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-11T03:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Kalianget, Talango, Saronggi, Gili Ginting, Batang Batang, Batu Putih, Dungkek, Gapura, Gayam, Nonggunong, Ra\"As. Potensi perluasan wilayah: Kabupaten Gresik: Sangkapura, Tambak, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Manding, Bluto, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batuan.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-11T03:00:00+07:00",
+      "effective": "2026-12-11T03:30:00+07:00",
+      "expires": "2026-12-11T06:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59115,7 +59149,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T20:29:39.376446+00:00",
+  "last_checked_at": "2026-12-10T20:39:39.087980+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -137948,13 +137982,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T20:29:29.529498+00:00",
+  "website_checked_at": "2026-12-10T20:39:28.524024+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T20:29:39.376446+00:00",
-  "last_collection_at": "2026-12-10T20:29:39.376446+00:00",
+  "last_collection_attempt_at": "2026-12-10T20:39:39.087980+00:00",
+  "last_collection_at": "2026-12-10T20:39:39.087980+00:00",
   "runner_id": "48595387621",
-  "active_province_count": 8,
+  "active_province_count": 9,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
