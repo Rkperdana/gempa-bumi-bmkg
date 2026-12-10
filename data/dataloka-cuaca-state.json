@@ -50288,7 +50288,25 @@
       "marker_key": "cbd166863d462b6d8b7c"
     }
   },
-  "pending": {},
+  "pending": {
+    "2af18d25a6f7abbb": {
+      "key": "2af18d25a6f7abbb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-11T06:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ponorogo: Sawoo, Kabupaten Trenggalek: Tugu, Karangan, Bendungan, Gandusari, Trenggalek, Pogalan, Durenan, Kabupaten Tulungagung: Kauman, Pagerwojo, Sendang, Gondang, Kabupaten Jember: Sumberbaru, Tanggul, Semboro, Kabupaten Gresik: Sangkapura, Tambak, Kabupaten Sumenep: Kalianget, Talango, Bluto, Saronggi, Gili Ginting, Batang Batang, Batu Putih, Dungkek, Gapura, Gayam, Nonggunong, Ra\"As. Potensi perluasan wilayah: Kabupaten Pacitan: Kebonagung, Tulakan, Ngadirojo, Sudimoro, Kabupaten Ponorogo: Ngrayun, Sambit, Sooko, Pulung, Mlarak, Jetis, Siman, Pudak, Kabupaten Trenggalek: Panggul, Munjungan, Pule, Dongko, Kampak, Watulimo, Suruh, Kabupaten Tulungagung: Tulungagung, Boyolangu, Kedungwaru, Ngantru, Karangrejo, Sumbergempol, Besuki, Campurdarat, Bandung, Pakel, Tanggunggunung, Kabupaten Blitar: Wonodadi, Udanawu, Kabupaten Kediri: Semen, Mojo, Kras, Kabupaten Lumajang: Yosowilangun, Rowokangkung, Lumajang, Sukodono, Jatiroto, Randuagung, Kabupaten Jember: Jombang, Kencong, Gumukmas, Umbulsari, Puger, Bangsalsari, Panti, Kabupaten Banyuwangi: Tegaldlimo, Kabupaten Probolinggo: Tiris, Krucil, Kabupaten Pamekasan: Pademawu, Galis, Larangan, Pakong, Waru, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Manding, Lenteng, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batuan.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-11T06:00:00+07:00",
+      "effective": "2026-12-11T06:30:00+07:00",
+      "expires": "2026-12-11T09:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59441,10 +59459,20 @@
       "region": "Gorontalo",
       "expires": "2026-12-11T06:33:00+08:00",
       "reason": "expired"
+    },
+    "b761a459ef69edd9": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-11T06:30:00+07:00",
+      "reason": "expired"
+    },
+    "349ae771d6182bf0": {
+      "region": "Riau",
+      "expires": "2026-12-11T06:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T23:21:49.017366+00:00",
+  "last_checked_at": "2026-12-10T23:31:48.389235+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138799,14 +138827,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T23:21:39.996259+00:00",
-  "website_active_count": 6,
+  "website_checked_at": "2026-12-10T23:31:41.946920+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T23:21:49.017366+00:00",
-  "last_collection_at": "2026-12-10T23:21:49.017366+00:00",
+  "last_collection_attempt_at": "2026-12-10T23:31:48.389235+00:00",
+  "last_collection_at": "2026-12-10T23:31:48.389235+00:00",
   "runner_id": "48652264584",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 5,
+  "status_updates": {
+    "a779b07efa9a8be20c6a": "berakhir",
+    "db7ee5ab7fe03db2fc05": "berakhir",
+    "0f54a6720c02244416aa": "berakhir",
+    "4e8f347a7dcbdc1b47df": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 870,
