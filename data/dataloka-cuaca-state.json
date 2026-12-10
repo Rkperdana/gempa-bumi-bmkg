@@ -49744,24 +49744,7 @@
       "marker_key": "820b4a769875cdf642c9"
     }
   },
-  "pending": {
-    "642edae4244c6bfa": {
-      "key": "642edae4244c6bfa",
-      "identifier": "2.49.0.1.360.0.2026.12.10.16.14.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261210005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 10 December 2026, 21:50 WIB di sebagian wilayah Riau, khususnya di BATANG PERANAP, KABUN, KAMPAR KIRI HULU, KOTO KAMPAR HULU, PUCUK RANTAU, ROKAN IV KOTO, RUMBIO JAYA, TELUK MERANTI, XIII KOTO KAMPAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 00:00 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-10T21:45:00+07:00",
-      "effective": "2026-12-10T21:50:00+07:00",
-      "expires": "2026-12-11T00:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58839,6 +58822,11 @@
       "region": "Jambi",
       "expires": "2026-12-10T23:45:00+07:00",
       "reason": "expired"
+    },
+    "642edae4244c6bfa": {
+      "region": "Riau",
+      "expires": "2026-12-11T00:00:00+07:00",
+      "reason": "BMKG revised or expired this alert"
     }
   },
   "unread_urls": [],
@@ -137395,6 +137383,18 @@
         },
         "media_id": 11609
       }
+    ],
+    "93e1dbcfe17b74dc7661": [
+      {
+        "digest": "1f9e579393b8e3290d8772c9a8ed8d1eeed19bee050e22d1ec8a9db97d4e839a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Riau, Sore (10 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 10 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 10 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.00 WIB."
+        },
+        "media_id": 11609
+      }
     ]
   },
   "website_checked_at": "2026-12-10T16:59:36.132175+00:00",
@@ -137433,9 +137433,9 @@
   },
   "last_publication_at": "2026-12-10T16:50:21.347887+00:00",
   "last_publication_post_id": 18312,
-  "last_publish_cycle_at": "2026-12-10T16:50:21.207048+00:00",
+  "last_publish_cycle_at": "2026-12-10T17:00:14.180429+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 0,
     "pending": 0,
     "failures": []
   },
