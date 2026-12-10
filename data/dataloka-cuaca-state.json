@@ -46318,6 +46318,22 @@
       "published_at": "2026-12-10T06:06:38",
       "modified_at": "2026-12-10T06:06:38",
       "marker_key": "00cc916124c06533e31b"
+    },
+    "5e3eb69c803c9dfe": {
+      "fingerprint": "d1917e4d2787c681877b07c377e987c7090f9ef5049d8f4f68a19774b8e9aaab",
+      "editorial_version": 5,
+      "province_period_key": "4475dc37467e9665fd4a",
+      "expires": "2026-12-10T15:27:00+09:00",
+      "post_id": 17975,
+      "media_id": 11584,
+      "last_wp_digest": "2165d48b8b8b0af4ddf555acb56b4e68f8195a4976b93c23323dbfc649fb41f9",
+      "yoast_meta_digest": "024c32eaf969f07b6e0b95993fe7a6cd2470b8404a54216b88ee8b5bb4271417",
+      "status": "publish",
+      "last_payload_digest": "c592f7fb8c55dbba7992afcab0136d6f6f707c99057fa2607a1d67be1f7d4d2e",
+      "link": "https://dataloka.id/berita/17975/peringatan-dini-cuaca-papua-barat-10-desember-2026-sore/",
+      "published_at": "2026-12-10T06:07:41",
+      "modified_at": "2026-12-10T06:07:41",
+      "marker_key": "4475dc37467e9665fd4a"
     }
   },
   "pending": {
@@ -46385,24 +46401,6 @@
       "issued": "2026-12-10T13:40:00+09:00",
       "effective": "2026-12-10T14:00:00+09:00",
       "expires": "2026-12-10T17:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T15:00:00+09:00"
-    },
-    "5e3eb69c803c9dfe": {
-      "key": "5e3eb69c803c9dfe",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-10T13:13:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas. Potensi perluasan wilayah: Kabupaten Fakfak: Fak-Fak, Fak-Fak Barat, Fak-Fak Tengah, Bomberay, Pariwari, Wartutin, Fakfak Timur Tengah, Tomage, Kabupaten Teluk Bintuni: Kamundan, Kabupaten Kaimana: Kaimana, Buruway.",
-      "region": "Papua Barat",
-      "issued": "2026-12-10T13:13:00+09:00",
-      "effective": "2026-12-10T13:27:00+09:00",
-      "expires": "2026-12-10T15:27:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -55237,8 +55235,8 @@
       "reason": "editorial conflict",
       "fingerprint": "42c638390c026b94ca95de3b6a2311a97563fa9732167335a2edb92d57cb6889",
       "detail": "Post 17871 has no matching verified weather draft intent",
-      "attempts": 11,
-      "last_attempt_at": "2026-12-10T05:56:35.888150+00:00"
+      "attempts": 12,
+      "last_attempt_at": "2026-12-10T06:07:59.390227+00:00"
     },
     "8299c38e0e802a33": {
       "region": "Jawa Tengah",
@@ -55266,7 +55264,7 @@
     "Jawa Timur": "2026-12-10T05:22:22.782469+00:00",
     "Aceh": "2026-12-09T16:33:03.265841+00:00",
     "Papua": "2026-12-10T06:06:44.478072+00:00",
-    "Papua Barat": "2026-12-10T04:36:34.347662+00:00",
+    "Papua Barat": "2026-12-10T06:07:53.758085+00:00",
     "Riau": "2026-12-10T05:13:45.670708+00:00",
     "Sulawesi Tengah": "2026-12-10T05:20:25.393778+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
@@ -128670,6 +128668,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "4475dc37467e9665fd4a": {
+      "post_id": 17975,
+      "media_id": 11584,
+      "last_wp_digest": "2165d48b8b8b0af4ddf555acb56b4e68f8195a4976b93c23323dbfc649fb41f9",
+      "yoast_meta_digest": "024c32eaf969f07b6e0b95993fe7a6cd2470b8404a54216b88ee8b5bb4271417",
+      "status": "publish",
+      "last_payload_digest": "c592f7fb8c55dbba7992afcab0136d6f6f707c99057fa2607a1d67be1f7d4d2e",
+      "link": "https://dataloka.id/berita/17975/peringatan-dini-cuaca-papua-barat-10-desember-2026-sore/",
+      "published_at": "2026-12-10T06:07:41",
+      "modified_at": "2026-12-10T06:07:41",
+      "marker_key": "4475dc37467e9665fd4a",
+      "region": "Papua Barat",
+      "day": "2026-12-10",
+      "period": "Sore",
+      "latest_key": "5e3eb69c803c9dfe",
+      "entries": [
+        {
+          "key": "5e3eb69c803c9dfe",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-10T13:13:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Fak-Fak Timur, Karas. Potensi perluasan wilayah: Kabupaten Fakfak: Fak-Fak, Fak-Fak Barat, Fak-Fak Tengah, Bomberay, Pariwari, Wartutin, Fakfak Timur Tengah, Tomage, Kabupaten Teluk Bintuni: Kamundan, Kabupaten Kaimana: Kaimana, Buruway.",
+          "region": "Papua Barat",
+          "issued": "2026-12-10T13:13:00+09:00",
+          "effective": "2026-12-10T13:27:00+09:00",
+          "expires": "2026-12-10T15:27:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-10T15:00:00+09:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -128697,16 +128732,16 @@
         "media_id": 11584
       }
     ],
-    "4475dc37467e9665fd4a": [
+    "db542b9e6cd078d22d42": [
       {
-        "digest": "2165d48b8b8b0af4ddf555acb56b4e68f8195a4976b93c23323dbfc649fb41f9",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Sore (10 Desember 2026)",
+        "digest": "867afdf49e25aeeec72d6b43be37127b7de768fa95890c21724307b66ad4f43e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku Utara, Sore (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 10 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 10 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.27 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 10 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 10 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 17.00 WIT."
         },
-        "media_id": 11584
+        "media_id": null
       }
     ]
   },
@@ -128738,11 +128773,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 788,
+    "created": 789,
     "updated": 1129
   },
-  "last_publication_at": "2026-12-10T06:06:44.478047+00:00",
-  "last_publication_post_id": 17973,
+  "last_publication_at": "2026-12-10T06:07:53.758058+00:00",
+  "last_publication_post_id": 17975,
   "last_publish_cycle_at": "2026-12-10T05:59:15.480249+00:00",
   "last_publish_cycle": {
     "processed": 6,
