@@ -47598,6 +47598,22 @@
       "published_at": "2026-12-10T06:09:37",
       "modified_at": "2026-12-10T08:57:26",
       "marker_key": "189c9ee2d1fdbaa826f0"
+    },
+    "c78108c4fd145e41": {
+      "fingerprint": "567d154d46f5239e661d912ed84d951e71e100dd36bcd556c51d0b217f2e5443",
+      "editorial_version": 5,
+      "province_period_key": "0c839ddbb15136f1f225",
+      "expires": "2026-12-10T18:40:00+09:00",
+      "post_id": 18132,
+      "media_id": 11587,
+      "last_wp_digest": "ac9e7067f060dadb80c12b22913be2efb1b8d06c5d840f940e0615d26f5958c8",
+      "yoast_meta_digest": "f3a166a0a26eefd1e771a4a2bf9a9510c1d2a3f9fe35c4056cf2fb6230e156eb",
+      "status": "publish",
+      "last_payload_digest": "e622ba9a7d04272ef1d55bf087e946aba4d0cda793bd4dd8cfca464f14cf588f",
+      "link": "https://dataloka.id/berita/18132/peringatan-dini-cuaca-papua-barat-10-desember-2026-malam/",
+      "published_at": "2026-12-10T09:03:36",
+      "modified_at": "2026-12-10T09:03:36",
+      "marker_key": "0c839ddbb15136f1f225"
     }
   },
   "pending": {
@@ -47722,24 +47738,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "c78108c4fd145e41": {
-      "key": "c78108c4fd145e41",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-10T15:20:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Moskona Selatan, Moskona Utara, Masyeta, Meyado, Moskona Timur, Kabupaten Kaimana: Kaimana, Buruway, Teluk Etna. Potensi perluasan wilayah: Kabupaten Fakfak: Karas, Kabupaten Teluk Bintuni: Bintuni, Merdey, Aranday, Tembuni, Manimeri, Tuhiba, Dataran Beimes, Biscoop, Tomu, Kamundan, Weriagar, Moskona Barat, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas, Kambrau, Teluk Arguni Bawah, Yamor, Kabupaten Manokwari Selatan: Tahota.",
-      "region": "Papua Barat",
-      "issued": "2026-12-10T15:20:00+09:00",
-      "effective": "2026-12-10T15:40:00+09:00",
-      "expires": "2026-12-10T18:40:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-10T18:00:00+09:00"
     }
   },
   "skipped": {
@@ -56636,7 +56634,7 @@
     "Jawa Timur": "2026-12-10T08:36:06.482963+00:00",
     "Aceh": "2026-12-10T08:46:08.816453+00:00",
     "Papua": "2026-12-10T06:06:44.478072+00:00",
-    "Papua Barat": "2026-12-10T06:59:21.143599+00:00",
+    "Papua Barat": "2026-12-10T09:03:47.668926+00:00",
     "Riau": "2026-12-10T08:28:16.894198+00:00",
     "Sulawesi Tengah": "2026-12-10T07:34:30.552034+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
@@ -132173,6 +132171,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "0c839ddbb15136f1f225": {
+      "post_id": 18132,
+      "media_id": 11587,
+      "last_wp_digest": "ac9e7067f060dadb80c12b22913be2efb1b8d06c5d840f940e0615d26f5958c8",
+      "yoast_meta_digest": "f3a166a0a26eefd1e771a4a2bf9a9510c1d2a3f9fe35c4056cf2fb6230e156eb",
+      "status": "publish",
+      "last_payload_digest": "e622ba9a7d04272ef1d55bf087e946aba4d0cda793bd4dd8cfca464f14cf588f",
+      "link": "https://dataloka.id/berita/18132/peringatan-dini-cuaca-papua-barat-10-desember-2026-malam/",
+      "published_at": "2026-12-10T09:03:36",
+      "modified_at": "2026-12-10T09:03:36",
+      "marker_key": "0c839ddbb15136f1f225",
+      "region": "Papua Barat",
+      "day": "2026-12-10",
+      "period": "Malam",
+      "latest_key": "c78108c4fd145e41",
+      "entries": [
+        {
+          "key": "c78108c4fd145e41",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-10T15:20:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Moskona Selatan, Moskona Utara, Masyeta, Meyado, Moskona Timur, Kabupaten Kaimana: Kaimana, Buruway, Teluk Etna. Potensi perluasan wilayah: Kabupaten Fakfak: Karas, Kabupaten Teluk Bintuni: Bintuni, Merdey, Aranday, Tembuni, Manimeri, Tuhiba, Dataran Beimes, Biscoop, Tomu, Kamundan, Weriagar, Moskona Barat, Kabupaten Teluk Wondama: Naikere, Kabupaten Kaimana: Teluk Arguni Atas, Kambrau, Teluk Arguni Bawah, Yamor, Kabupaten Manokwari Selatan: Tahota.",
+          "region": "Papua Barat",
+          "issued": "2026-12-10T15:20:00+09:00",
+          "effective": "2026-12-10T15:40:00+09:00",
+          "expires": "2026-12-10T18:40:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-10T18:00:00+09:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -132200,16 +132235,16 @@
         "media_id": 11584
       }
     ],
-    "0c839ddbb15136f1f225": [
+    "4eadb71e808fe2ab656b": [
       {
-        "digest": "ac9e7067f060dadb80c12b22913be2efb1b8d06c5d840f940e0615d26f5958c8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Malam (10 Desember 2026)",
+        "digest": "499dea1b8b6759a0373e95b4eedd04e159e00b1c5d742ff629287baffce4c6fc",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku Utara, Malam (10 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 10 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 18.40 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 10 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 10 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WIT."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -132274,11 +132309,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 827,
+    "created": 828,
     "updated": 1171
   },
-  "last_publication_at": "2026-12-10T08:57:31.177065+00:00",
-  "last_publication_post_id": 17980,
+  "last_publication_at": "2026-12-10T09:03:47.668890+00:00",
+  "last_publication_post_id": 18132,
   "last_publish_cycle_at": "2026-12-10T08:57:30.952008+00:00",
   "last_publish_cycle": {
     "processed": 8,
