@@ -49728,7 +49728,25 @@
       "marker_key": "acf6e402c7013e2e5189"
     }
   },
-  "pending": {},
+  "pending": {
+    "a19aacc58e78acb3": {
+      "key": "a19aacc58e78acb3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-10T23:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Utara: Abung Semuli, Blambangan Pagar, Kabupaten Lampung Barat: Belalau, Sekincau, Kabupaten Way Kanan: Blambangan Umpu, Way Tuba, Rebang Tangkas, Kabupaten Pesawaran: Padang Cermin, Marga Punduh. Potensi perluasan wilayah: Kabupaten Lampung Barat: Danau Ranau, Balik Bukit, Sumber Jaya, Way Tenong, Batu Brak, Sukau, Batu Ketulis, Lumbok Seminung, Kabupaten Lampung Tengah: Way Pangubuan, Anak Ratu Aji, Kabupaten Lampung Utara: Kotabumi, Abung Timur, Abung Selatan, Kotabumi Utara, Kotabumi Selatan, Kabupaten Tanggamus: Cukuh Balak, Klumbayan, Klumbayan Barat, Kabupaten Way Kanan: Kasui, Banjit, Bumi Agung, Kabupaten Pesawaran: Punduh Pidada, Kedondong, Way Khilau, Teluk Pandan, Way Ratai, Kabupaten Pesisir Barat: Lemong, Pesisir Utara, Karya Penggawa.",
+      "region": "Lampung",
+      "issued": "2026-12-10T23:30:00+07:00",
+      "effective": "2026-12-10T23:40:00+07:00",
+      "expires": "2026-12-11T02:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -58801,10 +58819,15 @@
       "region": "Jawa Tengah",
       "expires": "2026-12-10T23:30:00+07:00",
       "reason": "expired"
+    },
+    "7f7e3e1f7d0f4978": {
+      "region": "Jambi",
+      "expires": "2026-12-10T23:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-10T16:39:49.263053+00:00",
+  "last_checked_at": "2026-12-10T16:49:50.213339+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T14:58:35.709210+00:00",
@@ -137328,13 +137351,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-10T16:39:34.789716+00:00",
+  "website_checked_at": "2026-12-10T16:49:37.189921+00:00",
   "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-10T16:39:49.263053+00:00",
-  "last_collection_at": "2026-12-10T16:39:49.263053+00:00",
+  "last_collection_attempt_at": "2026-12-10T16:49:50.213339+00:00",
+  "last_collection_at": "2026-12-10T16:49:50.213339+00:00",
   "runner_id": "48595387621",
-  "active_province_count": 12,
+  "active_province_count": 11,
   "status_updates": {
     "053c9f805670015a992e": "berakhir",
     "3d2badac0f1d3e58e32f": "berakhir",
@@ -137356,7 +137379,8 @@
     "b71d3d99ae7141797f2e": "berakhir",
     "058430acd52d2e54f211": "berakhir",
     "d864e19fe10a679f41f9": "berakhir",
-    "edcc2c70221f5bd334a5": "berakhir"
+    "edcc2c70221f5bd334a5": "berakhir",
+    "84d1143ff7e43c50502a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
