@@ -52368,7 +52368,42 @@
       "marker_key": "4a94000a1f692ac7ce7f"
     }
   },
-  "pending": {},
+  "pending": {
+    "a5dedad61c07ccde": {
+      "key": "a5dedad61c07ccde",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-11T20:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jeneponto: Tamalatea, Binamu, Batang, Kelara, Bontoramba, Turatea, Arungkeke, Tarowang, Kabupaten Gowa: Biringbulu, Kabupaten Bone: Tellulimpoe, Kabupaten Pangkajene Dan Kepulauan: Pangkajene, Bungoro, Labakkang, Minasa Tene, Kabupaten Barru: Tanete Riaja, Barru, Pujananting, Kabupaten Luwu: Lamasi, Lamasi Timur, Kabupaten Luwu Utara: Malangke, Bone Bone, Masamba, Sabbang, Sukamaju, Malangke Barat, Mappedeceng, Baebunta, Tana Lili, Kabupaten Luwu Timur: Towuti, Malili, Burau, Wasuponda. Potensi perluasan wilayah: Kabupaten Jeneponto: Bangkala, Bangkala Barat, Kabupaten Maros: Bontoa, Kabupaten Pangkajene Dan Kepulauan: Liukang Tupabbiring, Marang, Segeri, Mandalle, Liukang Tupabbiring Utara, Kabupaten Barru: Tanete Rilau, Kabupaten Luwu: Walenrang, Walenrang Barat, Walenrang Utara, Walenrang Timur, Kabupaten Luwu Utara: Rongkong, Seko, Rampi, Kabupaten Luwu Timur: Angkona, Wotu, Kota Palopo: Telluwanua, Wara Barat, Bara.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-11T20:30:00+08:00",
+      "effective": "2026-12-11T21:00:00+08:00",
+      "expires": "2026-12-11T23:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ac2b1a8925b14e80": {
+      "key": "ac2b1a8925b14e80",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-11T19:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Indragiri Hulu: Rengat, Batang Gangsal, Kuala Cenaku, Kabupaten Indragiri Hilir: Reteh, Tempuling, Keritang, Kemuning, Kempas. Potensi perluasan wilayah: Kabupaten Indragiri Hulu: Rengat Barat, Kelayang, Pasir Penyu, Peranap, Siberida, Batang Cenaku, Lirik, Sungai Lala, Lubuk Batu Jaya, Rakit Kulim, Batang Peranap, Kabupaten Indragiri Hilir: Enok, Tanah Merah, Sungai Batang, Kabupaten Pelalawan: Ukui, Kabupaten Kuantan Singingi: Cerenti.",
+      "region": "Riau",
+      "issued": "2026-12-11T19:55:00+07:00",
+      "effective": "2026-12-11T20:05:00+07:00",
+      "expires": "2026-12-11T23:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -62606,14 +62641,15 @@
       "region": "Kalimantan Selatan",
       "expires": "2026-12-11T21:00:00+08:00",
       "reason": "expired"
+    },
+    "717ca5b41608992f": {
+      "region": "Jambi",
+      "expires": "2026-12-11T20:05:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
-  ],
-  "last_checked_at": "2026-12-11T12:50:19.497894+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-11T13:10:06.114229+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T11:19:28.296479+00:00",
@@ -145540,17 +145576,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T12:59:47.716127+00:00",
-  "website_active_count": 23,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
-  ],
-  "last_collection_attempt_at": "2026-12-11T13:00:14.380175+00:00",
-  "last_collection_at": "2026-12-11T13:00:14.380175+00:00",
+  "website_checked_at": "2026-12-11T13:09:42.880456+00:00",
+  "website_active_count": 20,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-11T13:10:06.114229+00:00",
+  "last_collection_at": "2026-12-11T13:10:06.114229+00:00",
   "runner_id": "48779630297",
-  "active_province_count": 19,
+  "active_province_count": 20,
   "status_updates": {
     "ca6d931e60d626069883": "berakhir",
     "a512f7f724d21c21fef8": "berakhir",
@@ -145580,7 +145612,9 @@
     "44bdc1f32f52cdbcdac6": "berakhir",
     "12a8c813311019b833cd": "berakhir",
     "1f98755f3143c8808fa2": "berakhir",
-    "37291fd4840da470b26b": "berakhir"
+    "37291fd4840da470b26b": "berakhir",
+    "eac170938f0897489fca": "berakhir",
+    "6bf3442fde15d20c8c3a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
