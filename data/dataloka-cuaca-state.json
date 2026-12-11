@@ -51678,25 +51678,25 @@
       "published_at": "2026-12-11T09:08:22",
       "modified_at": "2026-12-11T10:56:16",
       "marker_key": "214718a83e1811f72ad7"
+    },
+    "fe4ac55f998f0467": {
+      "fingerprint": "95ebd1e755db8631903e4400375cc8828e73f9896556577c59f185c5fd5a4756",
+      "editorial_version": 5,
+      "province_period_key": "c60f04c139bae711a3d1",
+      "expires": "2026-12-11T20:25:00+09:00",
+      "post_id": 18884,
+      "media_id": 11584,
+      "last_wp_digest": "24e510660cd635ea5e044d35c165467008d4b8c9ec9eead32a71f1ea612fdccd",
+      "yoast_meta_digest": "9b812ce9ec67ad64c8e4e12210a7ef5353fe13464728f076aaf7198b3aa90b2c",
+      "status": "publish",
+      "last_payload_digest": "24254532b582af057998260168b5a54f30eec899bef54ac336d3786e61f6e38f",
+      "link": "https://dataloka.id/berita/18884/peringatan-dini-cuaca-papua-pegunungan-11-desember-2026-malam/",
+      "published_at": "2026-12-11T09:36:49",
+      "modified_at": "2026-12-11T10:56:33",
+      "marker_key": "c60f04c139bae711a3d1"
     }
   },
   "pending": {
-    "fe4ac55f998f0467": {
-      "key": "fe4ac55f998f0467",
-      "identifier": "2.49.0.1.360.0.2026.12.11.10.95.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261211001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 18:25 WIT di sebagian wilayah Papua Pegunungan, khususnya di BENAWA, ERAGAYAM, KOBAGMA, MEGAMBILIS, TALAMBO, TEIRAPLU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 20:25 WIT.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-12-11T18:23:00+09:00",
-      "effective": "2026-12-11T18:25:00+09:00",
-      "expires": "2026-12-11T20:25:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "cdcac2ad9f87ad1b": {
       "key": "cdcac2ad9f87ad1b",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-11T17:45:00+07:00",
@@ -61945,7 +61945,7 @@
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
     "Nusa Tenggara Timur": "2026-12-11T10:07:40.478794+00:00",
     "Papua Selatan": "2026-12-10T21:10:46.483041+00:00",
-    "Papua Pegunungan": "2026-12-11T09:36:55.120233+00:00",
+    "Papua Pegunungan": "2026-12-11T10:56:37.533898+00:00",
     "Jabodetabek": "2026-12-11T09:48:32.832636+00:00",
     "Kepulauan Bangka Belitung": "2026-12-11T08:23:35.690947+00:00",
     "Kepulauan Riau": "2026-12-11T08:07:16.167693+00:00",
@@ -143347,18 +143347,18 @@
     "c60f04c139bae711a3d1": {
       "post_id": 18884,
       "media_id": 11584,
-      "last_wp_digest": "393102e1f3eaac507d3074ae6d655c3307d5594064235d9b2ad4d6ca11fa5ebb",
-      "yoast_meta_digest": "95867a56acd6f75de14364b332f0162f6eb68c5a8f7aa8474a346c0f36059420",
+      "last_wp_digest": "24e510660cd635ea5e044d35c165467008d4b8c9ec9eead32a71f1ea612fdccd",
+      "yoast_meta_digest": "9b812ce9ec67ad64c8e4e12210a7ef5353fe13464728f076aaf7198b3aa90b2c",
       "status": "publish",
-      "last_payload_digest": "26c352cf361c202d9ac0295d0b47992603cfa6745b3c30cdba6b075e4ee77bed",
+      "last_payload_digest": "24254532b582af057998260168b5a54f30eec899bef54ac336d3786e61f6e38f",
       "link": "https://dataloka.id/berita/18884/peringatan-dini-cuaca-papua-pegunungan-11-desember-2026-malam/",
       "published_at": "2026-12-11T09:36:49",
-      "modified_at": "2026-12-11T09:36:49",
+      "modified_at": "2026-12-11T10:56:33",
       "marker_key": "c60f04c139bae711a3d1",
       "region": "Papua Pegunungan",
       "day": "2026-12-11",
       "period": "Malam",
-      "latest_key": "80dbc9c7f486ef29",
+      "latest_key": "fe4ac55f998f0467",
       "entries": [
         {
           "key": "80dbc9c7f486ef29",
@@ -143376,6 +143376,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "fe4ac55f998f0467",
+          "identifier": "2.49.0.1.360.0.2026.12.11.10.95.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261211001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 18:25 WIT di sebagian wilayah Papua Pegunungan, khususnya di BENAWA, ERAGAYAM, KOBAGMA, MEGAMBILIS, TALAMBO, TEIRAPLU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 20:25 WIT.",
+          "region": "Papua Pegunungan",
+          "issued": "2026-12-11T18:23:00+09:00",
+          "effective": "2026-12-11T18:25:00+09:00",
+          "expires": "2026-12-11T20:25:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -143739,16 +143755,16 @@
         "media_id": 11584
       }
     ],
-    "c60f04c139bae711a3d1": [
+    "82a46e13730a010d0a1a": [
       {
-        "digest": "24e510660cd635ea5e044d35c165467008d4b8c9ec9eead32a71f1ea612fdccd",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua Pegunungan, Malam (11 Desember 2026)",
+        "digest": "070acd5633be3aa93e4b38f51334d5c71f0565f604df663f892b88f7742c913b",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Sore (11 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Pegunungan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Pegunungan 11 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Pegunungan 11 Desember 2026 malam. Sebanyak 6 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 20.25 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 11 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -143768,10 +143784,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 920,
-    "updated": 1332
+    "updated": 1333
   },
-  "last_publication_at": "2026-12-11T10:56:19.790711+00:00",
-  "last_publication_post_id": 18866,
+  "last_publication_at": "2026-12-11T10:56:37.533874+00:00",
+  "last_publication_post_id": 18884,
   "last_publish_cycle_at": "2026-12-11T10:46:21.803923+00:00",
   "last_publish_cycle": {
     "processed": 1,
