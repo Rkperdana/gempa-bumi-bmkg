@@ -53136,7 +53136,25 @@
       "marker_key": "ff1f67702f14bb2ce1bf"
     }
   },
-  "pending": {},
+  "pending": {
+    "9db150364ee872ef": {
+      "key": "9db150364ee872ef",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-12T02:46:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Paser Belengkong, Tanah Grogot, Kuaro, Batu Engau, Muara Samu, Kabupaten Kutai Kartanegara: Anggana, Samboja, Kabupaten Berau: Kelay, Talisayan, Sambaliung, Segah, Teluk Bayur, Tabalar, Kabupaten Kutai Barat: Long Iram, Barong Tongkok, Linggang Bigung, Nyuatan, Kabupaten Kutai Timur: Karangan, Kabupaten Penajam Paser Utara: Sepaku, Kabupaten Mahakam Ulu: Long Bagun, Long Hubung, Laham, Long Apari, Long Pahangai, Kota Balikpapan: Balikpapan Selatan. Potensi perluasan wilayah: Kabupaten Paser: Tanjung Harapan, Long Ikis, Muara Komam, Kabupaten Kutai Kartanegara: Muara Jawa, Kabupaten Berau: Biduk-Biduk, Batu Putih, Biatan, Kabupaten Kutai Barat: Tering, Kabupaten Kutai Timur: Sandaran, Kota Balikpapan: Balikpapan Timur, Balikpapan Utara, Balikpapan Tengah, Balikpapan Kota.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-12T02:46:00+08:00",
+      "effective": "2026-12-12T02:55:00+08:00",
+      "expires": "2026-12-12T05:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63524,10 +63542,20 @@
       "region": "Gorontalo",
       "expires": "2026-12-12T02:45:00+08:00",
       "reason": "expired"
+    },
+    "190bbcc2bf0eaeaa": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-12T03:00:00+08:00",
+      "reason": "expired"
+    },
+    "321d79215ad41f49": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-12T02:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T18:51:22.022682+00:00",
+  "last_checked_at": "2026-12-11T19:01:22.390441+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T13:42:14.534668+00:00",
@@ -147289,14 +147317,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T18:51:09.554405+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-11T19:01:10.597163+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T18:51:22.022682+00:00",
-  "last_collection_at": "2026-12-11T18:51:22.022682+00:00",
+  "last_collection_attempt_at": "2026-12-11T19:01:22.390441+00:00",
+  "last_collection_at": "2026-12-11T19:01:22.390441+00:00",
   "runner_id": "48831401073",
-  "active_province_count": 11,
-  "status_updates": {},
+  "active_province_count": 10,
+  "status_updates": {
+    "12a8c813311019b833cd": "berakhir",
+    "a6a8b684e88672676e69": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 938,
