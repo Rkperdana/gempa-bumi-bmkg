@@ -1,40 +1,62 @@
-name: Dataloka | Verifikasi deployment peringatan dini
+name: Dataloka | Diagnostik baca WordPress
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/dataloka-cuaca-deploy-verify.yml']
   workflow_dispatch:
 permissions:
   contents: read
-  actions: write
-concurrency:
-  group: dataloka-nowcast-deploy-verification
-  cancel-in-progress: false
 jobs:
-  verify:
-    if: vars.BMKG_NOWCAST_PAUSED != 'true'
+  probe:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/diagnostic/wp-read-403-20261211' && github.actor == 'Rkperdana'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-      - run: python -m pip install 'Pillow==12.0.0'
-      - name: Run all offline regression tests
-        run: python -m unittest discover -s tests -v
-      - name: Handoff weather keeper and verify WordPress readback
-        run: python scripts/verify_cuaca_deployment.py
+      - name: Read-only REST probe
         env:
-          GH_TOKEN: ${{ github.token }}
           WP_USERNAME: ${{ secrets.DATALOKA_WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.DATALOKA_WP_APP_PASSWORD }}
-      - name: Save production evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: nowcast-production-report
-          path: nowcast-production-report.json
-          if-no-files-found: warn
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, urllib.parse, urllib.request, urllib.error
+          u, p = (os.environ.get(k) for k in ("WP_USERNAME","WP_APP_PASSWORD"))
+          if not u or not p:
+              raise SystemExit("WordPress credentials not configured for this run")
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+          op = urllib.request.build_opener(NoRedirect)
+          auth = base64.b64encode((u+":"+p).encode()).decode()
+          for name, path, q, authorized in [
+              ("public_posts", "posts", {"per_page":1,"_fields":"id"}, False),
+              ("account", "users/me", {"context":"edit","_fields":"capabilities"}, True),
+              ("posts_edit", "posts", {"context":"edit","per_page":1,"_fields":"id"}, True),
+              ("national_lookup", "posts", {"slug":"peringatan-dini-cuaca-bmkg-nasional-2026-12-11-siang","context":"edit","status":"any","per_page":2,"_fields":"id"}, True),
+          ]:
+              h={"Accept":"application/json","Content-Type":"application/json; charset=utf-8","User-Agent":"Dataloka-BMKG/1.0"}
+              if authorized: h["Authorization"]="Basic "+auth
+              request=urllib.request.Request("https://dataloka.id/wp-json/wp/v2/"+path+"?"+urllib.parse.urlencode(q),headers=h)
+              try:
+                  res=op.open(request,timeout=15)
+              except urllib.error.HTTPError as exc:
+                  res=exc
+              except Exception as exc:
+                  print(json.dumps({"check":name,"network_error":type(exc).__name__})); continue
+              with res:
+                  b=res.read(40000); low=b.lower()
+                  report={"check":name,"status":res.status}
+                  for key in ("Content-Type","CF-Mitigated","CF-Ray","Server","x-turbo-charged-by"):
+                      v=res.headers.get(key,"")
+                      if v and re.fullmatch(r"[a-zA-Z0-9;=./ _-]{1,80}",v): report[key]=v
+                  try:
+                      j=json.loads(b)
+                  except ValueError:
+                      report["cloudflare_marker"]=any(t in low for t in (b"cloudflare ray id",b"cf-error-details",b"/cdn-cgi/challenge-platform",b"error 1020"))
+                      report["litespeed_marker"]=b"litespeed" in low
+                      report["modsecurity_marker"]=b"mod_security" in low or b"modsecurity" in low
+                  else:
+                      if isinstance(j,dict) and re.fullmatch(r"[a-z][a-z0-9_]{1,100}",str(j.get("code",""))):
+                          report["wordpress_code"]=j["code"]
+                      if name=="account" and res.status==200 and isinstance(j,dict):
+                          caps=j.get("capabilities",{})
+                          report["edit_posts"]=bool(caps.get("edit_posts"))
+                          report["publish_posts"]=bool(caps.get("publish_posts"))
+                  print(json.dumps(report),flush=True)
+          PY
