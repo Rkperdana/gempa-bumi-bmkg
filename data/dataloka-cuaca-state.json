@@ -50401,6 +50401,39 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "029855ae52e51045": {
+      "key": "029855ae52e51045",
+      "identifier": "2.49.0.1.360.0.2026.12.11.02.53.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261211001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 10:20 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ADONARA TIMUR, ALOK BARAT, ALOK TIMUR, AMARASI, AMARASI BARAT, DORENG, KOTING, LANDU LEKO, LELA, MAPITARA, NITA, ROTE SELATAN, ROTE BARAT, SABU BARAT, SOLOR SELATAN, WAIGETE, WULANGGITANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 13:20 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-11T09:50:00+08:00",
+      "effective": "2026-12-11T10:20:00+08:00",
+      "expires": "2026-12-11T13:20:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "d44cd39d642ef978": {
+      "key": "d44cd39d642ef978",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-11T08:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkalis: Rupat, Rupat Utara, Kabupaten Rokan Hilir: Sinaboi, Kota Dumai: Sungai Sembilan. Potensi perluasan wilayah: Kabupaten Bengkalis: Bukit Batu, Kabupaten Rokan Hilir: Bangko, Rimba Melintang, Batu Hampar, Kota Dumai: Medang Kampai.",
+      "region": "Riau",
+      "issued": "2026-12-11T08:50:00+07:00",
+      "effective": "2026-12-11T09:00:00+07:00",
+      "expires": "2026-12-11T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -59573,7 +59606,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T01:51:46.569245+00:00",
+  "last_checked_at": "2026-12-11T02:01:44.313385+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -139057,14 +139090,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T01:51:39.745361+00:00",
-  "website_active_count": 5,
+  "website_checked_at": "2026-12-11T02:01:38.089779+00:00",
+  "website_active_count": 4,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T01:51:46.569245+00:00",
-  "last_collection_at": "2026-12-11T01:51:46.569245+00:00",
+  "last_collection_attempt_at": "2026-12-11T02:01:44.313385+00:00",
+  "last_collection_at": "2026-12-11T02:01:44.313385+00:00",
   "runner_id": "48652264584",
   "active_province_count": 5,
-  "status_updates": {},
+  "status_updates": {
+    "d77699ea6833c8fa5d66": "berakhir",
+    "cbd166863d462b6d8b7c": "berakhir"
+  },
   "publish_failures": 4,
   "publication_totals": {
     "created": 871,
