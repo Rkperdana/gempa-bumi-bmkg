@@ -52688,24 +52688,7 @@
       "marker_key": "b7a05e821fb419eb2270"
     }
   },
-  "pending": {
-    "2d9d9620d116cfad": {
-      "key": "2d9d9620d116cfad",
-      "identifier": "2.49.0.1.360.0.2026.12.11.14.73.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261211008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 21:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ARUNGKEKE, BAEBUNTA, BARRU, BATANG, BINAMU, BIRINGBULU, BONE BONE, BONTORAMBA, BUNGORO, BURAU, KELARA, LABAKKANG, LAMASI, LAMASI TIMUR, MALANGKE, MALANGKE BARAT, MALILI, MAPPEDECENG, MASAMBA, MINASA TENE, PANGKAJENE, PUJANANTING, SABBANG, SUKAMAJU, TAMALATEA, TANA LILI, TANETE RIAJA, TAROWANG, TELLULIMPOE, TOWUTI, TURATEA, WASUPONDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 23:00 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-11T20:30:00+08:00",
-      "effective": "2026-12-11T21:00:00+08:00",
-      "expires": "2026-12-11T23:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63032,6 +63015,11 @@
     "f7a2259277a38529": {
       "region": "Papua Barat Daya",
       "expires": "2026-12-11T23:00:00+09:00",
+      "reason": "expired"
+    },
+    "2d9d9620d116cfad": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-11T23:00:00+08:00",
       "reason": "expired"
     }
   },
@@ -146310,6 +146298,18 @@
         },
         "media_id": 11584
       }
+    ],
+    "4a94000a1f692ac7ce7f": [
+      {
+        "digest": "2de8c95578f39ccbf0c6492f970ff2f757e57ba56b36de479147d73544e5e9e6",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (11 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 11 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 11 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.00 WIB."
+        },
+        "media_id": 11578
+      }
     ]
   },
   "website_checked_at": "2026-12-11T14:59:39.436846+00:00",
@@ -146351,9 +146351,9 @@
   },
   "last_publication_at": "2026-12-11T14:50:43.154803+00:00",
   "last_publication_post_id": 18999,
-  "last_publish_cycle_at": "2026-12-11T14:50:43.423163+00:00",
+  "last_publish_cycle_at": "2026-12-11T15:00:02.494467+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 0,
     "pending": 0,
     "failures": []
   },
