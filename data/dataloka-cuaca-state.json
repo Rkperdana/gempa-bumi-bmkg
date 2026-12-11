@@ -50456,24 +50456,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-11T15:00:00+08:00"
     },
-    "f21a0d6ee66342b8": {
-      "key": "f21a0d6ee66342b8",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-11T14:06:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Mengwi, Kabupaten Buleleng: Busungbiu. Potensi perluasan wilayah: Kabupaten Jembrana: Negara, Mendoyo, Pekutatan, Melaya, Jembrana, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Salemadeg Barat, Kerambitan, Tabanan, Kediri, Marga, Penebel, Baturiti, Pupuan, Kabupaten Badung: Kuta, Abiansemal, Petang, Kuta Utara, Kabupaten Gianyar: Sukawati, Blahbatuh, Gianyar, Tampaksiring, Ubud, Tegallalang, Payangan, Kabupaten Bangli: Susut, Bangli, Tembuku, Kintamani, Kabupaten Karangasem: Rendang, Abang, Bebandem, Selat, Kubu, Kabupaten Buleleng: Gerokgak, Seririt, Banjar, Sukasada, Buleleng, Sawan, Kubutambahan, Tejakula, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
-      "region": "Bali",
-      "issued": "2026-12-11T14:06:00+08:00",
-      "effective": "2026-12-11T14:18:00+08:00",
-      "expires": "2026-12-11T16:10:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-11T15:00:00+08:00"
-    },
     "c400faa8c78f9907": {
       "key": "c400faa8c78f9907",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-11T14:00:00+08:00",
@@ -61020,6 +61002,11 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-11T16:00:00+08:00",
       "reason": "expired"
+    },
+    "f21a0d6ee66342b8": {
+      "region": "Bali",
+      "expires": "2026-12-11T16:10:00+08:00",
+      "reason": "BMKG list and detail validity periods disagree"
     }
   },
   "unread_urls": [
@@ -140518,6 +140505,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.10 WITA."
         },
         "media_id": 11584
+      }
+    ],
+    "eac170938f0897489fca": [
+      {
+        "digest": "3f58a7699e6ff3f75b0bdb597c92c65c4abb70bdfd3d66a650a0af4bf488d2ef",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jambi, Sore (11 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 11 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.10 WIB."
+        },
+        "media_id": null
       }
     ]
   },
