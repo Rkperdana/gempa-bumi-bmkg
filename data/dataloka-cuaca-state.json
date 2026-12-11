@@ -50470,22 +50470,6 @@
       "certainty": null,
       "sender": "BMKG"
     },
-    "2ca5db463211bcf5": {
-      "key": "2ca5db463211bcf5",
-      "identifier": "2.49.0.1.360.0.2026.12.11.02.14.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261211001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 09:00 WIB di sebagian wilayah Riau, khususnya di RUPAT, RUPAT UTARA, SINABOI, SUNGAI SEMBILAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 11:00 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-11T08:50:00+07:00",
-      "effective": "2026-12-11T09:00:00+07:00",
-      "expires": "2026-12-11T11:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "677adacfb8da94bb": {
       "key": "677adacfb8da94bb",
       "identifier": "2.49.0.1.360.0.2026.12.11.03.19.001",
@@ -50614,22 +50598,21 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "ed1298912ced41a9": {
-      "key": "ed1298912ced41a9",
-      "identifier": "2.49.0.1.360.0.2026.12.11.03.92.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261211001_alert.xml",
+    "8b042fb6954d8849": {
+      "key": "8b042fb6954d8849",
+      "identifier": "2.49.0.1.360.0.2026.12.11.03.14.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261211001_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 09:47 WIT di sebagian wilayah Papua Barat, khususnya di ROON, ROSWAR, TELUK DUAIRI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 12:05 WIT.",
-      "region": "Papua Barat",
-      "issued": "2026-12-11T09:34:00+09:00",
-      "effective": "2026-12-11T09:47:00+09:00",
-      "expires": "2026-12-11T12:05:00+09:00",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 09:00 WIB di sebagian wilayah Riau, khususnya di RUPAT, RUPAT UTARA, SINABOI, SUNGAI SEMBILAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 11:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-11T08:50:00+07:00",
+      "effective": "2026-12-11T09:00:00+07:00",
+      "expires": "2026-12-11T11:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-11T12:00:00+09:00"
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -59859,12 +59842,26 @@
       "region": "Jawa Timur",
       "expires": "2026-12-11T12:20:00+07:00",
       "reason": "withdrawn"
+    },
+    "2ca5db463211bcf5": {
+      "region": "Riau",
+      "expires": "2026-12-11T11:00:00+07:00",
+      "reason": "withdrawn"
+    },
+    "ed1298912ced41a9": {
+      "region": "Papua Barat",
+      "expires": "2026-12-11T12:05:00+09:00",
+      "reason": "expired"
+    },
+    "26fe9a1289007824": {
+      "region": "Papua Barat",
+      "expires": "2026-12-11T12:05:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
@@ -139358,21 +139355,21 @@
   "website_active_count": 8,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
   ],
-  "last_collection_attempt_at": "2026-12-11T03:02:31.814027+00:00",
-  "last_collection_at": "2026-12-11T03:02:31.814027+00:00",
+  "last_collection_attempt_at": "2026-12-11T03:12:31.974760+00:00",
+  "last_collection_at": "2026-12-11T03:12:31.974760+00:00",
   "runner_id": "48697550890",
-  "active_province_count": 10,
+  "active_province_count": 9,
   "status_updates": {
     "d77699ea6833c8fa5d66": "berakhir",
     "cbd166863d462b6d8b7c": "berakhir",
-    "38b42769ce3b56f523e3": "berakhir"
+    "38b42769ce3b56f523e3": "berakhir",
+    "fa64220cfba85e13987b": "berakhir"
   },
   "publish_failures": 7,
   "publication_totals": {
