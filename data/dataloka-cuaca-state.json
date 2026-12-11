@@ -52656,7 +52656,41 @@
       "marker_key": "34e038fe5b3b516991b6"
     }
   },
-  "pending": {},
+  "pending": {
+    "6b44f18aabdcf0fb": {
+      "key": "6b44f18aabdcf0fb",
+      "identifier": "2.49.0.1.360.0.2026.12.11.14.18.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261211005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 22:00 WIB di sebagian wilayah Lampung, khususnya di BENGKUNAT BELIMBING, BLAMBANGAN UMPU, BUAY BAHUGA, BUMI AGUNG, CUKUH BALAK, KATIBUNG, KLUMBAYAN, KLUMBAYAN BARAT, LEMONG, LIMAU, MARGA PUNDUH, MERBAU MATARAM, NEGERI AGUNG, PANJANG, PEMATANG SAWA, PENENGAHAN, PUNDUH PIDADA, WAY RATAI, WAY TUBA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 01:00 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-11T21:30:00+07:00",
+      "effective": "2026-12-11T22:00:00+07:00",
+      "expires": "2026-12-12T01:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "5e53d4722d90186c": {
+      "key": "5e53d4722d90186c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-11T22:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo Utara: Monano. Potensi perluasan wilayah: Kabupaten Bone Bolango: Bulango Ulu, Kabupaten Gorontalo Utara: Atinggola, Anggrek, Gentuma Raya, Tomolito, Ponelo Kepulauan, Sumalata Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-11T22:20:00+08:00",
+      "effective": "2026-12-11T22:40:00+08:00",
+      "expires": "2026-12-12T00:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -62987,7 +63021,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T14:39:52.337385+00:00",
+  "last_checked_at": "2026-12-11T14:49:50.387580+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T13:42:14.534668+00:00",
@@ -146230,11 +146264,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T14:39:36.500127+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-11T14:49:32.558897+00:00",
+  "website_active_count": 15,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T14:39:52.337385+00:00",
-  "last_collection_at": "2026-12-11T14:39:52.337385+00:00",
+  "last_collection_attempt_at": "2026-12-11T14:49:50.387580+00:00",
+  "last_collection_at": "2026-12-11T14:49:50.387580+00:00",
   "runner_id": "48779630297",
   "active_province_count": 16,
   "status_updates": {
