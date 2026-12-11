@@ -50334,26 +50334,25 @@
       "published_at": "2026-12-10T22:03:41",
       "modified_at": "2026-12-11T00:32:05",
       "marker_key": "38b42769ce3b56f523e3"
-    }
-  },
-  "pending": {
+    },
     "bfad79a7d5944a38": {
-      "key": "bfad79a7d5944a38",
-      "identifier": "2.49.0.1.360.0.2026.12.11.00.92.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261211001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 09:47 WIT di sebagian wilayah Papua Barat, khususnya di ROON, ROSWAR, TELUK DUAIRI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 12:05 WIT.",
-      "region": "Papua Barat",
-      "issued": "2026-12-11T09:34:00+09:00",
-      "effective": "2026-12-11T09:47:00+09:00",
+      "fingerprint": "5c1b4747e9a843dfadf7d9fef2823ed31c2f9683890acd979b9c96e2e2bbecca",
+      "editorial_version": 5,
+      "province_period_key": "fa64220cfba85e13987b",
       "expires": "2026-12-11T12:05:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 18751,
+      "media_id": 11609,
+      "last_wp_digest": "0abb45c453184891cd54e95626bb369d26c752df354c380a5eb3444732dfc826",
+      "yoast_meta_digest": "f986fda7d676996d17e75e51577c22560970a952fb43ffc4e57f984d5aa6ae3f",
+      "status": "publish",
+      "last_payload_digest": "a03ba156e6fe6cdc85ca13dd306747dce05a2b3aef17aed5fd9f7e805ff9c2a4",
+      "link": "https://dataloka.id/berita/18751/peringatan-dini-cuaca-papua-barat-11-desember-2026-pagi/",
+      "published_at": "2026-12-11T00:42:45",
+      "modified_at": "2026-12-11T00:42:45",
+      "marker_key": "fa64220cfba85e13987b"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59531,7 +59530,7 @@
     "Jawa Timur": "2026-12-10T23:32:16.539383+00:00",
     "Aceh": "2026-12-10T19:30:32.069589+00:00",
     "Papua": "2026-12-10T10:54:34.344730+00:00",
-    "Papua Barat": "2026-12-10T17:41:35.435504+00:00",
+    "Papua Barat": "2026-12-11T00:42:50.639268+00:00",
     "Riau": "2026-12-10T23:02:53.367738+00:00",
     "Sulawesi Tengah": "2026-12-10T16:38:11.319657+00:00",
     "Kalimantan Barat": "2026-12-09T11:12:40.072539+00:00",
@@ -138904,6 +138903,41 @@
         }
       ],
       "editorial_version": 5
+    },
+    "fa64220cfba85e13987b": {
+      "post_id": 18751,
+      "media_id": 11609,
+      "last_wp_digest": "0abb45c453184891cd54e95626bb369d26c752df354c380a5eb3444732dfc826",
+      "yoast_meta_digest": "f986fda7d676996d17e75e51577c22560970a952fb43ffc4e57f984d5aa6ae3f",
+      "status": "publish",
+      "last_payload_digest": "a03ba156e6fe6cdc85ca13dd306747dce05a2b3aef17aed5fd9f7e805ff9c2a4",
+      "link": "https://dataloka.id/berita/18751/peringatan-dini-cuaca-papua-barat-11-desember-2026-pagi/",
+      "published_at": "2026-12-11T00:42:45",
+      "modified_at": "2026-12-11T00:42:45",
+      "marker_key": "fa64220cfba85e13987b",
+      "region": "Papua Barat",
+      "day": "2026-12-11",
+      "period": "Pagi",
+      "latest_key": "bfad79a7d5944a38",
+      "entries": [
+        {
+          "key": "bfad79a7d5944a38",
+          "identifier": "2.49.0.1.360.0.2026.12.11.00.92.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261211001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 09:47 WIT di sebagian wilayah Papua Barat, khususnya di ROON, ROSWAR, TELUK DUAIRI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 12:05 WIT.",
+          "region": "Papua Barat",
+          "issued": "2026-12-11T09:34:00+09:00",
+          "effective": "2026-12-11T09:47:00+09:00",
+          "expires": "2026-12-11T12:05:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -138930,18 +138964,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "fa64220cfba85e13987b": [
-      {
-        "digest": "0abb45c453184891cd54e95626bb369d26c752df354c380a5eb3444732dfc826",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua Barat, Pagi (11 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 11 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 11 Desember 2026 pagi. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.05 WIT."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-11T00:41:39.403384+00:00",
@@ -138954,12 +138976,12 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 870,
+    "created": 871,
     "updated": 1299
   },
-  "last_publication_at": "2026-12-11T00:32:09.269791+00:00",
-  "last_publication_post_id": 18699,
-  "last_publish_cycle_at": "2026-12-11T00:32:09.519214+00:00",
+  "last_publication_at": "2026-12-11T00:42:50.639237+00:00",
+  "last_publication_post_id": 18751,
+  "last_publish_cycle_at": "2026-12-11T00:42:50.894141+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
