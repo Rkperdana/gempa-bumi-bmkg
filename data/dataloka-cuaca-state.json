@@ -53024,7 +53024,42 @@
       "marker_key": "d7686974315f7c915e84"
     }
   },
-  "pending": {},
+  "pending": {
+    "c271bc8a7b7c5f67": {
+      "key": "c271bc8a7b7c5f67",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-12T00:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bojonegoro: Sugihwaras, Kedungadem, Kepohbaru, Baureno, Sumberejo. Potensi perluasan wilayah: Kabupaten Nganjuk: Ngluyu, Kabupaten Bojonegoro: Ngasem, Bubulan, Dander, Kanor, Balen, Kapas, Bojonegoro, Kalitidu, Temayang, Trucuk, Sukosewu, Gondang, Kabupaten Tuban: Parengan, Soko, Rengel, Plumpang, Widang, Kabupaten Lamongan: Sukorame, Bluluk, Modo, Ngimbang, Babat, Kedungpring, Laren, Sekaran, Maduran, Sugio, Pucuk.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-12T00:00:00+07:00",
+      "effective": "2026-12-12T00:30:00+07:00",
+      "expires": "2026-12-12T03:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "f6958243ae1606ee": {
+      "key": "f6958243ae1606ee",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-12T00:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanggamus: Cukuh Balak, Pematang Sawa, Klumbayan, Limau, Klumbayan Barat, Kabupaten Pesisir Barat: Bengkunat Belimbing. Potensi perluasan wilayah: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Sukadana, Labuhan Maringgai, Jabung, Way Jepara, Purbolinggo, Marga Tiga, Sekampung Udik, Bumi Agung, Bandar Sribhawono, Mataram Baru, Melinting, Gunung Pelindung, Pasir Sakti, Labuhan Ratu, Braja Selebah, Way Bungur, Marga Sekampung, Kabupaten Lampung Selatan: Kalianda, Sidomulyo, Katibung, Penengahan, Ketapang, Sragi, Raja Basa, Bakauheni, Kabupaten Tanggamus: Kota Agung, Wonosobo, Pugung, Semaka, Kota Agung Barat, Kota Agung Timur, Gisting, Bandar Negeri Semuong, Bulok, Kabupaten Way Kanan: Blambangan Umpu, Bahuga, Pakuan Ratu, Way Tuba, Rebang Tangkas, Negara Batin, Buay Bahuga, Bumi Agung, Kabupaten Pesawaran: Padang Cermin, Punduh Pidada, Kedondong, Marga Punduh, Way Khilau, Teluk Pandan, Way Ratai, Kabupaten Pringsewu: Pardasuka, Kabupaten Mesuji: Way Serdang, Kabupaten Tulang Bawang Barat: Gunung Terang, Gunung Agung, Kabupaten Pesisir Barat: Lemong, Ngambur, Bengkunat.",
+      "region": "Lampung",
+      "issued": "2026-12-12T00:00:00+07:00",
+      "effective": "2026-12-12T00:30:00+07:00",
+      "expires": "2026-12-12T03:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63400,7 +63435,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T17:21:19.544088+00:00",
+  "last_checked_at": "2026-12-11T17:31:22.252203+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T13:42:14.534668+00:00",
@@ -147045,13 +147080,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T17:21:08.237794+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-11T17:31:09.779726+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T17:21:19.544088+00:00",
-  "last_collection_at": "2026-12-11T17:21:19.544088+00:00",
+  "last_collection_attempt_at": "2026-12-11T17:31:22.252203+00:00",
+  "last_collection_at": "2026-12-11T17:31:22.252203+00:00",
   "runner_id": "48831401073",
-  "active_province_count": 10,
+  "active_province_count": 11,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
