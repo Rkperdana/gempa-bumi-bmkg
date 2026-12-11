@@ -50382,6 +50382,22 @@
       "published_at": "2026-12-11T00:42:45",
       "modified_at": "2026-12-11T00:52:30",
       "marker_key": "fa64220cfba85e13987b"
+    },
+    "bb0921c4bd30ffb6": {
+      "fingerprint": "9a497dc6de43bd50c0f12a1351a4d8bf15e6b9729125956e83c254740cc9b8a2",
+      "editorial_version": 5,
+      "province_period_key": "f702cdb64f95e0db2acd",
+      "expires": "2026-12-11T15:20:00+07:00",
+      "post_id": 18774,
+      "media_id": 11578,
+      "last_wp_digest": "afb38c3300917f9ae829940bde55e570f3a702872c7bb4d5d834e1ddc4018d5d",
+      "yoast_meta_digest": "4ee8ec23b54b82b90db2d73f60d416673b2fa948de6219a214094753af6714b8",
+      "status": "publish",
+      "last_payload_digest": "939aec8bfb114dd8bc53015dc835ad0c59439a9470730810e697e8c0b5316af0",
+      "link": "https://dataloka.id/berita/18774/peringatan-dini-cuaca-kepulauan-riau-11-desember-2026-sore/",
+      "published_at": "2026-12-11T08:07:11",
+      "modified_at": "2026-12-11T08:07:11",
+      "marker_key": "f702cdb64f95e0db2acd"
     }
   },
   "pending": {
@@ -50907,24 +50923,6 @@
       "issued": "2026-12-11T13:00:00+07:00",
       "effective": "2026-12-11T14:05:00+07:00",
       "expires": "2026-12-11T17:05:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-11T15:00:00+07:00"
-    },
-    "bb0921c4bd30ffb6": {
-      "key": "bb0921c4bd30ffb6",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-11T12:56:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Teluk Bintan, Seri Kuala Lobam, Kabupaten Karimun: Kundur, Kundur Barat, Ungar, Kota Tanjungpinang: Tanjung Pinang Barat, Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Bintan Utara, Telok Sebong, Toapaya, Mantang, Kabupaten Karimun: Kundur Utara, Durai, Kabupaten Lingga: Lingga, Senayang, Lingga Utara, Kabupaten Kepulauan Anambas: Jemaja Timur, Jemaja, Kota Batam: Bulang, Sei Beduk, Galang, Sagulung, Batu Aji.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-11T12:56:00+07:00",
-      "effective": "2026-12-11T13:06:00+07:00",
-      "expires": "2026-12-11T15:20:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -61040,7 +61038,7 @@
     "Papua Pegunungan": "2026-12-09T10:01:04.905729+00:00",
     "Jabodetabek": "2026-12-10T11:10:48.892520+00:00",
     "Kepulauan Bangka Belitung": "2026-12-10T08:50:26.953832+00:00",
-    "Kepulauan Riau": "2026-12-10T23:03:40.658005+00:00",
+    "Kepulauan Riau": "2026-12-11T08:07:16.167693+00:00",
     "Papua Barat Daya": "2026-12-10T09:07:09.857577+00:00"
   },
   "province_days": {
@@ -140455,6 +140453,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "f702cdb64f95e0db2acd": {
+      "post_id": 18774,
+      "media_id": 11578,
+      "last_wp_digest": "afb38c3300917f9ae829940bde55e570f3a702872c7bb4d5d834e1ddc4018d5d",
+      "yoast_meta_digest": "4ee8ec23b54b82b90db2d73f60d416673b2fa948de6219a214094753af6714b8",
+      "status": "publish",
+      "last_payload_digest": "939aec8bfb114dd8bc53015dc835ad0c59439a9470730810e697e8c0b5316af0",
+      "link": "https://dataloka.id/berita/18774/peringatan-dini-cuaca-kepulauan-riau-11-desember-2026-sore/",
+      "published_at": "2026-12-11T08:07:11",
+      "modified_at": "2026-12-11T08:07:11",
+      "marker_key": "f702cdb64f95e0db2acd",
+      "region": "Kepulauan Riau",
+      "day": "2026-12-11",
+      "period": "Sore",
+      "latest_key": "bb0921c4bd30ffb6",
+      "entries": [
+        {
+          "key": "bb0921c4bd30ffb6",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-11T12:56:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Teluk Bintan, Seri Kuala Lobam, Kabupaten Karimun: Kundur, Kundur Barat, Ungar, Kota Tanjungpinang: Tanjung Pinang Barat, Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Bintan Utara, Telok Sebong, Toapaya, Mantang, Kabupaten Karimun: Kundur Utara, Durai, Kabupaten Lingga: Lingga, Senayang, Lingga Utara, Kabupaten Kepulauan Anambas: Jemaja Timur, Jemaja, Kota Batam: Bulang, Sei Beduk, Galang, Sagulung, Batu Aji.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-11T12:56:00+07:00",
+          "effective": "2026-12-11T13:06:00+07:00",
+          "expires": "2026-12-11T15:20:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-11T15:00:00+07:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -140506,16 +140541,16 @@
         "media_id": 11578
       }
     ],
-    "f702cdb64f95e0db2acd": [
+    "3585c1decf77e66eb2d0": [
       {
-        "digest": "afb38c3300917f9ae829940bde55e570f3a702872c7bb4d5d834e1ddc4018d5d",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Sore (11 Desember 2026)",
+        "digest": "c4ed0077f5e6bea163a28b9d20f03b0912a51d96062be021432fe4dae8c5e87b",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Barat, Sore (11 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 11 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.20 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 11 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 11 Desember 2026 sore. Sebanyak 111 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.30 WIB."
         },
-        "media_id": 11578
+        "media_id": null
       }
     ]
   },
@@ -140534,13 +140569,13 @@
     "38b42769ce3b56f523e3": "berakhir",
     "fa64220cfba85e13987b": "berakhir"
   },
-  "publish_failures": 11,
+  "publish_failures": 0,
   "publication_totals": {
-    "created": 871,
+    "created": 872,
     "updated": 1301
   },
-  "last_publication_at": "2026-12-11T00:52:35.401275+00:00",
-  "last_publication_post_id": 18751,
+  "last_publication_at": "2026-12-11T08:07:16.167671+00:00",
+  "last_publication_post_id": 18774,
   "last_publish_cycle_at": "2026-12-11T07:03:56.157496+00:00",
   "last_publish_cycle": {
     "processed": 0,
@@ -140549,6 +140584,5 @@
       "dfdd1b798b4f8812"
     ]
   },
-  "jakarta_15701_restored": 15701,
-  "publish_retry_at": "2026-12-11T08:03:56.032144+00:00"
+  "jakarta_15701_restored": 15701
 }
