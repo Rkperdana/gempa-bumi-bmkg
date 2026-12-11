@@ -50942,6 +50942,22 @@
       "published_at": "2026-12-11T08:48:54",
       "modified_at": "2026-12-11T08:48:54",
       "marker_key": "288c5e046a671a5db060"
+    },
+    "b344bdffce103bf4": {
+      "fingerprint": "18f043dba84a4d081b352f8c0be087aaff80c1cda1c6d26556a2bb00b0dcfb23",
+      "editorial_version": 5,
+      "province_period_key": "6729dd60d1f878d7f930",
+      "expires": "2026-12-11T16:00:00+07:00",
+      "post_id": 18791,
+      "media_id": 11584,
+      "last_wp_digest": "ae1a1c2fc751f84ffcc67d51b35900b951b04a126dc07cfeb5d368477df6655f",
+      "yoast_meta_digest": "27a6e9384234a4af908321cb1c40b9c593efbc86d25034be9ae7c0d37192838e",
+      "status": "publish",
+      "last_payload_digest": "95062577f47c5052673b1f867968037797d94a6934ce88ee546b373d680d8852",
+      "link": "https://dataloka.id/berita/18791/peringatan-dini-cuaca-aceh-11-desember-2026-sore/",
+      "published_at": "2026-12-11T08:16:55",
+      "modified_at": "2026-12-11T08:50:12",
+      "marker_key": "6729dd60d1f878d7f930"
     }
   },
   "pending": {
@@ -50995,23 +51011,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "b344bdffce103bf4": {
-      "key": "b344bdffce103bf4",
-      "identifier": "2.49.0.1.360.0.2026.12.11.08.11.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261211002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 13:50 WIB di sebagian wilayah Aceh, khususnya di BAITURRAHMAN, BANDA RAYA, BIREM BAYEUN, BLANG BINTANG, DARUL IMARAH, INDRA JAYA, INDRAPURI, INGIN JAYA, JAYA BARU, LANGSA BARAT, LANGSA BARO, LANGSA KOTA, LANGSA LAMA, LANGSA TIMUR, LHOKNGA, LUENG BATA, MONTASIK, RANTAU SELAMAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 16:00 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-11T13:40:00+07:00",
-      "effective": "2026-12-11T13:50:00+07:00",
-      "expires": "2026-12-11T16:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-11T15:00:00+07:00"
     }
   },
   "skipped": {
@@ -61121,7 +61120,7 @@
     "Bengkulu": "2026-12-11T08:32:05.451594+00:00",
     "Sumatera Barat": "2026-12-11T08:36:18.651357+00:00",
     "Jawa Timur": "2026-12-11T08:37:09.210433+00:00",
-    "Aceh": "2026-12-11T08:17:01.225339+00:00",
+    "Aceh": "2026-12-11T08:50:22.514733+00:00",
     "Papua": "2026-12-11T08:49:17.921061+00:00",
     "Papua Barat": "2026-12-11T08:47:04.731203+00:00",
     "Riau": "2026-12-11T08:21:30.498407+00:00",
@@ -140866,19 +140865,36 @@
     "6729dd60d1f878d7f930": {
       "post_id": 18791,
       "media_id": 11584,
-      "last_wp_digest": "5c74df4d5ee7ad5db2e6d1bf5385387c9051307e0e0a442882717d3e7c431f1a",
+      "last_wp_digest": "ae1a1c2fc751f84ffcc67d51b35900b951b04a126dc07cfeb5d368477df6655f",
       "yoast_meta_digest": "27a6e9384234a4af908321cb1c40b9c593efbc86d25034be9ae7c0d37192838e",
       "status": "publish",
-      "last_payload_digest": "630b5a6ca67f247ed23ae22141981a7b01025228f20dd2ab1675db1534f3079b",
+      "last_payload_digest": "95062577f47c5052673b1f867968037797d94a6934ce88ee546b373d680d8852",
       "link": "https://dataloka.id/berita/18791/peringatan-dini-cuaca-aceh-11-desember-2026-sore/",
       "published_at": "2026-12-11T08:16:55",
-      "modified_at": "2026-12-11T08:16:55",
+      "modified_at": "2026-12-11T08:50:12",
       "marker_key": "6729dd60d1f878d7f930",
       "region": "Aceh",
       "day": "2026-12-11",
       "period": "Sore",
-      "latest_key": "e145373de6677780",
+      "latest_key": "b344bdffce103bf4",
       "entries": [
+        {
+          "key": "b344bdffce103bf4",
+          "identifier": "2.49.0.1.360.0.2026.12.11.08.11.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261211002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 13:50 WIB di sebagian wilayah Aceh, khususnya di BAITURRAHMAN, BANDA RAYA, BIREM BAYEUN, BLANG BINTANG, DARUL IMARAH, INDRA JAYA, INDRAPURI, INGIN JAYA, JAYA BARU, LANGSA BARAT, LANGSA BARO, LANGSA KOTA, LANGSA LAMA, LANGSA TIMUR, LHOKNGA, LUENG BATA, MONTASIK, RANTAU SELAMAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 16:00 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-11T13:40:00+07:00",
+          "effective": "2026-12-11T13:50:00+07:00",
+          "expires": "2026-12-11T16:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-11T15:00:00+07:00"
+        },
         {
           "key": "e145373de6677780",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-11T13:40:00+07:00",
@@ -141874,16 +141890,16 @@
         "media_id": 11584
       }
     ],
-    "6729dd60d1f878d7f930": [
+    "3585c1decf77e66eb2d0": [
       {
-        "digest": "ae1a1c2fc751f84ffcc67d51b35900b951b04a126dc07cfeb5d368477df6655f",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Sore (11 Desember 2026)",
+        "digest": "0da33c304bc9d7bfb94d18ac0f6b903700aff44f5cb2b5c05cc24204e5587ca3",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Barat, Sore (11 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 11 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 11 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 11 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -141910,10 +141926,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 906,
-    "updated": 1301
+    "updated": 1302
   },
-  "last_publication_at": "2026-12-11T08:49:17.921037+00:00",
-  "last_publication_post_id": 18847,
+  "last_publication_at": "2026-12-11T08:50:22.514707+00:00",
+  "last_publication_post_id": 18791,
   "last_publish_cycle_at": "2026-12-11T08:43:21.363791+00:00",
   "last_publish_cycle": {
     "processed": 8,
