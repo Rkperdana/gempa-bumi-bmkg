@@ -53408,7 +53408,24 @@
       "marker_key": "8754ab3c15652f1ad9e4"
     }
   },
-  "pending": {},
+  "pending": {
+    "0ce873836644005d": {
+      "key": "0ce873836644005d",
+      "identifier": "2.49.0.1.360.0.2026.12.11.22.12.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261211007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 05:55 WIB di sebagian wilayah Sumatera Utara, khususnya di AFULU, ALASA, ALASA TALUMUZOI, BANDAR, BANDAR HULUAN, BANDAR PASIR MANDOGE, BOTOMUZOI, BUNTU PANE, DOLOK BATU NANGGAR, DOLOK MERAWAN, GIDO, GUNUNG MALIGAS, GUNUNGSITOLI, GUNUNGSITOLI ALO'OA, GUNUNGSITOLI BARAT, GUNUNGSITOLI IDANOI, GUNUNGSITOLI SELATAN, GUNUNGSITOLI UTARA, HILIDUHO, HILISERANGKAI, HUTA BAYU RAJA, IDANOGAWO, KUALUH HILIR, KUALUH LEIDONG, LAHEWA, LAHEWA TIMUR, LOTU, MANDREHE UTARA, NAMOHALU ESIWA, PEMATANG BANDAR, SEI KEPAYANG, SIPISPIS, SITOLU ORI, SOGAE'ADU, TINGGI RAJA, TUGALA OYO, TUHEMBERUA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 09:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-12T05:25:00+07:00",
+      "effective": "2026-12-12T05:55:00+07:00",
+      "expires": "2026-12-12T09:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63846,10 +63863,20 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-12T05:15:00+07:00",
       "reason": "expired"
+    },
+    "c7850768274fac44": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-12T06:30:00+08:00",
+      "reason": "expired"
+    },
+    "6de9cd1dc75e74ac": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-12T05:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T22:22:02.712590+00:00",
+  "last_checked_at": "2026-12-11T22:32:05.614730+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T19:31:53.965400+00:00",
@@ -147937,14 +147964,18 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T22:21:51.174693+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-11T22:31:55.580784+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T22:22:02.712590+00:00",
-  "last_collection_at": "2026-12-11T22:22:02.712590+00:00",
+  "last_collection_attempt_at": "2026-12-11T22:32:05.614730+00:00",
+  "last_collection_at": "2026-12-11T22:32:05.614730+00:00",
   "runner_id": "48883369888",
-  "active_province_count": 10,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "12a8c813311019b833cd": "berakhir",
+    "29eec7fab4cd25ae1588": "berakhir",
+    "f4fe93d8c73e2411b20d": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 940,
