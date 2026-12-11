@@ -51088,7 +51088,41 @@
       "marker_key": "8864dbe866c9585da185"
     }
   },
-  "pending": {},
+  "pending": {
+    "acbdc3abb5568394": {
+      "key": "acbdc3abb5568394",
+      "identifier": "2.49.0.1.360.0.2026.12.11.09.91.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261211005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 18:22 WIT di sebagian wilayah Papua, khususnya di APAWER HULU, KAUREH, MAMBERAMO HILIR, MAMBERAMO TENGAH, PANTAI TIMUR BAGIAN BARAT, SARMI, SARMI SELATAN, SARMI TIMUR, TELUK AMPIMOI, TOR ATAS, WEB, YAPEN UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 21:22 WIT.",
+      "region": "Papua",
+      "issued": "2026-12-11T17:52:00+09:00",
+      "effective": "2026-12-11T18:22:00+09:00",
+      "expires": "2026-12-11T21:22:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "68e5b1101334de9f": {
+      "key": "68e5b1101334de9f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-11T16:59:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Engau, Muara Samu, Kabupaten Berau: Kelay, Kabupaten Penajam Paser Utara: Sepaku. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Paser Belengkong, Kuaro, Kabupaten Kutai Kartanegara: Loa Kulu, Kabupaten Berau: Segah, Kabupaten Kutai Timur: Muara Wahau, Kongbeng.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-11T16:59:00+08:00",
+      "effective": "2026-12-11T17:00:00+08:00",
+      "expires": "2026-12-11T19:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -61196,10 +61230,15 @@
       "region": "Papua",
       "expires": "2026-12-11T21:00:00+09:00",
       "reason": "Alert has left the active BMKG feed"
+    },
+    "04a23bd9e07f6cbe": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-11T17:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T09:06:11.393642+00:00",
+  "last_checked_at": "2026-12-11T09:15:55.116091+00:00",
   "last_served": {
     "Bali": "2026-12-11T08:37:49.027660+00:00",
     "Sumatera Utara": "2026-12-11T08:32:59.279273+00:00",
@@ -142193,11 +142232,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T09:05:38.407920+00:00",
+  "website_checked_at": "2026-12-11T09:15:21.101900+00:00",
   "website_active_count": 29,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T09:06:11.393642+00:00",
-  "last_collection_at": "2026-12-11T09:06:11.393642+00:00",
+  "last_collection_attempt_at": "2026-12-11T09:15:55.116091+00:00",
+  "last_collection_at": "2026-12-11T09:15:55.116091+00:00",
   "runner_id": "48734559341",
   "active_province_count": 31,
   "status_updates": {
@@ -142205,7 +142244,8 @@
     "7281b8dc57011ace1696": "berakhir",
     "a418a077be6b69004c0b": "berakhir",
     "d27ca36996e2256bdc82": "berakhir",
-    "4c926a8475071a698573": "berakhir"
+    "4c926a8475071a698573": "berakhir",
+    "e8e375c9d4cec3d73028": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
