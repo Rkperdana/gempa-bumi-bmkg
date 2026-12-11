@@ -53056,7 +53056,41 @@
       "marker_key": "b7a05e821fb419eb2270"
     }
   },
-  "pending": {},
+  "pending": {
+    "03bf7113ab66378d": {
+      "key": "03bf7113ab66378d",
+      "identifier": "2.49.0.1.360.0.2026.12.11.17.16.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261211007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 23:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BELIMBING, BELITANG MADANG RAYA, BENAKAT, BTS. ULU, CEMPAKA, GUMAY TALANG, GUNUNG MEGANG, JAYALOKA, KARANG DAPO, KEDATON PENINJAUAN RAYA, LAHAT, LAWANG KIDUL, LUBAI, LUBAI ULU, LUBUK BATANG, MADANG SUKU I, MERAPI BARAT, MERAPI SELATAN, MERAPI TIMUR, MUARA ENIM, MUARA KELINGI, MUARA KUANG, MUARA LAKITAN, PULAUPINANG, RAMBANG, RAMBANG DANGKU, SEMENDAWAI SUKU III, SUNGAI KERUH, TALANG UBI, TANJUNG AGUNG, UJAN MAS, ULU OGAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 01:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-11T22:30:00+07:00",
+      "effective": "2026-12-11T23:00:00+07:00",
+      "expires": "2026-12-12T01:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "95fabad2580f56c4": {
+      "key": "95fabad2580f56c4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-12T00:28:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Singkil: Pulau Banyak Barat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Trumon, Kabupaten Aceh Tengah: Linge, Kabupaten Simeulue: Simeulue Tengah, Salang, Teupah Barat, Simeulue Timur, Teluk Dalam, Simeulue Barat, Teupah Selatan, Alapan, Simeulue Cut, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Kuala Baru, Kabupaten Gayo Lues: Rikit Gaib, Dabun Gelang, Blangjerango, Teripe Jaya, Pantan Cuaca.",
+      "region": "Aceh",
+      "issued": "2026-12-12T00:28:00+07:00",
+      "effective": "2026-12-12T00:38:00+07:00",
+      "expires": "2026-12-12T03:58:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63432,7 +63466,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T17:31:22.252203+00:00",
+  "last_checked_at": "2026-12-11T17:41:23.019738+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T13:42:14.534668+00:00",
@@ -147110,13 +147144,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T17:31:09.779726+00:00",
+  "website_checked_at": "2026-12-11T17:41:10.598677+00:00",
   "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T17:31:22.252203+00:00",
-  "last_collection_at": "2026-12-11T17:31:22.252203+00:00",
+  "last_collection_attempt_at": "2026-12-11T17:41:23.019738+00:00",
+  "last_collection_at": "2026-12-11T17:41:23.019738+00:00",
   "runner_id": "48831401073",
-  "active_province_count": 11,
+  "active_province_count": 12,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
