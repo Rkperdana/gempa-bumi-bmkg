@@ -50971,6 +50971,23 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-11T15:00:00+07:00"
+    },
+    "ff22282912b7daf7": {
+      "key": "ff22282912b7daf7",
+      "identifier": "2.49.0.1.360.0.2026.12.11.08.75.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261211002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 14:54 WITA di sebagian wilayah Gorontalo, khususnya di BATUDAA, MANANGGU, PINOGU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 16:54 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-11T14:42:00+08:00",
+      "effective": "2026-12-11T14:54:00+08:00",
+      "expires": "2026-12-11T16:54:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-11T15:00:00+08:00"
     }
   },
   "skipped": {
@@ -61045,10 +61062,15 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-11T16:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "fdadade513974923": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-11T15:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T08:14:53.699556+00:00",
+  "last_checked_at": "2026-12-11T08:24:58.301817+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -141144,18 +141166,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T08:14:15.957482+00:00",
-  "website_active_count": 33,
+  "website_checked_at": "2026-12-11T08:24:23.839770+00:00",
+  "website_active_count": 31,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T08:14:53.699556+00:00",
-  "last_collection_at": "2026-12-11T08:14:53.699556+00:00",
+  "last_collection_attempt_at": "2026-12-11T08:24:58.301817+00:00",
+  "last_collection_at": "2026-12-11T08:24:58.301817+00:00",
   "runner_id": "48734559341",
-  "active_province_count": 34,
+  "active_province_count": 33,
   "status_updates": {
     "d77699ea6833c8fa5d66": "berakhir",
     "cbd166863d462b6d8b7c": "berakhir",
     "38b42769ce3b56f523e3": "berakhir",
-    "fa64220cfba85e13987b": "berakhir"
+    "fa64220cfba85e13987b": "berakhir",
+    "f702cdb64f95e0db2acd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
