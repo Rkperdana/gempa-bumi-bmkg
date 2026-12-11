@@ -52286,27 +52286,25 @@
       "published_at": "2026-12-11T11:24:31",
       "modified_at": "2026-12-11T12:07:39",
       "marker_key": "b7a05e821fb419eb2270"
-    }
-  },
-  "pending": {
+    },
     "ee63053183936b87": {
-      "key": "ee63053183936b87",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-11T19:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Temon, Panjatan, Galur, Kokap, Girimulyo. Potensi perluasan wilayah: Kabupaten Kulon Progo: Wates, Lendah, Sentolo, Pengasih, Nanggulan, Samigaluh, Kalibawang, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Pajangan, Bantul, Jetis, Imogiri, Dlingo, Kabupaten Gunungkidul: Panggang, Tepus, Saptosari, Girisubo, Tanjungsari, Purwosari.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-11T19:00:00+07:00",
-      "effective": "2026-12-11T19:05:00+07:00",
+      "fingerprint": "bb69d108f51c104ba358108c928f37cc9b847fa2f02ada06a64816ac59f83cc8",
+      "editorial_version": 5,
+      "province_period_key": "c91db07af4bd9381031e",
       "expires": "2026-12-11T21:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 18981,
+      "media_id": 11584,
+      "last_wp_digest": "5b63b94a44631d087c312fb12f3da5486ff1208aa98308f2216081e9346eb99a",
+      "yoast_meta_digest": "6302ea7209fd6279114d182c81ebd111840f4f2d5c38c2e4921037a8274fd1db",
+      "status": "publish",
+      "last_payload_digest": "6940ebd419accdd9ba38c9585a71f7693184d88d42a3eb8661ea442b7e66dafc",
+      "link": "https://dataloka.id/berita/18981/peringatan-dini-cuaca-diy-11-desember-2026-malam/",
+      "published_at": "2026-12-11T11:14:52",
+      "modified_at": "2026-12-11T12:10:46",
+      "marker_key": "c91db07af4bd9381031e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -62528,7 +62526,7 @@
     "Sulawesi Utara": "2026-12-11T08:30:48.817730+00:00",
     "Jawa Tengah": "2026-12-11T11:41:45.171979+00:00",
     "Kalimantan Selatan": "2026-12-11T11:40:06.970093+00:00",
-    "DI Yogyakarta": "2026-12-11T11:15:03.980092+00:00",
+    "DI Yogyakarta": "2026-12-11T12:10:54.190919+00:00",
     "Sumatera Selatan": "2026-12-11T12:07:25.122474+00:00",
     "Gorontalo": "2026-12-11T10:18:03.972120+00:00",
     "Sulawesi Tenggara": "2026-12-11T10:19:31.927356+00:00",
@@ -144813,18 +144811,18 @@
     "c91db07af4bd9381031e": {
       "post_id": 18981,
       "media_id": 11584,
-      "last_wp_digest": "bcd46bc8e685ccb5d5e033d01c401eeb7fc907bce3b8eb718113b2a96d278449",
-      "yoast_meta_digest": "a854c1bccd39bf581c68ea5ebb45c6abbb4fbc222d4110456f7988044f84c9d5",
+      "last_wp_digest": "5b63b94a44631d087c312fb12f3da5486ff1208aa98308f2216081e9346eb99a",
+      "yoast_meta_digest": "6302ea7209fd6279114d182c81ebd111840f4f2d5c38c2e4921037a8274fd1db",
       "status": "publish",
-      "last_payload_digest": "f27edf2bb00de4f674c1f3b7712af381c535716d3ee1717c84b490f14998bfd9",
+      "last_payload_digest": "6940ebd419accdd9ba38c9585a71f7693184d88d42a3eb8661ea442b7e66dafc",
       "link": "https://dataloka.id/berita/18981/peringatan-dini-cuaca-diy-11-desember-2026-malam/",
       "published_at": "2026-12-11T11:14:52",
-      "modified_at": "2026-12-11T11:14:52",
+      "modified_at": "2026-12-11T12:10:46",
       "marker_key": "c91db07af4bd9381031e",
       "region": "DI Yogyakarta",
       "day": "2026-12-11",
       "period": "Malam",
-      "latest_key": "5bed9e67a2c43192",
+      "latest_key": "ee63053183936b87",
       "entries": [
         {
           "key": "5bed9e67a2c43192",
@@ -144843,6 +144841,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-11T18:00:00+07:00"
+        },
+        {
+          "key": "ee63053183936b87",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-11T19:00:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Temon, Panjatan, Galur, Kokap, Girimulyo. Potensi perluasan wilayah: Kabupaten Kulon Progo: Wates, Lendah, Sentolo, Pengasih, Nanggulan, Samigaluh, Kalibawang, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Pajangan, Bantul, Jetis, Imogiri, Dlingo, Kabupaten Gunungkidul: Panggang, Tepus, Saptosari, Girisubo, Tanjungsari, Purwosari.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-11T19:00:00+07:00",
+          "effective": "2026-12-11T19:05:00+07:00",
+          "expires": "2026-12-11T21:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -145343,18 +145358,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "c91db07af4bd9381031e": [
-      {
-        "digest": "5b63b94a44631d087c312fb12f3da5486ff1208aa98308f2216081e9346eb99a",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Malam (11 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 11 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 11 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.00 WIB."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-11T12:09:46.081304+00:00",
@@ -145365,8 +145368,6 @@
   "runner_id": "48779630297",
   "active_province_count": 24,
   "status_updates": {
-    "214718a83e1811f72ad7": "berakhir",
-    "c646d89d5868e7560038": "berakhir",
     "44bdc1f32f52cdbcdac6": "berakhir",
     "4ccc6661ef0d33b9e709": "berakhir",
     "12a8c813311019b833cd": "berakhir",
@@ -145397,13 +145398,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 938,
-    "updated": 1351
+    "updated": 1352
   },
-  "last_publication_at": "2026-12-11T12:07:44.616968+00:00",
-  "last_publication_post_id": 18999,
-  "last_publish_cycle_at": "2026-12-11T12:07:44.464865+00:00",
+  "last_publication_at": "2026-12-11T12:10:54.190892+00:00",
+  "last_publication_post_id": 18981,
+  "last_publish_cycle_at": "2026-12-11T12:10:54.482224+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
