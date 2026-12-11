@@ -139065,18 +139065,21 @@
   "runner_id": "48652264584",
   "active_province_count": 5,
   "status_updates": {},
-  "publish_failures": 0,
+  "publish_failures": 1,
   "publication_totals": {
     "created": 871,
     "updated": 1301
   },
   "last_publication_at": "2026-12-11T00:52:35.401275+00:00",
   "last_publication_post_id": 18751,
-  "last_publish_cycle_at": "2026-12-11T01:11:47.526704+00:00",
+  "last_publish_cycle_at": "2026-12-11T01:21:49.909035+00:00",
   "last_publish_cycle": {
     "processed": 0,
-    "pending": 0,
-    "failures": []
+    "pending": 1,
+    "failures": [
+      "e2b58c31a2c2da46"
+    ]
   },
-  "jakarta_15701_restored": 15701
+  "jakarta_15701_restored": 15701,
+  "publish_retry_at": "2026-12-11T01:22:49.776603+00:00"
 }
