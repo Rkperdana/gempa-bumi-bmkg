@@ -50352,7 +50352,42 @@
       "marker_key": "fa64220cfba85e13987b"
     }
   },
-  "pending": {},
+  "pending": {
+    "025418679cd27059": {
+      "key": "025418679cd27059",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-11T09:34:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Wondama: Teluk Duairi, Roon, Roswar. Potensi perluasan wilayah: Kabupaten Fakfak: Fak-Fak Barat, Teluk Patipi, Wartutin, Furwagi, Kabupaten Teluk Bintuni: Wamesa, Kuri, Kabupaten Teluk Wondama: Wasior, Windesi, Wondiboy, Wamesa, Rumberpon, Naikere, Rasiei, Kuri Wamesa, Nikiwar, Soug Jaya.",
+      "region": "Papua Barat",
+      "issued": "2026-12-11T09:34:00+09:00",
+      "effective": "2026-12-11T09:47:00+09:00",
+      "expires": "2026-12-11T12:05:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "da13d7a31205bd02": {
+      "key": "da13d7a31205bd02",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-11T08:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wundulako, Pomalaa, Watubangga, Tanggetada, Toari, Polinggona, Kabupaten Bombana: Poleang, Poleang Barat, Kep. Masaloka Raya, Tontonunu, Kabupaten Wakatobi: Wangi-Wangi, Kaledupa, Tomia, Binongko, Wangi Wangi Selatan, Kaledupa Selatan, Tomia Timur, Togo Binongko, Kabupaten Muna Barat: Maginti, Tiworo Tengah, Tiworo Kepulauan. Potensi perluasan wilayah: Kabupaten Kolaka: Kolaka, Wolo, Baula, Latambaga, Samaturu, Kabupaten Konawe: Soropia, Kabupaten Muna: Napabalano, Maligano, Lasalepa, Batalaiwaru, Katobu, Duruka, Batukara, Kabupaten Konawe Selatan: Tinanggea, Lainea, Palangga Selatan, Laeya, Kabupaten Bombana: Rumbia, Kabaena, Mata Oleo, Rarowatu Utara, Poleang Utara, Poleang Selatan, Kabaena Selatan, Kabaena Barat, Kabaena Utara, Rumbia Tengah, Poleang Tengah, Lantari Jaya, Mata Usu, Kabupaten Buton Utara: Bonegunu, Kulisusu Barat, Kulisusu Utara, Wakorumba Utara, Kabupaten Muna Barat: Sawerigadi, Tiworo Selatan, Kusambi, Napano Kusambi, Kabupaten Buton Tengah: Lakudo, Gu, Sangia Wambulu, Kabupaten Buton Selatan: Batu Atas.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-11T08:20:00+08:00",
+      "effective": "2026-12-11T08:50:00+08:00",
+      "expires": "2026-12-11T10:50:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -59515,10 +59550,15 @@
       "region": "Riau",
       "expires": "2026-12-11T06:30:00+07:00",
       "reason": "expired"
+    },
+    "0e1fc29e2cd89260": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-11T08:45:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T00:41:44.140292+00:00",
+  "last_checked_at": "2026-12-11T00:51:44.212997+00:00",
   "last_served": {
     "Bali": "2026-12-10T10:25:26.081912+00:00",
     "Sumatera Utara": "2026-12-10T18:30:28.286335+00:00",
@@ -138966,14 +139006,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T00:41:39.403384+00:00",
-  "website_active_count": 3,
+  "website_checked_at": "2026-12-11T00:51:37.616849+00:00",
+  "website_active_count": 4,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T00:41:44.140292+00:00",
-  "last_collection_at": "2026-12-11T00:41:44.140292+00:00",
+  "last_collection_attempt_at": "2026-12-11T00:51:44.212997+00:00",
+  "last_collection_at": "2026-12-11T00:51:44.212997+00:00",
   "runner_id": "48652264584",
-  "active_province_count": 5,
-  "status_updates": {},
+  "active_province_count": 4,
+  "status_updates": {
+    "bd56bb35e3617da0c00f": "berakhir",
+    "9e13a29a2c060f021ed5": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 871,
