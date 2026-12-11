@@ -50980,6 +50980,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "b344bdffce103bf4": {
+      "key": "b344bdffce103bf4",
+      "identifier": "2.49.0.1.360.0.2026.12.11.08.11.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261211002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Aceh",
+      "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 13:50 WIB di sebagian wilayah Aceh, khususnya di BAITURRAHMAN, BANDA RAYA, BIREM BAYEUN, BLANG BINTANG, DARUL IMARAH, INDRA JAYA, INDRAPURI, INGIN JAYA, JAYA BARU, LANGSA BARAT, LANGSA BARO, LANGSA KOTA, LANGSA LAMA, LANGSA TIMUR, LHOKNGA, LUENG BATA, MONTASIK, RANTAU SELAMAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 16:00 WIB.",
+      "region": "Aceh",
+      "issued": "2026-12-11T13:40:00+07:00",
+      "effective": "2026-12-11T13:50:00+07:00",
+      "expires": "2026-12-11T16:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-11T15:00:00+07:00"
+    },
+    "a00f3c695c882839": {
+      "key": "a00f3c695c882839",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-11T17:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Kabupaten Sarmi: Sarmi, Tor Atas, Apawer Hulu, Sarmi Selatan, Sarmi Timur, Pantai Timur Bagian Barat, Kabupaten Keerom: Web, Kabupaten Mamberamo Raya: Mamberamo Tengah, Mamberamo Hilir. Potensi perluasan wilayah: Kabupaten Jayapura: Unurum Guay, Yapsi, Airu, Kabupaten Sarmi: Pantai Barat, Pantai Timur, Bonggo, Bonggo Timur, Kabupaten Keerom: Senggi, Kabupaten Mamberamo Raya: Benuki.",
+      "region": "Papua",
+      "issued": "2026-12-11T17:30:00+09:00",
+      "effective": "2026-12-11T17:35:00+09:00",
+      "expires": "2026-12-11T21:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -61069,9 +61103,16 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-11T15:30:00+07:00",
       "reason": "expired"
+    },
+    "0428948af0a31323": {
+      "region": "Maluku",
+      "expires": "2026-12-11T17:40:00+09:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11"
+  ],
   "last_checked_at": "2026-12-11T08:35:15.746843+00:00",
   "last_served": {
     "Bali": "2026-12-11T08:37:49.027660+00:00",
@@ -141764,11 +141805,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T08:34:41.301490+00:00",
+  "website_checked_at": "2026-12-11T08:44:42.798872+00:00",
   "website_active_count": 31,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T08:35:15.746843+00:00",
-  "last_collection_at": "2026-12-11T08:35:15.746843+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11"
+  ],
+  "last_collection_attempt_at": "2026-12-11T08:45:17.249896+00:00",
+  "last_collection_at": "2026-12-11T08:45:17.249896+00:00",
   "runner_id": "48734559341",
   "active_province_count": 32,
   "status_updates": {
@@ -141779,7 +141822,8 @@
     "f702cdb64f95e0db2acd": "berakhir",
     "3585c1decf77e66eb2d0": "berakhir",
     "44a3d90a0c94cdf8bec4": "berakhir",
-    "7281b8dc57011ace1696": "berakhir"
+    "7281b8dc57011ace1696": "berakhir",
+    "a418a077be6b69004c0b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
