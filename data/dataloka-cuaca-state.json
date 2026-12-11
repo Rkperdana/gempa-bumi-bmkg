@@ -53390,28 +53390,25 @@
       "published_at": "2026-12-11T22:03:07",
       "modified_at": "2026-12-11T22:03:07",
       "marker_key": "f4fe93d8c73e2411b20d"
-    }
-  },
-  "pending": {
+    },
     "f4d246d4f179dcda": {
-      "key": "f4d246d4f179dcda",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-12T04:57:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanah Grogot, Kuaro, Kabupaten Kutai Kartanegara: Anggana, Muara Jawa, Kabupaten Berau: Kelay, Talisayan, Sambaliung, Segah, Pulau Derawan, Tabalar, Biatan, Kabupaten Kutai Barat: Linggang Bigung, Nyuatan, Kabupaten Penajam Paser Utara: Babulu, Kabupaten Mahakam Ulu: Long Hubung, Laham, Long Apari. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanjung Harapan, Paser Belengkong, Long Ikis, Muara Komam, Long Kali, Batu Engau, Kabupaten Kutai Kartanegara: Muara Badak, Sanga Sanga, Kabupaten Penajam Paser Utara: Waru, Kabupaten Mahakam Ulu: Long Pahangai, Kota Samarinda: Samarinda Utara.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-12T04:57:00+08:00",
-      "effective": "2026-12-12T05:00:00+08:00",
+      "fingerprint": "1a4607b906059b184c6673f975078af32f955524f8526bfc5c12cbd1b9ba6593",
+      "editorial_version": 5,
+      "province_period_key": "8754ab3c15652f1ad9e4",
       "expires": "2026-12-12T07:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-12T06:00:00+08:00"
+      "post_id": 19375,
+      "media_id": 11587,
+      "last_wp_digest": "af04cc54a5ff6481374176e5f5982a0bb1e94e8fed08e76081a11829324f4162",
+      "yoast_meta_digest": "234856568de75666da27a578667f5b5c7a5b88b6ba4e6c4179ab36d9965d6049",
+      "status": "publish",
+      "last_payload_digest": "72a8bbb041900f61394302588918977b4a555b7e89e6ee83f6c48d32ea0c0a79",
+      "link": "https://dataloka.id/berita/19375/peringatan-dini-cuaca-kalimantan-timur-12-desember-2026-pagi/",
+      "published_at": "2026-12-11T22:03:56",
+      "modified_at": "2026-12-11T22:03:56",
+      "marker_key": "8754ab3c15652f1ad9e4"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -63872,7 +63869,7 @@
     "Sumatera Selatan": "2026-12-11T20:21:37.831532+00:00",
     "Gorontalo": "2026-12-11T16:50:21.398563+00:00",
     "Sulawesi Tenggara": "2026-12-11T10:19:31.927356+00:00",
-    "Kalimantan Timur": "2026-12-11T21:01:40.900544+00:00",
+    "Kalimantan Timur": "2026-12-11T22:04:02.090357+00:00",
     "Sulawesi Barat": "2026-12-11T11:42:07.484761+00:00",
     "Lampung": "2026-12-11T21:32:30.843301+00:00",
     "Sulawesi Selatan": "2026-12-11T15:10:24.161472+00:00",
@@ -147869,6 +147866,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "8754ab3c15652f1ad9e4": {
+      "post_id": 19375,
+      "media_id": 11587,
+      "last_wp_digest": "af04cc54a5ff6481374176e5f5982a0bb1e94e8fed08e76081a11829324f4162",
+      "yoast_meta_digest": "234856568de75666da27a578667f5b5c7a5b88b6ba4e6c4179ab36d9965d6049",
+      "status": "publish",
+      "last_payload_digest": "72a8bbb041900f61394302588918977b4a555b7e89e6ee83f6c48d32ea0c0a79",
+      "link": "https://dataloka.id/berita/19375/peringatan-dini-cuaca-kalimantan-timur-12-desember-2026-pagi/",
+      "published_at": "2026-12-11T22:03:56",
+      "modified_at": "2026-12-11T22:03:56",
+      "marker_key": "8754ab3c15652f1ad9e4",
+      "region": "Kalimantan Timur",
+      "day": "2026-12-12",
+      "period": "Pagi",
+      "latest_key": "f4d246d4f179dcda",
+      "entries": [
+        {
+          "key": "f4d246d4f179dcda",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-12T04:57:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Tanah Grogot, Kuaro, Kabupaten Kutai Kartanegara: Anggana, Muara Jawa, Kabupaten Berau: Kelay, Talisayan, Sambaliung, Segah, Pulau Derawan, Tabalar, Biatan, Kabupaten Kutai Barat: Linggang Bigung, Nyuatan, Kabupaten Penajam Paser Utara: Babulu, Kabupaten Mahakam Ulu: Long Hubung, Laham, Long Apari. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Tanjung Harapan, Paser Belengkong, Long Ikis, Muara Komam, Long Kali, Batu Engau, Kabupaten Kutai Kartanegara: Muara Badak, Sanga Sanga, Kabupaten Penajam Paser Utara: Waru, Kabupaten Mahakam Ulu: Long Pahangai, Kota Samarinda: Samarinda Utara.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-12T04:57:00+08:00",
+          "effective": "2026-12-12T05:00:00+08:00",
+          "expires": "2026-12-12T07:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-12T06:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -147895,18 +147929,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "8754ab3c15652f1ad9e4": [
-      {
-        "digest": "af04cc54a5ff6481374176e5f5982a0bb1e94e8fed08e76081a11829324f4162",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Pagi (12 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 12 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 12 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 07.00 WITA."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-11T22:01:56.542039+00:00",
@@ -147919,14 +147941,14 @@
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 939,
+    "created": 940,
     "updated": 1417
   },
-  "last_publication_at": "2026-12-11T22:03:12.363367+00:00",
-  "last_publication_post_id": 19372,
-  "last_publish_cycle_at": "2026-12-11T21:52:10.714730+00:00",
+  "last_publication_at": "2026-12-11T22:04:02.090333+00:00",
+  "last_publication_post_id": 19375,
+  "last_publish_cycle_at": "2026-12-11T22:04:02.297242+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
