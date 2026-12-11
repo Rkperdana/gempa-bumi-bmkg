@@ -52352,7 +52352,25 @@
       "marker_key": "875bb170e18df19c3927"
     }
   },
-  "pending": {},
+  "pending": {
+    "82c73f1540cae354": {
+      "key": "82c73f1540cae354",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-11T19:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Kalianget, Saronggi, Nonggunong. Potensi perluasan wilayah: Kabupaten Kediri: Papar, Purwoasri, Plemahan, Kunjang, Kayen Kidul, Badas, Kabupaten Jombang: Perak, Gudo, Ngoro, Ploso, Plandaan, Kabuh, Kudu, Bandarkedungmulyo, Ngusikan, Kabupaten Nganjuk: Ngronggot, Kertosono, Ngluyu, Lengkong, Jatikalen, Kabupaten Bojonegoro: Sugihwaras, Kedungadem, Kepohbaru, Baureno, Kanor, Sumberejo, Balen, Kapas, Temayang, Sukosewu, Kabupaten Tuban: Soko, Rengel, Semanding, Tuban, Plumpang, Palang, Widang, Grabagan, Kabupaten Lamongan: Sukorame, Bluluk, Modo, Ngimbang, Kedungpring, Brondong, Sambeng, Kabupaten Gresik: Menganti, Kebomas, Gresik, Kabupaten Bangkalan: Socah, Kamal, Kwanyar, Labang, Modung, Kabupaten Sampang: Sreseh, Pangarengan, Kabupaten Sumenep: Kota Sumenep, Manding, Talango, Bluto, Lenteng, Gili Ginting, Guluk-Guluk, Ganding, Pragaan, Rubaru, Batang Batang, Dungkek, Gapura, Gayam, Ra\"As, Batuan, Kota Surabaya: Rungkut, Wonokromo, Tegalsari, Sawahan, Genteng, Gubeng, Sukolilo, Tambaksari, Simokerto, Pabean Cantikan, Bubutan, Tandes, Krembangan, Semampir, Kenjeran, Benowo, Dukuhpakis, Mulyorejo, Sukomanunggal, Asem Rowo, Bulak, Pakal, Sambikerep.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-11T19:00:00+07:00",
+      "effective": "2026-12-11T19:10:00+07:00",
+      "expires": "2026-12-11T22:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -62565,13 +62583,15 @@
       "region": "Papua",
       "expires": "2026-12-11T21:22:00+09:00",
       "reason": "expired"
+    },
+    "d442f581f8287828": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-11T19:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
-  ],
-  "last_checked_at": "2026-12-11T12:20:12.834870+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-11T12:40:16.786407+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T11:19:28.296479+00:00",
@@ -145479,16 +145499,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T12:29:44.860809+00:00",
-  "website_active_count": 24,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
-  ],
-  "last_collection_attempt_at": "2026-12-11T12:30:13.189997+00:00",
-  "last_collection_at": "2026-12-11T12:30:13.189997+00:00",
+  "website_checked_at": "2026-12-11T12:39:51.093733+00:00",
+  "website_active_count": 23,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-11T12:40:16.786407+00:00",
+  "last_collection_at": "2026-12-11T12:40:16.786407+00:00",
   "runner_id": "48779630297",
-  "active_province_count": 22,
+  "active_province_count": 23,
   "status_updates": {
     "540f726d320812ff8326": "berakhir",
     "8864dbe866c9585da185": "berakhir",
