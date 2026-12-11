@@ -51632,7 +51632,25 @@
       "marker_key": "eac170938f0897489fca"
     }
   },
-  "pending": {},
+  "pending": {
+    "232a962a7ea9f59a": {
+      "key": "232a962a7ea9f59a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-11T17:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Kluet Tengah, Kabupaten Aceh Tenggara: Babul Rahmah, Tanoh Alas, Kabupaten Aceh Timur: Birem Bayeun, Serbajadi, Kabupaten Aceh Barat: Sungai Mas, Kabupaten Aceh Singkil: Suro Makmur, Kabupaten Gayo Lues: Blangkejeren, Pining, Puteri Betung, Dabun Gelang, Teripe Jaya, Pantan Cuaca, Kabupaten Aceh Jaya: Krueng Sabee, Jaya, Panga, Pasie Raya, Kabupaten Aceh Tamiang: Manyak Payed, Kota Subulussalam: Simpang Kiri, Penanggalan, Sultan Daulat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Samadua, Sawang, Tapaktuan, Trumon, Pasi Raja, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Bambel, Badar, Babul Makmur, Darul Hasanah, Lawe Bulan, Bukit Tusam, Semadam, Ketambe, Deleng Pokhkisen, Lawe Sumur, Kabupaten Aceh Timur: Rantau Selamat, Sungai Raya, Simpang Jernih, Peunaron, Kabupaten Aceh Tengah: Linge, Pegasing, Atu Lintang, Jagong Jeget, Kabupaten Aceh Barat: Johan Pahwalan, Kaway Xvi, Woyla, Samatiga, Bubon, Arongan Lambalek, Pante Ceureumen, Meureubo, Woyla Barat, Woyla Timur, Panton Reu, Kabupaten Aceh Besar: Lhoong, Kota Jantho, Kota Cot Glie, Kabupaten Pidie: Tangse, Mane, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Singkohor, Kuala Baru, Kabupaten Gayo Lues: Kutapanjang, Rikit Gaib, Terangun, Blangpegayon, Blangjerango, Kabupaten Aceh Jaya: Teunom, Setia Bhakti, Sampoiniet, Indra Jaya, Darul Hikmah, Kabupaten Nagan Raya: Kuala, Seunagan, Seunagan Timur, Beutong, Darul Makmur, Suka Makmue, Kuala Pesisir, Tadu Raya, Tripa Makmur, Kabupaten Aceh Tamiang: Bendahara, Karang Baru, Kejuruan Muda, Tamiang Hulu, Rantau, Banda Mulia, Bandar Pusaka, Tenggulun, Sekerak, Kota Langsa: Langsa Timur, Langsa Barat, Langsa Kota, Langsa Lama, Langsa Baro, Kota Subulussalam: Rundeng, Longkib.",
+      "region": "Aceh",
+      "issued": "2026-12-11T17:20:00+07:00",
+      "effective": "2026-12-11T17:30:00+07:00",
+      "expires": "2026-12-11T20:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -61795,10 +61813,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-11T19:00:00+09:00",
       "reason": "expired"
+    },
+    "44d2d1935140171a": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-11T17:35:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-11T10:25:47.529269+00:00",
+  "last_checked_at": "2026-12-11T10:35:48.525439+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T09:38:20.437523+00:00",
@@ -143578,19 +143601,20 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-11T10:25:17.812728+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-11T10:35:19.698581+00:00",
+  "website_active_count": 25,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-11T10:25:47.529269+00:00",
-  "last_collection_at": "2026-12-11T10:25:47.529269+00:00",
+  "last_collection_attempt_at": "2026-12-11T10:35:48.525439+00:00",
+  "last_collection_at": "2026-12-11T10:35:48.525439+00:00",
   "runner_id": "48734559341",
-  "active_province_count": 27,
+  "active_province_count": 26,
   "status_updates": {
     "2c8d3559fef683b30e22": "berakhir",
     "d04d078b73574e91398e": "berakhir",
     "359ba5914b73b06fd2b9": "berakhir",
     "83368de29fcabadf4a0b": "berakhir",
-    "eac170938f0897489fca": "berakhir"
+    "eac170938f0897489fca": "berakhir",
+    "5fee74dc18d012fc3cc5": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
