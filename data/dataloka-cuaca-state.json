@@ -55198,27 +55198,25 @@
       "published_at": "2026-12-12T05:10:42",
       "modified_at": "2026-12-12T06:35:44",
       "marker_key": "296ecd11eb03075cb11b"
-    }
-  },
-  "pending": {
+    },
     "03e45e7f0e80e93e": {
-      "key": "03e45e7f0e80e93e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-12T14:28:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Poso Pesisir Utara, Kabupaten Donggala: Rio Pakava, Sindue, Pinembani, Kabupaten Parigi Moutong: Ongka Malino, Kabupaten Morowali Utara: Mori Utara. Potensi perluasan wilayah: Kabupaten Banggai: Lamala, Masama, Luwuk Timur, Kabupaten Poso: Poso Pesisir, Pamona Timur, Lore Utara, Pamona Utara, Kabupaten Donggala: Dampelas, Labuan, Sirenja, Sojol, Banawa Selatan, Sindue Tombusabora, Sindue Tobata, Kabupaten Tolitoli: Basidondo, Ogodeide, Kabupaten Parigi Moutong: Ampibabo, Sausu, Bolano Lambunu, Kasimbar, Mepanga, Toribulu, Balinggi, Bolano, Kabupaten Sigi: Palolo, Kulawi, Pipikoro, Dolo Selatan, Dolo Barat, Marawola Barat, Kabupaten Morowali Utara: Soyo Jaya, Bungku Utara.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-12T14:28:00+08:00",
-      "effective": "2026-12-12T14:40:00+08:00",
+      "fingerprint": "5cf1902dd69c13826cef1a58e12c5b511c275c40b01db36170990bfba5df9325",
+      "editorial_version": 5,
+      "province_period_key": "6f444b893eedef228cd6",
       "expires": "2026-12-12T17:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19632,
+      "media_id": 11584,
+      "last_wp_digest": "bab5dc428e1fa9abfd7bd4f6ce0a150a7353b5f1dbdd7cd3857548810b58cc09",
+      "yoast_meta_digest": "5c0021df1b04312dff7666b2c0b7ebdee66b47796f9a564c3308276c7c14376e",
+      "status": "publish",
+      "last_payload_digest": "78193d915fa51d81458650c44e24e1bd1d07f5efa776a186ca9f6c058451027c",
+      "link": "https://dataloka.id/berita/19632/peringatan-dini-cuaca-sulawesi-tengah-12-desember-2026-siang/",
+      "published_at": "2026-12-12T06:44:46",
+      "modified_at": "2026-12-12T06:44:46",
+      "marker_key": "6f444b893eedef228cd6"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -65733,7 +65731,7 @@
     "Papua": "2026-12-11T18:51:49.234460+00:00",
     "Papua Barat": "2026-12-11T11:42:58.591312+00:00",
     "Riau": "2026-12-12T05:30:48.010941+00:00",
-    "Sulawesi Tengah": "2026-12-11T16:30:13.797565+00:00",
+    "Sulawesi Tengah": "2026-12-12T06:44:54.047294+00:00",
     "Kalimantan Barat": "2026-12-11T08:40:28.250387+00:00",
     "Nusa Tenggara Barat": "2026-12-12T05:15:34.584209+00:00",
     "Kalimantan Tengah": "2026-12-12T05:34:29.190608+00:00",
@@ -152578,6 +152576,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "6f444b893eedef228cd6": {
+      "post_id": 19632,
+      "media_id": 11584,
+      "last_wp_digest": "bab5dc428e1fa9abfd7bd4f6ce0a150a7353b5f1dbdd7cd3857548810b58cc09",
+      "yoast_meta_digest": "5c0021df1b04312dff7666b2c0b7ebdee66b47796f9a564c3308276c7c14376e",
+      "status": "publish",
+      "last_payload_digest": "78193d915fa51d81458650c44e24e1bd1d07f5efa776a186ca9f6c058451027c",
+      "link": "https://dataloka.id/berita/19632/peringatan-dini-cuaca-sulawesi-tengah-12-desember-2026-siang/",
+      "published_at": "2026-12-12T06:44:46",
+      "modified_at": "2026-12-12T06:44:46",
+      "marker_key": "6f444b893eedef228cd6",
+      "region": "Sulawesi Tengah",
+      "day": "2026-12-12",
+      "period": "Siang",
+      "latest_key": "03e45e7f0e80e93e",
+      "entries": [
+        {
+          "key": "03e45e7f0e80e93e",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-12T14:28:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Poso Pesisir Utara, Kabupaten Donggala: Rio Pakava, Sindue, Pinembani, Kabupaten Parigi Moutong: Ongka Malino, Kabupaten Morowali Utara: Mori Utara. Potensi perluasan wilayah: Kabupaten Banggai: Lamala, Masama, Luwuk Timur, Kabupaten Poso: Poso Pesisir, Pamona Timur, Lore Utara, Pamona Utara, Kabupaten Donggala: Dampelas, Labuan, Sirenja, Sojol, Banawa Selatan, Sindue Tombusabora, Sindue Tobata, Kabupaten Tolitoli: Basidondo, Ogodeide, Kabupaten Parigi Moutong: Ampibabo, Sausu, Bolano Lambunu, Kasimbar, Mepanga, Toribulu, Balinggi, Bolano, Kabupaten Sigi: Palolo, Kulawi, Pipikoro, Dolo Selatan, Dolo Barat, Marawola Barat, Kabupaten Morowali Utara: Soyo Jaya, Bungku Utara.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-12T14:28:00+08:00",
+          "effective": "2026-12-12T14:40:00+08:00",
+          "expires": "2026-12-12T17:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -152604,18 +152638,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "6f444b893eedef228cd6": [
-      {
-        "digest": "bab5dc428e1fa9abfd7bd4f6ce0a150a7353b5f1dbdd7cd3857548810b58cc09",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (12 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 12 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 12 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.00 WITA."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-12T06:43:05.687278+00:00",
@@ -152625,20 +152647,17 @@
   "last_collection_at": "2026-12-12T06:43:39.174176+00:00",
   "runner_id": "48920767871",
   "active_province_count": 29,
-  "status_updates": {
-    "4f15f93782ae866b392a": "berakhir",
-    "14657dcea8f300dd13f1": "berakhir"
-  },
+  "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
-    "created": 986,
+    "created": 987,
     "updated": 1478
   },
-  "last_publication_at": "2026-12-12T06:35:54.554952+00:00",
-  "last_publication_post_id": 19543,
-  "last_publish_cycle_at": "2026-12-12T06:35:54.358067+00:00",
+  "last_publication_at": "2026-12-12T06:44:54.047267+00:00",
+  "last_publication_post_id": 19632,
+  "last_publish_cycle_at": "2026-12-12T06:44:54.345075+00:00",
   "last_publish_cycle": {
-    "processed": 6,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
