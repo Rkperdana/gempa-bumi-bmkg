@@ -55470,25 +55470,25 @@
       "published_at": "2026-12-12T07:24:35",
       "modified_at": "2026-12-12T07:24:35",
       "marker_key": "cc1232bb3100c86e986c"
+    },
+    "d57bdc0bce814fe3": {
+      "fingerprint": "9b397f3682834c9bc11cb4e5fe927111cb9c55d14c3edc7efc05c27777ceb0a6",
+      "editorial_version": 5,
+      "province_period_key": "6f8cd4740157849ea55c",
+      "expires": "2026-12-12T14:45:00+07:00",
+      "post_id": 19587,
+      "media_id": 11609,
+      "last_wp_digest": "1fd8504fdcaf981cad04f2917a61517e36413d2a01b24bc8c3667b2f363abd08",
+      "yoast_meta_digest": "95fdb7543e84a8dfceab9adf0acf23dc99993156047e7a98f57e370ad73c2294",
+      "status": "publish",
+      "last_payload_digest": "93c3f43dd94e4e7ffff88d5a75eafb6aaa87fb4299a8de3e737a55ce6d28eef4",
+      "link": "https://dataloka.id/berita/19587/peringatan-dini-cuaca-banten-12-desember-2026-siang/",
+      "published_at": "2026-12-12T05:54:24",
+      "modified_at": "2026-12-12T07:24:56",
+      "marker_key": "6f8cd4740157849ea55c"
     }
   },
   "pending": {
-    "d57bdc0bce814fe3": {
-      "key": "d57bdc0bce814fe3",
-      "identifier": "2.49.0.1.360.0.2026.12.12.07.36.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261212002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Banten",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 12:45 WIB di sebagian wilayah Banten, khususnya di BANJARSARI, CARITA, CIBEBER, CIGEMLONG, CIJAKU, CIRINTEN, GUNUNGKENCANA, LEBAKGEDONG, MANDALAWANGI, PADARINCANG, PANGGARANGAN, SOBANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 14:45 WIB.",
-      "region": "Banten",
-      "issued": "2026-12-12T12:35:00+07:00",
-      "effective": "2026-12-12T12:45:00+07:00",
-      "expires": "2026-12-12T14:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "3708e15df518d2b0": {
       "key": "3708e15df518d2b0",
       "identifier": "2.49.0.1.360.0.2026.12.12.07.19.002",
@@ -66059,7 +66059,7 @@
     "Lampung": "2026-12-12T07:16:04.026755+00:00",
     "Sulawesi Selatan": "2026-12-12T07:05:15.456815+00:00",
     "Jakarta": "2026-12-12T05:27:16.270191+00:00",
-    "Banten": "2026-12-12T05:54:30.202784+00:00",
+    "Banten": "2026-12-12T07:25:01.009277+00:00",
     "Jawa Barat": "2026-12-12T06:14:38.545789+00:00",
     "Maluku Utara": "2026-12-12T07:14:40.833830+00:00",
     "Maluku": "2026-12-12T06:04:40.825020+00:00",
@@ -152691,18 +152691,18 @@
     "6f8cd4740157849ea55c": {
       "post_id": 19587,
       "media_id": 11609,
-      "last_wp_digest": "c4274340ff26a634ab97bd5f33ca7dda8f97929d3460ae459906e48ee57e4068",
-      "yoast_meta_digest": "b3dbcc30ba1e3ffe4f664f661c318019970c3ac94ba814c8897bbbe668191176",
+      "last_wp_digest": "1fd8504fdcaf981cad04f2917a61517e36413d2a01b24bc8c3667b2f363abd08",
+      "yoast_meta_digest": "95fdb7543e84a8dfceab9adf0acf23dc99993156047e7a98f57e370ad73c2294",
       "status": "publish",
-      "last_payload_digest": "c1c8ad30834564eeb4b8eda86ff1977d13466ef2ec7203dc153b9e8df5c9a5ff",
+      "last_payload_digest": "93c3f43dd94e4e7ffff88d5a75eafb6aaa87fb4299a8de3e737a55ce6d28eef4",
       "link": "https://dataloka.id/berita/19587/peringatan-dini-cuaca-banten-12-desember-2026-siang/",
       "published_at": "2026-12-12T05:54:24",
-      "modified_at": "2026-12-12T05:54:24",
+      "modified_at": "2026-12-12T07:24:56",
       "marker_key": "6f8cd4740157849ea55c",
       "region": "Banten",
       "day": "2026-12-12",
       "period": "Siang",
-      "latest_key": "af9b8bca04bec8ca",
+      "latest_key": "d57bdc0bce814fe3",
       "entries": [
         {
           "key": "af9b8bca04bec8ca",
@@ -152720,6 +152720,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "d57bdc0bce814fe3",
+          "identifier": "2.49.0.1.360.0.2026.12.12.07.36.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBT20261212002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Banten",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 12:45 WIB di sebagian wilayah Banten, khususnya di BANJARSARI, CARITA, CIBEBER, CIGEMLONG, CIJAKU, CIRINTEN, GUNUNGKENCANA, LEBAKGEDONG, MANDALAWANGI, PADARINCANG, PANGGARANGAN, SOBANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 14:45 WIB.",
+          "region": "Banten",
+          "issued": "2026-12-12T12:35:00+07:00",
+          "effective": "2026-12-12T12:45:00+07:00",
+          "expires": "2026-12-12T14:45:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -153440,14 +153456,14 @@
         "media_id": 11584
       }
     ],
-    "6f8cd4740157849ea55c": [
+    "14fd5ae88e2ef14cb1f0": [
       {
-        "digest": "1fd8504fdcaf981cad04f2917a61517e36413d2a01b24bc8c3667b2f363abd08",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Banten, Siang (12 Desember 2026)",
+        "digest": "58ab6e7d4ba0644f58c396a223ac9c33d4bbb16bc47f0194b439172952117e0b",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Bangka Belitung, Siang (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 12 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 12 Desember 2026 siang. Sebanyak 12 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.45 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Bangka Belitung 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Bangka Belitung 12 Desember 2026 siang. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.00 WIB."
         },
         "media_id": 11609
       }
@@ -153471,10 +153487,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 998,
-    "updated": 1483
+    "updated": 1484
   },
-  "last_publication_at": "2026-12-12T07:24:41.945818+00:00",
-  "last_publication_post_id": 19672,
+  "last_publication_at": "2026-12-12T07:25:01.009245+00:00",
+  "last_publication_post_id": 19587,
   "last_publish_cycle_at": "2026-12-12T07:16:04.319806+00:00",
   "last_publish_cycle": {
     "processed": 4,
