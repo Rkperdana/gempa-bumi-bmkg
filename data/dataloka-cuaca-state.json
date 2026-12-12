@@ -54750,27 +54750,25 @@
       "published_at": "2026-12-12T05:29:46",
       "modified_at": "2026-12-12T05:36:28",
       "marker_key": "73bc1710dae3d6aa4a72"
-    }
-  },
-  "pending": {
+    },
     "ef0a7cb691570806": {
-      "key": "ef0a7cb691570806",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-12T13:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ngada: Golewa, Soa, Riung, Jerebuu, Riung Barat, Wolomeze, Kabupaten Manggarai: Ruteng, Satar Mese, Satar Mese Barat, Rahong Utara, Lelak, Reok Barat, Kabupaten Manggarai Timur: Poco Ranaka, Sambi Rampas, Poco Ranaka Timur, Elar Selatan. Potensi perluasan wilayah: Kabupaten Ngada: Aimere, Bajawa, Bajawa Utara, Golewa Selatan, Golewa Barat, Inerie, Kabupaten Manggarai: Wae Rii, Cibal, Reok, Langke Rembong, Cibal Barat, Kabupaten Manggarai Timur: Borong, Lamba Leda, Elar, Kota Komba, Rana Mese.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-12T13:00:00+08:00",
-      "effective": "2026-12-12T13:30:00+08:00",
+      "fingerprint": "4e0d68c68127c85997c73655813946d13e159bee60a7622d121187b2cfd228ec",
+      "editorial_version": 5,
+      "province_period_key": "dbe9e9811733cbb5665a",
       "expires": "2026-12-12T16:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19500,
+      "media_id": 11584,
+      "last_wp_digest": "8a51916d6dfcd43a1c32b619efaeb1c01aa9c69433de3d979298a2804559fbfc",
+      "yoast_meta_digest": "009ece68ff4ba56cede889f201b2f73bfa7887e4c8d922bbe7d20697eecae330",
+      "status": "publish",
+      "last_payload_digest": "0c78396e66a718cec84ab4159455ea2ce703a0ae461fae6e873ae9a4da9080d7",
+      "link": "https://dataloka.id/berita/19500/peringatan-dini-cuaca-nusa-tenggara-timur-12-desember-2026-siang/",
+      "published_at": "2026-12-12T04:06:56",
+      "modified_at": "2026-12-12T05:36:52",
+      "marker_key": "dbe9e9811733cbb5665a"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -65302,7 +65300,7 @@
     "Maluku": "2026-12-12T05:36:09.167637+00:00",
     "Jambi": "2026-12-12T05:36:33.521207+00:00",
     "Papua Tengah": "2026-11-30T18:17:54.532845+00:00",
-    "Nusa Tenggara Timur": "2026-12-12T05:31:16.814446+00:00",
+    "Nusa Tenggara Timur": "2026-12-12T05:37:01.259957+00:00",
     "Papua Selatan": "2026-12-10T21:10:46.483041+00:00",
     "Papua Pegunungan": "2026-12-11T11:41:19.532985+00:00",
     "Jabodetabek": "2026-12-12T05:25:31.868250+00:00",
@@ -150617,18 +150615,18 @@
     "dbe9e9811733cbb5665a": {
       "post_id": 19500,
       "media_id": 11584,
-      "last_wp_digest": "9630fbc643ef0f1e34821658e2fe0204f9a8eb8ca2d4e05da4554668b803309b",
+      "last_wp_digest": "8a51916d6dfcd43a1c32b619efaeb1c01aa9c69433de3d979298a2804559fbfc",
       "yoast_meta_digest": "009ece68ff4ba56cede889f201b2f73bfa7887e4c8d922bbe7d20697eecae330",
       "status": "publish",
-      "last_payload_digest": "5fe766d32c6a407f3e35aca144add3aa2e6eaad6fc010273b5034e014f930ac1",
+      "last_payload_digest": "0c78396e66a718cec84ab4159455ea2ce703a0ae461fae6e873ae9a4da9080d7",
       "link": "https://dataloka.id/berita/19500/peringatan-dini-cuaca-nusa-tenggara-timur-12-desember-2026-siang/",
       "published_at": "2026-12-12T04:06:56",
-      "modified_at": "2026-12-12T05:31:10",
+      "modified_at": "2026-12-12T05:36:52",
       "marker_key": "dbe9e9811733cbb5665a",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-12",
       "period": "Siang",
-      "latest_key": "f01993aaa8463be7",
+      "latest_key": "ef0a7cb691570806",
       "entries": [
         {
           "key": "289423b77eb757ba",
@@ -150730,6 +150728,23 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "ef0a7cb691570806",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-12T13:00:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ngada: Golewa, Soa, Riung, Jerebuu, Riung Barat, Wolomeze, Kabupaten Manggarai: Ruteng, Satar Mese, Satar Mese Barat, Rahong Utara, Lelak, Reok Barat, Kabupaten Manggarai Timur: Poco Ranaka, Sambi Rampas, Poco Ranaka Timur, Elar Selatan. Potensi perluasan wilayah: Kabupaten Ngada: Aimere, Bajawa, Bajawa Utara, Golewa Selatan, Golewa Barat, Inerie, Kabupaten Manggarai: Wae Rii, Cibal, Reok, Langke Rembong, Cibal Barat, Kabupaten Manggarai Timur: Borong, Lamba Leda, Elar, Kota Komba, Rana Mese.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-12T13:00:00+08:00",
+          "effective": "2026-12-12T13:30:00+08:00",
+          "expires": "2026-12-12T16:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         },
         {
           "key": "f01993aaa8463be7",
@@ -151534,16 +151549,16 @@
         "media_id": 11584
       }
     ],
-    "dbe9e9811733cbb5665a": [
+    "c3e2ee6df0a4cf9b13d1": [
       {
-        "digest": "8a51916d6dfcd43a1c32b619efaeb1c01aa9c69433de3d979298a2804559fbfc",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Timur, Siang (12 Desember 2026)",
+        "digest": "0d53505fc61a5f955e9b5d099cd30804fe5372d6dfd1e8e349597bf6779ac486",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Pagi (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 12 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 12 Desember 2026 siang. Sebanyak 16 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 12 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 12 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.30 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -151565,13 +151580,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 979,
-    "updated": 1458
+    "updated": 1459
   },
-  "last_publication_at": "2026-12-12T05:36:33.521175+00:00",
-  "last_publication_post_id": 19567,
-  "last_publish_cycle_at": "2026-12-12T05:31:17.104541+00:00",
+  "last_publication_at": "2026-12-12T05:37:01.259927+00:00",
+  "last_publication_post_id": 19500,
+  "last_publish_cycle_at": "2026-12-12T05:37:01.550747+00:00",
   "last_publish_cycle": {
-    "processed": 7,
+    "processed": 6,
     "pending": 0,
     "failures": []
   },
