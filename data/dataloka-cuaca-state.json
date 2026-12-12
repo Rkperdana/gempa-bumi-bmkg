@@ -53568,7 +53568,25 @@
       "marker_key": "fa71b793077c8bec0868"
     }
   },
-  "pending": {},
+  "pending": {
+    "4db4c402ae3de4ef": {
+      "key": "4db4c402ae3de4ef",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-12T07:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Murung Raya: Murung, Tanah Siang Selatan. Potensi perluasan wilayah: Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Mentaya Hulu, Parenggean, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Utara, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Telawang, Kabupaten Kapuas: Selat, Kapuas Hilir, Kapuas Timur, Kapuas Barat, Pulau Petak, Kapuas Murung, Basarang, Mantangai, Kapuas Tengah, Kapuas Hulu, Tamban Catur, Pasak Talawang, Mandau Talawang, Dadahup, Bataguh, Kabupaten Barito Utara: Teweh Timur, Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Kamipang, Katingan Hulu, Mendawai, Katingan Kuala, Bukit Raya, Kabupaten Seruyan: Seruyan Hilir, Seruyan Hulu, Seruyan Hilir Timur, Kabupaten Gunung Mas: Miri Manasa, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Hilir, Maliku, Jabiren, Sebangau Kuala, Kabupaten Murung Raya: Tanah Siang, Laung Tuhup, Permata Intan, Sumber Barito, Barito Tuhup Raya, Sungai Babuat, Seribu Riam, Uut Murung.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-12T07:50:00+07:00",
+      "effective": "2026-12-12T08:00:00+07:00",
+      "expires": "2026-12-12T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -64034,7 +64052,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T00:51:57.548072+00:00",
+  "last_checked_at": "2026-12-12T01:01:51.967919+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T23:06:20.704467+00:00",
@@ -148421,15 +148439,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T00:51:51.350071+00:00",
+  "website_checked_at": "2026-12-12T01:01:45.775021+00:00",
   "website_active_count": 4,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T00:51:57.548072+00:00",
-  "last_collection_at": "2026-12-12T00:51:57.548072+00:00",
+  "last_collection_attempt_at": "2026-12-12T01:01:51.967919+00:00",
+  "last_collection_at": "2026-12-12T01:01:51.967919+00:00",
   "runner_id": "48883369888",
   "active_province_count": 4,
   "status_updates": {
-    "8c545564cc23524a84c4": "berakhir"
+    "8c545564cc23524a84c4": "berakhir",
+    "f9a1a305f9fd71379340": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
