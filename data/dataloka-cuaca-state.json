@@ -55214,6 +55214,22 @@
       "published_at": "2026-12-12T06:44:46",
       "modified_at": "2026-12-12T06:44:46",
       "marker_key": "6f444b893eedef228cd6"
+    },
+    "03bc2754b4114e24": {
+      "fingerprint": "d373223d88ef9d26926e7fbc29037519ada5526a636837f668bba976a6ad35b3",
+      "editorial_version": 5,
+      "province_period_key": "680d924f3d3b731a6f59",
+      "expires": "2026-12-12T15:15:00+08:00",
+      "post_id": 19491,
+      "media_id": 11609,
+      "last_wp_digest": "67a60553c223833a51a46f288ac1367c8ebd46d5c18d082755c514e389d05308",
+      "yoast_meta_digest": "4da5273749224f2525b1a453db23bd82f82211c6899669bbf89fd6be787b4cbb",
+      "status": "publish",
+      "last_payload_digest": "eba88d3efc6170cdabd174d1d579efb280ad56f4a186d138c01275c88341637a",
+      "link": "https://dataloka.id/berita/19491/peringatan-dini-cuaca-gorontalo-12-desember-2026-siang/",
+      "published_at": "2026-12-12T04:03:53",
+      "modified_at": "2026-12-12T06:54:04",
+      "marker_key": "680d924f3d3b731a6f59"
     }
   },
   "pending": {
@@ -55228,22 +55244,6 @@
       "issued": "2026-12-12T13:30:00+08:00",
       "effective": "2026-12-12T14:00:00+08:00",
       "expires": "2026-12-12T16:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "03bc2754b4114e24": {
-      "key": "03bc2754b4114e24",
-      "identifier": "2.49.0.1.360.0.2026.12.12.06.75.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261212002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 13:15 WITA di sebagian wilayah Gorontalo, khususnya di PATILANGGIO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 15:15 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-12T12:57:00+08:00",
-      "effective": "2026-12-12T13:15:00+08:00",
-      "expires": "2026-12-12T15:15:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -65792,7 +65792,7 @@
     "Kalimantan Selatan": "2026-12-12T06:06:23.909757+00:00",
     "DI Yogyakarta": "2026-12-12T06:34:04.613766+00:00",
     "Sumatera Selatan": "2026-12-12T06:05:28.707437+00:00",
-    "Gorontalo": "2026-12-12T05:30:21.555903+00:00",
+    "Gorontalo": "2026-12-12T06:54:08.949514+00:00",
     "Sulawesi Tenggara": "2026-12-12T06:07:34.886591+00:00",
     "Kalimantan Timur": "2026-12-11T22:04:02.090357+00:00",
     "Sulawesi Barat": "2026-12-12T04:54:11.200148+00:00",
@@ -150898,18 +150898,18 @@
     "680d924f3d3b731a6f59": {
       "post_id": 19491,
       "media_id": 11609,
-      "last_wp_digest": "6b5a37eeac3cc802a929957c7cca22a806f5925df26d4a087cbff2fe7fa133cc",
+      "last_wp_digest": "67a60553c223833a51a46f288ac1367c8ebd46d5c18d082755c514e389d05308",
       "yoast_meta_digest": "4da5273749224f2525b1a453db23bd82f82211c6899669bbf89fd6be787b4cbb",
       "status": "publish",
-      "last_payload_digest": "2468b8421eafb0abf29859b0749af4a9179e2d9022c7d9eb8eeb0067118bdf98",
+      "last_payload_digest": "eba88d3efc6170cdabd174d1d579efb280ad56f4a186d138c01275c88341637a",
       "link": "https://dataloka.id/berita/19491/peringatan-dini-cuaca-gorontalo-12-desember-2026-siang/",
       "published_at": "2026-12-12T04:03:53",
-      "modified_at": "2026-12-12T05:30:17",
+      "modified_at": "2026-12-12T06:54:04",
       "marker_key": "680d924f3d3b731a6f59",
       "region": "Gorontalo",
       "day": "2026-12-12",
       "period": "Siang",
-      "latest_key": "134593b84cea1c3b",
+      "latest_key": "03bc2754b4114e24",
       "entries": [
         {
           "key": "caf27c27c28797db",
@@ -150928,6 +150928,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-12T12:00:00+08:00"
+        },
+        {
+          "key": "03bc2754b4114e24",
+          "identifier": "2.49.0.1.360.0.2026.12.12.06.75.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261212002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Gorontalo",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 13:15 WITA di sebagian wilayah Gorontalo, khususnya di PATILANGGIO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 15:15 WITA.",
+          "region": "Gorontalo",
+          "issued": "2026-12-12T12:57:00+08:00",
+          "effective": "2026-12-12T13:15:00+08:00",
+          "expires": "2026-12-12T15:15:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "134593b84cea1c3b",
@@ -152691,14 +152707,14 @@
         "media_id": 11584
       }
     ],
-    "680d924f3d3b731a6f59": [
+    "e1070c2e2a81d52632dc": [
       {
-        "digest": "67a60553c223833a51a46f288ac1367c8ebd46d5c18d082755c514e389d05308",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Gorontalo, Siang (12 Desember 2026)",
+        "digest": "568b2c24760247e0c39cb9811fa34405b521e8f8cd290f55e8aed6b0879f7043",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tenggara, Siang (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 12 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 12 Desember 2026 siang. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.15 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 12 Desember 2026 siang. Sebanyak 49 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WITA."
         },
         "media_id": 11609
       }
@@ -152717,10 +152733,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 987,
-    "updated": 1478
+    "updated": 1479
   },
-  "last_publication_at": "2026-12-12T06:44:54.047267+00:00",
-  "last_publication_post_id": 19632,
+  "last_publication_at": "2026-12-12T06:54:08.949480+00:00",
+  "last_publication_post_id": 19491,
   "last_publish_cycle_at": "2026-12-12T06:44:54.345075+00:00",
   "last_publish_cycle": {
     "processed": 1,
