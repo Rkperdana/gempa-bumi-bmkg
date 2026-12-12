@@ -58798,26 +58798,25 @@
       "published_at": "2026-12-12T11:16:43",
       "modified_at": "2026-12-12T21:03:16",
       "marker_key": "bcff26eae4fcd356a3f9"
-    }
-  },
-  "pending": {
+    },
     "709302f19fc4fcd2": {
-      "key": "709302f19fc4fcd2",
-      "identifier": "2.49.0.1.360.0.2026.12.12.21.32.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261212007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 04:07 WIB di sebagian wilayah Jawa Barat, khususnya di AGRABINTA, CIBALONG, CIBINONG, CIDAUN, CIJULANG, CIKALONG, CIKELET, CIMERAK, KALIPUCANG, KAPETAKAN, NARINGGUL, PAKENJENG, PAMEUNGPEUK, PANGANDARAN, SIDAMULIH, SINDANGBARANG, SURANENGGALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 07:00 WIB.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-13T03:57:00+07:00",
-      "effective": "2026-12-13T04:07:00+07:00",
+      "fingerprint": "466d436aebdcf3e37aa2e1c8a93ad5eea9151ac76644e31f2f175d26c6419731",
+      "editorial_version": 5,
+      "province_period_key": "e18a59fd7f63f2e35dd3",
       "expires": "2026-12-13T07:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 19873,
+      "media_id": 11584,
+      "last_wp_digest": "5544ae0b53b7eb7002939181b8ea7ff9b90c5cbf08f098d09d67cd1863eea71c",
+      "yoast_meta_digest": "1e6f8327095de525cc6d413d97e803227370429c2c11bbb9c801bb3c4cde03d7",
+      "status": "publish",
+      "last_payload_digest": "88658bcc26cb71f61b779dbb53ac98f7ec263807ffa75d71986b291becc19420",
+      "link": "https://dataloka.id/berita/19873/peringatan-dini-cuaca-jawa-barat-12-desember-2026-malam/",
+      "published_at": "2026-12-12T11:09:03",
+      "modified_at": "2026-12-12T21:03:39",
+      "marker_key": "e18a59fd7f63f2e35dd3"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69684,7 +69683,7 @@
     "Sulawesi Selatan": "2026-12-12T15:20:26.657433+00:00",
     "Jakarta": "2026-12-12T14:40:35.612043+00:00",
     "Banten": "2026-12-12T21:03:21.556178+00:00",
-    "Jawa Barat": "2026-12-12T18:02:43.332796+00:00",
+    "Jawa Barat": "2026-12-12T21:03:44.574861+00:00",
     "Maluku Utara": "2026-12-12T11:25:07.319360+00:00",
     "Maluku": "2026-12-12T09:11:51.571328+00:00",
     "Jambi": "2026-12-12T14:11:28.295062+00:00",
@@ -159760,18 +159759,18 @@
     "e18a59fd7f63f2e35dd3": {
       "post_id": 19873,
       "media_id": 11584,
-      "last_wp_digest": "63230f015cc0402d538cfbb6ae4914097be874080137755b4fb7567c5ad71852",
-      "yoast_meta_digest": "75564ec587121b519fbdac86867ceb49e0cfd062b570c484d110bf1edf6a0ae6",
+      "last_wp_digest": "5544ae0b53b7eb7002939181b8ea7ff9b90c5cbf08f098d09d67cd1863eea71c",
+      "yoast_meta_digest": "1e6f8327095de525cc6d413d97e803227370429c2c11bbb9c801bb3c4cde03d7",
       "status": "publish",
-      "last_payload_digest": "0514c9f25793a8ba4a79b071f7f104cb83429b165296098881e78ccdb2aa7051",
+      "last_payload_digest": "88658bcc26cb71f61b779dbb53ac98f7ec263807ffa75d71986b291becc19420",
       "link": "https://dataloka.id/berita/19873/peringatan-dini-cuaca-jawa-barat-12-desember-2026-malam/",
       "published_at": "2026-12-12T11:09:03",
-      "modified_at": "2026-12-12T18:02:39",
+      "modified_at": "2026-12-12T21:03:39",
       "marker_key": "e18a59fd7f63f2e35dd3",
       "region": "Jawa Barat",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "17fac77277b8bcb1",
+      "latest_key": "709302f19fc4fcd2",
       "entries": [
         {
           "key": "ed2cc7f61906591d",
@@ -159841,6 +159840,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "709302f19fc4fcd2",
+          "identifier": "2.49.0.1.360.0.2026.12.12.21.32.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261212007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 04:07 WIB di sebagian wilayah Jawa Barat, khususnya di AGRABINTA, CIBALONG, CIBINONG, CIDAUN, CIJULANG, CIKALONG, CIKELET, CIMERAK, KALIPUCANG, KAPETAKAN, NARINGGUL, PAKENJENG, PAMEUNGPEUK, PANGANDARAN, SIDAMULIH, SINDANGBARANG, SURANENGGALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 07:00 WIB.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-13T03:57:00+07:00",
+          "effective": "2026-12-13T04:07:00+07:00",
+          "expires": "2026-12-13T07:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -161854,16 +161869,16 @@
         "media_id": 11584
       }
     ],
-    "e18a59fd7f63f2e35dd3": [
+    "8195f81a1b53ed9d8a5f": [
       {
-        "digest": "5544ae0b53b7eb7002939181b8ea7ff9b90c5cbf08f098d09d67cd1863eea71c",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Barat, Malam (12 Desember 2026)",
+        "digest": "3cca25c391c2c414a3926dc33576979eb65fa8d6639623e2d737be785c1f4884",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 12 Desember 2026 malam. Sebanyak 17 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 07.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 12 Desember 2026 malam. Sebanyak 28 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 04.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -161880,13 +161895,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1059,
-    "updated": 1627
+    "updated": 1628
   },
-  "last_publication_at": "2026-12-12T21:03:21.556154+00:00",
-  "last_publication_post_id": 19892,
-  "last_publish_cycle_at": "2026-12-12T20:52:30.432979+00:00",
+  "last_publication_at": "2026-12-12T21:03:44.574834+00:00",
+  "last_publication_post_id": 19873,
+  "last_publish_cycle_at": "2026-12-12T21:03:44.857981+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 4,
     "pending": 0,
     "failures": []
   },
