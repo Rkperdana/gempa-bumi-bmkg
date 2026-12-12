@@ -58494,27 +58494,25 @@
       "published_at": "2026-12-12T11:35:07",
       "modified_at": "2026-12-12T16:50:46",
       "marker_key": "2028dfbe87a248097d98"
-    }
-  },
-  "pending": {
+    },
     "5606fa5efbc086d6": {
-      "key": "5606fa5efbc086d6",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-13T00:44:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Alas Barat, Kabupaten Lombok Utara: Tanjung. Potensi perluasan wilayah: Kabupaten Sumbawa: Alas, Utan, Sumbawa, Moyo Hilir, Lape, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Kabupaten Sumbawa Barat: Poto Tano, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan, Pemenang.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-13T00:44:00+08:00",
-      "effective": "2026-12-13T00:50:00+08:00",
+      "fingerprint": "308b2459753397f3abc370eaeab5e7bc3becdfc1d437bc3a87b5c3de6af080ad",
+      "editorial_version": 5,
+      "province_period_key": "0db6ed45fc3105f64972",
       "expires": "2026-12-13T02:50:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19827,
+      "media_id": 11609,
+      "last_wp_digest": "5e063b62392db0355f3a64af294bb01b3f0c15f212129549e7cbe24bdc0744f2",
+      "yoast_meta_digest": "741abcca5e9b9fcf2c101543498ccd4518918b537c2c9c5b0c7afa50d1b9e605",
+      "status": "publish",
+      "last_payload_digest": "77aba6ada0c4883f023536edbad67695d31d8a16172c91932c80b4644182119a",
+      "link": "https://dataloka.id/berita/19827/peringatan-dini-cuaca-nusa-tenggara-barat-12-desember-2026-malam/",
+      "published_at": "2026-12-12T10:10:54",
+      "modified_at": "2026-12-12T17:00:26",
+      "marker_key": "0db6ed45fc3105f64972"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69318,7 +69316,7 @@
     "Riau": "2026-12-12T14:50:32.965691+00:00",
     "Sulawesi Tengah": "2026-12-12T11:36:35.330569+00:00",
     "Kalimantan Barat": "2026-12-12T11:30:16.456398+00:00",
-    "Nusa Tenggara Barat": "2026-12-12T11:59:15.686048+00:00",
+    "Nusa Tenggara Barat": "2026-12-12T17:00:36.815215+00:00",
     "Kalimantan Tengah": "2026-12-12T13:21:27.293151+00:00",
     "Sulawesi Utara": "2026-12-12T13:10:59.760083+00:00",
     "Jawa Tengah": "2026-12-12T16:50:54.851276+00:00",
@@ -158852,18 +158850,18 @@
     "0db6ed45fc3105f64972": {
       "post_id": 19827,
       "media_id": 11609,
-      "last_wp_digest": "d4eac70fa2f8a014dd1fc8ec65379b0c25d0685ef8a844f0c66c6886f3c9dbb2",
-      "yoast_meta_digest": "d9fa50bf672fe7743bdc14aec20ead8288f0c4f2da0e7e2755247a000b16e969",
+      "last_wp_digest": "5e063b62392db0355f3a64af294bb01b3f0c15f212129549e7cbe24bdc0744f2",
+      "yoast_meta_digest": "741abcca5e9b9fcf2c101543498ccd4518918b537c2c9c5b0c7afa50d1b9e605",
       "status": "publish",
-      "last_payload_digest": "7660ea4246557ce978fb51018b844c923fde556c77049d1840e6086bf20c367b",
+      "last_payload_digest": "77aba6ada0c4883f023536edbad67695d31d8a16172c91932c80b4644182119a",
       "link": "https://dataloka.id/berita/19827/peringatan-dini-cuaca-nusa-tenggara-barat-12-desember-2026-malam/",
       "published_at": "2026-12-12T10:10:54",
-      "modified_at": "2026-12-12T16:51:13",
+      "modified_at": "2026-12-12T17:00:26",
       "marker_key": "0db6ed45fc3105f64972",
       "region": "Nusa Tenggara Barat",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "add77bfe9c86002a",
+      "latest_key": "5606fa5efbc086d6",
       "entries": [
         {
           "key": "753c79a0678aaf9f",
@@ -158899,10 +158897,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "5606fa5efbc086d6",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-13T00:44:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Alas Barat, Kabupaten Lombok Utara: Tanjung. Potensi perluasan wilayah: Kabupaten Sumbawa: Alas, Utan, Sumbawa, Moyo Hilir, Lape, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Kabupaten Sumbawa Barat: Poto Tano, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan, Pemenang.",
+          "region": "Nusa Tenggara Barat",
+          "issued": "2026-12-13T00:44:00+08:00",
+          "effective": "2026-12-13T00:50:00+08:00",
+          "expires": "2026-12-13T02:50:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "fadec62abb2e889d3401": {
       "post_id": 19829,
@@ -161130,16 +161144,16 @@
         "media_id": 11584
       }
     ],
-    "0db6ed45fc3105f64972": [
+    "8fdea411ce563ea67efa": [
       {
-        "digest": "5e063b62392db0355f3a64af294bb01b3f0c15f212129549e7cbe24bdc0744f2",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Malam (12 Desember 2026)",
+        "digest": "61c39a23be9f1d48499833c195e4cf2aeae31184e45619da5f97c3eb63261565",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Barat, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 02.50 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.00 WITA."
         },
-        "media_id": 11609
+        "media_id": 11584
       }
     ]
   },
@@ -161171,13 +161185,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
-    "updated": 1610
+    "updated": 1611
   },
-  "last_publication_at": "2026-12-12T16:50:55.371915+00:00",
-  "last_publication_post_id": 19923,
-  "last_publish_cycle_at": "2026-12-12T16:50:55.183807+00:00",
+  "last_publication_at": "2026-12-12T17:00:36.815188+00:00",
+  "last_publication_post_id": 19827,
+  "last_publish_cycle_at": "2026-12-12T17:00:37.112311+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
