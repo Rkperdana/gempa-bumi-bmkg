@@ -56336,25 +56336,7 @@
       "marker_key": "aae14a4649d297be0405"
     }
   },
-  "pending": {
-    "9a3fc4271740e076": {
-      "key": "9a3fc4271740e076",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-12T16:40:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Bunyu, Kabupaten Nunukan: Sembakung, Sebuku, Tulin Onsoi, Kota Tarakan: Tarakan Utara. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Tengah, Sekatak, Kabupaten Nunukan: Lumbis Ogong, Sembakung Atulai, Kabupaten Tana Tidung: Sesayap, Sesayap Hilir, Betayau, Kota Tarakan: Tarakan Barat, Tarakan Tengah, Tarakan Timur.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-12T16:40:00+08:00",
-      "effective": "2026-12-12T16:45:00+08:00",
-      "expires": "2026-12-12T19:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -66897,6 +66879,11 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-12T15:45:00+07:00",
       "reason": "expired"
+    },
+    "9a3fc4271740e076": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-12T19:00:00+08:00",
+      "reason": "BMKG website bulletin changed"
     }
   },
   "unread_urls": [
@@ -155658,6 +155645,18 @@
         },
         "media_id": 11587
       }
+    ],
+    "e1070c2e2a81d52632dc": [
+      {
+        "digest": "c00f10ff4bca15e68af07827c8292476fd76e4eccf86718b1e3bc600ef579199",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tenggara, Siang (12 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 12 Desember 2026 siang. Sebanyak 49 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WITA."
+        },
+        "media_id": 11609
+      }
     ]
   },
   "website_checked_at": "2026-12-12T08:47:50.803475+00:00",
@@ -155692,7 +155691,7 @@
   },
   "last_publication_at": "2026-12-12T08:50:26.844439+00:00",
   "last_publication_post_id": 19639,
-  "last_publish_cycle_at": "2026-12-12T08:40:48.486258+00:00",
+  "last_publish_cycle_at": "2026-12-12T08:50:45.465288+00:00",
   "last_publish_cycle": {
     "processed": 5,
     "pending": 0,
