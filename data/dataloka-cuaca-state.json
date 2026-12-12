@@ -53600,7 +53600,25 @@
       "marker_key": "08393b1b47603803c43c"
     }
   },
-  "pending": {},
+  "pending": {
+    "00efcc900ce7c94c": {
+      "key": "00efcc900ce7c94c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-12T08:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lingga: Singkep. Potensi perluasan wilayah: Kabupaten Bintan: Mantang, Bintan Pesisir, Kabupaten Lingga: Senayang, Singkep Barat, Lingga Utara, Singkep Pesisir, Lingga Timur, Singkep Selatan.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-12T08:05:00+07:00",
+      "effective": "2026-12-12T08:15:00+07:00",
+      "expires": "2026-12-12T10:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -64066,7 +64084,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T01:11:52.987845+00:00",
+  "last_checked_at": "2026-12-12T01:21:53.291685+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-11T23:06:20.704467+00:00",
@@ -148506,11 +148524,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T01:11:47.749731+00:00",
-  "website_active_count": 4,
+  "website_checked_at": "2026-12-12T01:21:46.486638+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T01:11:52.987845+00:00",
-  "last_collection_at": "2026-12-12T01:11:52.987845+00:00",
+  "last_collection_attempt_at": "2026-12-12T01:21:53.291685+00:00",
+  "last_collection_at": "2026-12-12T01:21:53.291685+00:00",
   "runner_id": "48883369888",
   "active_province_count": 5,
   "status_updates": {},
