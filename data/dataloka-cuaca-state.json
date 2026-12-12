@@ -58592,7 +58592,41 @@
       "marker_key": "f4800d0f9568cfa97e36"
     }
   },
-  "pending": {},
+  "pending": {
+    "7c9c7d234cd8145e": {
+      "key": "7c9c7d234cd8145e",
+      "identifier": "2.49.0.1.360.0.2026.12.12.17.16.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261212007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 01:00 WIB di sebagian wilayah Sumatera Selatan, khususnya di BTS. ULU, JAYALOKA, KIKIM BARAT, KIKIM SELATAN, KIKIM TENGAH, KIKIM TIMUR, LUBUK LINGGAU BARAT I, LUBUK LINGGAU BARAT II, LUBUK LINGGAU SELATAN I, LUBUK LINGGAU TIMUR I, LUBUK LINGGAU TIMUR II, LUBUK LINGGAU UTARA I, LUBUK LINGGAU UTARA II, MEGANG SAKTI, MUARA BELITI, MUARA PINANG, PENDOPO, PSEKSU, SALING, SELANGIT, STL ULU TERAWAS, SUKA KARYA, TALANG PADANG, TEBING TINGGI, TIANG PUMPUNG KEPUNGUT, TUAH NEGERI, ULU MUSI, ULU RAWAS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 04:00 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-13T00:30:00+07:00",
+      "effective": "2026-12-13T01:00:00+07:00",
+      "expires": "2026-12-13T04:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "6c2fe981cfd4e113": {
+      "key": "6c2fe981cfd4e113",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-13T02:15:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Makimi, Yaro, Wapoga, Napan, Wanggar, Nabire, Teluk Umar, Moora, Yaur, Nabire Barat, Teluk Kimi, Kabupaten Mimika: Tembagapura, Mimika Timur Jauh, Agimuga, Hoya, Kuala Kencana, Kabupaten Puncak Jaya: Fawi, Kabupaten Puncak: Dervos, Erelmakawia. Potensi perluasan wilayah: Kabupaten Nabire: Dipa, Uwapa, Menou, Siriwo, Kabupaten Puncak: Gome, Pogoma, Ilaga, Omukia, Amungkalpia, Bina, Doufo, Kabupaten Puncak Jaya: Molanikime, Lumo, Dagai, Dokome, Kiyage, Yamo, Kabupaten Mimika: Alama, Jila, Iwaka, Mimika Baru, Kabupaten Paniai: Bogabaida, Siriwo, Kabupaten Intan Jaya: Biandoga, Hitadipa.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-13T02:15:00+09:00",
+      "effective": "2026-12-13T02:45:00+09:00",
+      "expires": "2026-12-13T05:45:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69388,7 +69422,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T17:41:43.168894+00:00",
+  "last_checked_at": "2026-12-12T17:51:44.707863+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161324,11 +161358,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T17:41:28.052794+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-12T17:51:28.538213+00:00",
+  "website_active_count": 13,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T17:41:43.168894+00:00",
-  "last_collection_at": "2026-12-12T17:41:43.168894+00:00",
+  "last_collection_attempt_at": "2026-12-12T17:51:44.707863+00:00",
+  "last_collection_at": "2026-12-12T17:51:44.707863+00:00",
   "runner_id": "49003167500",
   "active_province_count": 14,
   "status_updates": {
