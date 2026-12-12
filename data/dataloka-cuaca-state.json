@@ -58368,7 +58368,24 @@
       "marker_key": "06360821eac31056fbea"
     }
   },
-  "pending": {},
+  "pending": {
+    "710aa684af466185": {
+      "key": "710aa684af466185",
+      "identifier": "2.49.0.1.360.0.2026.12.12.16.12.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261212005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 23:40 WIB di sebagian wilayah Sumatera Utara, khususnya di ANDAM DEWI, MANDUAMAS, PULAU-PULAU BATU, PULAU-PULAU BATU UTARA, SIRANDORUNG, TAPIAN NAULI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 02:40 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-12T23:10:00+07:00",
+      "effective": "2026-12-12T23:40:00+07:00",
+      "expires": "2026-12-13T02:40:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69126,10 +69143,15 @@
       "region": "Jawa Barat",
       "expires": "2026-12-12T23:00:00+07:00",
       "reason": "expired"
+    },
+    "34367b9520d44ad6": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-12T23:15:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T16:09:48.093695+00:00",
+  "last_checked_at": "2026-12-12T16:19:44.833132+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
@@ -160800,11 +160822,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T16:09:32.996185+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-12T16:19:31.356419+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T16:09:48.093695+00:00",
-  "last_collection_at": "2026-12-12T16:09:48.093695+00:00",
+  "last_collection_attempt_at": "2026-12-12T16:19:44.833132+00:00",
+  "last_collection_at": "2026-12-12T16:19:44.833132+00:00",
   "runner_id": "48974286080",
   "active_province_count": 13,
   "status_updates": {
@@ -160826,7 +160848,8 @@
     "e18a59fd7f63f2e35dd3": "berakhir",
     "cf3d5c7fe18a2370ca95": "berakhir",
     "77a04df5998c93df4533": "berakhir",
-    "1c2b082e8efbf8b586dd": "berakhir"
+    "1c2b082e8efbf8b586dd": "berakhir",
+    "1b1323ede39e7ebbb054": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
