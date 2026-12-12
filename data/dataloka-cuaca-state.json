@@ -58224,7 +58224,25 @@
       "marker_key": "3be0bbd4a31adaad90f6"
     }
   },
-  "pending": {},
+  "pending": {
+    "fd95dbf05b518b72": {
+      "key": "fd95dbf05b518b72",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-12T22:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bone: Tellu Siattinge, Dua Boccoe, Cenrana, Kabupaten Wajo: Takkalalla, Bola, Kabupaten Pinrang: Matirro Sompe, Duampanua, Cempa, Kabupaten Luwu: Walenrang Timur, Lamasi Timur, Kabupaten Luwu Utara: Malangke, Malangke Barat, Kabupaten Toraja Utara: Nanggala, Tallunglipu, Kesu, Tondon, Kota Palopo: Wara, Wara Utara, Wara Selatan, Telluwanua, Wara Timur, Wara Barat, Sendana, Mungkajang, Bara. Potensi perluasan wilayah: Kabupaten Wajo: Belawa, Kabupaten Sidenreng Rappang: Wt. Sidenreng, Dua Pitue, Pitu Riawa, Kabupaten Pinrang: Suppa, Mattiro Bulu, Watang Sawito, Patampanua, Lembang, Tiroang, Lansirang, Paleteang, Batu Lappa, Kabupaten Enrekang: Cendana, Kabupaten Luwu: Basse Sangtempe, Walenrang, Bua, Lamasi, Walenrang Barat, Walenrang Utara, Basse Sangtempe Utara, Kabupaten Tana Toraja: Makale, Rantetayo, Mengkendek, Sangalla, Makale Utara, Makale Selatan, Sangalla Selatan, Sangalla Utara, Kabupaten Luwu Utara: Bone Bone, Masamba, Sabbang, Sukamaju, Mappedeceng, Baebunta, Kabupaten Luwu Timur: Towuti, Malili, Wasuponda, Kabupaten Toraja Utara: Rantepao, Sesean, Rindingallo, Buntao, Sa'Dan, Sanggalangi, Sopai, Tikala, Balusu, Dende' Piongan Napo, Buntu Pepasan, Bangkelekila, Rantebua, Sesean Suloara, Kapala Pitu.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-12T22:45:00+08:00",
+      "effective": "2026-12-12T23:15:00+08:00",
+      "expires": "2026-12-13T02:15:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68937,10 +68955,15 @@
       "region": "Banten",
       "expires": "2026-12-12T22:00:00+07:00",
       "reason": "expired"
+    },
+    "987f187f01f49795": {
+      "region": "Gorontalo",
+      "expires": "2026-12-12T23:18:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T15:09:56.677802+00:00",
+  "last_checked_at": "2026-12-12T15:19:57.087487+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
@@ -160435,13 +160458,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T15:09:38.636093+00:00",
+  "website_checked_at": "2026-12-12T15:19:38.453224+00:00",
   "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T15:09:56.677802+00:00",
-  "last_collection_at": "2026-12-12T15:09:56.677802+00:00",
+  "last_collection_attempt_at": "2026-12-12T15:19:57.087487+00:00",
+  "last_collection_at": "2026-12-12T15:19:57.087487+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 18,
+  "active_province_count": 17,
   "status_updates": {
     "74fbc6f90f796abf118c": "berakhir",
     "7a49af01d4eb25e2608c": "berakhir",
@@ -160466,7 +160489,9 @@
     "8fdea411ce563ea67efa": "berakhir",
     "a3e906fc7b08ab86718b": "berakhir",
     "3be0bbd4a31adaad90f6": "berakhir",
-    "d283abd0a3c66717c93e": "berakhir"
+    "d283abd0a3c66717c93e": "berakhir",
+    "477fd9b03122a58f3d62": "berakhir",
+    "ac7148d519b1330191c6": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
