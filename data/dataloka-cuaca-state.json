@@ -58720,7 +58720,25 @@
       "marker_key": "2028dfbe87a248097d98"
     }
   },
-  "pending": {},
+  "pending": {
+    "46fa1854ae3755d1": {
+      "key": "46fa1854ae3755d1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-13T02:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Sindang Kelingi, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Sindang Beliti Ilir, Kabupaten Bengkulu Utara: Pulau Enggano, Kabupaten Seluma: Sukaraja, Ulu Talo, Kabupaten Kepahiang: Muara Kemumu, Kabupaten Bengkulu Tengah: Karang Tinggi, Talang Empat, Taba Penanjung. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Pino, Manna, Kota Manna, Pino Raya, Kedurang Ilir, Air Nipis, Ulu Manna, Bunga Mas, Pasar Manna, Kabupaten Rejang Lebong: Bermani Ulu, Selupu Rejang, Curup Utara, Curup Timur, Curup Selatan, Curup Tengah, Bermani Ulu Raya, Kabupaten Bengkulu Utara: Kerkap, Kota Arga Makmur, Giri Mulya, Padang Jaya, Lais, Batik Nau, Ketahun, Napal Putih, Putri Hijau, Air Besi, Air Napal, Hulu Palik, Air Padang, Arma Jaya, Tanjung Agung Palik, Ulok Kupai, Pinang Raya, Marga Sakti Sebelat, Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Utara, Kaur Tengah, Kaur Selatan, Maje, Nasal, Semidang Gumay, Kelam Tengah, Luas, Muara Sahung, Tetap, Lungkang Kule, Padang Guci Hilir, Padang Guci Hulu, Kabupaten Seluma: Seluma, Talo, Semidang Alas, Semidang Alas Maras, Air Periukan, Lubuk Sandi, Seluma Barat, Seluma Timur, Seluma Utara, Seluma Selatan, Talo Kecil, Ilir Talo, Kabupaten Mukomuko: Kota Mukomuko, Teras Terunjam, Pondok Suguh, Ipuh, Air Rami, Teramang Jaya, Xiv Koto, Air Majunto, Air Dikit, Sungai Rumbai, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Rimbo Pengadang, Topos, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Pinang Belapis, Kabupaten Kepahiang: Bermani Ilir, Ujan Mas, Tebat Karai, Kepahiang, Merigi, Kebawetan, Seberang Musi, Kabupaten Bengkulu Tengah: Pondok Kelapa, Pematang Tiga, Pagar Jati, Merigi Kelindang, Merigi Sakti, Pondok Kubang, Bang Haji, Kota Bengkulu: Selebar, Gading Cempaka, Teluk Segara, Muara Bangka Hulu, Kampung Melayu, Ratu Agung, Ratu Samban, Sungai Serut, Singaran Pati.",
+      "region": "Bengkulu",
+      "issued": "2026-12-13T02:50:00+07:00",
+      "effective": "2026-12-13T03:00:00+07:00",
+      "expires": "2026-12-13T07:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69536,7 +69554,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T19:51:34.424498+00:00",
+  "last_checked_at": "2026-12-12T20:01:26.430674+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161612,14 +161630,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T19:51:22.999009+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-12T20:01:15.145102+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T19:51:34.424498+00:00",
-  "last_collection_at": "2026-12-12T19:51:34.424498+00:00",
+  "last_collection_attempt_at": "2026-12-12T20:01:26.430674+00:00",
+  "last_collection_at": "2026-12-12T20:01:26.430674+00:00",
   "runner_id": "49003167500",
-  "active_province_count": 10,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "8ede82cf47c157e50569": "berakhir",
+    "1c2b082e8efbf8b586dd": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
