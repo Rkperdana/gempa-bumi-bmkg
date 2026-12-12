@@ -54481,23 +54481,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "edition_at": "2026-12-12T12:00:00+08:00"
-    },
-    "41f402b13e840884": {
-      "key": "41f402b13e840884",
-      "identifier": "2.49.0.1.360.0.2026.12.12.04.75.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261212001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 11:25 WITA di sebagian wilayah Gorontalo, khususnya di BUNTULIA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 13:25 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-12T11:10:00+08:00",
-      "effective": "2026-12-12T11:25:00+08:00",
-      "expires": "2026-12-12T13:25:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-12T12:00:00+08:00"
     }
   },
   "skipped": {
@@ -64981,6 +64964,11 @@
     "5095d968307c7405": {
       "region": "Lampung",
       "expires": "2026-12-12T12:30:00+07:00",
+      "reason": "Alert has left the active BMKG feed"
+    },
+    "41f402b13e840884": {
+      "region": "Gorontalo",
+      "expires": "2026-12-12T13:25:00+08:00",
       "reason": "Alert has left the active BMKG feed"
     }
   },
@@ -150841,6 +150829,18 @@
           "_yoast_wpseo_focuskw": "peringatan dini cuaca Gorontalo",
           "_yoast_wpseo_title": "Peringatan Dini Cuaca Gorontalo 12 Desember 2026 Siang - BMKG",
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 12 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 13.25 WITA."
+        },
+        "media_id": 11609
+      }
+    ],
+    "080c8c6caed8f1fe0dec": [
+      {
+        "digest": "f0b83bac36f84e3c98566c41e4d39e1e095065d1424e7be4f06c8a4f711574cc",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Bali, Siang (12 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 12 Desember 2026 siang. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.30 WITA."
         },
         "media_id": 11609
       }
