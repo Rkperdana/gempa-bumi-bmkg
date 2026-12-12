@@ -58736,7 +58736,24 @@
       "marker_key": "1c2b082e8efbf8b586dd"
     }
   },
-  "pending": {},
+  "pending": {
+    "853b272f2548724f": {
+      "key": "853b272f2548724f",
+      "identifier": "2.49.0.1.360.0.2026.12.12.20.91.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261212002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 06:00 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, KOSIWO, POOM, PULAU YERUI, TELUK AMPIMOI, WONAWA, YAPEN BARAT, YAPEN SELATAN, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 07:30 WIT.",
+      "region": "Papua",
+      "issued": "2026-12-13T05:30:00+09:00",
+      "effective": "2026-12-13T06:00:00+09:00",
+      "expires": "2026-12-13T07:30:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69559,10 +69576,20 @@
       "region": "Riau",
       "expires": "2026-12-13T03:15:00+07:00",
       "reason": "expired"
+    },
+    "7e719c5058ce0c7c": {
+      "region": "Aceh",
+      "expires": "2026-12-13T03:45:00+07:00",
+      "reason": "expired"
+    },
+    "f2ea9803638ce36b": {
+      "region": "Papua Tengah",
+      "expires": "2026-12-13T05:45:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T20:41:24.223932+00:00",
+  "last_checked_at": "2026-12-12T20:51:25.800223+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161658,14 +161685,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T20:41:16.118858+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-12T20:51:19.830009+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T20:41:24.223932+00:00",
-  "last_collection_at": "2026-12-12T20:41:24.223932+00:00",
+  "last_collection_attempt_at": "2026-12-12T20:51:25.800223+00:00",
+  "last_collection_at": "2026-12-12T20:51:25.800223+00:00",
   "runner_id": "49003167500",
-  "active_province_count": 7,
-  "status_updates": {},
+  "active_province_count": 6,
+  "status_updates": {
+    "f0a35dc9ecfa023b65e5": "berakhir",
+    "f4800d0f9568cfa97e36": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
