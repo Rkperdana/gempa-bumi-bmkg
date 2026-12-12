@@ -53792,7 +53792,42 @@
       "marker_key": "a8e510542ff028393c49"
     }
   },
-  "pending": {},
+  "pending": {
+    "3b140c3ffea6ca74": {
+      "key": "3b140c3ffea6ca74",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-12T10:55:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Sekotong, Kabupaten Lombok Timur: Sambelia, Kabupaten Dompu: Pekat, Kabupaten Bima: Wawo, Sape, Wera, Donggo, Sanggar, Soromandi. Potensi perluasan wilayah: Kabupaten Lombok Barat: Lembar, Kabupaten Lombok Tengah: Pujut, Praya Barat, Praya Timur, Praya Barat Daya, Kabupaten Lombok Timur: Pringgabaya, Sembalun, Suwela, Kabupaten Sumbawa: Labuhan Badas, Kabupaten Dompu: Dompu, Kempo, Kilo, Woja, Manggalewa, Kabupaten Bima: Bolo, Ambalawi, Langgudu, Lambu, Madapangga, Tambora, Lambitu, Palibelo, Kabupaten Lombok Utara: Kayangan, Bayan, Kota Bima: Rasanae Barat, Rasanae Timur, Asakota, Raba, Mpunda.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-12T10:55:00+08:00",
+      "effective": "2026-12-12T11:00:00+08:00",
+      "expires": "2026-12-12T13:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "1c60f7290db94af0": {
+      "key": "1c60f7290db94af0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-12T09:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lamongan: Brondong, Kabupaten Sampang: Torjun, Sampang, Pangarengan, Kabupaten Pamekasan: Pakong, Kabupaten Sumenep: Talango, Guluk-Guluk, Ganding, Gayam, Kota Surabaya: Rungkut, Gunung Anyar. Potensi perluasan wilayah: Kabupaten Sidoarjo: Prambon, Tanggulangin, Candi, Sidoarjo, Tulangan, Wonoayu, Krian, Balongbendo, Taman, Sukodono, Buduran, Gedangan, Sedati, Waru, Kabupaten Tuban: Bancar, Tambakboyo, Kerek, Jenu, Merakurak, Semanding, Tuban, Palang, Kabupaten Lamongan: Laren, Paciran, Solokuro, Kabupaten Gresik: Dukun, Panceng, Wringinanom, Ujungpangkah, Kedamean, Sidayu, Manyar, Cerme, Bungah, Menganti, Kebomas, Driyorejo, Gresik, Sangkapura, Tambak, Kabupaten Bangkalan: Bangkalan, Socah, Burneh, Kamal, Arosbaya, Geger, Klampis, Sepulu, Tanjung Bumi, Kokop, Kwanyar, Labang, Tanah Merah, Tragah, Blega, Modung, Konang, Galis, Kabupaten Sampang: Sreseh, Camplong, Omben, Kedungdung, Jrengik, Tambelangan, Banyuates, Robatal, Sokobanah, Ketapang, Karangpenang, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Pamekasan, Proppo, Palenggaan, Pegantenan, Larangan, Waru, Batumarmar, Kadur, Pasean, Kabupaten Sumenep: Kota Sumenep, Kalianget, Manding, Bluto, Saronggi, Lenteng, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Gapura, Nonggunong, Ra\"As, Masalembu, Batuan, Kota Surabaya: Karangpilang, Wonocolo, Wonokromo, Tegalsari, Sawahan, Genteng, Gubeng, Sukolilo, Tambaksari, Simokerto, Pabean Cantikan, Bubutan, Tandes, Krembangan, Semampir, Kenjeran, Lakarsantri, Benowo, Wiyung, Dukuhpakis, Gayungan, Jambangan, Tenggilis Mejoyo, Mulyorejo, Sukomanunggal, Asem Rowo, Bulak, Pakal, Sambikerep.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-12T09:30:00+07:00",
+      "effective": "2026-12-12T10:00:00+07:00",
+      "expires": "2026-12-12T13:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -64258,7 +64293,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T02:52:49.682022+00:00",
+  "last_checked_at": "2026-12-12T03:02:43.301170+00:00",
   "last_served": {
     "Bali": "2026-12-11T10:17:03.362822+00:00",
     "Sumatera Utara": "2026-12-12T02:03:28.354751+00:00",
@@ -148955,14 +148990,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T02:52:39.333910+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-12T03:02:33.830925+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T02:52:49.682022+00:00",
-  "last_collection_at": "2026-12-12T02:52:49.682022+00:00",
+  "last_collection_attempt_at": "2026-12-12T03:02:43.301170+00:00",
+  "last_collection_at": "2026-12-12T03:02:43.301170+00:00",
   "runner_id": "48920767871",
-  "active_province_count": 9,
-  "status_updates": {},
+  "active_province_count": 7,
+  "status_updates": {
+    "fa71b793077c8bec0868": "berakhir",
+    "f9a1a305f9fd71379340": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 950,
