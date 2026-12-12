@@ -56640,7 +56640,41 @@
       "marker_key": "fd78c725975bd2f1300e"
     }
   },
-  "pending": {},
+  "pending": {
+    "2e5df96bb1574a81": {
+      "key": "2e5df96bb1574a81",
+      "identifier": "2.49.0.1.360.0.2026.12.12.09.18.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261212005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 17:00 WIB di sebagian wilayah Lampung, khususnya di ABUNG TINGGI, ADILUWIH, BANJIT, BENGKUNAT, BENGKUNAT BELIMBING, BUKIT KEMUNING, GUNUNG LABUHAN, JATI AGUNG, KALIREJO, KEBUN TEBU, KOTA AGUNG, KOTA AGUNG BARAT, KOTA AGUNG TIMUR, LEMONG, MERBAU MATARAM, NATAR, NEGERI KATON, PANJANG, PULAU PANGGUNG, SEMAKA, SENDANG AGUNG, TANJUNG BINTANG, TANJUNG SARI, TELUKBETUNG SELATAN, TELUKBETUNG TIMUR, ULU BELU, WONOSOBO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 20:00 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-12T16:38:00+07:00",
+      "effective": "2026-12-12T17:00:00+07:00",
+      "expires": "2026-12-12T20:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "163b64b55d210548": {
+      "key": "163b64b55d210548",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-12T16:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Banten",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lebak: Cipanas, Muncang, Leuwidamar, Cimarga, Sajira, Maja, Rangkasbitung, Cibadak, Cibeber, Sobang, Curug Bitung, Kalanganyar, Lebakgedong, Kabupaten Serang: Ciomas, Padarincang, Anyar, Cinangka, Mancak. Potensi perluasan wilayah: Kabupaten Pandeglang: Munjul, Bojong, Picung, Menes, Saketi, Cipeucang, Jiput, Mandalawangi, Cimanuk, Kaduhejo, Banjar, Pandeglang, Cadasari, Cisata, Patia, Karang Tanjung, Carita, Mekarjaya, Sindangresmi, Pulosari, Koroncong, Majasari, Kabupaten Lebak: Malingping, Panggarangan, Bayah, Bojongmanik, Gunungkencana, Banjarsari, Cileles, Warunggunung, Cijaku, Cikulur, Cilograng, Cihara, Cirinten, Cigemlong, Kabupaten Serang: Cikande, Kibin, Petir, Tunjung Teja, Baros, Cikeusal, Pamarayan, Kopo, Jawilan, Pabuaran, Gunung Sari, Bandung, Kota Cilegon: Ciwandan.",
+      "region": "Banten",
+      "issued": "2026-12-12T16:45:00+07:00",
+      "effective": "2026-12-12T16:55:00+07:00",
+      "expires": "2026-12-12T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -67196,7 +67230,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T09:48:17.600913+00:00",
+  "last_checked_at": "2026-12-12T09:58:25.473003+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
     "Sumatera Utara": "2026-12-12T09:01:03.793957+00:00",
@@ -156348,13 +156382,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T09:47:45.918244+00:00",
-  "website_active_count": 28,
+  "website_checked_at": "2026-12-12T09:57:52.641169+00:00",
+  "website_active_count": 29,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T09:48:17.600913+00:00",
-  "last_collection_at": "2026-12-12T09:48:17.600913+00:00",
+  "last_collection_attempt_at": "2026-12-12T09:58:25.473003+00:00",
+  "last_collection_at": "2026-12-12T09:58:25.473003+00:00",
   "runner_id": "48947871034",
-  "active_province_count": 30,
+  "active_province_count": 31,
   "status_updates": {
     "c508d41ccd89cd89b565": "berakhir",
     "11eeb3d8445a41edb76e": "berakhir",
