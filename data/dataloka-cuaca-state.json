@@ -58878,27 +58878,25 @@
       "published_at": "2026-12-12T11:09:03",
       "modified_at": "2026-12-12T21:12:39",
       "marker_key": "e18a59fd7f63f2e35dd3"
-    }
-  },
-  "pending": {
+    },
     "b9e05cca6f98da82": {
-      "key": "b9e05cca6f98da82",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-13T05:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Wakatobi: Wangi-Wangi, Wangi Wangi Selatan. Potensi perluasan wilayah: Kabupaten Wakatobi: Kaledupa, Kaledupa Selatan, Kabupaten Konawe Utara: Langgikima, Lasolo Kepulauan, Landawe, Kabupaten Buton Selatan: Batauga, Sampolawa, Lapandewa, Siompu Barat, Siompu.",
-      "region": "Sulawesi Tenggara",
-      "issued": "2026-12-13T05:00:00+08:00",
-      "effective": "2026-12-13T05:30:00+08:00",
+      "fingerprint": "106a1ff4d0198b10183f2a0ee6b3bb2370cc1314c7c78071f785afe7e2888021",
+      "editorial_version": 5,
+      "province_period_key": "3be0bbd4a31adaad90f6",
       "expires": "2026-12-13T07:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19839,
+      "media_id": 11584,
+      "last_wp_digest": "f1d20f8d73826b5fd9773456f9038930daaeaabaa64acc723edb30ecb507e8b8",
+      "yoast_meta_digest": "b466f0bff3d7c86edfbca6893912282909c13eb0c0b33af43c59618db05a3490",
+      "status": "publish",
+      "last_payload_digest": "08b9653350859692f8244195ac3e70c66ba00d6a2c4aa57cb19d6f6cd8e8aab9",
+      "link": "https://dataloka.id/berita/19839/peringatan-dini-cuaca-sulawesi-tenggara-12-desember-2026-malam/",
+      "published_at": "2026-12-12T10:16:00",
+      "modified_at": "2026-12-12T21:31:52",
+      "marker_key": "3be0bbd4a31adaad90f6"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69758,7 +69756,7 @@
     "DI Yogyakarta": "2026-12-12T21:02:55.742954+00:00",
     "Sumatera Selatan": "2026-12-12T18:02:17.759929+00:00",
     "Gorontalo": "2026-12-12T13:22:06.795674+00:00",
-    "Sulawesi Tenggara": "2026-12-12T21:11:57.963364+00:00",
+    "Sulawesi Tenggara": "2026-12-12T21:31:57.796823+00:00",
     "Kalimantan Timur": "2026-12-12T18:12:39.861028+00:00",
     "Sulawesi Barat": "2026-12-12T12:18:31.179672+00:00",
     "Lampung": "2026-12-12T16:40:39.300430+00:00",
@@ -159699,18 +159697,18 @@
     "3be0bbd4a31adaad90f6": {
       "post_id": 19839,
       "media_id": 11584,
-      "last_wp_digest": "826d315d63313ab1e36e9baf3dec523c92f1f60c3f688a09e8f595a7a0fd05b5",
-      "yoast_meta_digest": "78da1415cd1e75d4cce3d65dae5494457294290f421fe45785c15ba354a3b7eb",
+      "last_wp_digest": "f1d20f8d73826b5fd9773456f9038930daaeaabaa64acc723edb30ecb507e8b8",
+      "yoast_meta_digest": "b466f0bff3d7c86edfbca6893912282909c13eb0c0b33af43c59618db05a3490",
       "status": "publish",
-      "last_payload_digest": "bc4a13ac2f38b10efe08afd3cf9ea3629b0d310eeffead7a1b75caebbc71d7a1",
+      "last_payload_digest": "08b9653350859692f8244195ac3e70c66ba00d6a2c4aa57cb19d6f6cd8e8aab9",
       "link": "https://dataloka.id/berita/19839/peringatan-dini-cuaca-sulawesi-tenggara-12-desember-2026-malam/",
       "published_at": "2026-12-12T10:16:00",
-      "modified_at": "2026-12-12T21:11:52",
+      "modified_at": "2026-12-12T21:31:52",
       "marker_key": "3be0bbd4a31adaad90f6",
       "region": "Sulawesi Tenggara",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "141576fa707bf81d",
+      "latest_key": "b9e05cca6f98da82",
       "entries": [
         {
           "key": "9b5c103eda65ff5a",
@@ -159845,6 +159843,23 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "b9e05cca6f98da82",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-13T05:00:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Wakatobi: Wangi-Wangi, Wangi Wangi Selatan. Potensi perluasan wilayah: Kabupaten Wakatobi: Kaledupa, Kaledupa Selatan, Kabupaten Konawe Utara: Langgikima, Lasolo Kepulauan, Landawe, Kabupaten Buton Selatan: Batauga, Sampolawa, Lapandewa, Siompu Barat, Siompu.",
+          "region": "Sulawesi Tenggara",
+          "issued": "2026-12-13T05:00:00+08:00",
+          "effective": "2026-12-13T05:30:00+08:00",
+          "expires": "2026-12-13T07:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -162016,18 +162031,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "3be0bbd4a31adaad90f6": [
-      {
-        "digest": "f1d20f8d73826b5fd9773456f9038930daaeaabaa64acc723edb30ecb507e8b8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Malam (12 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 07.30 WITA."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-12T21:31:16.178608+00:00",
@@ -162041,13 +162044,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1059,
-    "updated": 1631
+    "updated": 1632
   },
-  "last_publication_at": "2026-12-12T21:12:43.964178+00:00",
-  "last_publication_post_id": 19873,
-  "last_publish_cycle_at": "2026-12-12T21:21:30.003640+00:00",
+  "last_publication_at": "2026-12-12T21:31:57.796796+00:00",
+  "last_publication_post_id": 19839,
+  "last_publish_cycle_at": "2026-12-12T21:31:58.085289+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
