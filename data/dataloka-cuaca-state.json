@@ -58670,26 +58670,25 @@
       "published_at": "2026-12-12T10:13:23",
       "modified_at": "2026-12-12T18:12:30",
       "marker_key": "8ede82cf47c157e50569"
-    }
-  },
-  "pending": {
+    },
     "ca73a0ff3a13afb1": {
-      "key": "ca73a0ff3a13afb1",
-      "identifier": "2.49.0.1.360.0.2026.12.12.18.74.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261212006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 02:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di KATOI, KODEOHA, LAMBAI, LASUSUA, NGAPA, PAKUE, RANTE ANGIN, TIWU, WATUNOHU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 05:30 WITA.",
-      "region": "Sulawesi Tenggara",
-      "issued": "2026-12-13T02:00:00+08:00",
-      "effective": "2026-12-13T02:30:00+08:00",
+      "fingerprint": "3875f1dd7110dfe3db11948bd3f7ba174936c2afe148df2f649975d3e9b966ec",
+      "editorial_version": 5,
+      "province_period_key": "3be0bbd4a31adaad90f6",
       "expires": "2026-12-13T05:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 19839,
+      "media_id": 11584,
+      "last_wp_digest": "9ec702686a8ac50af7be2741a92cacee2922fd8f510f89d9983403bb49ae1e4c",
+      "yoast_meta_digest": "3d13b5e50bcbbdc10d1f8cd5a153b70f4d0ad5ab82f3aecff399262505ba0b4f",
+      "status": "publish",
+      "last_payload_digest": "4c8c35ac426f6f8bb071a4534f2038534b2156ed80404853a6ada504ec9e4063",
+      "link": "https://dataloka.id/berita/19839/peringatan-dini-cuaca-sulawesi-tenggara-12-desember-2026-malam/",
+      "published_at": "2026-12-12T10:16:00",
+      "modified_at": "2026-12-12T18:22:03",
+      "marker_key": "3be0bbd4a31adaad90f6"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69514,7 +69513,7 @@
     "DI Yogyakarta": "2026-12-12T15:10:26.550759+00:00",
     "Sumatera Selatan": "2026-12-12T18:02:17.759929+00:00",
     "Gorontalo": "2026-12-12T13:22:06.795674+00:00",
-    "Sulawesi Tenggara": "2026-12-12T15:10:49.003905+00:00",
+    "Sulawesi Tenggara": "2026-12-12T18:22:07.620867+00:00",
     "Kalimantan Timur": "2026-12-12T18:12:39.861028+00:00",
     "Sulawesi Barat": "2026-12-12T12:18:31.179672+00:00",
     "Lampung": "2026-12-12T16:40:39.300430+00:00",
@@ -159437,18 +159436,18 @@
     "3be0bbd4a31adaad90f6": {
       "post_id": 19839,
       "media_id": 11584,
-      "last_wp_digest": "eb878d6ad083f134e77ffe2dc1c1be16dac5d7a27b919ce3e65ce1510c916dc2",
-      "yoast_meta_digest": "0eb6ed5235eeb35f835842f95ba245e3c68c2e36e17a0be717542848916582a0",
+      "last_wp_digest": "9ec702686a8ac50af7be2741a92cacee2922fd8f510f89d9983403bb49ae1e4c",
+      "yoast_meta_digest": "3d13b5e50bcbbdc10d1f8cd5a153b70f4d0ad5ab82f3aecff399262505ba0b4f",
       "status": "publish",
-      "last_payload_digest": "7be8e14cdb8550fccd83b5487e220a63562011a8570c917f01d1a47001e8a9de",
+      "last_payload_digest": "4c8c35ac426f6f8bb071a4534f2038534b2156ed80404853a6ada504ec9e4063",
       "link": "https://dataloka.id/berita/19839/peringatan-dini-cuaca-sulawesi-tenggara-12-desember-2026-malam/",
       "published_at": "2026-12-12T10:16:00",
-      "modified_at": "2026-12-12T18:13:20",
+      "modified_at": "2026-12-12T18:22:03",
       "marker_key": "3be0bbd4a31adaad90f6",
       "region": "Sulawesi Tenggara",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "771538bea73d3e5d",
+      "latest_key": "ca73a0ff3a13afb1",
       "entries": [
         {
           "key": "9b5c103eda65ff5a",
@@ -159518,10 +159517,25 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "ca73a0ff3a13afb1",
+          "identifier": "2.49.0.1.360.0.2026.12.12.18.74.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261212006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 02:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di KATOI, KODEOHA, LAMBAI, LASUSUA, NGAPA, PAKUE, RANTE ANGIN, TIWU, WATUNOHU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 05:30 WITA.",
+          "region": "Sulawesi Tenggara",
+          "issued": "2026-12-13T02:00:00+08:00",
+          "effective": "2026-12-13T02:30:00+08:00",
+          "expires": "2026-12-13T05:30:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "ac593ef35e029ba169f3": {
       "post_id": 19849,
@@ -161511,16 +161525,16 @@
         "media_id": 11584
       }
     ],
-    "3be0bbd4a31adaad90f6": [
+    "ac7148d519b1330191c6": [
       {
-        "digest": "9ec702686a8ac50af7be2741a92cacee2922fd8f510f89d9983403bb49ae1e4c",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tenggara, Malam (12 Desember 2026)",
+        "digest": "e9c57567b67b75c23c4594082b0370efcfeeac406bbe359f625447b4d7c053ca",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 12 Desember 2026 malam. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 05.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 02.15 WITA."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -161537,11 +161551,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
-    "updated": 1621
+    "updated": 1622
   },
-  "last_publication_at": "2026-12-12T18:12:40.333266+00:00",
-  "last_publication_post_id": 19833,
-  "last_publish_cycle_at": "2026-12-12T18:12:40.155843+00:00",
+  "last_publication_at": "2026-12-12T18:22:07.620841+00:00",
+  "last_publication_post_id": 19839,
+  "last_publish_cycle_at": "2026-12-12T18:22:07.920760+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
