@@ -54112,7 +54112,25 @@
       "marker_key": "fdaac181e0386e2a3bb6"
     }
   },
-  "pending": {},
+  "pending": {
+    "e2d29c7b3a0c6bca": {
+      "key": "e2d29c7b3a0c6bca",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-12T11:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Gunung Kijang. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Bintan Utara, Toapaya, Seri Kuala Lobam, Kabupaten Lingga: Singkep, Senayang, Singkep Barat, Singkep Selatan, Kota Tanjungpinang: Tanjung Pinang Barat, Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-12T11:00:00+07:00",
+      "effective": "2026-12-12T11:10:00+07:00",
+      "expires": "2026-12-12T13:10:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -64583,7 +64601,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T04:02:59.001778+00:00",
+  "last_checked_at": "2026-12-12T04:12:57.112306+00:00",
   "last_served": {
     "Bali": "2026-12-12T04:05:26.106462+00:00",
     "Sumatera Utara": "2026-12-12T02:03:28.354751+00:00",
@@ -149832,13 +149850,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T04:02:43.662512+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-12T04:12:39.995669+00:00",
+  "website_active_count": 13,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T04:02:59.001778+00:00",
-  "last_collection_at": "2026-12-12T04:02:59.001778+00:00",
+  "last_collection_attempt_at": "2026-12-12T04:12:57.112306+00:00",
+  "last_collection_at": "2026-12-12T04:12:57.112306+00:00",
   "runner_id": "48920767871",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
