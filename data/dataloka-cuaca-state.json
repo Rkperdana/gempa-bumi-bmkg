@@ -57584,7 +57584,59 @@
       "marker_key": "3e11b1d7a13cf8f82f34"
     }
   },
-  "pending": {},
+  "pending": {
+    "e4c9614c713c2f51": {
+      "key": "e4c9614c713c2f51",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-12T18:54:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Tebing, Meral Barat. Potensi perluasan wilayah: Kabupaten Karimun: Ungar, Kabupaten Lingga: Singkep Barat, Kota Batam: Belakang Padang.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-12T18:54:00+07:00",
+      "effective": "2026-12-12T19:04:00+07:00",
+      "expires": "2026-12-12T20:13:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "63258e7a31d1225a": {
+      "key": "63258e7a31d1225a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-12T18:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gunungkidul: Girisubo, Kabupaten Sleman: Ngaglik, Sleman, Tempel, Turi, Pakem, Cangkringan. Potensi perluasan wilayah: Kabupaten Gunungkidul: Nglipar, Patuk, Panggang, Tepus, Semanu, Rongkop, Semin, Ngawen, Gedangsari, Saptosari, Tanjungsari, Purwosari, Kabupaten Sleman: Seyegan, Mlati, Depok, Prambanan, Kalasan, Ngemplak.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-12T18:50:00+07:00",
+      "effective": "2026-12-12T19:00:00+07:00",
+      "expires": "2026-12-12T21:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "322f6c40efac1289": {
+      "key": "322f6c40efac1289",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-12T18:48:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Tapaktuan, Pasi Raja, Kabupaten Aceh Tenggara: Badar. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Meukek, Sawang, Kluet Tengah, Kluet Timur, Kota Bahagia, Kabupaten Aceh Tenggara: Ketambe, Kabupaten Aceh Singkil: Simpang Kanan, Gunung Meriah, Danau Paris, Suro Makmur, Singkohor, Kabupaten Gayo Lues: Pining, Puteri Betung, Dabun Gelang, Kota Subulussalam: Penanggalan.",
+      "region": "Aceh",
+      "issued": "2026-12-12T18:48:00+07:00",
+      "effective": "2026-12-12T18:58:00+07:00",
+      "expires": "2026-12-12T22:19:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68169,10 +68221,8 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
-  ],
-  "last_checked_at": "2026-12-12T11:48:18.702442+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-12T12:08:04.125877+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
     "Sumatera Utara": "2026-12-12T11:24:01.077994+00:00",
@@ -158911,15 +158961,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T11:57:48.688511+00:00",
-  "website_active_count": 28,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21"
-  ],
-  "last_collection_attempt_at": "2026-12-12T11:58:19.869450+00:00",
-  "last_collection_at": "2026-12-12T11:58:19.869450+00:00",
+  "website_checked_at": "2026-12-12T12:07:36.754498+00:00",
+  "website_active_count": 24,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-12T12:08:04.125877+00:00",
+  "last_collection_at": "2026-12-12T12:08:04.125877+00:00",
   "runner_id": "48947871034",
-  "active_province_count": 29,
+  "active_province_count": 24,
   "status_updates": {
     "e3f94509158cd2f860f3": "berakhir",
     "3daffd6bb83d5dd7cd96": "berakhir",
@@ -158943,7 +158991,23 @@
     "e4f70773002a53955504": "berakhir",
     "8ede82cf47c157e50569": "berakhir",
     "e18a59fd7f63f2e35dd3": "berakhir",
-    "fd78c725975bd2f1300e": "berakhir"
+    "fd78c725975bd2f1300e": "berakhir",
+    "e842a9871f5275b9358b": "berakhir",
+    "37f9c3800b492deaf88c": "berakhir",
+    "9f9197e4397768f1ff88": "berakhir",
+    "716836481335944de343": "berakhir",
+    "d9983eee28e7f6b8e1c7": "berakhir",
+    "1a0b6fcb0f6777140d44": "berakhir",
+    "ebff141a11ea6dc6e5b0": "berakhir",
+    "da7be1b616929c1ac14a": "berakhir",
+    "70359c6bd873ef991586": "berakhir",
+    "3a1f00c41a31689f3e6d": "berakhir",
+    "ac593ef35e029ba169f3": "berakhir",
+    "119ebb9032719ab490c4": "berakhir",
+    "cf3d5c7fe18a2370ca95": "berakhir",
+    "77a04df5998c93df4533": "berakhir",
+    "4368bb4edf106d7dd35a": "berakhir",
+    "8e0555887250078d59e9": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
