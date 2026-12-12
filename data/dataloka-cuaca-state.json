@@ -58096,7 +58096,24 @@
       "marker_key": "a3e906fc7b08ab86718b"
     }
   },
-  "pending": {},
+  "pending": {
+    "8309df7725cdad95": {
+      "key": "8309df7725cdad95",
+      "identifier": "2.49.0.1.360.0.2026.12.12.14.16.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261212005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 21:30 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR SALEK, AIR SUGIHAN, BABAT SUPAT, BANYUASIN II, BETUNG, KARANG JAYA, KELUANG, LUBUK LINGGAU BARAT I, LUBUK LINGGAU BARAT II, LUBUK LINGGAU SELATAN I, LUBUK LINGGAU SELATAN II, LUBUK LINGGAU TIMUR I, LUBUK LINGGAU TIMUR II, LUBUK LINGGAU UTARA I, LUBUK LINGGAU UTARA II, MAKARTI JAYA, MEGANG SAKTI, MEKAKAU ILIR, MUARA LAKITAN, MUARA TELANG, PURWODADI, RAWAS ULU, RUPIT, SEKAYU, SELANGIT, STL ULU TERAWAS, SUMBER MARGA TELANG, SUNGAI KERUH, TUAH NEGERI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 23:30 WIB.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-12T21:00:00+07:00",
+      "effective": "2026-12-12T21:30:00+07:00",
+      "expires": "2026-12-12T23:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68776,10 +68793,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
-  ],
-  "last_checked_at": "2026-12-12T13:20:04.040498+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-12T14:20:02.694749+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
@@ -160134,13 +160149,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T14:09:40.201901+00:00",
-  "website_active_count": 19,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16"
-  ],
-  "last_collection_attempt_at": "2026-12-12T14:10:02.076887+00:00",
-  "last_collection_at": "2026-12-12T14:10:02.076887+00:00",
+  "website_checked_at": "2026-12-12T14:19:39.740640+00:00",
+  "website_active_count": 18,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-12T14:20:02.694749+00:00",
+  "last_collection_at": "2026-12-12T14:20:02.694749+00:00",
   "runner_id": "48974286080",
   "active_province_count": 19,
   "status_updates": {
