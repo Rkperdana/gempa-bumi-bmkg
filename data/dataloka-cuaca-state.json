@@ -58112,7 +58112,25 @@
       "marker_key": "8195f81a1b53ed9d8a5f"
     }
   },
-  "pending": {},
+  "pending": {
+    "eeac003e07fccf5e": {
+      "key": "eeac003e07fccf5e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-12T21:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Jakarta Utara: Penjaringan, Kota Jakarta Barat: Kalideres, Kabupaten Bogor: Rumpin, Nanggung, Cigudeg, Sukajaya, Leuwisadeng, Kabupaten Tangerang: Kosambi, Cikupa, Panongan. Potensi perluasan wilayah: Kota Jakarta Pusat: Gambir, Kota Jakarta Barat: Cengkareng, Grogol Petamburan, Taman Sari, Tambora, Kebon Jeruk, Pal Merah, Kembangan, Kota Jakarta Selatan: Kebayoran Lama, Pesanggrahan, Kabupaten Bogor: Cibinong, Citeureup, Sukaraja, Babakan Madang, Sukamakmur, Parung, Gunung Sindur, Kemang, Bojong Gede, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Jasinga, Parung Panjang, Tenjo, Ciawi, Cisarua, Megamendung, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Ciseeng, Ranca Bungur, Tajurhalang, Cigombong, Tenjolaya, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Depok: Pancoran Mas, Sawangan, Limo, Sukmajaya, Cipayung, Cilodong, Cinere, Bojongsari, Kabupaten Tangerang: Balaraja, Jayanti, Tigaraksa, Jambe, Cisoka, Kresek, Kronjo, Mauk, Kemiri, Sukadiri, Rajeg, Pasar Kemis, Teluknaga, Pakuhaji, Sepatan, Curug, Legok, Pagedangan, Cisauk, Sukamulya, Kelapa Dua, Sindang Jaya, Sepatan Timur, Solear, Gunung Kaler, Mekar Baru, Kota Tangerang: Tangerang, Jatiuwung, Batuceper, Benda, Cipondoh, Ciledug, Karawaci, Periuk, Cibodas, Neglasari, Pinang, Karang Tengah, Larangan, Kota Tangerang Selatan: Serpong, Serpong Utara, Pondok Aren, Ciputat, Ciputat Timur, Pamulang, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-12T21:10:00+07:00",
+      "effective": "2026-12-12T21:20:00+07:00",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68790,10 +68808,20 @@
       "region": "Jambi",
       "expires": "2026-12-12T21:00:00+07:00",
       "reason": "expired"
+    },
+    "3f0646f22ddae4f7": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-12T21:30:00+07:00",
+      "reason": "expired"
+    },
+    "a9d6eaff8b9fb199": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-12T21:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T14:20:02.694749+00:00",
+  "last_checked_at": "2026-12-12T14:30:02.965308+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
@@ -160166,11 +160194,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T14:19:39.740640+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-12T14:29:41.670082+00:00",
+  "website_active_count": 19,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T14:20:02.694749+00:00",
-  "last_collection_at": "2026-12-12T14:20:02.694749+00:00",
+  "last_collection_attempt_at": "2026-12-12T14:30:02.965308+00:00",
+  "last_collection_at": "2026-12-12T14:30:02.965308+00:00",
   "runner_id": "48974286080",
   "active_province_count": 19,
   "status_updates": {
