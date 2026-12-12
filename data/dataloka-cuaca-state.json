@@ -58528,7 +58528,25 @@
       "marker_key": "3e11b1d7a13cf8f82f34"
     }
   },
-  "pending": {},
+  "pending": {
+    "c45e4ecf142dabc8": {
+      "key": "c45e4ecf142dabc8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-13T00:09:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Tambang, Siak Hulu, Kampar Kiri Hilir, Tapung, Tapung Hilir, Tapung Hulu, Perhentian Raja, Kabupaten Indragiri Hulu: Rengat Barat, Kelayang, Pasir Penyu, Siberida, Batang Cenaku, Lirik, Sungai Lala, Lubuk Batu Jaya, Rakit Kulim, Kabupaten Bengkalis: Bukit Batu, Rupat, Rupat Utara, Siak Kecil, Kabupaten Indragiri Hilir: Kateman, Pulau Burung, Kabupaten Pelalawan: Ukui, Pangkalan Kuras, Pangkalan Lesung, Langgam, Kerumutan, Teluk Meranti, Kuala Kampar, Kabupaten Siak: Sungai Apit, Bunga Raya, Sabak Auh, Mempura, Pusako, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Merbau, Pulaumerbau, Tasik Putri Puyu, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Senapelan, Rumbai, Tampan, Marpoyan Damai, Payung Sekaki, Kota Dumai: Dumai Barat, Dumai Timur, Bukit Kapur, Sungai Sembilan, Medang Kampai, Dumai Selatan. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Kuok, Salo, Rumbio Jaya, Bangkinang, Kampar Timur, Kampar Utara, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Indragiri Hulu: Rengat, Peranap, Batang Peranap, Kabupaten Bengkalis: Bengkalis, Bantan, Mandau, Pinggir, Kabupaten Indragiri Hilir: Reteh, Mandah, Tanah Merah, Pelangiran, Teluk Belengkong, Sungai Batang, Kabupaten Pelalawan: Pangkalan Kerinci, Pelalawan, Bunut, Bandar Sei Kijang, Bandar Petalangan, Kabupaten Rokan Hulu: Ujung Batu, Kunto Darussalam, Tandun, Kabun, Pagaran Tapah Darussalam, Kabupaten Rokan Hilir: Tanah Putih, Rimba Melintang, Tanah Putih Tanjung Melawan, Kabupaten Siak: Siak, Minas, Tualang, Sungai Mandau, Dayun, Kerinci Kanan, Koto Gasib, Kandis, Lubuk Dalam, Kabupaten Kuantan Singingi: Kuantan Hilir, Cerenti, Singingi Hilir, Pangean, Logas Tanah Darat, Inuman, Kuantan Hilir Seberang, Pucuk Rantau, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Rangsang, Tebing Tinggi Timur, Rangsang Pesisir, Kota Pekanbaru: Sail, Lima Puluh, Bukit Raya, Tenayan Raya, Rumbai Pesisir.",
+      "region": "Riau",
+      "issued": "2026-12-13T00:09:00+07:00",
+      "effective": "2026-12-13T00:15:00+07:00",
+      "expires": "2026-12-13T03:15:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69311,10 +69329,15 @@
       "region": "DI Yogyakarta",
       "expires": "2026-12-13T00:00:00+07:00",
       "reason": "expired"
+    },
+    "bfc6ce1c532fac97": {
+      "region": "Aceh",
+      "expires": "2026-12-13T00:10:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T17:09:50.611005+00:00",
+  "last_checked_at": "2026-12-12T17:19:51.375787+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161179,13 +161202,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T17:09:33.679433+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-12T17:19:34.850101+00:00",
+  "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T17:09:50.611005+00:00",
-  "last_collection_at": "2026-12-12T17:09:50.611005+00:00",
+  "last_collection_attempt_at": "2026-12-12T17:19:51.375787+00:00",
+  "last_collection_at": "2026-12-12T17:19:51.375787+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 15,
+  "active_province_count": 14,
   "status_updates": {
     "477fd9b03122a58f3d62": "berakhir",
     "ac7148d519b1330191c6": "berakhir",
@@ -161196,7 +161219,8 @@
     "1c2b082e8efbf8b586dd": "berakhir",
     "1b1323ede39e7ebbb054": "berakhir",
     "3e11b1d7a13cf8f82f34": "berakhir",
-    "4368bb4edf106d7dd35a": "berakhir"
+    "4368bb4edf106d7dd35a": "berakhir",
+    "f0a35dc9ecfa023b65e5": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
