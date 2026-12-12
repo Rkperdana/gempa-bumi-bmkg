@@ -57822,26 +57822,25 @@
       "published_at": "2026-12-12T11:25:52",
       "modified_at": "2026-12-12T13:11:55",
       "marker_key": "0da1e268b7a6e8515dcf"
+    },
+    "47181b8c6f8fbc12": {
+      "fingerprint": "60f29b78fd60cbac0d3fb132da741e71fd46ebdf1f372b372299bcedf23519a0",
+      "editorial_version": 5,
+      "province_period_key": "d283abd0a3c66717c93e",
+      "expires": "2026-12-12T23:00:00+08:00",
+      "post_id": 20029,
+      "media_id": 11578,
+      "last_wp_digest": "3ec6f3f60504d97c37176fe26f95c06d545d805b46105a2706eb461ccd09ca46",
+      "yoast_meta_digest": "b4e0ccdf03afcada24e2c44b3d32f7ae974ad6bb772788b8855eca15e73c4e13",
+      "status": "publish",
+      "last_payload_digest": "5cfe876e190ca353e9163c395e9270e867e9d8bd8d05f18265a6a5376307484c",
+      "link": "https://dataloka.id/berita/20029/peringatan-dini-cuaca-bali-12-desember-2026-malam/",
+      "published_at": "2026-12-12T13:21:00",
+      "modified_at": "2026-12-12T13:21:00",
+      "marker_key": "d283abd0a3c66717c93e"
     }
   },
   "pending": {
-    "47181b8c6f8fbc12": {
-      "key": "47181b8c6f8fbc12",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-12T21:12:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Buleleng: Seririt. Potensi perluasan wilayah: Kabupaten Buleleng: Gerokgak.",
-      "region": "Bali",
-      "issued": "2026-12-12T21:12:00+08:00",
-      "effective": "2026-12-12T21:17:00+08:00",
-      "expires": "2026-12-12T23:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "5572cc1860638fc4": {
       "key": "5572cc1860638fc4",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-12T21:06:00+08:00",
@@ -68568,7 +68567,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-12-12T13:20:04.040498+00:00",
   "last_served": {
-    "Bali": "2026-12-12T07:06:03.209659+00:00",
+    "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:01:18.648838+00:00",
     "Kep. Riau": "2026-12-12T11:58:53.034428+00:00",
     "Kep. Bangka Belitung": "2026-12-12T07:25:24.928338+00:00",
@@ -159579,6 +159578,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "d283abd0a3c66717c93e": {
+      "post_id": 20029,
+      "media_id": 11578,
+      "last_wp_digest": "3ec6f3f60504d97c37176fe26f95c06d545d805b46105a2706eb461ccd09ca46",
+      "yoast_meta_digest": "b4e0ccdf03afcada24e2c44b3d32f7ae974ad6bb772788b8855eca15e73c4e13",
+      "status": "publish",
+      "last_payload_digest": "5cfe876e190ca353e9163c395e9270e867e9d8bd8d05f18265a6a5376307484c",
+      "link": "https://dataloka.id/berita/20029/peringatan-dini-cuaca-bali-12-desember-2026-malam/",
+      "published_at": "2026-12-12T13:21:00",
+      "modified_at": "2026-12-12T13:21:00",
+      "marker_key": "d283abd0a3c66717c93e",
+      "region": "Bali",
+      "day": "2026-12-12",
+      "period": "Malam",
+      "latest_key": "47181b8c6f8fbc12",
+      "entries": [
+        {
+          "key": "47181b8c6f8fbc12",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-12T21:12:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Buleleng: Seririt. Potensi perluasan wilayah: Kabupaten Buleleng: Gerokgak.",
+          "region": "Bali",
+          "issued": "2026-12-12T21:12:00+08:00",
+          "effective": "2026-12-12T21:17:00+08:00",
+          "expires": "2026-12-12T23:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -159606,16 +159641,16 @@
         "media_id": 11584
       }
     ],
-    "d283abd0a3c66717c93e": [
+    "27be70769ecca8421ae9": [
       {
-        "digest": "3ec6f3f60504d97c37176fe26f95c06d545d805b46105a2706eb461ccd09ca46",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Malam (12 Desember 2026)",
+        "digest": "60d7ac324c56993336b65c46461fdd532a1c31e951cf8d99174e07f4cfd4d209",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.30 WIB."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -159671,11 +159706,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1054,
+    "created": 1055,
     "updated": 1571
   },
-  "last_publication_at": "2026-12-12T13:12:01.411233+00:00",
-  "last_publication_post_id": 19904,
+  "last_publication_at": "2026-12-12T13:21:07.351096+00:00",
+  "last_publication_post_id": 20029,
   "last_publish_cycle_at": "2026-12-12T13:12:01.210025+00:00",
   "last_publish_cycle": {
     "processed": 4,
