@@ -58896,7 +58896,41 @@
       "marker_key": "3be0bbd4a31adaad90f6"
     }
   },
-  "pending": {},
+  "pending": {
+    "133a307483c6d9cb": {
+      "key": "133a307483c6d9cb",
+      "identifier": "2.49.0.1.360.0.2026.12.12.21.12.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261212006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 05:00 WIB di sebagian wilayah Sumatera Utara, khususnya di BERINGIN, LUBUK PAKAM, PERBAUNGAN, PULAU-PULAU BATU TIMUR, TANJUNG MORAWA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 08:00 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-13T04:30:00+07:00",
+      "effective": "2026-12-13T05:00:00+07:00",
+      "expires": "2026-12-13T08:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9da71af1e8ce5c4e": {
+      "key": "9da71af1e8ce5c4e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-13T06:24:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boven Digoel: Mandobo, Kouh, Arimop, Kawagit, Firiwage, Kabupaten Mappi: Citak-Mitak, Passue Bawah, Assue. Potensi perluasan wilayah: Kabupaten Mappi: Obaa, Ti Zain, Passue, Kaibar, Haju, Kabupaten Boven Digoel: Waropko, Jair, Fofi, Iniyandit, Sesnuk, Kombay, Bomakia, Mindiptana, Ambatkwi, Manggelum, Yaniruma, Ki, Kabupaten Asmat: Atsj, Ayip, Sirets, Suator.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-13T06:24:00+09:00",
+      "effective": "2026-12-13T06:30:00+09:00",
+      "expires": "2026-12-13T09:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69732,7 +69766,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T21:31:26.238419+00:00",
+  "last_checked_at": "2026-12-12T21:41:28.503362+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -162033,13 +162067,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T21:31:16.178608+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-12T21:41:17.330763+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T21:31:26.238419+00:00",
-  "last_collection_at": "2026-12-12T21:31:26.238419+00:00",
+  "last_collection_attempt_at": "2026-12-12T21:41:28.503362+00:00",
+  "last_collection_at": "2026-12-12T21:41:28.503362+00:00",
   "runner_id": "49003167500",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
