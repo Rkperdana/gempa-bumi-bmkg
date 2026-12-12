@@ -58704,7 +58704,25 @@
       "marker_key": "3be0bbd4a31adaad90f6"
     }
   },
-  "pending": {},
+  "pending": {
+    "d164174de5392196": {
+      "key": "d164174de5392196",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-13T02:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Cilacap: Kedungreja, Patimuan, Cilacap Selatan, Kampung Laut, Kabupaten Purbalingga: Karangreja, Kabupaten Kebumen: Ayah, Klirong, Kabupaten Boyolali: Ampel, Simo, Karanggede, Kabupaten Klaten: Bayat, Cawas, Kabupaten Pati: Margoyoso, Tayu, Trangkil, Kabupaten Semarang: Tengaran, Susukan, Kabupaten Pemalang: Belik, Watukumpul, Bantarbolang, Randudongkal, Pemalang, Taman, Kabupaten Tegal: Warureja. Potensi perluasan wilayah: Kabupaten Cilacap: Kesugihan, Adipala, Binangun, Nusawungu, Kroya, Maos, Jeruklegi, Kawunganten, Gandrungmangu, Sidareja, Karangpucung, Cimanggu, Sampang, Cipari, Bantarsari, Cilacap Tengah, Cilacap Utara, Kabupaten Banyumas: Lumbir, Wangon, Jatilawang, Rawalo, Kebasen, Sumpiuh, Tambak, Banyumas, Patikraja, Purwojati, Ajibarang, Gumelar, Pekuncen, Cilongok, Karanglewas, Baturraden, Kedungbanteng, Purwokerto Selatan, Purwokerto Barat, Purwokerto Timur, Purwokerto Utara, Kabupaten Purbalingga: Mrebet, Bobotsari, Karanganyar, Karangmoncol, Bojongsari, Karangjambu, Kertanegara, Kabupaten Banjarnegara: Mandiraja, Purwanegara, Rakit, Kabupaten Kebumen: Buayan, Puring, Petanahan, Buluspesantren, Ambal, Mirit, Kuwarasan, Rowokele, Sempor, Kabupaten Purworejo: Grabag, Ngombol, Purwodadi, Kabupaten Boyolali: Sambi, Ngemplak, Nogosari, Klego, Andong, Kabupaten Klaten: Wedi, Trucuk, Ceper, Pedan, Karangdowo, Kalikotes, Klaten Utara, Klaten Tengah, Klaten Selatan, Kabupaten Sukoharjo: Weru, Bulu, Tawangsari, Grogol, Gatak, Kartasura, Kabupaten Wonogiri: Pracimantoro, Giritontro, Giriwoyo, Eromoko, Manyaran, Paranggupito, Kabupaten Karanganyar: Colomadu, Gondangrejo, Kabupaten Sragen: Kalijambe, Kabupaten Pati: Juwana, Gembong, Tlogowungu, Wedarijaksa, Gunungwungkal, Cluwak, Dukuhseti, Kabupaten Semarang: Getasan, Suruh, Pabelan, Kaliwungu, Kabupaten Pekalongan: Kandangserang, Paninggaran, Kajen, Kesesi, Kabupaten Pemalang: Moga, Pulosari, Bodeh, Petarukan, Ampelgading, Comal, Ulujami, Warungpring, Kabupaten Tegal: Bojong, Balapulang, Lebaksiu, Jatinegara, Kedungbanteng, Pangkah, Slawi, Adiwerna, Talang, Dukuhturi, Tarub, Kramat, Suradadi, Kabupaten Brebes: Bantarkawung, Bumiayu, Paguyangan, Kota Surakarta: Laweyan, Jebres, Banjarsari, Kota Salatiga: Tingkir, Argomulyo, Sidomukti, Kota Tegal: Tegal Timur.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-13T02:20:00+07:00",
+      "effective": "2026-12-13T02:30:00+07:00",
+      "expires": "2026-12-13T05:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69507,10 +69525,15 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-13T02:50:00+08:00",
       "reason": "expired"
+    },
+    "cef518764b50fb1c": {
+      "region": "Lampung",
+      "expires": "2026-12-13T02:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T19:21:35.444498+00:00",
+  "last_checked_at": "2026-12-12T19:31:35.622427+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161567,14 +161590,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T19:21:21.441976+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-12T19:31:23.094052+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T19:21:35.444498+00:00",
-  "last_collection_at": "2026-12-12T19:21:35.444498+00:00",
+  "last_collection_attempt_at": "2026-12-12T19:31:35.622427+00:00",
+  "last_collection_at": "2026-12-12T19:31:35.622427+00:00",
   "runner_id": "49003167500",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "0da1e268b7a6e8515dcf": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
