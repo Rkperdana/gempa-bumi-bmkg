@@ -58016,7 +58016,42 @@
       "marker_key": "2028dfbe87a248097d98"
     }
   },
-  "pending": {},
+  "pending": {
+    "9fb973aa0b9e1cf2": {
+      "key": "9fb973aa0b9e1cf2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-12T20:44:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Parakansalak, Cidahu, Kalapanunggal, Kabandungan, Kabupaten Pangandaran: Kalipucang. Potensi perluasan wilayah: Kabupaten Sukabumi: Pelabuhanratu, Cikakak, Bantargadung, Cisolok, Cikidang, Warung Kiara, Cikembar, Cibadak, Nagrak, Parungkuda, Bojonggenteng, Cicurug, Cicantayan, Cisaat, Kadudampit, Caringin, Ciambar, Kabupaten Ciamis: Banjarsari, Purwadadi, Kabupaten Pangandaran: Parigi, Langkaplancar, Mangunjaya, Padaherang, Pangandaran, Sidamulih.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-12T20:44:00+07:00",
+      "effective": "2026-12-12T20:54:00+07:00",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "323516cdc501640b": {
+      "key": "323516cdc501640b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-12T20:40:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Labuhan Haji Barat, Kabupaten Aceh Tenggara: Lawe Sigala-Gala, Babul Makmur, Semadam, Kabupaten Aceh Besar: Kota Cot Glie, Kabupaten Aceh Singkil: Simpang Kanan, Danau Paris, Suro Makmur, Kabupaten Aceh Barat Daya: Tangan-Tangan, Manggeng, Lembah Sabil, Kota Subulussalam: Simpang Kiri, Penanggalan, Sultan Daulat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Labuhan Haji, Meukek, Samadua, Sawang, Tapaktuan, Trumon, Pasi Raja, Labuhan Haji Timur, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Lawe Alas, Bambel, Babussalam, Badar, Darul Hasanah, Lawe Bulan, Bukit Tusam, Babul Rahmah, Ketambe, Deleng Pokhkisen, Lawe Sumur, Tanoh Alas, Kabupaten Aceh Singkil: Pulau Banyak, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Singkohor, Kuala Baru, Kabupaten Aceh Barat Daya: Blang Pidie, Susoh, Kuala Batee, Babah Rot, Jeumpa, Kabupaten Gayo Lues: Blangpegayon, Kabupaten Aceh Jaya: Teunom, Krueng Sabee, Setia Bhakti, Jaya, Panga, Darul Hikmah, Kabupaten Nagan Raya: Kuala, Darul Makmur, Suka Makmue, Kuala Pesisir, Tadu Raya, Tripa Makmur, Kota Subulussalam: Rundeng, Longkib.",
+      "region": "Aceh",
+      "issued": "2026-12-12T20:40:00+07:00",
+      "effective": "2026-12-12T20:50:00+07:00",
+      "expires": "2026-12-13T00:10:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68684,10 +68719,21 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-12T21:50:00+08:00",
       "reason": "expired"
+    },
+    "636e91a6fde4ddb4": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-12T22:00:00+08:00",
+      "reason": "expired"
+    },
+    "682e4d16e621dd30": {
+      "region": "Jambi",
+      "expires": "2026-12-12T21:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76"
   ],
   "last_checked_at": "2026-12-12T13:20:04.040498+00:00",
   "last_served": {
@@ -159957,15 +160003,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T13:49:45.103599+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-12T13:59:50.277527+00:00",
+  "website_active_count": 19,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
   ],
-  "last_collection_attempt_at": "2026-12-12T13:50:06.124418+00:00",
-  "last_collection_at": "2026-12-12T13:50:06.124418+00:00",
+  "last_collection_attempt_at": "2026-12-12T14:00:11.619106+00:00",
+  "last_collection_at": "2026-12-12T14:00:11.619106+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 18,
+  "active_province_count": 17,
   "status_updates": {
     "37f9c3800b492deaf88c": "berakhir",
     "9f9197e4397768f1ff88": "berakhir",
@@ -160002,7 +160049,9 @@
     "06360821eac31056fbea": "berakhir",
     "936f600285facde8559d": "berakhir",
     "2028dfbe87a248097d98": "berakhir",
-    "0db6ed45fc3105f64972": "berakhir"
+    "0db6ed45fc3105f64972": "berakhir",
+    "8fdea411ce563ea67efa": "berakhir",
+    "a3e906fc7b08ab86718b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
