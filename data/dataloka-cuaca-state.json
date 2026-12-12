@@ -55265,23 +55265,6 @@
     }
   },
   "pending": {
-    "74e864b58c7da840": {
-      "key": "74e864b58c7da840",
-      "identifier": "2.49.0.1.360.0.2026.12.12.06.75.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261212002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Gorontalo",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 13:15 WITA di sebagian wilayah Gorontalo, khususnya di PATILANGGIO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 15:15 WITA.",
-      "region": "Gorontalo",
-      "issued": "2026-12-12T12:57:00+08:00",
-      "effective": "2026-12-12T13:15:00+08:00",
-      "expires": "2026-12-12T15:15:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-12T15:00:00+08:00"
-    },
     "f6ae25d7e1423a5b": {
       "key": "f6ae25d7e1423a5b",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-12T14:30:00+08:00",
@@ -65956,6 +65939,11 @@
       "region": "Sulawesi Barat",
       "expires": "2026-12-12T15:00:00+08:00",
       "reason": "expired"
+    },
+    "74e864b58c7da840": {
+      "region": "Gorontalo",
+      "expires": "2026-12-12T15:15:00+08:00",
+      "reason": "Alert has left the active BMKG feed"
     }
   },
   "unread_urls": [],
@@ -152940,6 +152928,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Gorontalo 12 Desember 2026 sore. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.15 WITA."
         },
         "media_id": 11578
+      }
+    ],
+    "3cc34873275274da6c60": [
+      {
+        "digest": "f93bd438dee18f0b6ee0a41ceb2a8dba3e80d909278e51d22e9a0f92bf515e6c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Sore (12 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 12 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 12 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 15.30 WITA."
+        },
+        "media_id": null
       }
     ]
   },
