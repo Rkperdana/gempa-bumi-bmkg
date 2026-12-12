@@ -58288,7 +58288,40 @@
       "marker_key": "3e11b1d7a13cf8f82f34"
     }
   },
-  "pending": {},
+  "pending": {
+    "f1b9725ea88838de": {
+      "key": "f1b9725ea88838de",
+      "identifier": "2.49.0.1.360.0.2026.12.12.15.92.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261212001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 00:50 WIT di sebagian wilayah Papua Barat, khususnya di KURI WAMESA, NAIKERE, RASIEI, ROON, TELUK DUAIRI, WASIOR, WINDESI, WONDIBOY. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 05:08 WIT.",
+      "region": "Papua Barat",
+      "issued": "2026-12-13T00:37:00+09:00",
+      "effective": "2026-12-13T00:50:00+09:00",
+      "expires": "2026-12-13T05:08:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "611e3ae2ea8032c8": {
+      "key": "611e3ae2ea8032c8",
+      "identifier": "2.49.0.1.360.0.2026.12.12.15.13.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261212007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 21:00 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, KOTO BARU, KOTO BESAR, KOTO SALAK, PADANG LAWEH, PAGAI SELATAN, SANGIR, SANGIR BALAI JANGGO, SITIUNG, SUNGAI RUMBAI, TIMPEH, TIUMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 23:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-12T20:50:00+07:00",
+      "effective": "2026-12-12T21:00:00+07:00",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69019,7 +69052,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T15:39:57.443477+00:00",
+  "last_checked_at": "2026-12-12T15:50:01.616058+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
@@ -160584,13 +160617,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T15:39:38.645847+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-12T15:49:44.670851+00:00",
+  "website_active_count": 15,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T15:39:57.443477+00:00",
-  "last_collection_at": "2026-12-12T15:39:57.443477+00:00",
+  "last_collection_attempt_at": "2026-12-12T15:50:01.616058+00:00",
+  "last_collection_at": "2026-12-12T15:50:01.616058+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 17,
+  "active_province_count": 18,
   "status_updates": {
     "8d34463603864d936d7a": "berakhir",
     "791f51c31e9ebc7b79fb": "berakhir",
