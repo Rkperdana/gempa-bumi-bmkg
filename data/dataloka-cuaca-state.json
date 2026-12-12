@@ -58320,7 +58320,41 @@
       "marker_key": "06360821eac31056fbea"
     }
   },
-  "pending": {},
+  "pending": {
+    "87d82364fb80d5f5": {
+      "key": "87d82364fb80d5f5",
+      "identifier": "2.49.0.1.360.0.2026.12.12.15.13.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261212008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 23:00 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, KAMANG BARU, KOTO BARU, KOTO BESAR, KOTO PARIK GADANG DIATEH, KOTO SALAK, PADANG LAWEH, PAGAI SELATAN, PAUH DUO, PULAU PUNJUNG, SANGIR, SANGIR BALAI JANGGO, SANGIR BATANG HARI, SANGIR JUJUAN, SEMBILAN KOTO, SIBERUT BARAT DAYA, SIBERUT SELATAN, SIBERUT TENGAH, SIKAKAP, SUNGAI PAGU, SUNGAI RUMBAI, TIUMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 01:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-12T22:45:00+07:00",
+      "effective": "2026-12-12T23:00:00+07:00",
+      "expires": "2026-12-13T01:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "834dee8793e5de78": {
+      "key": "834dee8793e5de78",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-13T00:37:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Wondama: Wasior, Windesi, Teluk Duairi, Wondiboy, Naikere, Rasiei, Kuri Wamesa, Roon. Potensi perluasan wilayah: Kabupaten Teluk Bintuni: Kuri, Kabupaten Teluk Wondama: Wamesa, Roswar, Nikiwar, Kabupaten Kaimana: Kaimana, Teluk Arguni Atas, Yamor.",
+      "region": "Papua Barat",
+      "issued": "2026-12-13T00:37:00+09:00",
+      "effective": "2026-12-13T00:50:00+09:00",
+      "expires": "2026-12-13T05:08:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69048,9 +69082,42 @@
       "region": "Sulawesi Utara",
       "expires": "2026-12-12T23:30:00+08:00",
       "reason": "expired"
+    },
+    "8434fa57c3b8f48e": {
+      "region": "Jakarta",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "611e3ae2ea8032c8": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "42910e0c4edfbf85": {
+      "region": "Lampung",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "80b331722d2d558c": {
+      "region": "Bengkulu",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "eeac003e07fccf5e": {
+      "region": "Jabodetabek",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
+    },
+    "9fb973aa0b9e1cf2": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-12T23:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
   "last_checked_at": "2026-12-12T15:50:01.616058+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
@@ -160669,13 +160736,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T15:49:44.670851+00:00",
-  "website_active_count": 15,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T15:50:01.616058+00:00",
-  "last_collection_at": "2026-12-12T15:50:01.616058+00:00",
+  "website_checked_at": "2026-12-12T15:59:45.913491+00:00",
+  "website_active_count": 16,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17"
+  ],
+  "last_collection_attempt_at": "2026-12-12T16:00:04.523585+00:00",
+  "last_collection_at": "2026-12-12T16:00:04.523585+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 18,
+  "active_province_count": 13,
   "status_updates": {
     "ddd0bcb1e198c4792953": "berakhir",
     "b24be8806b05d769a381": "berakhir",
@@ -160695,7 +160765,11 @@
     "d283abd0a3c66717c93e": "berakhir",
     "477fd9b03122a58f3d62": "berakhir",
     "ac7148d519b1330191c6": "berakhir",
-    "c8f4b8356c4bf71feee3": "berakhir"
+    "c8f4b8356c4bf71feee3": "berakhir",
+    "e18a59fd7f63f2e35dd3": "berakhir",
+    "cf3d5c7fe18a2370ca95": "berakhir",
+    "77a04df5998c93df4533": "berakhir",
+    "1c2b082e8efbf8b586dd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
