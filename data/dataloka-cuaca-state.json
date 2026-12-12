@@ -56944,7 +56944,25 @@
       "marker_key": "936f600285facde8559d"
     }
   },
-  "pending": {},
+  "pending": {
+    "c3b66b8cc0b68549": {
+      "key": "c3b66b8cc0b68549",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-12T17:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muara Enim: Gelumbang, Rambang, Sungai Rotan, Lembak, Muara Belida, Belida Darat, Kabupaten Banyuasin: Banyuasin I, Muara Padang, Talang Kelapa, Rantau Bayur, Air Salek, Sembawa, Air Kumbang, Kabupaten Penukal Abab Lematang Ilir: Tanah Abang, Kota Palembang: Ilir Barat Ii, Seberang Ulu I, Seberang Ulu Ii, Ilir Barat I, Ilir Timur I, Ilir Timur Ii, Sukarami, Sako, Kemuning, Kalidoni, Bukit Kecil, Gandus, Kertapati, Plaju, Alang-Alang Lebar, Sematang Borang, Kota Prabumulih: Prabumulih Timur, Cambai, Rambang Kpk Tengah, Prabumulih Utara, Prabumulih Selatan. Potensi perluasan wilayah: Kabupaten Muara Enim: Muara Enim, Rambang Dangku, Gunung Megang, Lawang Kidul, Benakat, Belimbing, Lubai Ulu, Kabupaten Musi Banyuasin: Sekayu, Lais, Sungai Keruh, Sungai Lilin, Lalan, Babat Supat, Kabupaten Banyuasin: Banyuasin Ii, Banyuasin Iii, Pulau Rimau, Betung, Muara Telang, Makarti Jaya, Tanjung Lago, Tungkal Ilir, Suak Tapeh, Sumber Marga Telang, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal Utara, Penukal, Abab, Kota Prabumulih: Prabumulih Barat.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-12T17:10:00+07:00",
+      "effective": "2026-12-12T17:30:00+07:00",
+      "expires": "2026-12-12T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -67502,10 +67520,20 @@
       "region": "Kep. Riau",
       "expires": "2026-12-12T17:19:00+07:00",
       "reason": "expired"
+    },
+    "6b6c4e26c8cd78ff": {
+      "region": "Bengkulu",
+      "expires": "2026-12-12T17:30:00+07:00",
+      "reason": "expired"
+    },
+    "6305b5dc4498cbcd": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-12T18:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T10:28:08.677592+00:00",
+  "last_checked_at": "2026-12-12T10:38:16.828202+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
     "Sumatera Utara": "2026-12-12T09:01:03.793957+00:00",
@@ -157182,13 +157210,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T10:27:38.694333+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-12T10:37:47.318790+00:00",
+  "website_active_count": 25,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T10:28:08.677592+00:00",
-  "last_collection_at": "2026-12-12T10:28:08.677592+00:00",
+  "last_collection_attempt_at": "2026-12-12T10:38:16.828202+00:00",
+  "last_collection_at": "2026-12-12T10:38:16.828202+00:00",
   "runner_id": "48947871034",
-  "active_province_count": 28,
+  "active_province_count": 26,
   "status_updates": {
     "cc1232bb3100c86e986c": "berakhir",
     "f86a3ec13686d218ddbf": "berakhir",
@@ -157205,7 +157233,11 @@
     "e3f94509158cd2f860f3": "berakhir",
     "3daffd6bb83d5dd7cd96": "berakhir",
     "548f45dd7a2ccbccb43b": "berakhir",
-    "22398652a53d73cb886d": "berakhir"
+    "22398652a53d73cb886d": "berakhir",
+    "a7c8b10dd18a0ac17158": "berakhir",
+    "7a49af01d4eb25e2608c": "berakhir",
+    "0c14214c76fe3cff6c98": "berakhir",
+    "03cbc347ea2260874636": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
