@@ -57694,26 +57694,25 @@
       "published_at": "2026-12-12T11:23:45",
       "modified_at": "2026-12-12T12:50:37",
       "marker_key": "1b1323ede39e7ebbb054"
-    }
-  },
-  "pending": {
+    },
     "a07762dfddf9193a": {
-      "key": "a07762dfddf9193a",
-      "identifier": "2.49.0.1.360.0.2026.12.12.12.16.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261212004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 19:50 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR SALEK, MAKARTI JAYA, MUARA LAKITAN, MUARA PADANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:30 WIB.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-12T19:30:00+07:00",
-      "effective": "2026-12-12T19:50:00+07:00",
+      "fingerprint": "719daecc993e9125f1eea910a7c925cb31f0e71bdb587eb2f6a57757533c633c",
+      "editorial_version": 5,
+      "province_period_key": "8195f81a1b53ed9d8a5f",
       "expires": "2026-12-12T21:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 19895,
+      "media_id": 11578,
+      "last_wp_digest": "86473d2cabbf2da8332b01bb45595a7a03c7c8279a6ca7a901b7ce4d0e9550f2",
+      "yoast_meta_digest": "fc40d2471020697a047019cc788533e683aedc9a8cf0884bc68800aac04bb3f2",
+      "status": "publish",
+      "last_payload_digest": "07602400b0ceeb0a8fbffe286c61b11e8e834203bb5a43920eb6593fe08a256f",
+      "link": "https://dataloka.id/berita/19895/peringatan-dini-cuaca-sumatera-selatan-12-desember-2026-malam/",
+      "published_at": "2026-12-12T11:20:11",
+      "modified_at": "2026-12-12T12:50:58",
+      "marker_key": "8195f81a1b53ed9d8a5f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68349,7 +68348,7 @@
     "Jawa Tengah": "2026-12-12T11:35:16.212479+00:00",
     "Kalimantan Selatan": "2026-12-12T10:59:31.054917+00:00",
     "DI Yogyakarta": "2026-12-12T12:10:26.917057+00:00",
-    "Sumatera Selatan": "2026-12-12T11:20:21.141355+00:00",
+    "Sumatera Selatan": "2026-12-12T12:51:02.149118+00:00",
     "Gorontalo": "2026-12-12T10:19:34.621753+00:00",
     "Sulawesi Tenggara": "2026-12-12T11:49:20.225795+00:00",
     "Kalimantan Timur": "2026-12-12T11:39:54.213333+00:00",
@@ -158734,18 +158733,18 @@
     "8195f81a1b53ed9d8a5f": {
       "post_id": 19895,
       "media_id": 11578,
-      "last_wp_digest": "99c54f0369b5e60a12e82f844143da84b3eb99e0d57d51ab4935b317cec09852",
-      "yoast_meta_digest": "7318a40d12ff3d59d18d03978fbf88b4263970566279abe22fbac01f3176b238",
+      "last_wp_digest": "86473d2cabbf2da8332b01bb45595a7a03c7c8279a6ca7a901b7ce4d0e9550f2",
+      "yoast_meta_digest": "fc40d2471020697a047019cc788533e683aedc9a8cf0884bc68800aac04bb3f2",
       "status": "publish",
-      "last_payload_digest": "7c8824ca2f8e199bbf7bb010a81bedb121400d4795056c74182868cf79c68437",
+      "last_payload_digest": "07602400b0ceeb0a8fbffe286c61b11e8e834203bb5a43920eb6593fe08a256f",
       "link": "https://dataloka.id/berita/19895/peringatan-dini-cuaca-sumatera-selatan-12-desember-2026-malam/",
       "published_at": "2026-12-12T11:20:11",
-      "modified_at": "2026-12-12T11:20:11",
+      "modified_at": "2026-12-12T12:50:58",
       "marker_key": "8195f81a1b53ed9d8a5f",
       "region": "Sumatera Selatan",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "267e050c52a2621f",
+      "latest_key": "a07762dfddf9193a",
       "entries": [
         {
           "key": "267e050c52a2621f",
@@ -158764,6 +158763,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-12T18:00:00+07:00"
+        },
+        {
+          "key": "a07762dfddf9193a",
+          "identifier": "2.49.0.1.360.0.2026.12.12.12.16.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSS20261212004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 19:50 WIB di sebagian wilayah Sumatera Selatan, khususnya di AIR SALEK, MAKARTI JAYA, MUARA LAKITAN, MUARA PADANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:30 WIB.",
+          "region": "Sumatera Selatan",
+          "issued": "2026-12-12T19:30:00+07:00",
+          "effective": "2026-12-12T19:50:00+07:00",
+          "expires": "2026-12-12T21:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -159211,16 +159226,16 @@
         "media_id": 11584
       }
     ],
-    "8195f81a1b53ed9d8a5f": [
+    "88d977c9e3ede501b85c": [
       {
-        "digest": "86473d2cabbf2da8332b01bb45595a7a03c7c8279a6ca7a901b7ce4d0e9550f2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Malam (12 Desember 2026)",
+        "digest": "a988d54e931d28bb687d089bbb11be60c403b87b0bd55683567b90df5940970e",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Sore (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 12 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 12 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 12 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.00 WITA."
         },
-        "media_id": 11578
+        "media_id": 11609
       }
     ]
   },
@@ -159275,13 +159290,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1053,
-    "updated": 1564
+    "updated": 1565
   },
-  "last_publication_at": "2026-12-12T12:50:43.104531+00:00",
-  "last_publication_post_id": 19900,
-  "last_publish_cycle_at": "2026-12-12T12:40:39.139486+00:00",
+  "last_publication_at": "2026-12-12T12:51:02.149089+00:00",
+  "last_publication_post_id": 19895,
+  "last_publish_cycle_at": "2026-12-12T12:51:02.491542+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
