@@ -68252,9 +68252,27 @@
       "region": "Gorontalo",
       "expires": "2026-12-12T20:15:00+08:00",
       "reason": "expired"
+    },
+    "a6869edf360263a3": {
+      "region": "Bengkulu",
+      "expires": "2026-12-12T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "1c4cc9a9ed652f20": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-12T19:30:00+07:00",
+      "reason": "expired"
+    },
+    "18b23625af85e16b": {
+      "region": "Banten",
+      "expires": "2026-12-12T19:30:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
+  ],
   "last_checked_at": "2026-12-12T12:28:03.822796+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
@@ -159103,13 +159121,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T12:27:37.400553+00:00",
+  "website_checked_at": "2026-12-12T12:29:48.829168+00:00",
   "website_active_count": 22,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T12:28:03.822796+00:00",
-  "last_collection_at": "2026-12-12T12:28:03.822796+00:00",
-  "runner_id": "48947871034",
-  "active_province_count": 23,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
+  ],
+  "last_collection_attempt_at": "2026-12-12T12:30:14.299770+00:00",
+  "last_collection_at": "2026-12-12T12:30:14.299770+00:00",
+  "runner_id": "48974286080",
+  "active_province_count": 20,
   "status_updates": {
     "0c14214c76fe3cff6c98": "berakhir",
     "03cbc347ea2260874636": "berakhir",
@@ -159144,7 +159165,12 @@
     "77a04df5998c93df4533": "berakhir",
     "4368bb4edf106d7dd35a": "berakhir",
     "8e0555887250078d59e9": "berakhir",
-    "477fd9b03122a58f3d62": "berakhir"
+    "477fd9b03122a58f3d62": "berakhir",
+    "74fbc6f90f796abf118c": "berakhir",
+    "7a49af01d4eb25e2608c": "berakhir",
+    "bcff26eae4fcd356a3f9": "berakhir",
+    "8195f81a1b53ed9d8a5f": "berakhir",
+    "1c2b082e8efbf8b586dd": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
