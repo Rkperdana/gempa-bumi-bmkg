@@ -55614,25 +55614,25 @@
       "published_at": "2026-12-12T07:08:45",
       "modified_at": "2026-12-12T07:49:57",
       "marker_key": "e6a09bc96988dba9c5e5"
+    },
+    "c3dd0cf9688ea50d": {
+      "fingerprint": "b0b3b6b2ac35c6c18562b3b1c6eba19d9e1d2ebf4d702451a5dc553648c7f54a",
+      "editorial_version": 5,
+      "province_period_key": "121121ac0cb505138386",
+      "expires": "2026-12-12T17:00:00+07:00",
+      "post_id": 19561,
+      "media_id": 12441,
+      "last_wp_digest": "033680094616d9a9b420a84b2aebb436947ff5954d38677d34101d60c2261ee4",
+      "yoast_meta_digest": "9b410b7cb486e2686695dfaf86fd5354d173f1cd33f9c9a3a956d207f3fcefab",
+      "status": "publish",
+      "last_payload_digest": "d7f44c0623db6670d36ae12e192869233fae36704405b25d3c7473b1c112ffd7",
+      "link": "https://dataloka.id/berita/19561/peringatan-dini-cuaca-jakarta-12-desember-2026-siang/",
+      "published_at": "2026-12-12T05:27:01",
+      "modified_at": "2026-12-12T07:50:18",
+      "marker_key": "121121ac0cb505138386"
     }
   },
   "pending": {
-    "c3dd0cf9688ea50d": {
-      "key": "c3dd0cf9688ea50d",
-      "identifier": "2.49.0.1.360.0.2026.12.12.07.31.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261212002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 14:30 WIB di sebagian wilayah Jakarta, khususnya di CIGUDEG, PARUNG PANJANG, SUKAJAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 17:00 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-12T14:20:00+07:00",
-      "effective": "2026-12-12T14:30:00+07:00",
-      "expires": "2026-12-12T17:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "e7a132f5d9831d4b": {
       "key": "e7a132f5d9831d4b",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-12T14:28:00+07:00",
@@ -66215,7 +66215,7 @@
     "Sulawesi Barat": "2026-12-12T04:54:11.200148+00:00",
     "Lampung": "2026-12-12T07:16:04.026755+00:00",
     "Sulawesi Selatan": "2026-12-12T07:05:15.456815+00:00",
-    "Jakarta": "2026-12-12T05:27:16.270191+00:00",
+    "Jakarta": "2026-12-12T07:50:22.604780+00:00",
     "Banten": "2026-12-12T07:35:31.121074+00:00",
     "Jawa Barat": "2026-12-12T06:14:38.545789+00:00",
     "Maluku Utara": "2026-12-12T07:14:40.833830+00:00",
@@ -152657,18 +152657,18 @@
     "121121ac0cb505138386": {
       "post_id": 19561,
       "media_id": 12441,
-      "last_wp_digest": "60db70787cd2ceb348ab808cd53c9337b4a9c58282b78e37eda7cc116b9c6c24",
-      "yoast_meta_digest": "c1b1862dde1281a4a4bd87a3ef74e3b8fad04196c9152a74bae1abbb7bb6f6d5",
+      "last_wp_digest": "033680094616d9a9b420a84b2aebb436947ff5954d38677d34101d60c2261ee4",
+      "yoast_meta_digest": "9b410b7cb486e2686695dfaf86fd5354d173f1cd33f9c9a3a956d207f3fcefab",
       "status": "publish",
-      "last_payload_digest": "0a53a03dbcd5643e1f57a5e8073c75885a7e5373007f7de442c490aa6f91d949",
+      "last_payload_digest": "d7f44c0623db6670d36ae12e192869233fae36704405b25d3c7473b1c112ffd7",
       "link": "https://dataloka.id/berita/19561/peringatan-dini-cuaca-jakarta-12-desember-2026-siang/",
       "published_at": "2026-12-12T05:27:01",
-      "modified_at": "2026-12-12T07:26:15",
+      "modified_at": "2026-12-12T07:50:18",
       "marker_key": "121121ac0cb505138386",
       "region": "Jakarta",
       "day": "2026-12-12",
       "period": "Siang",
-      "latest_key": "e7bca3ebf68104c4",
+      "latest_key": "c3dd0cf9688ea50d",
       "entries": [
         {
           "key": "e7bca3ebf68104c4",
@@ -152685,10 +152685,25 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "c3dd0cf9688ea50d",
+          "identifier": "2.49.0.1.360.0.2026.12.12.07.31.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261212002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 14:30 WIB di sebagian wilayah Jakarta, khususnya di CIGUDEG, PARUNG PANJANG, SUKAJAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 17:00 WIB.",
+          "region": "Jakarta",
+          "issued": "2026-12-12T14:20:00+07:00",
+          "effective": "2026-12-12T14:30:00+07:00",
+          "expires": "2026-12-12T17:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "6917bbf4c68300a6b888": {
       "post_id": 19565,
@@ -153791,16 +153806,16 @@
         "media_id": 11584
       }
     ],
-    "121121ac0cb505138386": [
+    "7710e49904ad88766042": [
       {
-        "digest": "033680094616d9a9b420a84b2aebb436947ff5954d38677d34101d60c2261ee4",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jabodetabek, Siang (12 Desember 2026)",
+        "digest": "7047ab2897c45809836f76b434a04def4f7683629d7497be1d926bd11d4b37fe",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Aceh, Siang (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jabodetabek 12 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 12 Desember 2026 siang. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 17.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 12 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.59 WIB."
         },
-        "media_id": 12441
+        "media_id": 11578
       }
     ]
   },
@@ -153820,10 +153835,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1000,
-    "updated": 1490
+    "updated": 1491
   },
-  "last_publication_at": "2026-12-12T07:50:01.094184+00:00",
-  "last_publication_post_id": 19649,
+  "last_publication_at": "2026-12-12T07:50:22.604751+00:00",
+  "last_publication_post_id": 19561,
   "last_publish_cycle_at": "2026-12-12T07:38:56.552915+00:00",
   "last_publish_cycle": {
     "processed": 1,
