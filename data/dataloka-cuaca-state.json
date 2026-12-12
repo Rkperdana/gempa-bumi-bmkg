@@ -55568,7 +55568,25 @@
       "marker_key": "14fd5ae88e2ef14cb1f0"
     }
   },
-  "pending": {},
+  "pending": {
+    "1107b7b70095039a": {
+      "key": "1107b7b70095039a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-12T14:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Parung Panjang, Cigudeg, Sukajaya. Potensi perluasan wilayah: Kabupaten Bogor: Cibinong, Citeureup, Sukaraja, Babakan Madang, Jonggol, Cariu, Sukamakmur, Parung, Gunung Sindur, Kemang, Bojong Gede, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Rumpin, Jasinga, Nanggung, Tenjo, Ciawi, Cisarua, Megamendung, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Klapanunggal, Ciseeng, Ranca Bungur, Tanjungsari, Tajurhalang, Cigombong, Leuwisadeng, Tenjolaya, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Depok: Sawangan, Bojongsari, Kabupaten Tangerang: Tigaraksa, Jambe, Cisoka, Panongan, Legok, Pagedangan, Cisauk, Solear, Kota Tangerang Selatan: Serpong, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-12T14:20:00+07:00",
+      "effective": "2026-12-12T14:30:00+07:00",
+      "expires": "2026-12-12T17:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -66103,10 +66121,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11"
-  ],
-  "last_checked_at": "2026-12-12T07:13:29.183797+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-12T07:38:21.932139+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
     "Sumatera Utara": "2026-12-12T05:56:46.318473+00:00",
@@ -153641,15 +153657,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T07:33:00.126839+00:00",
+  "website_checked_at": "2026-12-12T07:37:52.959920+00:00",
   "website_active_count": 26,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11"
-  ],
-  "last_collection_attempt_at": "2026-12-12T07:33:31.925548+00:00",
-  "last_collection_at": "2026-12-12T07:33:31.925548+00:00",
-  "runner_id": "48920767871",
-  "active_province_count": 26,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-12T07:38:21.932139+00:00",
+  "last_collection_at": "2026-12-12T07:38:21.932139+00:00",
+  "runner_id": "48947871034",
+  "active_province_count": 27,
   "status_updates": {
     "1692ce10d83f95b56253": "berakhir",
     "6917bbf4c68300a6b888": "berakhir",
