@@ -58544,7 +58544,41 @@
       "marker_key": "119ebb9032719ab490c4"
     }
   },
-  "pending": {},
+  "pending": {
+    "747b8721b80d0160": {
+      "key": "747b8721b80d0160",
+      "identifier": "2.49.0.1.360.0.2026.12.12.17.94.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPT20261212002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 01:27 WIT di sebagian wilayah Papua Tengah, khususnya di AGIMUGA, AMUNGKALPIA, BOGABAIDA, DERVOS, DOUFO, ERELMAKAWIA, FAWI, GOME, HOYA, KUALA KENCANA, MAKIMI, MIMIKA TIMUR JAUH, MOORA, NAPAN, SIRIWO, TELUK UMAR, TEMBAGAPURA, YAUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 03:27 WIT.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-13T01:17:00+09:00",
+      "effective": "2026-12-13T01:27:00+09:00",
+      "expires": "2026-12-13T03:27:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "d989d8d51b413c3a": {
+      "key": "d989d8d51b413c3a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-13T00:15:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Trumon, Kabupaten Aceh Singkil: Pulau Banyak, Pulau Banyak Barat. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Bakongan, Kluet Utara, Kluet Selatan, Tapaktuan, Pasi Raja, Kluet Tengah, Kluet Timur, Bakongan Timur, Trumon Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Babul Rahmah, Kabupaten Simeulue: Teupah Barat, Simeulue Timur, Teupah Selatan, Teupah Tengah, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kota Subulussalam: Simpang Kiri, Penanggalan, Rundeng, Sultan Daulat, Longkib.",
+      "region": "Aceh",
+      "issued": "2026-12-13T00:15:00+07:00",
+      "effective": "2026-12-13T00:25:00+07:00",
+      "expires": "2026-12-13T03:45:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69332,10 +69366,15 @@
       "region": "Aceh",
       "expires": "2026-12-13T00:10:00+07:00",
       "reason": "expired"
+    },
+    "017c3523436a0e3e": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-13T01:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T17:21:41.272303+00:00",
+  "last_checked_at": "2026-12-12T17:31:41.551538+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161220,11 +161259,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T17:21:23.902525+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-12T17:31:25.891159+00:00",
+  "website_active_count": 13,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T17:21:41.272303+00:00",
-  "last_collection_at": "2026-12-12T17:21:41.272303+00:00",
+  "last_collection_attempt_at": "2026-12-12T17:31:41.551538+00:00",
+  "last_collection_at": "2026-12-12T17:31:41.551538+00:00",
   "runner_id": "49003167500",
   "active_province_count": 14,
   "status_updates": {
@@ -161234,7 +161273,8 @@
     "1b1323ede39e7ebbb054": "berakhir",
     "3e11b1d7a13cf8f82f34": "berakhir",
     "4368bb4edf106d7dd35a": "berakhir",
-    "f0a35dc9ecfa023b65e5": "berakhir"
+    "f0a35dc9ecfa023b65e5": "berakhir",
+    "fadec62abb2e889d3401": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
