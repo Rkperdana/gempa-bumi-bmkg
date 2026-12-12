@@ -54371,23 +54371,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "edition_at": "2026-12-12T12:00:00+08:00"
     },
-    "5095d968307c7405": {
-      "key": "5095d968307c7405",
-      "identifier": "2.49.0.1.360.0.2026.12.12.05.18.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261212002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Lampung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 10:10 WIB di sebagian wilayah Lampung, khususnya di DENTE TELADAS, JABUNG, KALIANDA, PALAS, PEMATANG SAWA, WAWAY KARYA, WAY PANJI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 12:30 WIB.",
-      "region": "Lampung",
-      "issued": "2026-12-12T10:00:00+07:00",
-      "effective": "2026-12-12T10:10:00+07:00",
-      "expires": "2026-12-12T12:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-12T12:00:00+07:00"
-    },
     "3fc246a35d3e96c8": {
       "key": "3fc246a35d3e96c8",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-12T11:30:00+07:00",
@@ -65010,6 +64993,11 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-12T12:00:00+07:00",
       "reason": "expired"
+    },
+    "5095d968307c7405": {
+      "region": "Lampung",
+      "expires": "2026-12-12T12:30:00+07:00",
+      "reason": "Alert has left the active BMKG feed"
     }
   },
   "unread_urls": [
@@ -150563,6 +150551,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 12 Desember 2026 siang. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 12.30 WIB."
         },
         "media_id": 11609
+      }
+    ],
+    "1692ce10d83f95b56253": [
+      {
+        "digest": "789a4b618038b470442e20ef56421c180c0bd0604a396b7a5f5b7b1d4ad30d27",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di DI Yogyakarta, Siang (12 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 12 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 12 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 12.30 WIB."
+        },
+        "media_id": null
       }
     ]
   },
