@@ -57712,7 +57712,57 @@
       "marker_key": "8195f81a1b53ed9d8a5f"
     }
   },
-  "pending": {},
+  "pending": {
+    "dea03ea679cd4769": {
+      "key": "dea03ea679cd4769",
+      "identifier": "2.49.0.1.360.0.2026.12.12.12.12.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261212004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 20:15 WIB di sebagian wilayah Sumatera Utara, khususnya di ANDAM DEWI, ANGKOLA BARAT, ANGKOLA SANGKUNUR, ANGKOLA SELATAN, BADIRI, BAHOROK, BARUS UTARA, BATANG SERANGAN, BATANG TORU, KOLANG, KUALA, KUTABULUH, KUTAMBARU, LUMUT, MANDUAMAS, MARANCAR, MEDAN BARU, MEDAN SELAYANG, MUARA BATANG GADIS, MUARA BATANG TORU, NATAL, ONAN GANJANG, PADANGSIDIMPUAN ANGKOLA JULU, PADANGSIDIMPUAN BATUNADUA, PADANGSIDIMPUAN HUTAIMBARU, PADANGSIDIMPUAN SELATAN, PADANGSIDIMPUAN TENGGARA, PAGINDAR, PAKKAT, PANDAN, PARLILITAN, PARMONANGAN, PASARIBU TOBING, PINANGSORI, SALAK, SALAPIAN, SARUDIK, SEI BINGEI, SIBABANGUN, SIJAMAPOLANG, SITAHUIS, SORKAM, SORKAM BARAT, SOSOR GADONG, TAPIAN NAULI, TARABINTANG, TIGANDERKET, TUKKA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 23:15 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-12T19:45:00+07:00",
+      "effective": "2026-12-12T20:15:00+07:00",
+      "expires": "2026-12-12T23:15:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a967a6d30a902c51": {
+      "key": "a967a6d30a902c51",
+      "identifier": "2.49.0.1.360.0.2026.12.12.12.73.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261212004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 19:15 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ANGKONA, KALAENA, MANGKUTANA, TOMONI, TOMONI TIMUR, WOTU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:15 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-12T18:45:00+08:00",
+      "effective": "2026-12-12T19:15:00+08:00",
+      "expires": "2026-12-12T21:15:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "762dda0ea905556e": {
+      "key": "762dda0ea905556e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-12T19:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Musi Rawas: Muara Lakitan, Kabupaten Banyuasin: Muara Padang, Makarti Jaya, Air Salek. Potensi perluasan wilayah: Kabupaten Musi Rawas: Muara Kelingi, Bts. Ulu, Kabupaten Musi Banyuasin: Sekayu, Sungai Keruh, Plakat Tinggi, Lawang Wetan, Kabupaten Banyuasin: Banyuasin Ii, Muara Telang, Tanjung Lago, Muara Sugihan, Sumber Marga Telang.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-12T19:30:00+07:00",
+      "effective": "2026-12-12T19:50:00+07:00",
+      "expires": "2026-12-12T21:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68320,11 +68370,47 @@
       "region": "Kalimantan Selatan",
       "expires": "2026-12-12T20:50:00+08:00",
       "reason": "expired"
+    },
+    "90097ee41c9bacda": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-12T21:00:00+08:00",
+      "reason": "expired"
+    },
+    "a1071db86d538a21": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-12T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "b548faa03d0ba537": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-12T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "92e6084db6884b68": {
+      "region": "Lampung",
+      "expires": "2026-12-12T20:00:00+07:00",
+      "reason": "expired"
+    },
+    "0d347a2e8fc4a08b": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-12T19:55:00+07:00",
+      "reason": "expired"
+    },
+    "3177888a3d215a0d": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-12T22:00:00+09:00",
+      "reason": "expired"
+    },
+    "05685c6640962c4e": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-12T21:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72"
   ],
   "last_checked_at": "2026-12-12T12:40:07.942527+00:00",
   "last_served": {
@@ -159229,16 +159315,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T12:49:50.580065+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-12T12:59:52.057952+00:00",
+  "website_active_count": 18,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61"
   ],
-  "last_collection_attempt_at": "2026-12-12T12:50:14.059408+00:00",
-  "last_collection_at": "2026-12-12T12:50:14.059408+00:00",
+  "last_collection_attempt_at": "2026-12-12T13:00:12.635971+00:00",
+  "last_collection_at": "2026-12-12T13:00:12.635971+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 21,
+  "active_province_count": 15,
   "status_updates": {
     "a27e2944b8d7f707f70b": "berakhir",
     "f1fd54415c6d8ad824d1": "berakhir",
@@ -159273,7 +159360,17 @@
     "bcff26eae4fcd356a3f9": "berakhir",
     "8195f81a1b53ed9d8a5f": "berakhir",
     "1c2b082e8efbf8b586dd": "berakhir",
-    "75c69d3b7dff5fff7b5e": "berakhir"
+    "75c69d3b7dff5fff7b5e": "berakhir",
+    "8d34463603864d936d7a": "berakhir",
+    "791f51c31e9ebc7b79fb": "berakhir",
+    "ddd0bcb1e198c4792953": "berakhir",
+    "b24be8806b05d769a381": "berakhir",
+    "03cbc347ea2260874636": "berakhir",
+    "1b1323ede39e7ebbb054": "berakhir",
+    "bafa65de7a47feeea965": "berakhir",
+    "0da1e268b7a6e8515dcf": "berakhir",
+    "27be70769ecca8421ae9": "berakhir",
+    "2598b819876e2345eb78": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
