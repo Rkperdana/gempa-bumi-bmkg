@@ -58496,7 +58496,25 @@
       "marker_key": "2028dfbe87a248097d98"
     }
   },
-  "pending": {},
+  "pending": {
+    "5606fa5efbc086d6": {
+      "key": "5606fa5efbc086d6",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-13T00:44:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Alas Barat, Kabupaten Lombok Utara: Tanjung. Potensi perluasan wilayah: Kabupaten Sumbawa: Alas, Utan, Sumbawa, Moyo Hilir, Lape, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Kabupaten Sumbawa Barat: Poto Tano, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan, Pemenang.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-13T00:44:00+08:00",
+      "effective": "2026-12-13T00:50:00+08:00",
+      "expires": "2026-12-13T02:50:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69264,9 +69282,26 @@
       "region": "Jawa Tengah",
       "expires": "2026-12-12T23:30:00+07:00",
       "reason": "expired"
+    },
+    "ff5b423febb0a0f3": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-12T23:59:00+07:00",
+      "reason": "expired"
+    },
+    "13dc02669297ac0c": {
+      "region": "Jambi",
+      "expires": "2026-12-13T00:00:00+07:00",
+      "reason": "expired"
+    },
+    "c4456a37b0fbbea4": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-13T00:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
   "last_checked_at": "2026-12-12T16:49:56.849383+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
@@ -161096,13 +161131,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T16:49:38.850330+00:00",
+  "website_checked_at": "2026-12-12T16:59:42.911278+00:00",
   "website_active_count": 16,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T16:49:56.849383+00:00",
-  "last_collection_at": "2026-12-12T16:49:56.849383+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
+  ],
+  "last_collection_attempt_at": "2026-12-12T17:00:02.771289+00:00",
+  "last_collection_at": "2026-12-12T17:00:02.771289+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 16,
+  "active_province_count": 14,
   "status_updates": {
     "8fdea411ce563ea67efa": "berakhir",
     "a3e906fc7b08ab86718b": "berakhir",
@@ -161115,7 +161152,9 @@
     "cf3d5c7fe18a2370ca95": "berakhir",
     "77a04df5998c93df4533": "berakhir",
     "1c2b082e8efbf8b586dd": "berakhir",
-    "1b1323ede39e7ebbb054": "berakhir"
+    "1b1323ede39e7ebbb054": "berakhir",
+    "3e11b1d7a13cf8f82f34": "berakhir",
+    "4368bb4edf106d7dd35a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
