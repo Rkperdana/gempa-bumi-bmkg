@@ -57534,26 +57534,25 @@
       "published_at": "2026-12-12T10:16:00",
       "modified_at": "2026-12-12T11:49:16",
       "marker_key": "3be0bbd4a31adaad90f6"
+    },
+    "4c274de6165bff1e": {
+      "fingerprint": "d072dd9b2c164a426637c4d700e0e25a5dfdc506858d0efc1d4481917e249c04",
+      "editorial_version": 5,
+      "province_period_key": "8e0555887250078d59e9",
+      "expires": "2026-12-12T19:05:00+07:00",
+      "post_id": 19889,
+      "media_id": 11587,
+      "last_wp_digest": "d4442b8cea61060bfe8af50ca74bb69df6edf97e1e7bf95603b9ef28c85c6442",
+      "yoast_meta_digest": "a33d50c9bfd145a3696e49902faa8a2c098797d0ecae35eb8690ab217714e604",
+      "status": "publish",
+      "last_payload_digest": "3d2287e6602f4c22e13ee14bac506cfb8baa1ff9750fc376b045ed565782fd4a",
+      "link": "https://dataloka.id/berita/19889/peringatan-dini-cuaca-kepulauan-riau-12-desember-2026-malam/",
+      "published_at": "2026-12-12T11:15:44",
+      "modified_at": "2026-12-12T11:58:44",
+      "marker_key": "8e0555887250078d59e9"
     }
   },
   "pending": {
-    "4c274de6165bff1e": {
-      "key": "4c274de6165bff1e",
-      "identifier": "2.49.0.1.360.0.2026.12.12.11.21.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261212005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 17:38 WIB di sebagian wilayah Kep. Riau, khususnya di BELAT, DURAI, SINGKEP BARAT, SINGKEP SELATAN, UNGAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 19:05 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-12T17:28:00+07:00",
-      "effective": "2026-12-12T17:38:00+07:00",
-      "expires": "2026-12-12T19:05:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-12T18:00:00+07:00"
-    },
     "add77bfe9c86002a": {
       "key": "add77bfe9c86002a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-12T19:48:00+08:00",
@@ -68180,7 +68179,7 @@
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
     "Sumatera Utara": "2026-12-12T11:24:01.077994+00:00",
-    "Kep. Riau": "2026-12-12T05:55:43.943819+00:00",
+    "Kep. Riau": "2026-12-12T11:58:53.034428+00:00",
     "Kep. Bangka Belitung": "2026-12-12T07:25:24.928338+00:00",
     "Kalimantan Utara": "2026-12-12T10:11:45.221693+00:00",
     "Bengkulu": "2026-12-12T11:22:17.993298+00:00",
@@ -158397,18 +158396,18 @@
     "8e0555887250078d59e9": {
       "post_id": 19889,
       "media_id": 11587,
-      "last_wp_digest": "80777859e4ef750259a974efd86d0645bc1dfc451832a216e6f7f99190eb605f",
-      "yoast_meta_digest": "4b069ddb9cc620341034a6131f069421afed3f077dae87f8a04c745fa2d85425",
+      "last_wp_digest": "d4442b8cea61060bfe8af50ca74bb69df6edf97e1e7bf95603b9ef28c85c6442",
+      "yoast_meta_digest": "a33d50c9bfd145a3696e49902faa8a2c098797d0ecae35eb8690ab217714e604",
       "status": "publish",
-      "last_payload_digest": "88d422c738142f1d1d69e92a6c46c9d6692f596d3131429c8c3ef389f6ebb0e9",
+      "last_payload_digest": "3d2287e6602f4c22e13ee14bac506cfb8baa1ff9750fc376b045ed565782fd4a",
       "link": "https://dataloka.id/berita/19889/peringatan-dini-cuaca-kepulauan-riau-12-desember-2026-malam/",
       "published_at": "2026-12-12T11:15:44",
-      "modified_at": "2026-12-12T11:15:44",
+      "modified_at": "2026-12-12T11:58:44",
       "marker_key": "8e0555887250078d59e9",
-      "region": "Kepulauan Riau",
+      "region": "Kep. Riau",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "366eb9102bc17e83",
+      "latest_key": "4c274de6165bff1e",
       "entries": [
         {
           "key": "366eb9102bc17e83",
@@ -158426,6 +158425,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-12T18:00:00+07:00"
+        },
+        {
+          "key": "4c274de6165bff1e",
+          "identifier": "2.49.0.1.360.0.2026.12.12.11.21.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261212005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 17:38 WIB di sebagian wilayah Kep. Riau, khususnya di BELAT, DURAI, SINGKEP BARAT, SINGKEP SELATAN, UNGAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 19:05 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-12T17:28:00+07:00",
+          "effective": "2026-12-12T17:38:00+07:00",
+          "expires": "2026-12-12T19:05:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-12T18:00:00+07:00"
         }
       ],
@@ -158861,16 +158877,16 @@
         "media_id": 11584
       }
     ],
-    "8e0555887250078d59e9": [
+    "0db6ed45fc3105f64972": [
       {
-        "digest": "d4442b8cea61060bfe8af50ca74bb69df6edf97e1e7bf95603b9ef28c85c6442",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Malam (12 Desember 2026)",
+        "digest": "a257056a931d9d5acfc3b031aeaa745e79cdc830b2602d9abf0f7ca7760d76a6",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Barat, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 12 Desember 2026 malam. Sebanyak 5 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 19.05 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Barat 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Barat 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.50 WITA."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -158913,10 +158929,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1052,
-    "updated": 1555
+    "updated": 1556
   },
-  "last_publication_at": "2026-12-12T11:49:20.720275+00:00",
-  "last_publication_post_id": 19839,
+  "last_publication_at": "2026-12-12T11:58:53.034398+00:00",
+  "last_publication_post_id": 19889,
   "last_publish_cycle_at": "2026-12-12T11:49:20.521833+00:00",
   "last_publish_cycle": {
     "processed": 2,
