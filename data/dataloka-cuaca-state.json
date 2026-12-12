@@ -58254,27 +58254,25 @@
       "published_at": "2026-12-12T11:10:56",
       "modified_at": "2026-12-12T15:30:24",
       "marker_key": "3e11b1d7a13cf8f82f34"
-    }
-  },
-  "pending": {
+    },
     "4287262ddb17ddaa": {
-      "key": "4287262ddb17ddaa",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-12T23:17:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Timur, Sekatak. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Tanjung Selor.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-12T23:17:00+08:00",
-      "effective": "2026-12-12T23:29:00+08:00",
+      "fingerprint": "c516da10e26e55ed4874dceceda8542f216d92babd98dd0fabcec44b80893c29",
+      "editorial_version": 5,
+      "province_period_key": "fadec62abb2e889d3401",
       "expires": "2026-12-13T01:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19829,
+      "media_id": 11584,
+      "last_wp_digest": "ccd1f6d434fe267e0704f3de7b47ca5040a99815a072109946ddb0cd43dc6eb8",
+      "yoast_meta_digest": "e5fc58d3997ef11e8442e166af560bc998db66201782040151463a93ce46c104",
+      "status": "publish",
+      "last_payload_digest": "11d702cd238abaa80c9c9bc39f3828804a5a60886272cf243db2b5359e8dac8f",
+      "link": "https://dataloka.id/berita/19829/peringatan-dini-cuaca-kalimantan-utara-12-desember-2026-malam/",
+      "published_at": "2026-12-12T10:11:38",
+      "modified_at": "2026-12-12T15:30:44",
+      "marker_key": "fadec62abb2e889d3401"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69008,7 +69006,7 @@
     "Sumatera Utara": "2026-12-12T13:22:30.616153+00:00",
     "Kep. Riau": "2026-12-12T11:58:53.034428+00:00",
     "Kep. Bangka Belitung": "2026-12-12T07:25:24.928338+00:00",
-    "Kalimantan Utara": "2026-12-12T10:11:45.221693+00:00",
+    "Kalimantan Utara": "2026-12-12T15:30:48.280441+00:00",
     "Bengkulu": "2026-12-12T12:40:38.837887+00:00",
     "Sumatera Barat": "2026-12-12T14:11:02.300518+00:00",
     "Jawa Timur": "2026-12-12T15:30:28.774016+00:00",
@@ -158600,18 +158598,18 @@
     "fadec62abb2e889d3401": {
       "post_id": 19829,
       "media_id": 11584,
-      "last_wp_digest": "efe01a52d40a7b208b910e099d809a8d34cb93d9a1f5bf12b00abfed470869a5",
-      "yoast_meta_digest": "6f1148a95a330120c9a7a738b3e5158b22b124dc94ee89c0b7cc73a43d652f6e",
+      "last_wp_digest": "ccd1f6d434fe267e0704f3de7b47ca5040a99815a072109946ddb0cd43dc6eb8",
+      "yoast_meta_digest": "e5fc58d3997ef11e8442e166af560bc998db66201782040151463a93ce46c104",
       "status": "publish",
-      "last_payload_digest": "f90babf91e967aecea6023a22384840f4b68759b2c10e59f3a165877fa94cd4a",
+      "last_payload_digest": "11d702cd238abaa80c9c9bc39f3828804a5a60886272cf243db2b5359e8dac8f",
       "link": "https://dataloka.id/berita/19829/peringatan-dini-cuaca-kalimantan-utara-12-desember-2026-malam/",
       "published_at": "2026-12-12T10:11:38",
-      "modified_at": "2026-12-12T13:22:50",
+      "modified_at": "2026-12-12T15:30:44",
       "marker_key": "fadec62abb2e889d3401",
       "region": "Kalimantan Utara",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "1865ee9b1b0f7b49",
+      "latest_key": "4287262ddb17ddaa",
       "entries": [
         {
           "key": "1865ee9b1b0f7b49",
@@ -158630,10 +158628,26 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-12T18:00:00+08:00"
+        },
+        {
+          "key": "4287262ddb17ddaa",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-12T23:17:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Timur, Sekatak. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Tanjung Selor.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-12T23:17:00+08:00",
+          "effective": "2026-12-12T23:29:00+08:00",
+          "expires": "2026-12-13T01:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "8fdea411ce563ea67efa": {
       "post_id": 19831,
@@ -160531,16 +160545,16 @@
         "media_id": 11584
       }
     ],
-    "fadec62abb2e889d3401": [
+    "bcff26eae4fcd356a3f9": [
       {
-        "digest": "ccd1f6d434fe267e0704f3de7b47ca5040a99815a072109946ddb0cd43dc6eb8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Utara, Malam (12 Desember 2026)",
+        "digest": "09f3932855a3dba46c1a100920638370af375ee717eb904801896ca9ca36dcb2",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 01.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -160583,13 +160597,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1055,
-    "updated": 1597
+    "updated": 1598
   },
-  "last_publication_at": "2026-12-12T15:30:28.773989+00:00",
-  "last_publication_post_id": 19877,
-  "last_publish_cycle_at": "2026-12-12T15:20:26.993593+00:00",
+  "last_publication_at": "2026-12-12T15:30:48.280409+00:00",
+  "last_publication_post_id": 19829,
+  "last_publish_cycle_at": "2026-12-12T15:30:48.611962+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
