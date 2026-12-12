@@ -57474,6 +57474,40 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "981b5a131de855c0": {
+      "key": "981b5a131de855c0",
+      "identifier": "2.49.0.1.360.0.2026.12.12.11.15.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261212004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 17:03 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, BATANG ASAM, BATHIN II PELAYANG, BATIN XXIV, BETARA, DENDANG, JUJUHAN, JUJUHAN ILIR, MANDIANGIN, MARGO TABIR, MARO SEBO ULU, MENDAHARA, MENDAHARA ULU, MERSAM, MESTONG, MUARA SABAK TIMUR, MUARA TEMBESI, PAUH, PEMAYUNG, RANTAU RASAU, RENAH MENDALUH, SENYERANG, SUMAY, TABIR, TANAH SEPENGGAL, TANAH TUMBUH, TEBING TINGGI, TEBO ILIR, TEBO TENGAH, TENGAH ILIR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 19:03 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-12T16:53:00+07:00",
+      "effective": "2026-12-12T17:03:00+07:00",
+      "expires": "2026-12-12T19:03:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-12T18:00:00+07:00"
+    },
+    "9b5c103eda65ff5a": {
+      "key": "9b5c103eda65ff5a",
+      "identifier": "2.49.0.1.360.0.2026.12.12.11.74.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261212003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 17:00 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di AERE, ANDOOLO BARAT, BARANGKA, BATUKARA, BAULA, IWOIMENDAA, KATOI, KODEOHA, KOLAKA, LADONGI, LALEMBUU, LALOLAE, LAMBAI, LANTARI JAYA, LASUSUA, LATAMBAGA, LAWA, LOEA, MALIGANO, MATA USU, MOWEWE, NGAPA, PAKUE, PASARWAJO, POLEANG, POLEANG BARAT, POLEANG SELATAN, POLEANG TENGAH, POLEANG TIMUR, POLEANG UTARA, POLI POLIA, POLINGGONA, POMALAA, RANTE ANGIN, RAROWATU, RAROWATU UTARA, RUMBIA, SAMATURU, SAMPOLAWA, TANGGETADA, TINANGGEA, TINONDO, TIWU, TOARI, TONTONUNU, UEESI, ULUIWOI, WABULA, WAKORUMBA SELATAN, WATUBANGGA, WAWO, WOLO, WUNDULAKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 20:00 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-12T16:30:00+08:00",
+      "effective": "2026-12-12T17:00:00+08:00",
+      "expires": "2026-12-12T20:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-12T18:00:00+08:00"
     }
   },
   "skipped": {
@@ -68060,7 +68094,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+  ],
   "last_checked_at": "2026-12-12T11:28:14.809340+00:00",
   "last_served": {
     "Bali": "2026-12-12T07:06:03.209659+00:00",
@@ -158641,11 +158677,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T11:27:44.751723+00:00",
-  "website_active_count": 27,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T11:28:14.809340+00:00",
-  "last_collection_at": "2026-12-12T11:28:14.809340+00:00",
+  "website_checked_at": "2026-12-12T11:37:45.723830+00:00",
+  "website_active_count": 26,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+  ],
+  "last_collection_attempt_at": "2026-12-12T11:38:15.649731+00:00",
+  "last_collection_at": "2026-12-12T11:38:15.649731+00:00",
   "runner_id": "48947871034",
   "active_province_count": 28,
   "status_updates": {
@@ -158672,7 +158710,11 @@
     "ef5ae0799203ddd2164c": "berakhir",
     "0db6ed45fc3105f64972": "berakhir",
     "fadec62abb2e889d3401": "berakhir",
-    "8fdea411ce563ea67efa": "berakhir"
+    "8fdea411ce563ea67efa": "berakhir",
+    "ab0f7a844bee0df66322": "berakhir",
+    "e4f70773002a53955504": "berakhir",
+    "8ede82cf47c157e50569": "berakhir",
+    "e18a59fd7f63f2e35dd3": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
