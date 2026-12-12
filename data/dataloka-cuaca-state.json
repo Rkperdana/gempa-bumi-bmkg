@@ -56078,6 +56078,22 @@
       "published_at": "2026-12-12T08:10:05",
       "modified_at": "2026-12-12T08:30:01",
       "marker_key": "a27e2944b8d7f707f70b"
+    },
+    "fafef723bd74b533": {
+      "fingerprint": "29a83f3ce394e6616380c6437cfef065f8760714c4cd786132e88e85a1e73ae2",
+      "editorial_version": 5,
+      "province_period_key": "a7c8b10dd18a0ac17158",
+      "expires": "2026-12-12T17:00:00+08:00",
+      "post_id": 19654,
+      "media_id": 11609,
+      "last_wp_digest": "e9a4a7c03fc76ef966652e76c30c6ed0b517ecafa9b7bffa270ccfce703d297b",
+      "yoast_meta_digest": "6653b59e810e781e21298fc33f170eed5274d884a6121bbac77886dafac0dd05",
+      "status": "publish",
+      "last_payload_digest": "8337aa0a48b11b9170758e69e4166aef8bc70e65eecd4d7b17495f0bbd6db2b5",
+      "link": "https://dataloka.id/berita/19654/peringatan-dini-cuaca-sulawesi-tengah-12-desember-2026-sore/",
+      "published_at": "2026-12-12T07:10:47",
+      "modified_at": "2026-12-12T08:30:23",
+      "marker_key": "a7c8b10dd18a0ac17158"
     }
   },
   "pending": {
@@ -56148,23 +56164,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "fafef723bd74b533": {
-      "key": "fafef723bd74b533",
-      "identifier": "2.49.0.1.360.0.2026.12.12.08.72.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261212001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 14:40 WITA di sebagian wilayah Sulawesi Tengah, khususnya di MORI UTARA, ONGKA MALINO, PINEMBANI, POSO PESISIR UTARA, RIO PAKAVA, SINDUE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 17:00 WITA.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-12T14:28:00+08:00",
-      "effective": "2026-12-12T14:40:00+08:00",
-      "expires": "2026-12-12T17:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-12T15:00:00+08:00"
     }
   },
   "skipped": {
@@ -66716,7 +66715,7 @@
     "Papua": "2026-12-12T07:24:41.946016+00:00",
     "Papua Barat": "2026-12-11T11:42:58.591312+00:00",
     "Riau": "2026-12-12T08:14:10.660825+00:00",
-    "Sulawesi Tengah": "2026-12-12T07:10:56.822087+00:00",
+    "Sulawesi Tengah": "2026-12-12T08:30:27.722444+00:00",
     "Kalimantan Barat": "2026-12-12T08:29:44.527529+00:00",
     "Nusa Tenggara Barat": "2026-12-12T07:59:14.367929+00:00",
     "Kalimantan Tengah": "2026-12-12T08:13:20.271319+00:00",
@@ -154179,18 +154178,18 @@
     "a7c8b10dd18a0ac17158": {
       "post_id": 19654,
       "media_id": 11609,
-      "last_wp_digest": "d55a7aa32430e3b606eeab4c5e4090607bfbf120a21651c0059b9a6bafb4ee40",
-      "yoast_meta_digest": "69bbae8ae4b53146f35f4fa884ffab5be50692e989a89803904138eecb7c0178",
+      "last_wp_digest": "e9a4a7c03fc76ef966652e76c30c6ed0b517ecafa9b7bffa270ccfce703d297b",
+      "yoast_meta_digest": "6653b59e810e781e21298fc33f170eed5274d884a6121bbac77886dafac0dd05",
       "status": "publish",
-      "last_payload_digest": "cf67f88307ab77bf3e78ba45468d930590656ee19022297f5e19f76cb12b63f4",
+      "last_payload_digest": "8337aa0a48b11b9170758e69e4166aef8bc70e65eecd4d7b17495f0bbd6db2b5",
       "link": "https://dataloka.id/berita/19654/peringatan-dini-cuaca-sulawesi-tengah-12-desember-2026-sore/",
       "published_at": "2026-12-12T07:10:47",
-      "modified_at": "2026-12-12T07:10:47",
+      "modified_at": "2026-12-12T08:30:23",
       "marker_key": "a7c8b10dd18a0ac17158",
       "region": "Sulawesi Tengah",
       "day": "2026-12-12",
       "period": "Sore",
-      "latest_key": "b7a3a6ed462034dc",
+      "latest_key": "fafef723bd74b533",
       "entries": [
         {
           "key": "b7a3a6ed462034dc",
@@ -154208,6 +154207,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-12T15:00:00+08:00"
+        },
+        {
+          "key": "fafef723bd74b533",
+          "identifier": "2.49.0.1.360.0.2026.12.12.08.72.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261212001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 14:40 WITA di sebagian wilayah Sulawesi Tengah, khususnya di MORI UTARA, ONGKA MALINO, PINEMBANI, POSO PESISIR UTARA, RIO PAKAVA, SINDUE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 17:00 WITA.",
+          "region": "Sulawesi Tengah",
+          "issued": "2026-12-12T14:28:00+08:00",
+          "effective": "2026-12-12T14:40:00+08:00",
+          "expires": "2026-12-12T17:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-12T15:00:00+08:00"
         }
       ],
@@ -155152,14 +155168,14 @@
         "media_id": 11584
       }
     ],
-    "a7c8b10dd18a0ac17158": [
+    "e6a09bc96988dba9c5e5": [
       {
-        "digest": "e9a4a7c03fc76ef966652e76c30c6ed0b517ecafa9b7bffa270ccfce703d297b",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tengah, Sore (12 Desember 2026)",
+        "digest": "c2f326dac6d45c0bb41425e83f051f3d06626c450818c124ab7c9682ba547d8b",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Utara, Sore (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 12 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 12 Desember 2026 sore. Sebanyak 6 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 17.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Utara 12 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Utara 12 Desember 2026 sore. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 18.00 WITA."
         },
         "media_id": 11609
       }
@@ -155189,10 +155205,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1018,
-    "updated": 1500
+    "updated": 1501
   },
-  "last_publication_at": "2026-12-12T08:30:08.562244+00:00",
-  "last_publication_post_id": 19709,
+  "last_publication_at": "2026-12-12T08:30:27.722414+00:00",
+  "last_publication_post_id": 19654,
   "last_publish_cycle_at": "2026-12-12T08:26:20.768779+00:00",
   "last_publish_cycle": {
     "processed": 10,
