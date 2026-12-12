@@ -58302,26 +58302,25 @@
       "published_at": "2026-12-12T15:50:57",
       "modified_at": "2026-12-12T15:50:57",
       "marker_key": "ccdaed75210cedf879b2"
-    }
-  },
-  "pending": {
+    },
     "611e3ae2ea8032c8": {
-      "key": "611e3ae2ea8032c8",
-      "identifier": "2.49.0.1.360.0.2026.12.12.15.13.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261212007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 21:00 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, KOTO BARU, KOTO BESAR, KOTO SALAK, PADANG LAWEH, PAGAI SELATAN, SANGIR, SANGIR BALAI JANGGO, SITIUNG, SUNGAI RUMBAI, TIMPEH, TIUMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 23:00 WIB.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-12T20:50:00+07:00",
-      "effective": "2026-12-12T21:00:00+07:00",
+      "fingerprint": "88b368647e000e450b109be6203c01658892ae83d1adf017603425bfd330fde6",
+      "editorial_version": 5,
+      "province_period_key": "06360821eac31056fbea",
       "expires": "2026-12-12T23:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 19914,
+      "media_id": 11587,
+      "last_wp_digest": "e1e1a4dca858f52a1c837564ddcaccfa003695cd5a61b1b275596dba3bcbda6e",
+      "yoast_meta_digest": "c5d59aa92b11b2d443588160586ab3d8deba9d1ca86e9bcd920eb3c20eb7716f",
+      "status": "publish",
+      "last_payload_digest": "88cc7b73c713a67169d57259eb3413d292e3eaebd8f24f5950011024e46f0491",
+      "link": "https://dataloka.id/berita/19914/peringatan-dini-cuaca-sumatera-barat-12-desember-2026-malam/",
+      "published_at": "2026-12-12T11:31:45",
+      "modified_at": "2026-12-12T15:51:17",
+      "marker_key": "06360821eac31056fbea"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69060,7 +69059,7 @@
     "Kep. Bangka Belitung": "2026-12-12T07:25:24.928338+00:00",
     "Kalimantan Utara": "2026-12-12T15:30:48.280441+00:00",
     "Bengkulu": "2026-12-12T12:40:38.837887+00:00",
-    "Sumatera Barat": "2026-12-12T14:11:02.300518+00:00",
+    "Sumatera Barat": "2026-12-12T15:51:21.184981+00:00",
     "Jawa Timur": "2026-12-12T15:40:25.535972+00:00",
     "Aceh": "2026-12-12T14:01:02.806291+00:00",
     "Papua": "2026-12-12T07:24:41.946016+00:00",
@@ -160243,18 +160242,18 @@
     "06360821eac31056fbea": {
       "post_id": 19914,
       "media_id": 11587,
-      "last_wp_digest": "35f333516768c127e090c2a0f939f2721102949a0ae8f468ef5719ded1434fa8",
-      "yoast_meta_digest": "5edb9586b7d25130977659800f9289e9afa189e9d0e3f365470e48af9d366433",
+      "last_wp_digest": "e1e1a4dca858f52a1c837564ddcaccfa003695cd5a61b1b275596dba3bcbda6e",
+      "yoast_meta_digest": "c5d59aa92b11b2d443588160586ab3d8deba9d1ca86e9bcd920eb3c20eb7716f",
       "status": "publish",
-      "last_payload_digest": "ca3c7709277bbaea1a8fcc59511656850589d2003b6bfc574620a270a80b6d94",
+      "last_payload_digest": "88cc7b73c713a67169d57259eb3413d292e3eaebd8f24f5950011024e46f0491",
       "link": "https://dataloka.id/berita/19914/peringatan-dini-cuaca-sumatera-barat-12-desember-2026-malam/",
       "published_at": "2026-12-12T11:31:45",
-      "modified_at": "2026-12-12T14:10:55",
+      "modified_at": "2026-12-12T15:51:17",
       "marker_key": "06360821eac31056fbea",
       "region": "Sumatera Barat",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "455728c2ac432927",
+      "latest_key": "611e3ae2ea8032c8",
       "entries": [
         {
           "key": "aea56d7b137bba9b",
@@ -160289,6 +160288,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "611e3ae2ea8032c8",
+          "identifier": "2.49.0.1.360.0.2026.12.12.15.13.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261212007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 21:00 WIB di sebagian wilayah Sumatera Barat, khususnya di ASAM JUJUHAN, KOTO BARU, KOTO BESAR, KOTO SALAK, PADANG LAWEH, PAGAI SELATAN, SANGIR, SANGIR BALAI JANGGO, SITIUNG, SUNGAI RUMBAI, TIMPEH, TIUMANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 23:00 WIB.",
+          "region": "Sumatera Barat",
+          "issued": "2026-12-12T20:50:00+07:00",
+          "effective": "2026-12-12T21:00:00+07:00",
+          "expires": "2026-12-12T23:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -160651,16 +160666,16 @@
         "media_id": 11584
       }
     ],
-    "06360821eac31056fbea": [
+    "8d34463603864d936d7a": [
       {
-        "digest": "e1e1a4dca858f52a1c837564ddcaccfa003695cd5a61b1b275596dba3bcbda6e",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Barat, Malam (12 Desember 2026)",
+        "digest": "6e1aa51f6a319a3c24ef16d146178bceeb48f76fe7e41289317103f8dd1b0aaa",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Utara, Sore (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Barat 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Barat 12 Desember 2026 malam. Sebanyak 12 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 23.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Utara 12 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Utara 12 Desember 2026 sore. Sebanyak 61 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 19.55 WIB."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -160697,13 +160712,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1056,
-    "updated": 1599
+    "updated": 1600
   },
-  "last_publication_at": "2026-12-12T15:51:02.481355+00:00",
-  "last_publication_post_id": 20098,
-  "last_publish_cycle_at": "2026-12-12T15:40:25.864226+00:00",
+  "last_publication_at": "2026-12-12T15:51:21.184953+00:00",
+  "last_publication_post_id": 19914,
+  "last_publish_cycle_at": "2026-12-12T15:51:21.531159+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
