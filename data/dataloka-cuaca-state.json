@@ -57904,7 +57904,24 @@
       "marker_key": "1b1323ede39e7ebbb054"
     }
   },
-  "pending": {},
+  "pending": {
+    "6283b7b89af9bdfa": {
+      "key": "6283b7b89af9bdfa",
+      "identifier": "2.49.0.1.360.0.2026.12.12.13.35.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261212007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 18:55 WIB di sebagian wilayah Jawa Timur, khususnya di BABADAN, DOLOPO, KAWEDANAN, KEBON SARI, LEMBEYAN, NGUNTORONADI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:00 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-12T18:45:00+07:00",
+      "effective": "2026-12-12T18:55:00+07:00",
+      "expires": "2026-12-12T21:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -68557,9 +68574,21 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-12T20:10:00+07:00",
       "reason": "expired"
+    },
+    "292adaec7788edb3": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-12T20:30:00+07:00",
+      "reason": "expired"
+    },
+    "67239053de7f02e3": {
+      "region": "Jawa Tengah",
+      "expires": "2026-12-12T20:25:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
+  ],
   "last_checked_at": "2026-12-12T13:20:04.040498+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
@@ -159706,13 +159735,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T13:19:41.494236+00:00",
-  "website_active_count": 19,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T13:20:04.040498+00:00",
-  "last_collection_at": "2026-12-12T13:20:04.040498+00:00",
+  "website_checked_at": "2026-12-12T13:29:42.840996+00:00",
+  "website_active_count": 17,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
+  ],
+  "last_collection_attempt_at": "2026-12-12T13:30:02.253235+00:00",
+  "last_collection_at": "2026-12-12T13:30:02.253235+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 19,
+  "active_province_count": 17,
   "status_updates": {
     "ab0f7a844bee0df66322": "berakhir",
     "e4f70773002a53955504": "berakhir",
@@ -159752,7 +159783,9 @@
     "0da1e268b7a6e8515dcf": "berakhir",
     "27be70769ecca8421ae9": "berakhir",
     "2598b819876e2345eb78": "berakhir",
-    "06360821eac31056fbea": "berakhir"
+    "06360821eac31056fbea": "berakhir",
+    "936f600285facde8559d": "berakhir",
+    "2028dfbe87a248097d98": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
