@@ -57710,6 +57710,22 @@
       "published_at": "2026-12-12T11:20:11",
       "modified_at": "2026-12-12T12:50:58",
       "marker_key": "8195f81a1b53ed9d8a5f"
+    },
+    "a967a6d30a902c51": {
+      "fingerprint": "977706df872a6d1bf61196922455c2a044f291803cf7a6542f5d6ab34b883f14",
+      "editorial_version": 5,
+      "province_period_key": "ac7148d519b1330191c6",
+      "expires": "2026-12-12T21:15:00+08:00",
+      "post_id": 19919,
+      "media_id": 11609,
+      "last_wp_digest": "9c201b061d4c6395bf130bdda06f5aff31089f83e5be0b21a91fd6d7def025b7",
+      "yoast_meta_digest": "b1f696f62ae570ccb6b10a1904846dd13b8fb1e29fbde1c8be71cc778e18d2ba",
+      "status": "publish",
+      "last_payload_digest": "861d4e0a6d813ada7fea7d3d3b27c33d1b5d508aa595093fa8ac73658899de51",
+      "link": "https://dataloka.id/berita/19919/peringatan-dini-cuaca-sulawesi-selatan-12-desember-2026-malam/",
+      "published_at": "2026-12-12T11:33:13",
+      "modified_at": "2026-12-12T13:00:35",
+      "marker_key": "ac7148d519b1330191c6"
     }
   },
   "pending": {
@@ -57724,22 +57740,6 @@
       "issued": "2026-12-12T19:45:00+07:00",
       "effective": "2026-12-12T20:15:00+07:00",
       "expires": "2026-12-12T23:15:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "a967a6d30a902c51": {
-      "key": "a967a6d30a902c51",
-      "identifier": "2.49.0.1.360.0.2026.12.12.12.73.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261212004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 19:15 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ANGKONA, KALAENA, MANGKUTANA, TOMONI, TOMONI TIMUR, WOTU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:15 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-12T18:45:00+08:00",
-      "effective": "2026-12-12T19:15:00+08:00",
-      "expires": "2026-12-12T21:15:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -68440,7 +68440,7 @@
     "Kalimantan Timur": "2026-12-12T11:39:54.213333+00:00",
     "Sulawesi Barat": "2026-12-12T12:18:31.179672+00:00",
     "Lampung": "2026-12-12T11:25:58.544020+00:00",
-    "Sulawesi Selatan": "2026-12-12T11:33:31.352103+00:00",
+    "Sulawesi Selatan": "2026-12-12T13:00:39.262580+00:00",
     "Jakarta": "2026-12-12T11:13:22.009451+00:00",
     "Banten": "2026-12-12T11:16:54.258891+00:00",
     "Jawa Barat": "2026-12-12T11:40:18.751066+00:00",
@@ -159182,19 +159182,35 @@
     "ac7148d519b1330191c6": {
       "post_id": 19919,
       "media_id": 11609,
-      "last_wp_digest": "4b9489de2580387729aebfefded1c4c6d089c2e1ce1fd6482f478f0e17bebe6b",
+      "last_wp_digest": "9c201b061d4c6395bf130bdda06f5aff31089f83e5be0b21a91fd6d7def025b7",
       "yoast_meta_digest": "b1f696f62ae570ccb6b10a1904846dd13b8fb1e29fbde1c8be71cc778e18d2ba",
       "status": "publish",
-      "last_payload_digest": "3218ab5b654053470f32217ac01df384dbb652786acfaab856c17b4308441609",
+      "last_payload_digest": "861d4e0a6d813ada7fea7d3d3b27c33d1b5d508aa595093fa8ac73658899de51",
       "link": "https://dataloka.id/berita/19919/peringatan-dini-cuaca-sulawesi-selatan-12-desember-2026-malam/",
       "published_at": "2026-12-12T11:33:13",
-      "modified_at": "2026-12-12T11:33:13",
+      "modified_at": "2026-12-12T13:00:35",
       "marker_key": "ac7148d519b1330191c6",
       "region": "Sulawesi Selatan",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "d86e92a99306d0b4",
+      "latest_key": "a967a6d30a902c51",
       "entries": [
+        {
+          "key": "a967a6d30a902c51",
+          "identifier": "2.49.0.1.360.0.2026.12.12.12.73.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261212004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 19:15 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ANGKONA, KALAENA, MANGKUTANA, TOMONI, TOMONI TIMUR, WOTU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 21:15 WITA.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-12T18:45:00+08:00",
+          "effective": "2026-12-12T19:15:00+08:00",
+          "expires": "2026-12-12T21:15:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
         {
           "key": "d86e92a99306d0b4",
           "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-12T18:45:00+08:00",
@@ -159314,16 +159330,16 @@
         "media_id": 11584
       }
     ],
-    "ac7148d519b1330191c6": [
+    "8195f81a1b53ed9d8a5f": [
       {
-        "digest": "9c201b061d4c6395bf130bdda06f5aff31089f83e5be0b21a91fd6d7def025b7",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Selatan, Malam (12 Desember 2026)",
+        "digest": "539975352468cc134074e80721dc8d253c1016d49d82546e1c78ec67151eaa74",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sumatera Selatan, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 21.15 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 12 Desember 2026 malam. Sebanyak 4 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -159387,10 +159403,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1053,
-    "updated": 1565
+    "updated": 1566
   },
-  "last_publication_at": "2026-12-12T12:51:02.675477+00:00",
-  "last_publication_post_id": 19895,
+  "last_publication_at": "2026-12-12T13:00:39.262550+00:00",
+  "last_publication_post_id": 19919,
   "last_publish_cycle_at": "2026-12-12T12:51:02.491542+00:00",
   "last_publish_cycle": {
     "processed": 2,
