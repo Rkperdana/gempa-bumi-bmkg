@@ -58512,7 +58512,25 @@
       "marker_key": "0db6ed45fc3105f64972"
     }
   },
-  "pending": {},
+  "pending": {
+    "b4986542adc68b65": {
+      "key": "b4986542adc68b65",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-12T23:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nganjuk: Prambon, Gondang, Ngluyu, Kabupaten Bangkalan: Sepulu. Potensi perluasan wilayah: Kabupaten Ponorogo: Sooko, Pulung, Ngebel, Pudak, Kabupaten Trenggalek: Bendungan, Kabupaten Tulungagung: Kedungwaru, Ngantru, Pagerwojo, Sendang, Karangrejo, Sumbergempol, Kabupaten Blitar: Wonodadi, Udanawu, Srengat, Ponggok, Sanankulon, Nglegok, Kanigoro, Garum, Talun, Gandusari, Kabupaten Kediri: Semen, Mojo, Kras, Ngadiluwih, Kandat, Wates, Ngancar, Puncu, Plosoklaten, Gurah, Pagu, Gampengrejo, Grogol, Papar, Purwoasri, Plemahan, Pare, Tarokan, Banyakan, Ringinrejo, Kayen Kidul, Ngasem, Kabupaten Banyuwangi: Wongsorejo, Kabupaten Bondowoso: Tapen, Klabang, Cermee, Prajekan, Sumberwringin, Sempol, Taman Krocok, Botolinggo, Kabupaten Situbondo: Mlandingan, Kendit, Panarukan, Situbondo, Panji, Mangaran, Kapongan, Arjasa, Jangkar, Asembagus, Banyuputih, Bungatan, Kabupaten Sidoarjo: Sidoarjo, Wonoayu, Krian, Taman, Sukodono, Buduran, Gedangan, Sedati, Waru, Kabupaten Jombang: Plandaan, Kabupaten Nganjuk: Sawahan, Ngetos, Berbek, Loceret, Pace, Ngronggot, Kertosono, Patianrowo, Baron, Tanjunganom, Sukomoro, Nganjuk, Bagor, Wilangan, Rejoso, Lengkong, Jatikalen, Kabupaten Madiun: Dagangan, Kare, Gemarang, Wungu, Mejayan, Saradan, Pilangkenceng, Wonoasri, Kabupaten Ngawi: Karangjati, Bringin, Kabupaten Bojonegoro: Tambakrejo, Ngambon, Ngasem, Bubulan, Dander, Sugihwaras, Kedungadem, Kapas, Purwosari, Temayang, Sukosewu, Gondang, Sekar, Gayam, Kabupaten Lamongan: Laren, Solokuro, Sukodadi, Karanggeneng, Kalitengah, Turi, Lamongan, Tikung, Karangbinangun, Deket, Glagah, Sarirejo, Kabupaten Gresik: Dukun, Balongpanggang, Panceng, Benjeng, Duduksampeyan, Ujungpangkah, Kedamean, Sidayu, Manyar, Cerme, Bungah, Menganti, Kebomas, Driyorejo, Gresik, Kabupaten Bangkalan: Arosbaya, Klampis, Tanjung Bumi, Kabupaten Sumenep: Kota Sumenep, Kalianget, Manding, Talango, Bluto, Saronggi, Lenteng, Ganding, Pragaan, Rubaru, Gapura, Batuan, Kota Kediri: Mojoroto, Kota, Pesantren, Kota Blitar: Kepanjenkidul, Sukorejo, Sananwetan, Kota Surabaya: Karangpilang, Wonocolo, Rungkut, Wonokromo, Tegalsari, Sawahan, Genteng, Gubeng, Sukolilo, Tambaksari, Simokerto, Pabean Cantikan, Bubutan, Tandes, Krembangan, Semampir, Kenjeran, Lakarsantri, Benowo, Wiyung, Dukuhpakis, Gayungan, Jambangan, Tenggilis Mejoyo, Gunung Anyar, Mulyorejo, Sukomanunggal, Asem Rowo, Bulak, Pakal, Sambikerep.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-12T23:50:00+07:00",
+      "effective": "2026-12-13T00:00:00+07:00",
+      "expires": "2026-12-13T02:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69297,10 +69315,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
-  ],
-  "last_checked_at": "2026-12-12T16:49:56.849383+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-12T17:09:50.611005+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T16:50:28.040081+00:00",
@@ -161147,15 +161163,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T16:59:42.911278+00:00",
-  "website_active_count": 16,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15"
-  ],
-  "last_collection_attempt_at": "2026-12-12T17:00:02.771289+00:00",
-  "last_collection_at": "2026-12-12T17:00:02.771289+00:00",
+  "website_checked_at": "2026-12-12T17:09:33.679433+00:00",
+  "website_active_count": 15,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-12T17:09:50.611005+00:00",
+  "last_collection_at": "2026-12-12T17:09:50.611005+00:00",
   "runner_id": "48974286080",
-  "active_province_count": 14,
+  "active_province_count": 15,
   "status_updates": {
     "3be0bbd4a31adaad90f6": "berakhir",
     "d283abd0a3c66717c93e": "berakhir",
