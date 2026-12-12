@@ -59152,7 +59152,24 @@
       "marker_key": "1a7f2b1009811b8e33c8"
     }
   },
-  "pending": {},
+  "pending": {
+    "fee79de97d8e8e3d": {
+      "key": "fee79de97d8e8e3d",
+      "identifier": "2.49.0.1.360.0.2026.12.12.23.91.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261212004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 09:00 WIT di sebagian wilayah Papua, khususnya di AIMANDO PADAIDO, ANGKAISERA, ANOTAUREI, BIAK BARAT, BIAK KOTA, BIAK TIMUR, BIAK UTARA, KEPULAUAN AMBAI, KEPULAUAN ARURI, KOSIWO, ORIDEK, PADAIDO, POOM, PULAU KURUDU, PULAU YERUI, RAIMBAWI, SAMOFA, SWANDIWE, TELUK AMPIMOI, WINDESI, WONAWA, YAPEN SELATAN, YAPEN TIMUR, YAPEN UTARA, YAWAKUKAT, YENDIDORI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 10:38 WIT.",
+      "region": "Papua",
+      "issued": "2026-12-13T08:30:00+09:00",
+      "effective": "2026-12-13T09:00:00+09:00",
+      "expires": "2026-12-13T10:38:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70008,7 +70025,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T23:42:09.553198+00:00",
+  "last_checked_at": "2026-12-12T23:52:11.865415+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -162740,11 +162757,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T23:42:00.431962+00:00",
+  "website_checked_at": "2026-12-12T23:52:02.463590+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T23:42:09.553198+00:00",
-  "last_collection_at": "2026-12-12T23:42:09.553198+00:00",
+  "last_collection_attempt_at": "2026-12-12T23:52:11.865415+00:00",
+  "last_collection_at": "2026-12-12T23:52:11.865415+00:00",
   "runner_id": "49032804224",
   "active_province_count": 9,
   "status_updates": {},
