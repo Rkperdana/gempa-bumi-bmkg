@@ -57982,25 +57982,25 @@
       "published_at": "2026-12-12T11:14:04",
       "modified_at": "2026-12-12T13:50:48",
       "marker_key": "4368bb4edf106d7dd35a"
+    },
+    "7b743641a4fa932f": {
+      "fingerprint": "cdceecbb7f7f45633221a2bb7b5d12293bf812964a4381bdadd94ef5a551b551",
+      "editorial_version": 5,
+      "province_period_key": "f0a35dc9ecfa023b65e5",
+      "expires": "2026-12-12T22:19:00+07:00",
+      "post_id": 19991,
+      "media_id": 11578,
+      "last_wp_digest": "5f82322e770f79e75aaa8e541014b2647ace24279db791e2206e6fdef2f8d131",
+      "yoast_meta_digest": "ce85b458155f2b32087218ddabfd5995f935f448135640c6dc4e57fc78fe8e90",
+      "status": "publish",
+      "last_payload_digest": "b395cd3c4aa89e77eb84fc978ce8fb93e372179e6f75ce0938b09944864d1265",
+      "link": "https://dataloka.id/berita/19991/peringatan-dini-cuaca-aceh-12-desember-2026-malam/",
+      "published_at": "2026-12-12T12:09:12",
+      "modified_at": "2026-12-12T13:51:08",
+      "marker_key": "f0a35dc9ecfa023b65e5"
     }
   },
   "pending": {
-    "7b743641a4fa932f": {
-      "key": "7b743641a4fa932f",
-      "identifier": "2.49.0.1.360.0.2026.12.12.13.11.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261212003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 18:58 WIB di sebagian wilayah Aceh, khususnya di BADAR, PASI RAJA, TAPAKTUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 22:19 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-12T18:48:00+07:00",
-      "effective": "2026-12-12T18:58:00+07:00",
-      "expires": "2026-12-12T22:19:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "8460f006f9c6c1cc": {
       "key": "8460f006f9c6c1cc",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-12T20:30:00+07:00",
@@ -68701,7 +68701,7 @@
     "Bengkulu": "2026-12-12T12:40:38.837887+00:00",
     "Sumatera Barat": "2026-12-12T11:31:56.810333+00:00",
     "Jawa Timur": "2026-12-12T13:40:51.971944+00:00",
-    "Aceh": "2026-12-12T12:09:26.454376+00:00",
+    "Aceh": "2026-12-12T13:51:12.404384+00:00",
     "Papua": "2026-12-12T07:24:41.946016+00:00",
     "Papua Barat": "2026-12-11T11:42:58.591312+00:00",
     "Riau": "2026-12-12T13:11:40.288208+00:00",
@@ -159792,18 +159792,18 @@
     "f0a35dc9ecfa023b65e5": {
       "post_id": 19991,
       "media_id": 11578,
-      "last_wp_digest": "be893b96600f326edd7681a5ff7b390003897fef3c18857923e4fd55a097b789",
-      "yoast_meta_digest": "41ded722d438064b2674b02e9cf02ed3267324ae6cd7ecd3c5afe8ec5ef05632",
+      "last_wp_digest": "5f82322e770f79e75aaa8e541014b2647ace24279db791e2206e6fdef2f8d131",
+      "yoast_meta_digest": "ce85b458155f2b32087218ddabfd5995f935f448135640c6dc4e57fc78fe8e90",
       "status": "publish",
-      "last_payload_digest": "28dafd5f574836346a8425dec61fe43271cdb28f87eeb045ffbeda36ac7f1b62",
+      "last_payload_digest": "b395cd3c4aa89e77eb84fc978ce8fb93e372179e6f75ce0938b09944864d1265",
       "link": "https://dataloka.id/berita/19991/peringatan-dini-cuaca-aceh-12-desember-2026-malam/",
       "published_at": "2026-12-12T12:09:12",
-      "modified_at": "2026-12-12T12:09:12",
+      "modified_at": "2026-12-12T13:51:08",
       "marker_key": "f0a35dc9ecfa023b65e5",
       "region": "Aceh",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "322f6c40efac1289",
+      "latest_key": "7b743641a4fa932f",
       "entries": [
         {
           "key": "322f6c40efac1289",
@@ -159821,6 +159821,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "7b743641a4fa932f",
+          "identifier": "2.49.0.1.360.0.2026.12.12.13.11.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261212003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 12 December 2026, 18:58 WIB di sebagian wilayah Aceh, khususnya di BADAR, PASI RAJA, TAPAKTUAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 12 December 2026, 22:19 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-12T18:48:00+07:00",
+          "effective": "2026-12-12T18:58:00+07:00",
+          "expires": "2026-12-12T22:19:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -159923,14 +159939,14 @@
         "media_id": 11584
       }
     ],
-    "f0a35dc9ecfa023b65e5": [
+    "2028dfbe87a248097d98": [
       {
-        "digest": "5f82322e770f79e75aaa8e541014b2647ace24279db791e2206e6fdef2f8d131",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Aceh, Malam (12 Desember 2026)",
+        "digest": "1c91251655a8f749c9d9a8452a4d11cbe3a5f048439e175cbe9728a2afe353e8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Tengah, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 12 Desember 2026 malam. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 22.19 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Tengah 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Tengah 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 23.30 WIB."
         },
         "media_id": 11578
       }
@@ -159988,10 +160004,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1055,
-    "updated": 1580
+    "updated": 1581
   },
-  "last_publication_at": "2026-12-12T13:50:53.341385+00:00",
-  "last_publication_post_id": 19884,
+  "last_publication_at": "2026-12-12T13:51:12.404356+00:00",
+  "last_publication_post_id": 19991,
   "last_publish_cycle_at": "2026-12-12T13:40:52.297499+00:00",
   "last_publish_cycle": {
     "processed": 2,
