@@ -59104,7 +59104,42 @@
       "marker_key": "865c595f988b7d89b096"
     }
   },
-  "pending": {},
+  "pending": {
+    "4fa8fa62d8c20428": {
+      "key": "4fa8fa62d8c20428",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-13T07:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Konawe: Sampara, Bondoala, Routa, Anggalomoare, Kabupaten Konawe Utara: Wiwirano, Kota Kendari: Puuwatu. Potensi perluasan wilayah: Kabupaten Konawe: Kapoiala, Lalonggasumeeto, Morosi, Kabupaten Konawe Selatan: Ranomeeto, Kabupaten Wakatobi: Wangi-Wangi, Kaledupa, Wangi Wangi Selatan, Kaledupa Selatan, Kabupaten Konawe Utara: Langgikima, Landawe, Kota Kendari: Mandonga, Wua-Wua, Kadia.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-13T07:00:00+08:00",
+      "effective": "2026-12-13T07:30:00+08:00",
+      "expires": "2026-12-13T09:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "764654a1ee10a2ad": {
+      "key": "764654a1ee10a2ad",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-13T06:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gresik: Kebomas. Potensi perluasan wilayah: Kabupaten Sidoarjo: Krembung, Porong, Jabon, Tanggulangin, Candi, Sidoarjo, Tulangan, Wonoayu, Krian, Taman, Sukodono, Buduran, Gedangan, Sedati, Waru, Kabupaten Lamongan: Sarirejo, Kabupaten Gresik: Balongpanggang, Benjeng, Duduksampeyan, Kedamean, Manyar, Cerme, Menganti, Driyorejo, Kota Surabaya: Karangpilang, Wonocolo, Rungkut, Wonokromo, Tegalsari, Sawahan, Genteng, Gubeng, Sukolilo, Tambaksari, Simokerto, Pabean Cantikan, Bubutan, Tandes, Krembangan, Semampir, Kenjeran, Lakarsantri, Benowo, Wiyung, Dukuhpakis, Gayungan, Jambangan, Tenggilis Mejoyo, Gunung Anyar, Mulyorejo, Sukomanunggal, Asem Rowo, Bulak, Pakal, Sambikerep.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-13T06:20:00+07:00",
+      "effective": "2026-12-13T06:30:00+07:00",
+      "expires": "2026-12-13T08:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69960,7 +69995,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-12T23:22:08.267361+00:00",
+  "last_checked_at": "2026-12-12T23:32:09.847176+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -162622,14 +162657,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-12T23:21:58.367240+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-12T23:31:58.583691+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-12T23:22:08.267361+00:00",
-  "last_collection_at": "2026-12-12T23:22:08.267361+00:00",
+  "last_collection_attempt_at": "2026-12-12T23:32:09.847176+00:00",
+  "last_collection_at": "2026-12-12T23:32:09.847176+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "3be0bbd4a31adaad90f6": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1066,
