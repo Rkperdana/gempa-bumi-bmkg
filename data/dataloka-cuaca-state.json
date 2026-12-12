@@ -58654,27 +58654,25 @@
       "published_at": "2026-12-12T11:09:03",
       "modified_at": "2026-12-12T18:02:39",
       "marker_key": "e18a59fd7f63f2e35dd3"
-    }
-  },
-  "pending": {
+    },
     "7f43e6b541538bbd": {
-      "key": "7f43e6b541538bbd",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-13T01:59:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Berau: Segah, Tabalar. Potensi perluasan wilayah: Kabupaten Berau: Kelay, Sambaliung, Pulau Derawan, Teluk Bayur.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-13T01:59:00+08:00",
-      "effective": "2026-12-13T02:00:00+08:00",
+      "fingerprint": "815a47f12d4ec0400ac7ea5c17d807b0a588443f2ea7bcc18abdd68493a2e5ef",
+      "editorial_version": 5,
+      "province_period_key": "8ede82cf47c157e50569",
       "expires": "2026-12-13T04:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 19833,
+      "media_id": 11578,
+      "last_wp_digest": "c5669ae97c3a36f2825a0eb373b9191c4c10c2f0b40a529a2cd30a779cb61ac5",
+      "yoast_meta_digest": "4341b4d9b79224b3f7d058706bb98673cf937cc0fb5221c47434f1328597070f",
+      "status": "publish",
+      "last_payload_digest": "3d9ae79339f058717585b6abdce92f3cb620cf19859c614653b5caf15e5b070b",
+      "link": "https://dataloka.id/berita/19833/peringatan-dini-cuaca-kalimantan-timur-12-desember-2026-malam/",
+      "published_at": "2026-12-12T10:13:23",
+      "modified_at": "2026-12-12T18:12:30",
+      "marker_key": "8ede82cf47c157e50569"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -69495,7 +69493,7 @@
     "Sumatera Selatan": "2026-12-12T18:02:17.759929+00:00",
     "Gorontalo": "2026-12-12T13:22:06.795674+00:00",
     "Sulawesi Tenggara": "2026-12-12T15:10:49.003905+00:00",
-    "Kalimantan Timur": "2026-12-12T11:39:54.213333+00:00",
+    "Kalimantan Timur": "2026-12-12T18:12:39.861028+00:00",
     "Sulawesi Barat": "2026-12-12T12:18:31.179672+00:00",
     "Lampung": "2026-12-12T16:40:39.300430+00:00",
     "Sulawesi Selatan": "2026-12-12T15:20:26.657433+00:00",
@@ -159236,18 +159234,18 @@
     "8ede82cf47c157e50569": {
       "post_id": 19833,
       "media_id": 11578,
-      "last_wp_digest": "59009aaa3d5858e667569e36ceb2571c7ee4cc0f7ac4ae18f26a78102a786c07",
-      "yoast_meta_digest": "7165fe3a75e0670c652a73877b17d5c5864e8ccb26cb4038cb20cb09a8f74b37",
+      "last_wp_digest": "c5669ae97c3a36f2825a0eb373b9191c4c10c2f0b40a529a2cd30a779cb61ac5",
+      "yoast_meta_digest": "4341b4d9b79224b3f7d058706bb98673cf937cc0fb5221c47434f1328597070f",
       "status": "publish",
-      "last_payload_digest": "6bf22a4bd9f2e33046d938e00d320d111fbaab35960db32e3bace892e7166c30",
+      "last_payload_digest": "3d9ae79339f058717585b6abdce92f3cb620cf19859c614653b5caf15e5b070b",
       "link": "https://dataloka.id/berita/19833/peringatan-dini-cuaca-kalimantan-timur-12-desember-2026-malam/",
       "published_at": "2026-12-12T10:13:23",
-      "modified_at": "2026-12-12T13:41:10",
+      "modified_at": "2026-12-12T18:12:30",
       "marker_key": "8ede82cf47c157e50569",
       "region": "Kalimantan Timur",
       "day": "2026-12-12",
       "period": "Malam",
-      "latest_key": "05685c6640962c4e",
+      "latest_key": "7f43e6b541538bbd",
       "entries": [
         {
           "key": "e9806f83b46d923c",
@@ -159283,10 +159281,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "7f43e6b541538bbd",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-13T01:59:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Berau: Segah, Tabalar. Potensi perluasan wilayah: Kabupaten Berau: Kelay, Sambaliung, Pulau Derawan, Teluk Bayur.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-13T01:59:00+08:00",
+          "effective": "2026-12-13T02:00:00+08:00",
+          "expires": "2026-12-13T04:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "75c69d3b7dff5fff7b5e": {
       "post_id": 19835,
@@ -161473,16 +161487,16 @@
         "media_id": 11584
       }
     ],
-    "8ede82cf47c157e50569": [
+    "3be0bbd4a31adaad90f6": [
       {
-        "digest": "c5669ae97c3a36f2825a0eb373b9191c4c10c2f0b40a529a2cd30a779cb61ac5",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Malam (12 Desember 2026)",
+        "digest": "eb878d6ad083f134e77ffe2dc1c1be16dac5d7a27b919ce3e65ce1510c916dc2",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Malam (12 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 12 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 12 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 12 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 02.00 WITA."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -161500,13 +161514,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1057,
-    "updated": 1620
+    "updated": 1621
   },
-  "last_publication_at": "2026-12-12T18:02:43.803473+00:00",
-  "last_publication_post_id": 19873,
-  "last_publish_cycle_at": "2026-12-12T18:02:43.637624+00:00",
+  "last_publication_at": "2026-12-12T18:12:39.861007+00:00",
+  "last_publication_post_id": 19833,
+  "last_publish_cycle_at": "2026-12-12T18:12:40.155843+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
