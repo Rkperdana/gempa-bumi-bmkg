@@ -59134,26 +59134,25 @@
       "published_at": "2026-12-12T22:03:29",
       "modified_at": "2026-12-12T23:33:27",
       "marker_key": "72f819d495fb55e70b8a"
-    }
-  },
-  "pending": {
+    },
     "c5be68343c0448ea": {
-      "key": "c5be68343c0448ea",
-      "identifier": "2.49.0.1.360.0.2026.12.12.23.91.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261212003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 07:38 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, KOSIWO, POOM, PULAU KURUDU, PULAU YERUI, RAIMBAWI, TELUK AMPIMOI, WINDESI, WONAWA, YAPEN SELATAN, YAPEN TIMUR, YAPEN UTARA, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 10:38 WIT.",
-      "region": "Papua",
-      "issued": "2026-12-13T07:30:00+09:00",
-      "effective": "2026-12-13T07:38:00+09:00",
+      "fingerprint": "66ed82dc11144764ca4c7be6ce7f5a62bcb4bd254182cd0de319765165828e76",
+      "editorial_version": 5,
+      "province_period_key": "1a7f2b1009811b8e33c8",
       "expires": "2026-12-13T10:38:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20309,
+      "media_id": 11587,
+      "last_wp_digest": "8c0fbf774bcd9048ea98213f25beb37e75d40a99c38bd385da09ab5e45b5c180",
+      "yoast_meta_digest": "667372cf9d6f96fbbc6ec35f52252aee3a403e8ddedd77c4567ebe6f2f5cf8b4",
+      "status": "publish",
+      "last_payload_digest": "2ff070c362c11326da47ac276729d11ff36c6654fa0b32e579923a88c1435466",
+      "link": "https://dataloka.id/berita/20309/peringatan-dini-cuaca-papua-13-desember-2026-pagi/",
+      "published_at": "2026-12-12T21:02:22",
+      "modified_at": "2026-12-12T23:42:35",
+      "marker_key": "1a7f2b1009811b8e33c8"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70020,7 +70019,7 @@
     "Sumatera Barat": "2026-12-12T16:10:14.916368+00:00",
     "Jawa Timur": "2026-12-12T23:33:15.151885+00:00",
     "Aceh": "2026-12-12T17:32:29.175782+00:00",
-    "Papua": "2026-12-12T22:42:33.831210+00:00",
+    "Papua": "2026-12-12T23:42:40.488111+00:00",
     "Papua Barat": "2026-12-12T16:00:56.112309+00:00",
     "Riau": "2026-12-12T17:20:20.525489+00:00",
     "Sulawesi Tengah": "2026-12-12T11:36:35.330569+00:00",
@@ -162287,18 +162286,18 @@
     "1a7f2b1009811b8e33c8": {
       "post_id": 20309,
       "media_id": 11587,
-      "last_wp_digest": "ee1edbace27a39f21c5de91f7a8b028f0d6b83fcacc80395214e2571163f14f8",
+      "last_wp_digest": "8c0fbf774bcd9048ea98213f25beb37e75d40a99c38bd385da09ab5e45b5c180",
       "yoast_meta_digest": "667372cf9d6f96fbbc6ec35f52252aee3a403e8ddedd77c4567ebe6f2f5cf8b4",
       "status": "publish",
-      "last_payload_digest": "d62ad75139bdfddba4290686a2d056e83a6cdc75ef384900726e6790965714e9",
+      "last_payload_digest": "2ff070c362c11326da47ac276729d11ff36c6654fa0b32e579923a88c1435466",
       "link": "https://dataloka.id/berita/20309/peringatan-dini-cuaca-papua-13-desember-2026-pagi/",
       "published_at": "2026-12-12T21:02:22",
-      "modified_at": "2026-12-12T22:42:29",
+      "modified_at": "2026-12-12T23:42:35",
       "marker_key": "1a7f2b1009811b8e33c8",
       "region": "Papua",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "e398388bd42f53e2",
+      "latest_key": "c5be68343c0448ea",
       "entries": [
         {
           "key": "8aff750d885bd4ea",
@@ -162317,6 +162316,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-13T06:00:00+09:00"
+        },
+        {
+          "key": "c5be68343c0448ea",
+          "identifier": "2.49.0.1.360.0.2026.12.12.23.91.003",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261212003_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 07:38 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, KOSIWO, POOM, PULAU KURUDU, PULAU YERUI, RAIMBAWI, TELUK AMPIMOI, WINDESI, WONAWA, YAPEN SELATAN, YAPEN TIMUR, YAPEN UTARA, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 10:38 WIT.",
+          "region": "Papua",
+          "issued": "2026-12-13T07:30:00+09:00",
+          "effective": "2026-12-13T07:38:00+09:00",
+          "expires": "2026-12-13T10:38:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "e398388bd42f53e2",
@@ -162723,18 +162738,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "1a7f2b1009811b8e33c8": [
-      {
-        "digest": "8c0fbf774bcd9048ea98213f25beb37e75d40a99c38bd385da09ab5e45b5c180",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Pagi (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 10.38 WIT."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-12T23:42:00.431962+00:00",
@@ -162748,13 +162751,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1067,
-    "updated": 1638
+    "updated": 1639
   },
-  "last_publication_at": "2026-12-12T23:33:30.576392+00:00",
-  "last_publication_post_id": 20330,
-  "last_publish_cycle_at": "2026-12-12T23:33:30.371779+00:00",
+  "last_publication_at": "2026-12-12T23:42:40.488077+00:00",
+  "last_publication_post_id": 20309,
+  "last_publish_cycle_at": "2026-12-12T23:42:40.792158+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
