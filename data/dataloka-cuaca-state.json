@@ -64558,27 +64558,25 @@
       "published_at": "2026-12-13T13:03:43",
       "modified_at": "2026-12-13T18:43:47",
       "marker_key": "ad49b1e873f8a5cffdb0"
-    }
-  },
-  "pending": {
+    },
     "20565cf0253ad178": {
-      "key": "20565cf0253ad178",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-14T04:10:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Maluku Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Utara: Tobelo Barat. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo Selatan, Ibu Selatan, Kabupaten Halmahera Tengah: Patani Timur, Kabupaten Halmahera Utara: Tobelo, Tobelo Selatan, Tobelo Tengah, Kao Utara, Kao Barat, Kao Teluk, Kabupaten Halmahera Timur: Maba Selatan, Wasile Tengah, Wasile Utara, Maba Utara.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-14T04:10:00+09:00",
-      "effective": "2026-12-14T04:30:00+09:00",
+      "fingerprint": "569eb19be9d1d4db9efc59c4cf440dd2fb23d4d4ec9c9a466a173087cb1ffa8d",
+      "editorial_version": 5,
+      "province_period_key": "ca89cbd8e11b33d7fcad",
       "expires": "2026-12-14T06:30:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20801,
+      "media_id": 11587,
+      "last_wp_digest": "ca8b855e46f16be9f4d3ce154435196542e1ec4eb648b01264eb8fbde2f84961",
+      "yoast_meta_digest": "ac0df0939a7961a6950141606f3e32b95b6bc0487565d51f95d84ddb07035a34",
+      "status": "publish",
+      "last_payload_digest": "54f0ecbf46d42f23599f388f7a530196b2ff3c17bebd0f61ed3446fae061e3b5",
+      "link": "https://dataloka.id/berita/20801/peringatan-dini-cuaca-maluku-utara-13-desember-2026-malam/",
+      "published_at": "2026-12-13T09:32:53",
+      "modified_at": "2026-12-13T19:31:59",
+      "marker_key": "ca89cbd8e11b33d7fcad"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75846,7 +75844,7 @@
     "Jakarta": "2026-12-13T08:25:31.760717+00:00",
     "Banten": "2026-12-13T11:10:32.319100+00:00",
     "Jawa Barat": "2026-12-13T17:07:04.619900+00:00",
-    "Maluku Utara": "2026-12-13T10:50:59.158795+00:00",
+    "Maluku Utara": "2026-12-13T19:32:03.938680+00:00",
     "Maluku": "2026-12-13T09:13:35.371055+00:00",
     "Jambi": "2026-12-13T17:26:25.742157+00:00",
     "Papua Tengah": "2026-12-13T17:48:48.567535+00:00",
@@ -174173,18 +174171,18 @@
     "ca89cbd8e11b33d7fcad": {
       "post_id": 20801,
       "media_id": 11587,
-      "last_wp_digest": "a3bdf38c0a7bbab60877a1109c31ff1381ad22b96f085fbb90bd7da40fd25273",
-      "yoast_meta_digest": "905ac382f9b86d902f1838f2566f9d5cc0017c6570ae1d932c55d950b4b8b44d",
+      "last_wp_digest": "ca8b855e46f16be9f4d3ce154435196542e1ec4eb648b01264eb8fbde2f84961",
+      "yoast_meta_digest": "ac0df0939a7961a6950141606f3e32b95b6bc0487565d51f95d84ddb07035a34",
       "status": "publish",
-      "last_payload_digest": "847306c7e3501a05e2c2df4d5650375d3078c25d73baacf43cff36d2d889b785",
+      "last_payload_digest": "54f0ecbf46d42f23599f388f7a530196b2ff3c17bebd0f61ed3446fae061e3b5",
       "link": "https://dataloka.id/berita/20801/peringatan-dini-cuaca-maluku-utara-13-desember-2026-malam/",
       "published_at": "2026-12-13T09:32:53",
-      "modified_at": "2026-12-13T16:24:31",
+      "modified_at": "2026-12-13T19:31:59",
       "marker_key": "ca89cbd8e11b33d7fcad",
       "region": "Maluku Utara",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "1412a5eeba8fe509",
+      "latest_key": "20565cf0253ad178",
       "entries": [
         {
           "key": "3e1cf39ea3b5a52c",
@@ -174267,10 +174265,26 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "20565cf0253ad178",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-14T04:10:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Maluku Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Utara: Tobelo Barat. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo Selatan, Ibu Selatan, Kabupaten Halmahera Tengah: Patani Timur, Kabupaten Halmahera Utara: Tobelo, Tobelo Selatan, Tobelo Tengah, Kao Utara, Kao Barat, Kao Teluk, Kabupaten Halmahera Timur: Maba Selatan, Wasile Tengah, Wasile Utara, Maba Utara.",
+          "region": "Maluku Utara",
+          "issued": "2026-12-14T04:10:00+09:00",
+          "effective": "2026-12-14T04:30:00+09:00",
+          "expires": "2026-12-14T06:30:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "2ffeaab2605db567625c": {
       "post_id": 20806,
@@ -176548,16 +176562,16 @@
         "media_id": 11584
       }
     ],
-    "ca89cbd8e11b33d7fcad": [
+    "f6f77920eed8fe1b71d9": [
       {
-        "digest": "ca8b855e46f16be9f4d3ce154435196542e1ec4eb648b01264eb8fbde2f84961",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Maluku Utara, Malam (13 Desember 2026)",
+        "digest": "54b77fd4fa8f32125606362a35918a398fdc1bfe273c843fecb18b11125e40d5",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Malam (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Maluku Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Maluku Utara 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Maluku Utara 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 06.30 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 13 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 03.30 WITA."
         },
-        "media_id": 11587
+        "media_id": 11609
       }
     ]
   },
@@ -176575,13 +176589,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1180,
-    "updated": 1857
+    "updated": 1858
   },
-  "last_publication_at": "2026-12-13T19:21:38.382750+00:00",
-  "last_publication_post_id": 21006,
-  "last_publish_cycle_at": "2026-12-13T19:21:38.189491+00:00",
+  "last_publication_at": "2026-12-13T19:32:03.938656+00:00",
+  "last_publication_post_id": 20801,
+  "last_publish_cycle_at": "2026-12-13T19:32:04.282731+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
