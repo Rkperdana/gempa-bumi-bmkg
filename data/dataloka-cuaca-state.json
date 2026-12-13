@@ -62577,21 +62577,139 @@
     }
   },
   "pending": {
-    "aa8bcd97d7a7ceec": {
-      "key": "aa8bcd97d7a7ceec",
-      "identifier": "2.49.0.1.360.0.2026.12.13.09.61.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261213002_alert.xml",
+    "ecfa8a0cd2163ae8": {
+      "key": "ecfa8a0cd2163ae8",
+      "identifier": "2.49.0.1.360.0.2026.12.13.09.32.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261213004_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 16:30 WIB di sebagian wilayah Kalimantan Barat, khususnya di JAWAI SELATAN, KAPUAS, KENDAWANGAN, MANDOR, MEMPAWAH HILIR, MENJALIN, NANGA TAYAP, PEMANGKAT, SEBANGKI, SELAKAU TIMUR, SOMPAK, SUNGAI AMBAWANG, SUNGAI KUNYIT, SUNGAI RAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 18:30 WIB.",
-      "region": "Kalimantan Barat",
-      "issued": "2026-12-13T16:10:00+07:00",
-      "effective": "2026-12-13T16:30:00+07:00",
-      "expires": "2026-12-13T18:30:00+07:00",
+      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:20 WIB di sebagian wilayah Jawa Barat, khususnya di BOJONGGENTENG, CAMPAKA, CIAMBAR, CIAMPEL, CIBADAK, CIBEBER, CIBINONG, CICURUG, CIDAHU, CIEMAS, CIKAJANG, CIKAKAK, CIKALONGKULON, CIKELET, CIKIDANG, CILAKU, CILAMAYA KULON, CIMANGGU, CIMAUNG, CIPARAY, CIPONGKOR, CIREUNGHAS, CISOLOK, CUGENANG, GEKBRONG, GUNUNGHALU, JAMPANG TENGAH, KABANDUNGAN, KALAPANUNGGAL, KALIBUNDER, KERTASARI, KLARI, LEMAHABANG, LENGKONG, MAJALAYA, MANDE, NAGRAK, PABUARAN, PACET, PAMULIHAN, PANCATENGAH, PANGALENGAN, PANGKALAN, PARAKANSALAK, PARUNGKUDA, PASIRKUDA, PURABAYA, PURWASARI, RANCABALI, RONGGA, SAGARANTEN, SIMPENAN, SUKALARANG, SUKASARI, SUMEDANG SELATAN, TAKOKAK, TEGALWARU, TELAGASARI, TELUKJAMBE BARAT, TELUKJAMBE TIMUR, TEMPURAN, TIRTAMULYA, WADUK JATILUHUR, WARUNGKONDANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 18:00 WIB.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-13T15:10:00+07:00",
+      "effective": "2026-12-13T15:20:00+07:00",
+      "expires": "2026-12-13T18:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "419b138cf61bfc9b": {
+      "key": "419b138cf61bfc9b",
+      "identifier": "2.49.0.1.360.0.2026.12.13.09.62.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261213004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:10 WIB di sebagian wilayah Kalimantan Tengah, khususnya di BATANG KAWA, KOTAWARINGIN LAMA, SEMATU JAYA, SERUYAN HILIR TIMUR, TELUK SAMPIT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 17:00 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-13T15:00:00+07:00",
+      "effective": "2026-12-13T15:10:00+07:00",
+      "expires": "2026-12-13T17:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "86c4b13902301c1f": {
+      "key": "86c4b13902301c1f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-13T17:27:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pahuwato: Paguat. Potensi perluasan wilayah: Kabupaten Gorontalo: Telaga, Batudaa, Batudaa Pantai, Telaga Biru, Tilango, Biluhu, Talaga Jaya, Kabupaten Boalemo: Mananggu, Kabupaten Bone Bolango: Tapa, Kabila, Suwawa, Bonepantai, Bulango Utara, Tilongkabila, Botupingge, Kabila Bone, Bone Raya, Suwawa Timur, Suwawa Selatan, Suwawa Tengah, Bulango Selatan, Bulango Timur, Bulawa, Kabupaten Pahuwato: Dengilo, Kota Gorontalo: Kota Barat, Kota Selatan, Kota Utara, Kota Timur, Sipatana, Dumbo Raya, Hulonthalangi.",
+      "region": "Gorontalo",
+      "issued": "2026-12-13T17:27:00+08:00",
+      "effective": "2026-12-13T17:39:00+08:00",
+      "expires": "2026-12-13T19:39:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "5438b2964dfaf17d": {
+      "key": "5438b2964dfaf17d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-13T17:07:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambaira, Sarjo, Kabupaten Mamuju: Mamuju, Tapalang, Simboro, Tapalang Barat, Kabupaten Mamasa: Mambi, Aralle, Tabulahan, Sumarorong, Bambang, Nosu, Buntumalangka, Mehalaan, Kabupaten Polewali Mandar: Tutar, Binuang, Matangnga, Bulo, Kabupaten Majene: Sendana, Malunda, Ulumanda, Tammerodo Sendana, Tubo Sendana, Kabupaten Mamuju Tengah: Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu, Sarudu, Dapurang, Duripoku, Kabupaten Mamuju: Kalukku, Kalumpang, Papalang, Sampaga, Tommo, Bonehau, Kabupaten Mamasa: Pana, Messawa, Sesenapadang, Tanduk Kalua, Balla, Rantebulahan Timur, Kabupaten Polewali Mandar: Wonomulyo, Tapango, Anreapi, Matakali, Allu, Kabupaten Mamuju Tengah: Tobadak, Pangale, Budong-Budong, Topoyo.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-13T17:07:00+08:00",
+      "effective": "2026-12-13T17:37:00+08:00",
+      "expires": "2026-12-13T19:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "b26220f068fc628c": {
+      "key": "b26220f068fc628c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-13T16:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Tapung, Tapung Hulu, Kabupaten Indragiri Hulu: Rengat, Kuala Cenaku, Kabupaten Indragiri Hilir: Reteh, Enok, Kuala Indragiri, Tempuling, Gaung Anak Serka, Mandah, Keritang, Tanah Merah, Batang Tuaka, Gaung, Concong, Sungai Batang, Kabupaten Pelalawan: Pangkalan Kerinci, Pelalawan, Kerumutan, Bunut, Teluk Meranti, Bandar Sei Kijang, Kabupaten Rokan Hulu: Tambusai, Kunto Darussalam, Tambusai Utara, Kepenuhan Hulu, Kabupaten Rokan Hilir: Bagan Sinembah, Pasir Limau Kapas, Pujud, Bangko Pusako, Simpang Kanan, Kabupaten Siak: Dayun, Kerinci Kanan, Lubuk Dalam, Kota Pekanbaru: Payung Sekaki, Rumbai Pesisir. Potensi perluasan wilayah: Kabupaten Kampar: Tambang, Siak Hulu, Tapung Hilir, Perhentian Raja, Kabupaten Indragiri Hilir: Tembilahan, Kateman, Tembilahan Hulu, Kemuning, Pelangiran, Teluk Belengkong, Pulau Burung, Kempas, Kabupaten Pelalawan: Ukui, Pangkalan Kuras, Pangkalan Lesung, Langgam, Bandar Petalangan, Kabupaten Rokan Hulu: Ujung Batu, Rambah, Kepenuhan, Rambah Samo, Rambah Hilir, Bangun Purba, Tandun, Kabun, Bonai Darussalam, Pagaran Tapah Darussalam, Kabupaten Rokan Hilir: Kubu, Kubu Babussalam, Kabupaten Siak: Minas, Tualang, Koto Gasib, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Rumbai, Bukit Raya, Tampan, Marpoyan Damai, Tenayan Raya.",
+      "region": "Riau",
+      "issued": "2026-12-13T16:20:00+07:00",
+      "effective": "2026-12-13T16:30:00+07:00",
+      "expires": "2026-12-13T19:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "4d416d3b7219654f": {
+      "key": "4d416d3b7219654f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-13T16:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tapanuli Tengah: Manduamas, Sibabangun, Sirandorung, Suka Bangun, Lumut, Kabupaten Tapanuli Utara: Tarutung, Adian Koting, Sipoholon, Pahae Julu, Pahae Jae, Simangumban, Purba Tua, Pagaran, Parmonangan, Pangaribuan, Garoga, Kabupaten Tapanuli Selatan: Angkola Barat, Batang Toru, Angkola Selatan, Batang Angkola, Marancar, Sayur Matinggi, Muara Batang Toru, Angkola Sangkunur, Kabupaten Nias: Idanogawo, Bawolato, Kabupaten Langkat: Besitang, Batang Serangan, Kabupaten Karo: Juhar, Kabupaten Deli Serdang: Gunung Meriah, Pancur Batu, Sibiru-Biru, Patumbak, Kabupaten Simalungun: Bosar Maligas, Hatonduhan, Huta Bayu Raja, Dolok Silau, Kabupaten Asahan: Bandar Pasir Mandoge, Kabupaten Dairi: Sidikalang, Sumbul, Tigalingga, Siempat Nempu, Tanah Pinem, Siempat Nempu Hulu, Siempat Nempu Hilir, Pegagan Hilir, Parbuluan, Lae Parira, Gunung Sitember, Berampu, Sitinjo, Kabupaten Mandailing Natal: Batahan, Natal, Muara Batang Gadis, Sinunukan, Kabupaten Pakpak Bharat: Sitelu Tali Urang Jehe, Kerajaan, Salak, Pergetteng Getteng Sengkut, Pagindar, Tinada, Kabupaten Humbang Hasundutan: Parlilitan, Lintong Nihuta, Dolok Sanggul, Sijamapolang, Pakkat, Tarabintang, Kabupaten Labuhanbatu Selatan: Kampung Rakyat, Torgamba, Kabupaten Nias Utara: Namohalu Esiwa, Alasa, Afulu, Lahewa Timur. Potensi perluasan wilayah: Perairan: Danau Toba, Kabupaten Tapanuli Tengah: Barus, Sorkam, Pandan, Pinangsori, Kolang, Tapian Nauli, Sosor Gadong, Sorkam Barat, Andam Dewi, Sitahuis, Tukka, Badiri, Pasaribu Tobing, Barus Utara, Sarudik, Kabupaten Tapanuli Utara: Siatas Barita, Siborong-Borong, Sipahutar, Muara, Kabupaten Tapanuli Selatan: Angkola Timur, Sipirok, Saipar Dolok Hole, Arse, Aek Bilah, Tano Tombangan Angkola, Kabupaten Nias: Hiliduho, Gido, Hiliserangkai, Botomuzoi, Ulugawo, Ma'U, Somolo-Molo, Sogae'Adu, Kabupaten Langkat: Bahorok, Salapian, Kuala, Sei Bingei, Binjai, Selesai, Wampu, Padang Tualang, Babalan, Pangkalan Susu, Sei Lepan, Brandan Barat, Sawit Seberang, Sirapit, Kutambaru, Pematang Jaya, Kabupaten Karo: Kabanjahe, Berastagi, Barusjahe, Tigapanah, Merek, Munte, Tigabinanga, Laubaleng, Mardingding, Payung, Simpang Empat, Kutabuluh, Dolat Rayat, Merdeka, Naman Teran, Tiganderket, Kabupaten Deli Serdang: Tanjung Morawa, Sibolangit, Kutalimbaru, Namorambe, Stm Hilir, Bangun Purba, Galang, Stm Hulu, Deli Tua, Sunggal, Labuhan Deli, Percut Sei Tuan, Kabupaten Simalungun: Gunung Malela, Panei, Jorlang Hataran, Raya Kahean, Sidamanik, Pematang Sidamanik, Tanah Jawa, Dolok Panribuan, Purba, Haranggaol Horison, Girsang Sipangan Bolon, Jawa Maraja Bah Jambi, Dolok Pardamean, Pematang Bandar, Bandar, Silimakuta, Silou Kahean, Raya, Ujung Padang, Pamatang Silima Huta, Kabupaten Asahan: Bandar Pulau, Buntu Pane, Aek Songsongan, Rahunig, Tinggi Raja, Setia Janji, Pulo Bandring, Kabupaten Labuhanbatu: Bilah Hilir, Bilah Hulu, Pangkatan, Panai Tengah, Panai Hulu, Kabupaten Dairi: Silahisabungan, Kabupaten Toba: Balige, Laguboti, Silaen, Habinsaran, Pintu Pohan Meranti, Borbor, Porsea, Ajibata, Lumban Julu, Uluan, Sigumpar, Siantar Narumonda, Nassau, Tampahan, Bonatua Lunasi, Parmaksian, Kabupaten Mandailing Natal: Panyabungan, Panyabungan Utara, Panyabungan Barat, Siabu, Bukit Malintang, Batang Natal, Lingga Bayu, Ranto Baek, Huta Bargot, Naga Juang, Kabupaten Nias Selatan: Lolomatua, Gomo, Lahusa, Hibala, Pulau-Pulau Batu, Umbunasi, Pulau-Pulau Batu Timur, Mazo, Ulunoyo, Huruna, Sidua'Ori, Boronadu, Pulau-Pulau Batu Barat, Pulau-Pulau Batu Utara, Tanah Masa, Ulu Idanotae, Idanotae, Kabupaten Pakpak Bharat: Sitelu Tali Urang Julu, Siempat Rube, Kabupaten Humbang Hasundutan: Pollung, Baktiraja, Paranginan, Onan Ganjang, Kabupaten Samosir: Simanindo, Onan Runggu, Nainggolan, Palipi, Harian, Sianjar Mula Mula, Ronggur Nihuta, Pangururan, Sitio-Tio, Kabupaten Serdang Bedagai: Kotarih, Silinda, Kabupaten Batu Bara: Lima Puluh, Talawi, Kabupaten Padang Lawas Utara: Dolok Sigompulon, Dolok, Padang Bolak, Padang Bolak Julu, Batang Onang, Simangambat, Hulu Sihapas, Kabupaten Padang Lawas: Sosopan, Ulu Barumun, Kabupaten Labuhanbatu Selatan: Kotapinang, Sungai Kanan, Silangkitang, Kabupaten Labuhanbatu Utara: Na Ix - X, Aek Natas, Kabupaten Nias Utara: Lotu, Sawo, Tuhemberua, Sitolu Ori, Alasa Talumuzoi, Tugala Oyo, Lahewa, Kabupaten Nias Barat: Mandrehe Barat, Moro'O, Mandrehe, Mandrehe Utara, Lolofitu Moi, Kota Medan: Medan Kota, Medan Sunggal, Medan Helvetia, Medan Denai, Medan Barat, Medan Tuntungan, Medan Amplas, Medan Area, Medan Johor, Medan Tembung, Medan Maimun, Medan Polonia, Medan Baru, Medan Perjuangan, Medan Petisah, Medan Timur, Medan Selayang, Kota Sibolga: Sibolga Utara, Sibolga Kota, Kota Binjai: Binjai Utara, Binjai Kota, Binjai Barat, Binjai Timur, Binjai Selatan, Kota Padang Sidimpuan: Padangsidimpuan Utara, Padangsidimpuan Selatan, Padangsidimpuan Batunadua, Padangsidimpuan Hutaimbaru, Padangsidimpuan Tenggara, Padangsidimpuan Angkola Julu, Kota Gunungsitoli: Gunungsitoli, Gunungsitoli Selatan, Gunungsitoli Utara, Gunungsitoli Idanoi, Gunungsitoli Alo'Oa, Gunungsitoli Barat.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-13T16:20:00+07:00",
+      "effective": "2026-12-13T16:30:00+07:00",
+      "expires": "2026-12-13T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "c42a2ced31db7846": {
+      "key": "c42a2ced31db7846",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-13T16:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sambas: Pemangkat, Jawai Selatan, Selakau Timur, Kabupaten Mempawah: Mempawah Hilir, Sungai Kunyit, Kabupaten Sanggau: Kapuas, Kabupaten Ketapang: Kendawangan, Nanga Tayap, Kabupaten Bengkayang: Sungai Raya, Kabupaten Landak: Menjalin, Mandor, Sebangki, Sompak, Kabupaten Kubu Raya: Sungai Ambawang. Potensi perluasan wilayah: Kabupaten Sambas: Sambas, Teluk Keramat, Jawai, Tebas, Selakau, Tekarang, Semparuk, Sebawi, Salatiga, Kabupaten Mempawah: Toho, Sungai Pinyuh, Siantan, Segedong, Anjongan, Sadaniang, Mempawah Timur, Kabupaten Sanggau: Mukok, Jangkang, Bonti, Parindu, Tayan Hulu, Tayan Hilir, Balai, Toba, Meliau, Kabupaten Ketapang: Matan Hilir Utara, Marau, Manis Mata, Sandai, Sungai Laur, Simpang Hulu, Matan Hilir Selatan, Tumbang Titi, Jelai Hulu, Muara Pawan, Benua Kayong, Hulu Sungai, Simpang Dua, Air Upas, Singkup, Pemahan, Sungai Melayu Rayak, Kabupaten Sintang: Tempunak, Sepauk, Serawai, Ambalau, Sungai Tebelian, Kabupaten Bengkayang: Samalantan, Bengkayang, Monterado, Teriak, Suti Semarang, Capkala, Lumar, Sungai Betung, Sungai Raya Kepulauan, Lembah Bawang, Kabupaten Landak: Ngabang, Mempawah Hulu, Air Besar, Menyuke, Sengah Temila, Meranti, Kuala Behe, Jelimpo, Banyuke Hulu, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Nanga Taman, Nanga Mahap, Belitang Hilir, Kabupaten Melawi: Belimbing, Menukung, Sayan, Tanah Pinoh, Sokan, Belimbing Hulu, Tanah Pinoh Barat, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Teluk Batang, Pulau Maya, Seponti, Kabupaten Kubu Raya: Sungai Raya, Kuala Mandor B, Terentang, Batu Ampar, Kubu, Rasau Jaya, Teluk Pakedai, Sungai Kakap, Kota Pontianak: Pontianak Selatan, Pontianak Timur, Pontianak Barat, Pontianak Utara, Pontianak Kota, Pontianak Tenggara, Kota Singkawang: Singkawang Tengah, Singkawang Barat, Singkawang Timur, Singkawang Utara, Singkawang Selatan.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-13T16:10:00+07:00",
+      "effective": "2026-12-13T16:30:00+07:00",
+      "expires": "2026-12-13T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7c7a13772f816b33": {
+      "key": "7c7a13772f816b33",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-13T16:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Gunung Kerinci, Batang Merangin, Keliling Danau, Kayu Aro Barat, Bukitkerman, Kabupaten Merangin: Jangkat, Kabupaten Sarolangun: Air Hitam, Bathin Viii, Cermin Nan Gedang, Kabupaten Batanghari: Batin Xxiv, Pemayung, Kabupaten Muaro Jambi: Jambi Luar Kota, Sekernan, Kumpeh, Maro Sebo, Mestong, Kumpeh Ulu, Sungai Gelam, Taman Rajo, Kabupaten Tanjung Jabung Barat: Tungkal Ulu, Pengabuan, Betara, Tebing Tinggi, Muara Papalik, Bram Itam, Kabupaten Tanjung Jabung Timur: Mendahara, Rantau Rasau, Dendang, Muara Sabak Barat, Mendahara Ulu, Geragai, Berbak, Kabupaten Bungo: Limbur Lubuk Mengkuang, Kota Jambi: Telanaipura, Jambi Selatan, Jambi Timur, Pelayangan, Danau Teluk, Kota Baru, Jelutung, Alam Barajo, Danau Sipin, Paal Merah. Potensi perluasan wilayah: Kabupaten Kerinci: Danau Kerinci, Sitinjau Laut, Air Hangat, Kayu Aro, Air Hangat Timur, Gunung Tujuh, Siulak, Depati Tujuh, Siulak Mukai, Air Hangat Barat, Kabupaten Merangin: Jangkat Timur, Kabupaten Sarolangun: Batang Asai, Limun, Mandiangin, Kabupaten Batanghari: Mersam, Muara Tembesi, Muara Bulian, Bajubang, Maro Sebo Ilir, Kabupaten Muaro Jambi: Sungai Bahar, Bahar Utara, Bahar Selatan, Kabupaten Tanjung Jabung Barat: Merlung, Batang Asam, Renah Mendaluh, Senyerang, Kota Sungai Penuh: Sungai Penuh, Pesisir Bukit, Hamparan Rawang, Tanah Kampung, Kumun Debai, Pondok Tinggi, Koto Baru, Sungai Bungkal.",
+      "region": "Jambi",
+      "issued": "2026-12-13T16:00:00+07:00",
+      "effective": "2026-12-13T16:30:00+07:00",
+      "expires": "2026-12-13T18:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -73616,11 +73734,20 @@
       "region": "Papua Barat Daya",
       "expires": "2026-12-13T18:20:00+09:00",
       "reason": "expired"
+    },
+    "aa8bcd97d7a7ceec": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-13T18:30:00+07:00",
+      "reason": "withdrawn"
+    },
+    "39197ee0906b5630": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-13T17:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
   ],
   "last_checked_at": "2026-12-13T09:19:32.172344+00:00",
   "last_served": {
@@ -171664,14 +171791,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T09:29:07.995162+00:00",
-  "website_active_count": 25,
+  "website_checked_at": "2026-12-13T09:39:16.336423+00:00",
+  "website_active_count": 27,
   "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
   ],
-  "last_collection_attempt_at": "2026-12-13T09:29:36.798034+00:00",
-  "last_collection_at": "2026-12-13T09:29:36.798034+00:00",
+  "last_collection_attempt_at": "2026-12-13T09:39:46.971724+00:00",
+  "last_collection_at": "2026-12-13T09:39:46.971724+00:00",
   "runner_id": "49084547597",
   "active_province_count": 30,
   "status_updates": {
@@ -171692,7 +171818,14 @@
     "d8fc8141080ef8a107f8": "berakhir",
     "2aac0c8fe5c4af3171c6": "berakhir",
     "d161f7534b67ac325a29": "berakhir",
-    "948b644adce8cff405a0": "berakhir"
+    "948b644adce8cff405a0": "berakhir",
+    "e96dcac1d3c8b3e22c6a": "berakhir",
+    "028e02c41f1c9d0f75dc": "berakhir",
+    "cb8493c69ea857f58ad4": "berakhir",
+    "fbc9a67cfe481bdfba71": "berakhir",
+    "f544e0d1e4d1b926c1f5": "berakhir",
+    "44d3b161c3f1c144ad5c": "berakhir",
+    "24d6cbabfae03e51930b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
