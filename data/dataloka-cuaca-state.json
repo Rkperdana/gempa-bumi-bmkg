@@ -64654,26 +64654,25 @@
       "published_at": "2026-12-13T10:12:15",
       "modified_at": "2026-12-13T20:13:52",
       "marker_key": "656bb23456ff903cd43c"
-    }
-  },
-  "pending": {
+    },
     "6b24bdef108dcaff": {
-      "key": "6b24bdef108dcaff",
-      "identifier": "2.49.0.1.360.0.2026.12.13.20.62.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261213009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 03:38 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAHAYAN TENGAH, MENTAYA HILIR UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 06:20 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-14T03:28:00+07:00",
-      "effective": "2026-12-14T03:38:00+07:00",
+      "fingerprint": "f91ae35a7665fba47ceda3180c037655a4fdf64935728d176e9e343ba635fb64",
+      "editorial_version": 5,
+      "province_period_key": "2250c61f18983d6f1717",
       "expires": "2026-12-14T06:20:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20934,
+      "media_id": 11587,
+      "last_wp_digest": "95428926d6bcfc7b7afe82962d493a3606665b0fb96be12af7a58f5ced2f0755",
+      "yoast_meta_digest": "31a694ccbd70b616c0ca3fab7154b1c96ad39413a79dda9e79327464239c550d",
+      "status": "publish",
+      "last_payload_digest": "2b1bf0f8d26a669789d0d962486b1131933c579cd8a2196dadad4b699252001f",
+      "link": "https://dataloka.id/berita/20934/peringatan-dini-cuaca-kalimantan-tengah-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:12:37",
+      "modified_at": "2026-12-13T20:33:27",
+      "marker_key": "2250c61f18983d6f1717"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75956,7 +75955,7 @@
     "Sulawesi Tengah": "2026-12-13T20:14:27.136215+00:00",
     "Kalimantan Barat": "2026-12-13T17:58:45.874567+00:00",
     "Nusa Tenggara Barat": "2026-12-13T12:50:17.281577+00:00",
-    "Kalimantan Tengah": "2026-12-13T18:33:53.138837+00:00",
+    "Kalimantan Tengah": "2026-12-13T20:33:57.027554+00:00",
     "Sulawesi Utara": "2026-12-13T19:54:13.637718+00:00",
     "Jawa Tengah": "2026-12-13T13:23:36.010169+00:00",
     "Kalimantan Selatan": "2026-12-13T11:30:05.112433+00:00",
@@ -175743,18 +175742,18 @@
     "2250c61f18983d6f1717": {
       "post_id": 20934,
       "media_id": 11587,
-      "last_wp_digest": "2e627e8b43a380a5b6f78b19cb3324ffe2060005f943d8ae8eeded7cedca7c44",
-      "yoast_meta_digest": "5fb370640b7a71cf82b65dbc9cd1039c3d84a1cabfe454a9ac6cf1011051c180",
+      "last_wp_digest": "95428926d6bcfc7b7afe82962d493a3606665b0fb96be12af7a58f5ced2f0755",
+      "yoast_meta_digest": "31a694ccbd70b616c0ca3fab7154b1c96ad39413a79dda9e79327464239c550d",
       "status": "publish",
-      "last_payload_digest": "62f825e8b2a49ef48384dc9c060691388c54db9c3dfc6c8dd58ab62b19ebafe4",
+      "last_payload_digest": "2b1bf0f8d26a669789d0d962486b1131933c579cd8a2196dadad4b699252001f",
       "link": "https://dataloka.id/berita/20934/peringatan-dini-cuaca-kalimantan-tengah-13-desember-2026-malam/",
       "published_at": "2026-12-13T11:12:37",
-      "modified_at": "2026-12-13T18:33:22",
+      "modified_at": "2026-12-13T20:33:27",
       "marker_key": "2250c61f18983d6f1717",
       "region": "Kalimantan Tengah",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "319a04b0e9a4ffe3",
+      "latest_key": "6b24bdef108dcaff",
       "entries": [
         {
           "key": "91de5db5db6bba66",
@@ -175840,6 +175839,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "6b24bdef108dcaff",
+          "identifier": "2.49.0.1.360.0.2026.12.13.20.62.009",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261213009_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+          "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 03:38 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KAHAYAN TENGAH, MENTAYA HILIR UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 06:20 WIB.",
+          "region": "Kalimantan Tengah",
+          "issued": "2026-12-14T03:28:00+07:00",
+          "effective": "2026-12-14T03:38:00+07:00",
+          "expires": "2026-12-14T06:20:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -176794,16 +176809,16 @@
         "media_id": 11584
       }
     ],
-    "2250c61f18983d6f1717": [
+    "92e604976597a4b79d80": [
       {
-        "digest": "95428926d6bcfc7b7afe82962d493a3606665b0fb96be12af7a58f5ced2f0755",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Tengah, Malam (13 Desember 2026)",
+        "digest": "45606c50b78d467c56d4510b5e1ee9ee1780a2ce5466e041ebcb43b47378c593",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Barat, Malam (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 13 Desember 2026 malam. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 06.20 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Barat 13 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Barat 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 03.30 WIB."
         },
-        "media_id": 11587
+        "media_id": 11578
       }
     ]
   },
@@ -176823,13 +176838,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1181,
-    "updated": 1862
+    "updated": 1863
   },
-  "last_publication_at": "2026-12-13T20:21:37.632900+00:00",
-  "last_publication_post_id": 20869,
-  "last_publish_cycle_at": "2026-12-13T20:21:37.434959+00:00",
+  "last_publication_at": "2026-12-13T20:33:57.027531+00:00",
+  "last_publication_post_id": 20934,
+  "last_publish_cycle_at": "2026-12-13T20:33:57.378717+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
