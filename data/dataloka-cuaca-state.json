@@ -61120,7 +61120,25 @@
       "marker_key": "e96dcac1d3c8b3e22c6a"
     }
   },
-  "pending": {},
+  "pending": {
+    "0b8725885992cc75": {
+      "key": "0b8725885992cc75",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-13T13:36:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Samigaluh, Kalibawang, Kabupaten Gunungkidul: Panggang, Kabupaten Sleman: Prambanan, Ngemplak, Sleman, Tempel, Turi, Pakem, Cangkringan. Potensi perluasan wilayah: Kabupaten Kulon Progo: Pengasih, Kokap, Girimulyo, Nanggulan, Kabupaten Bantul: Imogiri, Dlingo, Banguntapan, Pleret, Piyungan, Sewon, Kasihan, Kabupaten Gunungkidul: Nglipar, Playen, Patuk, Paliyan, Karangmojo, Ponjong, Semin, Ngawen, Gedangsari, Saptosari, Purwosari, Kabupaten Sleman: Gamping, Godean, Moyudan, Minggir, Seyegan, Mlati, Depok, Berbah, Kalasan, Ngaglik, Kota Yogyakarta: Tegalrejo, Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-13T13:36:00+07:00",
+      "effective": "2026-12-13T13:45:00+07:00",
+      "expires": "2026-12-13T16:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -72085,10 +72103,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
-  ],
-  "last_checked_at": "2026-12-13T06:26:27.166613+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T06:46:33.727620+00:00",
   "last_served": {
     "Bali": "2026-12-13T05:38:34.416060+00:00",
     "Sumatera Utara": "2026-12-13T05:38:09.554716+00:00",
@@ -167873,13 +167889,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T06:35:55.842211+00:00",
+  "website_checked_at": "2026-12-13T06:45:59.017457+00:00",
   "website_active_count": 29,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
-  ],
-  "last_collection_attempt_at": "2026-12-13T06:36:31.492394+00:00",
-  "last_collection_at": "2026-12-13T06:36:31.492394+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T06:46:33.727620+00:00",
+  "last_collection_at": "2026-12-13T06:46:33.727620+00:00",
   "runner_id": "49059662658",
   "active_province_count": 30,
   "status_updates": {
