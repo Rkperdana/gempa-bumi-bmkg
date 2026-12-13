@@ -62240,7 +62240,41 @@
       "marker_key": "dcb3ed1bd3d975b0c6d5"
     }
   },
-  "pending": {},
+  "pending": {
+    "fe7b81e04c526a85": {
+      "key": "fe7b81e04c526a85",
+      "identifier": "2.49.0.1.360.0.2026.12.13.08.53.012",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261213012_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 17:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AIMERE, AMFOANG TIMUR, AMFOANG UTARA, BAJAWA, BAJAWA UTARA, BIBOKI ANLEU, BIBOKI FEOTLEU, BIKOMI SELATAN, BORONG, ELAR SELATAN, GOLEWA, GOLEWA BARAT, GOLEWA SELATAN, INSANA, IO KUFEU, JEREBUU, KAMBATA MAPAMBUHANG, KARERA, KATALA HAMU LINGU, KOTA KOMBA, LEWA, LEWA TIDAHU, MATAWAI LA PAWU, NGADU NGALA, NGGAHA ORI ANGU, NOEMUTI, NOEMUTI TIMUR, PINU PAHAR, RANA MESE, SASITAMEAN, SATAR MESE, SATAR MESE BARAT, TABUNDUNG, WULLA WAIJELU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 20:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-13T16:30:00+08:00",
+      "effective": "2026-12-13T17:00:00+08:00",
+      "expires": "2026-12-13T20:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "602a8413dbc22bb0": {
+      "key": "602a8413dbc22bb0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-13T16:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Takisung, Kurau, Bati Bati, Kintap, Tambang Ulang, Kabupaten Banjar: Karang Intan, Astambul, Simpang Empat, Pengaron, Sungai Pinang, Aranio, Mataraman, Kabupaten Barito Kuala: Jejangkit, Kabupaten Tapin: Binuang, Tapin Selatan, Tapin Tengah, Candi Laras Selatan, Bakarangan, Lokpaikat, Hatungun, Kabupaten Hulu Sungai Selatan: Kalumpang, Kabupaten Tanah Bumbu: Sungai Loban, Satui, Kusan Hulu, Kota Banjarbaru: Cempaka. Potensi perluasan wilayah: Kabupaten Tanah Laut: Jorong, Pelaihari, Panyipatan, Batu Ampar, Bajuin, Bumi Makmur, Kabupaten Banjar: Sungai Tabuk, Martapura, Martapura Barat, Martapura Timur, Sambung Makmur, Kabupaten Barito Kuala: Mandastana, Rantau Badauh, Cerbon, Bakumpai, Marabahan, Kabupaten Tapin: Candi Laras Utara, Kabupaten Hulu Sungai Selatan: Kandangan, Simpur, Daha Selatan, Daha Barat, Kabupaten Tanah Bumbu: Angsana, Kuranji, Kota Banjarbaru: Landasan Ulin, Banjarbaru Utara, Banjarbaru Selatan, Liang Anggang.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-13T16:30:00+08:00",
+      "effective": "2026-12-13T16:40:00+08:00",
+      "expires": "2026-12-13T18:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -73248,10 +73282,15 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-13T15:30:00+07:00",
       "reason": "expired"
+    },
+    "c99d384a3629981e": {
+      "region": "Banten",
+      "expires": "2026-12-13T15:40:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T08:39:40.208634+00:00",
+  "last_checked_at": "2026-12-13T08:49:41.563551+00:00",
   "last_served": {
     "Bali": "2026-12-13T07:28:57.003280+00:00",
     "Sumatera Utara": "2026-12-13T08:10:32.150983+00:00",
@@ -170802,13 +170841,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T08:39:11.444489+00:00",
+  "website_checked_at": "2026-12-13T08:49:13.650978+00:00",
   "website_active_count": 25,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T08:39:40.208634+00:00",
-  "last_collection_at": "2026-12-13T08:39:40.208634+00:00",
+  "last_collection_attempt_at": "2026-12-13T08:49:41.563551+00:00",
+  "last_collection_at": "2026-12-13T08:49:41.563551+00:00",
   "runner_id": "49084547597",
-  "active_province_count": 28,
+  "active_province_count": 27,
   "status_updates": {
     "23016392762b40096ca9": "berakhir",
     "bd1c62c93056351c875e": "berakhir",
@@ -170824,7 +170863,10 @@
     "c98161d85fa881a00fbf": "berakhir",
     "287b5cb6ae4de72524dd": "berakhir",
     "7e637601224d61cbbf95": "berakhir",
-    "f104e90639d0dc6a40e9": "berakhir"
+    "f104e90639d0dc6a40e9": "berakhir",
+    "da39caa7753eedbc2f06": "berakhir",
+    "19cf0683644eca3d6b79": "berakhir",
+    "5c5b73d2c44a8532950a": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
