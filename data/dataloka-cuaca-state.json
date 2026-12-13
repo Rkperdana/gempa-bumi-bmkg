@@ -60032,26 +60032,7 @@
       "marker_key": "fc60dbc5e72d0be2c7ff"
     }
   },
-  "pending": {
-    "cb633e4f345d878e": {
-      "key": "cb633e4f345d878e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T11:50:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumba Timur: Nggaha Ori Angu, Kanatang, Kabupaten Sumba Barat: Wanokaka, Lamboya, Kota Waikabubak, Laboya Barat, Kabupaten Sumba Barat Daya: Wewewa Timur, Wewewa Selatan. Potensi perluasan wilayah: Kabupaten Sumba Timur: Kota Waingapu, Haharu, Lewa, Tabundung, Kambera, Kambata Mapambuhang, Lewa Tidahu, Katala Hamu Lingu, Kabupaten Sumba Barat: Tana Righu, Loli, Kabupaten Sumba Tengah: Katiku Tana, Umbu Ratu Nggay Barat, Mamboro, Umbu Ratu Nggay, Katiku Tana Selatan, Kabupaten Sumba Barat Daya: Wewewa Utara, Wewewa Barat, Kodi Bangedo, Wewewa Tengah, Kodi Balaghar.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-13T11:50:00+08:00",
-      "effective": "2026-12-13T12:00:00+08:00",
-      "expires": "2026-12-13T14:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-13T12:00:00+08:00"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70969,6 +70950,11 @@
       "region": "Bengkulu",
       "expires": "2026-12-13T11:06:00+07:00",
       "reason": "expired"
+    },
+    "cb633e4f345d878e": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-13T14:00:00+08:00",
+      "reason": "BMKG detailed bulletin format or region mismatch"
     }
   },
   "unread_urls": [],
@@ -165106,9 +165092,9 @@
   },
   "last_publication_at": "2026-12-13T04:18:01.648867+00:00",
   "last_publication_post_id": 20498,
-  "last_publish_cycle_at": "2026-12-13T04:11:20.036240+00:00",
+  "last_publish_cycle_at": "2026-12-13T04:18:14.089303+00:00",
   "last_publish_cycle": {
-    "processed": 7,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
