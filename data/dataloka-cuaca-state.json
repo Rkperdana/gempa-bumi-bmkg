@@ -60894,6 +60894,22 @@
       "published_at": "2026-12-13T05:13:14",
       "modified_at": "2026-12-13T06:01:31",
       "marker_key": "8de5615d024b7c7ac30a"
+    },
+    "e3e76ce17784f058": {
+      "fingerprint": "04152e7a47bd54c55539d2c23cb6422da0501a5843969b57b3e6d15ba7f72226",
+      "editorial_version": 5,
+      "province_period_key": "6553626e5d9ae17c5a7b",
+      "expires": "2026-12-13T16:00:00+09:00",
+      "post_id": 20598,
+      "media_id": 11587,
+      "last_wp_digest": "ad1c0dfa76febfa458f87737a5f4e5b1e4257d85bfbc31d2ea51e734c684bf65",
+      "yoast_meta_digest": "09bd8c40c5be71717de0484a94ba2df3b39785458b9d2083fb11d553066437fe",
+      "status": "publish",
+      "last_payload_digest": "8396e8b84ba808fed5a3074ad3908289b97ddce66a51663f6cf0fe016736b63a",
+      "link": "https://dataloka.id/berita/20598/peringatan-dini-cuaca-papua-13-desember-2026-sore/",
+      "published_at": "2026-12-13T06:08:10",
+      "modified_at": "2026-12-13T06:08:10",
+      "marker_key": "6553626e5d9ae17c5a7b"
     }
   },
   "pending": {
@@ -60912,24 +60928,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "e3e76ce17784f058": {
-      "key": "e3e76ce17784f058",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-13T13:55:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sarmi: Tor Atas, Pantai Timur, Sarmi Timur. Potensi perluasan wilayah: Kabupaten Sarmi: Sarmi, Sarmi Selatan, Pantai Timur Bagian Barat.",
-      "region": "Papua",
-      "issued": "2026-12-13T13:55:00+09:00",
-      "effective": "2026-12-13T14:00:00+09:00",
-      "expires": "2026-12-13T16:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-13T15:00:00+09:00"
     },
     "358ed49483ba52af": {
       "key": "358ed49483ba52af",
@@ -71975,7 +71973,7 @@
     "Sumatera Barat": "2026-12-13T05:58:21.967091+00:00",
     "Jawa Timur": "2026-12-13T06:01:35.337482+00:00",
     "Aceh": "2026-12-13T00:23:08.784301+00:00",
-    "Papua": "2026-12-13T05:19:43.878478+00:00",
+    "Papua": "2026-12-13T06:08:18.784177+00:00",
     "Papua Barat": "2026-12-13T04:11:19.803058+00:00",
     "Riau": "2026-12-13T05:37:18.230287+00:00",
     "Sulawesi Tengah": "2026-12-13T05:48:51.878991+00:00",
@@ -167382,6 +167380,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "6553626e5d9ae17c5a7b": {
+      "post_id": 20598,
+      "media_id": 11587,
+      "last_wp_digest": "ad1c0dfa76febfa458f87737a5f4e5b1e4257d85bfbc31d2ea51e734c684bf65",
+      "yoast_meta_digest": "09bd8c40c5be71717de0484a94ba2df3b39785458b9d2083fb11d553066437fe",
+      "status": "publish",
+      "last_payload_digest": "8396e8b84ba808fed5a3074ad3908289b97ddce66a51663f6cf0fe016736b63a",
+      "link": "https://dataloka.id/berita/20598/peringatan-dini-cuaca-papua-13-desember-2026-sore/",
+      "published_at": "2026-12-13T06:08:10",
+      "modified_at": "2026-12-13T06:08:10",
+      "marker_key": "6553626e5d9ae17c5a7b",
+      "region": "Papua",
+      "day": "2026-12-13",
+      "period": "Sore",
+      "latest_key": "e3e76ce17784f058",
+      "entries": [
+        {
+          "key": "e3e76ce17784f058",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-13T13:55:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sarmi: Tor Atas, Pantai Timur, Sarmi Timur. Potensi perluasan wilayah: Kabupaten Sarmi: Sarmi, Sarmi Selatan, Pantai Timur Bagian Barat.",
+          "region": "Papua",
+          "issued": "2026-12-13T13:55:00+09:00",
+          "effective": "2026-12-13T14:00:00+09:00",
+          "expires": "2026-12-13T16:00:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "edition_at": "2026-12-13T15:00:00+09:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -167421,16 +167456,16 @@
         "media_id": 11587
       }
     ],
-    "6553626e5d9ae17c5a7b": [
+    "c4007dcd3155f826763a": [
       {
-        "digest": "ad1c0dfa76febfa458f87737a5f4e5b1e4257d85bfbc31d2ea51e734c684bf65",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Sore (13 Desember 2026)",
+        "digest": "73d87c016097ead636731b9617da39fcd314dc0aad029192fbe7e3648b718ad3",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Sore (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 13 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 13 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 13 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 13 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.15 WIT."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -167449,11 +167484,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1112,
+    "created": 1113,
     "updated": 1701
   },
-  "last_publication_at": "2026-12-13T06:01:35.337463+00:00",
-  "last_publication_post_id": 20540,
+  "last_publication_at": "2026-12-13T06:08:18.784155+00:00",
+  "last_publication_post_id": 20598,
   "last_publish_cycle_at": "2026-12-13T06:01:35.568261+00:00",
   "last_publish_cycle": {
     "processed": 9,
