@@ -60206,25 +60206,25 @@
       "published_at": "2026-12-13T00:03:04",
       "modified_at": "2026-12-13T04:57:01",
       "marker_key": "b0e739d9f6e8908bd123"
+    },
+    "5ca0537471e65e32": {
+      "fingerprint": "bea1269b83b2ed6d7f5503103a49522345580eace95b64a91ab4d63f680d806f",
+      "editorial_version": 5,
+      "province_period_key": "516bccba15287254410d",
+      "expires": "2026-12-13T14:00:00+07:00",
+      "post_id": 20362,
+      "media_id": 11584,
+      "last_wp_digest": "da3cd9fc52a793f15c0b4a1a8c856845cc165efd2130b5984235271a816310c8",
+      "yoast_meta_digest": "80e8210c904fcd022f560b314ebaf2a711775a3df3fc735a015cd4660d0a5995",
+      "status": "publish",
+      "last_payload_digest": "343f1d8b6db83f9e4714824e5c8255f974f18b8efd44c2dae3d97a8adf7ef6ae",
+      "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
+      "published_at": "2026-12-12T23:33:10",
+      "modified_at": "2026-12-13T04:57:24",
+      "marker_key": "516bccba15287254410d"
     }
   },
   "pending": {
-    "5ca0537471e65e32": {
-      "key": "5ca0537471e65e32",
-      "identifier": "2.49.0.1.360.0.2026.12.13.04.35.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261213004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:40 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, ARJASA, JATIROGO, KWANYAR, PALENGGAAN, PONCOKUSUMO, PRONOJIWO, PROPPO, PUJON, SINGGAHAN, SONGGON, TORJUN, WONGSOREJO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-13T11:30:00+07:00",
-      "effective": "2026-12-13T11:40:00+07:00",
-      "expires": "2026-12-13T14:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "8905fd3bd66aabfd": {
       "key": "8905fd3bd66aabfd",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-13T11:45:00+07:00",
@@ -71199,7 +71199,7 @@
     "Kalimantan Utara": "2026-12-13T00:23:28.680344+00:00",
     "Bengkulu": "2026-12-13T00:53:41.914990+00:00",
     "Sumatera Barat": "2026-12-12T16:10:14.916368+00:00",
-    "Jawa Timur": "2026-12-13T04:46:42.878637+00:00",
+    "Jawa Timur": "2026-12-13T04:57:27.879281+00:00",
     "Aceh": "2026-12-13T00:23:08.784301+00:00",
     "Papua": "2026-12-13T04:10:56.770516+00:00",
     "Papua Barat": "2026-12-13T04:11:19.803058+00:00",
@@ -164021,18 +164021,18 @@
     "516bccba15287254410d": {
       "post_id": 20362,
       "media_id": 11584,
-      "last_wp_digest": "5edcf9ac92b9bf58196c71d4e19a13562bfb626f949cdbe6a673ae5cc28d0bbd",
+      "last_wp_digest": "da3cd9fc52a793f15c0b4a1a8c856845cc165efd2130b5984235271a816310c8",
       "yoast_meta_digest": "80e8210c904fcd022f560b314ebaf2a711775a3df3fc735a015cd4660d0a5995",
       "status": "publish",
-      "last_payload_digest": "4f0e6d267d3e5dba6da85137b46b7bfa9c328e9a59b71c61c6c0b1378130ffb2",
+      "last_payload_digest": "343f1d8b6db83f9e4714824e5c8255f974f18b8efd44c2dae3d97a8adf7ef6ae",
       "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
       "published_at": "2026-12-12T23:33:10",
-      "modified_at": "2026-12-13T04:46:38",
+      "modified_at": "2026-12-13T04:57:24",
       "marker_key": "516bccba15287254410d",
       "region": "Jawa Timur",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "db277657e0deaae3",
+      "latest_key": "5ca0537471e65e32",
       "entries": [
         {
           "key": "764654a1ee10a2ad",
@@ -164133,6 +164133,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "5ca0537471e65e32",
+          "identifier": "2.49.0.1.360.0.2026.12.13.04.35.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261213004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:40 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, ARJASA, JATIROGO, KWANYAR, PALENGGAAN, PONCOKUSUMO, PRONOJIWO, PROPPO, PUJON, SINGGAHAN, SONGGON, TORJUN, WONGSOREJO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-13T11:30:00+07:00",
+          "effective": "2026-12-13T11:40:00+07:00",
+          "expires": "2026-12-13T14:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "db277657e0deaae3",
@@ -165501,16 +165517,16 @@
         "media_id": 11584
       }
     ],
-    "516bccba15287254410d": [
+    "559b62855bc25d9e4726": [
       {
-        "digest": "da3cd9fc52a793f15c0b4a1a8c856845cc165efd2130b5984235271a816310c8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (13 Desember 2026)",
+        "digest": "6d18430e934c73c8bc1260c827e0adacb09d5f73f6602f96d9597d0b686ac426",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 15.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -165527,10 +165543,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1091,
-    "updated": 1680
+    "updated": 1681
   },
-  "last_publication_at": "2026-12-13T04:57:06.459531+00:00",
-  "last_publication_post_id": 20372,
+  "last_publication_at": "2026-12-13T04:57:27.879259+00:00",
+  "last_publication_post_id": 20362,
   "last_publish_cycle_at": "2026-12-13T04:46:43.105231+00:00",
   "last_publish_cycle": {
     "processed": 1,
