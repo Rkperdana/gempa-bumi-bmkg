@@ -59296,7 +59296,42 @@
       "marker_key": "50ad93b898cf7c1d6c05"
     }
   },
-  "pending": {},
+  "pending": {
+    "bb56b66f10a44a75": {
+      "key": "bb56b66f10a44a75",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-13T07:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Pino, Manna, Kota Manna, Pino Raya, Kedurang Ilir, Air Nipis, Ulu Manna, Bunga Mas, Pasar Manna, Kabupaten Bengkulu Utara: Pulau Enggano, Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Utara, Kaur Tengah, Kaur Selatan, Maje, Nasal, Semidang Gumay, Kelam Tengah, Luas, Muara Sahung, Tetap, Lungkang Kule, Padang Guci Hilir, Padang Guci Hulu, Kabupaten Seluma: Semidang Alas Maras. Potensi perluasan wilayah: Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Sindang Kelingi, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Sindang Beliti Ilir, Kabupaten Bengkulu Utara: Lais, Batik Nau, Ketahun, Air Besi, Air Napal, Kabupaten Seluma: Seluma, Talo, Semidang Alas, Seluma Timur, Seluma Utara, Seluma Selatan, Talo Kecil, Ulu Talo, Ilir Talo, Kabupaten Kepahiang: Bermani Ilir, Tebat Karai, Kepahiang, Kebawetan, Seberang Musi, Muara Kemumu.",
+      "region": "Bengkulu",
+      "issued": "2026-12-13T07:35:00+07:00",
+      "effective": "2026-12-13T07:45:00+07:00",
+      "expires": "2026-12-13T11:06:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "9d4a1482b37a3fbf": {
+      "key": "9d4a1482b37a3fbf",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-13T07:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Tulung Selapan, Kabupaten Musi Banyuasin: Lais, Kabupaten Banyuasin: Banyuasin Ii, Betung, Muara Telang, Makarti Jaya, Tanjung Lago, Suak Tapeh, Sembawa, Sumber Marga Telang, Kabupaten Penukal Abab Lematang Ilir: Penukal Utara. Potensi perluasan wilayah: Kabupaten Ogan Komering Ilir: Pedamaran, Mesuji, Pampangan, Air Sugihan, Sungai Menang, Cengal, Pangkalan Lampam, Mesuji Raya, Pedamaran Timur, Kabupaten Muara Enim: Muara Belida, Kabupaten Lahat: Kikim Barat, Kabupaten Musi Rawas: Bts. Ulu, Kabupaten Musi Banyuasin: Sekayu, Sungai Keruh, Batang Hari Leko, Sungai Lilin, Keluang, Bayung Lencir, Plakat Tinggi, Lalan, Tungkal Jaya, Lawang Wetan, Babat Supat, Kabupaten Banyuasin: Banyuasin I, Banyuasin Iii, Pulau Rimau, Rambutan, Muara Padang, Talang Kelapa, Rantau Bayur, Muara Sugihan, Air Salek, Tungkal Ilir, Air Kumbang, Kabupaten Empat Lawang: Ulu Musi, Tebing Tinggi, Talang Padang, Sikap Dalam, Saling, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Penukal, Abab, Kota Palembang: Ilir Barat I, Sukarami, Sako, Kalidoni, Gandus, Alang-Alang Lebar, Sematang Borang.",
+      "region": "Sumatera Selatan",
+      "issued": "2026-12-13T07:20:00+07:00",
+      "effective": "2026-12-13T07:50:00+07:00",
+      "expires": "2026-12-13T09:50:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70152,7 +70187,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T00:42:11.742654+00:00",
+  "last_checked_at": "2026-12-13T00:52:18.682226+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -163115,13 +163150,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T00:41:59.600138+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-13T00:52:03.342110+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T00:42:11.742654+00:00",
-  "last_collection_at": "2026-12-13T00:42:11.742654+00:00",
+  "last_collection_attempt_at": "2026-12-13T00:52:18.682226+00:00",
+  "last_collection_at": "2026-12-13T00:52:18.682226+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 10,
+  "active_province_count": 12,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
