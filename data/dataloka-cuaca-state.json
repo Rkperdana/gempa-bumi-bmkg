@@ -65006,24 +65006,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-14T06:00:00+07:00"
     },
-    "74148a2c3fa68b86": {
-      "key": "74148a2c3fa68b86",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-14T03:58:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jambi",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Batang Merangin, Kabupaten Merangin: Bangko, Muara Siau, Sungai Manau, Pamenang, Tabir Ulu, Tabir Selatan, Lembah Masurai, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Renah Pembarap, Pangkalan Jambu, Jangkat Timur, Renah Pamenang, Pamenang Selatan, Margo Tabir, Tabir Lintas, Tiang Pumpung, Kabupaten Sarolangun: Batang Asai, Limun, Sarolangun, Pauh, Pelawan, Mandiangin, Air Hitam, Bathin Viii, Singkut, Cermin Nan Gedang, Kabupaten Batanghari: Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Tanjung Jabung Barat: Tungkal Ilir, Seberang Kota, Bram Itam, Kuala Betara, Kabupaten Tanjung Jabung Timur: Sadu, Kabupaten Bungo: Tanah Tumbuh, Rantau Pandan, Limbur Lubuk Mengkuang, Bathin Iii Ulu, Kabupaten Tebo: Tebo Tengah, Sumay, Tengah Ilir, Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Jangkat, Tabir, Tabir Ilir, Tabir Timur, Tabir Barat, Kabupaten Tanjung Jabung Barat: Pengabuan, Betara, Kabupaten Tanjung Jabung Timur: Nipah Panjang, Mendahara, Berbak, Kabupaten Bungo: Jujuhan, Pelepat, Bathin Ii Pelayang, Jujuhan Ilir, Kabupaten Tebo: Tebo Ilir, Vii Koto, Rimbo Ulu.",
-      "region": "Jambi",
-      "issued": "2026-12-14T03:58:00+07:00",
-      "effective": "2026-12-14T04:28:00+07:00",
-      "expires": "2026-12-14T06:28:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-14T06:00:00+07:00"
-    },
     "f1b63afa64808ef7": {
       "key": "f1b63afa64808ef7",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-14T03:20:00+07:00",
@@ -76332,8 +76314,8 @@
       "reason": "editorial conflict",
       "fingerprint": "d2b921ca04884c497f30ca339fef112b92829ce9f8d7928cfcec439b8f1dfc0a",
       "detail": "Post 21231 has no matching verified weather draft intent",
-      "attempts": 9,
-      "last_attempt_at": "2026-12-13T22:54:39.759465+00:00"
+      "attempts": 10,
+      "last_attempt_at": "2026-12-13T23:09:46.933630+00:00"
     },
     "14409fdae79a4784": {
       "region": "Sumatera Barat",
@@ -76364,6 +76346,11 @@
       "region": "Bengkulu",
       "expires": "2026-12-14T07:00:00+07:00",
       "reason": "morning handoff"
+    },
+    "74148a2c3fa68b86": {
+      "region": "Jambi",
+      "expires": "2026-12-14T06:28:00+07:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [],
@@ -177580,6 +177567,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 14 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 06.28 WIB."
         },
         "media_id": 11584
+      }
+    ],
+    "f19b5f638c6d614eae03": [
+      {
+        "digest": "68afc70e7cf06df9abb9ab6f0c09e775d649cd224050a2bb299248c4c2abd02c",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Pagi (14 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 14 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 14 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 06.30 WIB."
+        },
+        "media_id": null
       }
     ]
   },
