@@ -59374,27 +59374,25 @@
       "published_at": "2026-12-13T00:03:04",
       "modified_at": "2026-12-13T01:35:06",
       "marker_key": "b0e739d9f6e8908bd123"
-    }
-  },
-  "pending": {
+    },
     "822c57babace3354": {
-      "key": "822c57babace3354",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-13T08:30:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Banten",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Sumur. Potensi perluasan wilayah: Kabupaten Pandeglang: Cimanggu, Jiput, Mandalawangi, Cadasari, Cibitung, Carita, Kabupaten Serang: Baros, Ciomas, Pabuaran, Padarincang, Anyar, Cinangka, Mancak, Gunung Sari, Kota Cilegon: Ciwandan, Kota Serang: Taktakan.",
-      "region": "Banten",
-      "issued": "2026-12-13T08:30:00+07:00",
-      "effective": "2026-12-13T08:40:00+07:00",
+      "fingerprint": "c2ef1f6072c78d1afaa6c0e55ed980711943290887b09d45c9e38e207ea6c006",
+      "editorial_version": 5,
+      "province_period_key": "559b62855bc25d9e4726",
       "expires": "2026-12-13T10:40:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20412,
+      "media_id": 11609,
+      "last_wp_digest": "bd78337f3dab3e015467981c133e92dc2b1e79d6ce8a5a86665d7b79ef5fda39",
+      "yoast_meta_digest": "872c39e3270899e36efb7ceca28ce2ad01c978025f5b43636dcb3903471fbe8d",
+      "status": "publish",
+      "last_payload_digest": "cc2f0bbadca2531ce0aa5f8c77a38a50a73201b6813626525a2ce4f924452715",
+      "link": "https://dataloka.id/berita/20412/peringatan-dini-cuaca-banten-13-desember-2026-pagi/",
+      "published_at": "2026-12-13T01:45:17",
+      "modified_at": "2026-12-13T01:45:17",
+      "marker_key": "559b62855bc25d9e4726"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70305,7 +70303,7 @@
     "Lampung": "2026-12-13T01:35:21.584554+00:00",
     "Sulawesi Selatan": "2026-12-12T15:20:26.657433+00:00",
     "Jakarta": "2026-12-12T14:40:35.612043+00:00",
-    "Banten": "2026-12-12T21:03:21.556178+00:00",
+    "Banten": "2026-12-13T01:45:29.907698+00:00",
     "Jawa Barat": "2026-12-12T23:04:07.739512+00:00",
     "Maluku Utara": "2026-12-12T11:25:07.319360+00:00",
     "Maluku": "2026-12-13T00:43:17.590532+00:00",
@@ -163356,6 +163354,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "559b62855bc25d9e4726": {
+      "post_id": 20412,
+      "media_id": 11609,
+      "last_wp_digest": "bd78337f3dab3e015467981c133e92dc2b1e79d6ce8a5a86665d7b79ef5fda39",
+      "yoast_meta_digest": "872c39e3270899e36efb7ceca28ce2ad01c978025f5b43636dcb3903471fbe8d",
+      "status": "publish",
+      "last_payload_digest": "cc2f0bbadca2531ce0aa5f8c77a38a50a73201b6813626525a2ce4f924452715",
+      "link": "https://dataloka.id/berita/20412/peringatan-dini-cuaca-banten-13-desember-2026-pagi/",
+      "published_at": "2026-12-13T01:45:17",
+      "modified_at": "2026-12-13T01:45:17",
+      "marker_key": "559b62855bc25d9e4726",
+      "region": "Banten",
+      "day": "2026-12-13",
+      "period": "Pagi",
+      "latest_key": "822c57babace3354",
+      "entries": [
+        {
+          "key": "822c57babace3354",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-13T08:30:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Banten",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pandeglang: Sumur. Potensi perluasan wilayah: Kabupaten Pandeglang: Cimanggu, Jiput, Mandalawangi, Cadasari, Cibitung, Carita, Kabupaten Serang: Baros, Ciomas, Pabuaran, Padarincang, Anyar, Cinangka, Mancak, Gunung Sari, Kota Cilegon: Ciwandan, Kota Serang: Taktakan.",
+          "region": "Banten",
+          "issued": "2026-12-13T08:30:00+07:00",
+          "effective": "2026-12-13T08:40:00+07:00",
+          "expires": "2026-12-13T10:40:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -163383,16 +163417,16 @@
         "media_id": 11584
       }
     ],
-    "559b62855bc25d9e4726": [
+    "1a7f2b1009811b8e33c8": [
       {
-        "digest": "bd78337f3dab3e015467981c133e92dc2b1e79d6ce8a5a86665d7b79ef5fda39",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Banten, Pagi (13 Desember 2026)",
+        "digest": "0b4411f5d82e4db61de969de9fd7235e3cf55e52fe6e8ce3b08a94872e4eaffc",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Banten",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Banten 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Banten 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 10.40 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 13 Desember 2026 pagi. Sebanyak 26 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.38 WIT."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   },
@@ -163404,19 +163438,18 @@
   "runner_id": "49032804224",
   "active_province_count": 10,
   "status_updates": {
-    "b0e739d9f6e8908bd123": "berakhir",
     "1a7f2b1009811b8e33c8": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1074,
+    "created": 1075,
     "updated": 1646
   },
-  "last_publication_at": "2026-12-13T01:35:22.097660+00:00",
-  "last_publication_post_id": 20372,
-  "last_publish_cycle_at": "2026-12-13T01:35:21.889434+00:00",
+  "last_publication_at": "2026-12-13T01:45:29.907672+00:00",
+  "last_publication_post_id": 20412,
+  "last_publish_cycle_at": "2026-12-13T01:45:30.212488+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
