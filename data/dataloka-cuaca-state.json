@@ -60672,25 +60672,7 @@
       "marker_key": "19cf0683644eca3d6b79"
     }
   },
-  "pending": {
-    "dc07f3cd76e7fdf7": {
-      "key": "dc07f3cd76e7fdf7",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T13:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ende: Nangapanda, Wolowaru, Lio Timur, Ndori, Lepembusu Kelisoke, Kabupaten Ngada: Aimere, Bajawa Utara, Wolomeze, Kabupaten Manggarai: Wae Rii, Ruteng, Cibal, Langke Rembong, Rahong Utara, Lelak, Cibal Barat, Kabupaten Rote Ndao: Rote Tengah, Rote Barat, Landu Leko, Kabupaten Nagekeo: Aesesa Selatan, Kabupaten Manggarai Timur: Poco Ranaka, Poco Ranaka Timur. Potensi perluasan wilayah: Kabupaten Ende: Pulau Ende, Ende, Ende Selatan, Ndona, Detusoko, Wolojita, Maurole, Maukaro, Kota Baru, Kelimutu, Detukeli, Ndona Timur, Ende Utara, Ende Timur, Kabupaten Ngada: Golewa, Bajawa, Soa, Riung, Jerebuu, Riung Barat, Golewa Selatan, Golewa Barat, Inerie, Kabupaten Manggarai: Satar Mese, Reok, Satar Mese Barat, Reok Barat, Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat Laut, Lobalain, Pantai Baru, Rote Timur, Rote Selatan, Ndao Nuse, Kabupaten Manggarai Barat: Kuwus, Lembor, Welak, Ndoso, Kabupaten Nagekeo: Aesesa, Nangaroro, Boawae, Mauponggo, Wolowae, Keo Tengah, Kabupaten Manggarai Timur: Borong, Lamba Leda, Sambi Rampas, Elar, Kota Komba, Rana Mese, Elar Selatan.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-13T13:00:00+08:00",
-      "effective": "2026-12-13T13:30:00+08:00",
-      "expires": "2026-12-13T16:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -71628,6 +71610,11 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-13T13:30:00+08:00",
       "reason": "expired"
+    },
+    "dc07f3cd76e7fdf7": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-13T16:30:00+08:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [],
@@ -166718,6 +166705,18 @@
         },
         "media_id": 11609
       }
+    ],
+    "72f819d495fb55e70b8a": [
+      {
+        "digest": "680111f29bdbbdda3e3f01d8f442f3a3956f1b4482ded0b534948732183cea0c",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Tenggara, Pagi (13 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 13 Desember 2026 pagi. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 13.30 WITA."
+        },
+        "media_id": 11609
+      }
     ]
   },
   "website_checked_at": "2026-12-13T05:35:48.393754+00:00",
@@ -166738,9 +166737,9 @@
   },
   "last_publication_at": "2026-12-13T05:40:22.829893+00:00",
   "last_publication_post_id": 20542,
-  "last_publish_cycle_at": "2026-12-13T05:27:15.721728+00:00",
+  "last_publish_cycle_at": "2026-12-13T05:40:41.025641+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 8,
     "pending": 0,
     "failures": []
   },
