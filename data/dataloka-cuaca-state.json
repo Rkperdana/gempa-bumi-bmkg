@@ -64030,26 +64030,25 @@
       "published_at": "2026-12-13T10:22:33",
       "modified_at": "2026-12-13T14:33:05",
       "marker_key": "63a541cf39c8fbd5569c"
-    }
-  },
-  "pending": {
+    },
     "823b18ee28842dcc": {
-      "key": "823b18ee28842dcc",
-      "identifier": "2.49.0.1.360.0.2026.12.13.14.61.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261213004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 21:55 WIB di sebagian wilayah Kalimantan Barat, khususnya di BATU AMPAR, BIKA, BUNUT HILIR, EMBALOH HILIR, KAYAN HULU, KEPULAUAN KARIMATA, MATAN HILIR UTARA, PINOH UTARA, SUKADANA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 00:00 WIB.",
-      "region": "Kalimantan Barat",
-      "issued": "2026-12-13T21:25:00+07:00",
-      "effective": "2026-12-13T21:55:00+07:00",
+      "fingerprint": "e280e86b7d61b9980d263ad6e356b0614b90d612a97c78dcf9b9fcf167c15a33",
+      "editorial_version": 5,
+      "province_period_key": "92e604976597a4b79d80",
       "expires": "2026-12-14T00:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20930,
+      "media_id": 11578,
+      "last_wp_digest": "001bd90bef72f3b8dd8572d7e03944127ee4a2255cc5226e5ce9ebe6ef6a80f0",
+      "yoast_meta_digest": "6f2b60f707744b1d40c93f294c667a7c3947e38543005074c36876a41d6753ee",
+      "status": "publish",
+      "last_payload_digest": "25d2230c77cc795172494a9b25b40b768e217aace06c917b0a00a8c5faf37a40",
+      "link": "https://dataloka.id/berita/20930/peringatan-dini-cuaca-kalimantan-barat-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:11:09",
+      "modified_at": "2026-12-13T14:33:28",
+      "marker_key": "92e604976597a4b79d80"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75225,7 +75224,7 @@
     "Papua Barat": "2026-12-13T10:31:48.748508+00:00",
     "Riau": "2026-12-13T11:30:44.633046+00:00",
     "Sulawesi Tengah": "2026-12-13T11:31:02.845468+00:00",
-    "Kalimantan Barat": "2026-12-13T12:10:39.676630+00:00",
+    "Kalimantan Barat": "2026-12-13T14:33:32.414616+00:00",
     "Nusa Tenggara Barat": "2026-12-13T12:50:17.281577+00:00",
     "Kalimantan Tengah": "2026-12-13T13:33:45.015547+00:00",
     "Sulawesi Utara": "2026-12-13T07:09:11.214474+00:00",
@@ -174469,18 +174468,18 @@
     "92e604976597a4b79d80": {
       "post_id": 20930,
       "media_id": 11578,
-      "last_wp_digest": "c2b3fe5e2ce8282a4546c516dda26af2962bf7d1cd38aed6609645bfad4731ec",
-      "yoast_meta_digest": "791bbc3ed65bfd4919bbe9a1b3dd21f4ec49250a147a6685701673ec98df7ce2",
+      "last_wp_digest": "001bd90bef72f3b8dd8572d7e03944127ee4a2255cc5226e5ce9ebe6ef6a80f0",
+      "yoast_meta_digest": "6f2b60f707744b1d40c93f294c667a7c3947e38543005074c36876a41d6753ee",
       "status": "publish",
-      "last_payload_digest": "10673502e6da177c4fd27131e7c05babb25b0c96383c2b030710b0f3ba288871",
+      "last_payload_digest": "25d2230c77cc795172494a9b25b40b768e217aace06c917b0a00a8c5faf37a40",
       "link": "https://dataloka.id/berita/20930/peringatan-dini-cuaca-kalimantan-barat-13-desember-2026-malam/",
       "published_at": "2026-12-13T11:11:09",
-      "modified_at": "2026-12-13T12:10:29",
+      "modified_at": "2026-12-13T14:33:28",
       "marker_key": "92e604976597a4b79d80",
       "region": "Kalimantan Barat",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "a61aa195e26d0983",
+      "latest_key": "823b18ee28842dcc",
       "entries": [
         {
           "key": "3e6de658f450b6dc",
@@ -174532,6 +174531,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "823b18ee28842dcc",
+          "identifier": "2.49.0.1.360.0.2026.12.13.14.61.004",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261213004_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 21:55 WIB di sebagian wilayah Kalimantan Barat, khususnya di BATU AMPAR, BIKA, BUNUT HILIR, EMBALOH HILIR, KAYAN HULU, KEPULAUAN KARIMATA, MATAN HILIR UTARA, PINOH UTARA, SUKADANA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 00:00 WIB.",
+          "region": "Kalimantan Barat",
+          "issued": "2026-12-13T21:25:00+07:00",
+          "effective": "2026-12-13T21:55:00+07:00",
+          "expires": "2026-12-14T00:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -175345,16 +175360,16 @@
         "media_id": 11584
       }
     ],
-    "92e604976597a4b79d80": [
+    "d0891a2d191f23a19c76": [
       {
-        "digest": "001bd90bef72f3b8dd8572d7e03944127ee4a2255cc5226e5ce9ebe6ef6a80f0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Barat, Malam (13 Desember 2026)",
+        "digest": "5a30a883b2d658d14d42907c1ba45f66d72905c863657ed86ee23453c2ad942f",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Sore (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Barat 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Barat 13 Desember 2026 malam. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 00.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 13 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 13 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 19.30 WITA."
         },
-        "media_id": 11578
+        "media_id": 11587
       }
     ]
   },
@@ -175402,13 +175417,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1179,
-    "updated": 1827
+    "updated": 1828
   },
-  "last_publication_at": "2026-12-13T14:33:10.313776+00:00",
-  "last_publication_post_id": 20878,
-  "last_publish_cycle_at": "2026-12-13T14:22:48.317090+00:00",
+  "last_publication_at": "2026-12-13T14:33:32.414591+00:00",
+  "last_publication_post_id": 20930,
+  "last_publish_cycle_at": "2026-12-13T14:33:32.695350+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
