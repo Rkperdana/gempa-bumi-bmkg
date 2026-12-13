@@ -64110,26 +64110,25 @@
       "published_at": "2026-12-13T11:11:09",
       "modified_at": "2026-12-13T15:03:34",
       "marker_key": "92e604976597a4b79d80"
-    }
-  },
-  "pending": {
+    },
     "64de87cd552fa32e": {
-      "key": "64de87cd552fa32e",
-      "identifier": "2.49.0.1.360.0.2026.12.13.15.11.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261213005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Aceh",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 22:17 WIB di sebagian wilayah Aceh, khususnya di DARUL HIKMAH, KRUENG SABEE, KUALA BARU, PANGA, SAMPOINIET, SETIA BHAKTI, SINGKIL, SUKAJAYA, TRUMON. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 02:57 WIB.",
-      "region": "Aceh",
-      "issued": "2026-12-13T22:07:00+07:00",
-      "effective": "2026-12-13T22:17:00+07:00",
+      "fingerprint": "98e0cd3240e9a83dc45eb93d3373b45a7646a82466c6d2dccd29ab60f554e019",
+      "editorial_version": 5,
+      "province_period_key": "40d78870e35affefb302",
       "expires": "2026-12-14T02:57:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20953,
+      "media_id": 11584,
+      "last_wp_digest": "ad9721bc02ef9b15f01939cfa7473fa14bfc24925c0984abf0a3ea40b7abd9d8",
+      "yoast_meta_digest": "e4cd88f716a84cfa78be116e788cd5f136794aa9098638aedde103b9f929af4e",
+      "status": "publish",
+      "last_payload_digest": "99ce24d6ee84faa20f882e7b0f33be693a0e4df9404a1d0339b7837cc890eb4c",
+      "link": "https://dataloka.id/berita/20953/peringatan-dini-cuaca-aceh-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:28:04",
+      "modified_at": "2026-12-13T15:12:56",
+      "marker_key": "40d78870e35affefb302"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75305,7 +75304,7 @@
     "Bengkulu": "2026-12-13T12:49:52.842505+00:00",
     "Sumatera Barat": "2026-12-13T14:43:09.774391+00:00",
     "Jawa Timur": "2026-12-13T11:26:22.704250+00:00",
-    "Aceh": "2026-12-13T11:28:09.963888+00:00",
+    "Aceh": "2026-12-13T15:13:00.502297+00:00",
     "Papua": "2026-12-13T13:03:49.974655+00:00",
     "Papua Barat": "2026-12-13T10:31:48.748508+00:00",
     "Riau": "2026-12-13T11:30:44.633046+00:00",
@@ -175305,18 +175304,18 @@
     "40d78870e35affefb302": {
       "post_id": 20953,
       "media_id": 11584,
-      "last_wp_digest": "4c5917913a33f1064d40266f86bbecf71bc3e9dbddf30fe3c90244d6cd21872f",
-      "yoast_meta_digest": "9f62c0cd02d75850db97046e75cdf6bec8d908e251e1b409341fd4d27dd6b644",
+      "last_wp_digest": "ad9721bc02ef9b15f01939cfa7473fa14bfc24925c0984abf0a3ea40b7abd9d8",
+      "yoast_meta_digest": "e4cd88f716a84cfa78be116e788cd5f136794aa9098638aedde103b9f929af4e",
       "status": "publish",
-      "last_payload_digest": "d34445b9ec5d1443182d01336ac9c4803257957dd16bd9af10200c89759e2e34",
+      "last_payload_digest": "99ce24d6ee84faa20f882e7b0f33be693a0e4df9404a1d0339b7837cc890eb4c",
       "link": "https://dataloka.id/berita/20953/peringatan-dini-cuaca-aceh-13-desember-2026-malam/",
       "published_at": "2026-12-13T11:28:04",
-      "modified_at": "2026-12-13T11:28:04",
+      "modified_at": "2026-12-13T15:12:56",
       "marker_key": "40d78870e35affefb302",
       "region": "Aceh",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "5474ff8800cd3ef7",
+      "latest_key": "64de87cd552fa32e",
       "entries": [
         {
           "key": "5474ff8800cd3ef7",
@@ -175335,6 +175334,22 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-13T18:00:00+07:00"
+        },
+        {
+          "key": "64de87cd552fa32e",
+          "identifier": "2.49.0.1.360.0.2026.12.13.15.11.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CAH20261213005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Aceh",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 22:17 WIB di sebagian wilayah Aceh, khususnya di DARUL HIKMAH, KRUENG SABEE, KUALA BARU, PANGA, SAMPOINIET, SETIA BHAKTI, SINGKIL, SUKAJAYA, TRUMON. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 02:57 WIB.",
+          "region": "Aceh",
+          "issued": "2026-12-13T22:07:00+07:00",
+          "effective": "2026-12-13T22:17:00+07:00",
+          "expires": "2026-12-14T02:57:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -175521,18 +175536,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "40d78870e35affefb302": [
-      {
-        "digest": "ad9721bc02ef9b15f01939cfa7473fa14bfc24925c0984abf0a3ea40b7abd9d8",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Aceh, Malam (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Aceh",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Aceh 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Aceh 13 Desember 2026 malam. Sebanyak 9 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 02.57 WIB."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-13T15:12:19.401127+00:00",
@@ -175543,8 +175546,6 @@
   "runner_id": "49111828912",
   "active_province_count": 10,
   "status_updates": {
-    "92e604976597a4b79d80": "berakhir",
-    "48efcb9495ffc7482c55": "berakhir",
     "b094e61a22ee39323ba5": "berakhir",
     "7e637601224d61cbbf95": "berakhir",
     "22f6b538ffa5defdf863": "berakhir",
@@ -175575,13 +175576,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1179,
-    "updated": 1832
+    "updated": 1833
   },
-  "last_publication_at": "2026-12-13T15:03:38.314660+00:00",
-  "last_publication_post_id": 20930,
-  "last_publish_cycle_at": "2026-12-13T15:03:38.158397+00:00",
+  "last_publication_at": "2026-12-13T15:13:00.502269+00:00",
+  "last_publication_post_id": 20953,
+  "last_publish_cycle_at": "2026-12-13T15:13:00.770996+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
