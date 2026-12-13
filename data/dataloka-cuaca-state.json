@@ -64352,7 +64352,40 @@
       "marker_key": "13f4e1adec3bcc7540b1"
     }
   },
-  "pending": {},
+  "pending": {
+    "3bdd206ad6cbaf2f": {
+      "key": "3bdd206ad6cbaf2f",
+      "identifier": "2.49.0.1.360.0.2026.12.13.17.15.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261213005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 00:16 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, BAHAR UTARA, BAJUBANG, BANGKO, BANGKO BARAT, BATANG ASAI, BATANG ASAM, BATHIN VIII, CERMIN NAN GEDANG, GUNUNG RAYA, LEMBAH MASURAI, LIMUN, MANDIANGIN, MARGO TABIR, MARO SEBO ULU, MERSAM, MESTONG, MUARA SIAU, MUARA TABIR, NALO TATAN, PAMENANG, PAMENANG BARAT, PAUH, PELAWAN, PELEPAT, RENAH MENDALUH, RENAH PAMENANG, RIMBO ULU, SAROLANGUN, SUNGAI BAHAR, TABIR, TABIR ILIR, TABIR LINTAS, TABIR SELATAN, TABIR TIMUR, TABIR ULU, TEBO ILIR, TENGAH ILIR, TIANG PUMPUNG, VII KOTO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 02:16 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-14T00:06:00+07:00",
+      "effective": "2026-12-14T00:16:00+07:00",
+      "expires": "2026-12-14T02:16:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9710b020c6d37eeb": {
+      "key": "9710b020c6d37eeb",
+      "identifier": "2.49.0.1.360.0.2026.12.13.17.15.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261213004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 22:31 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, BAHAR SELATAN, BAHAR UTARA, BAJUBANG, BATHIN VIII, BATIN XXIV, BUKITKERMAN, GUNUNG RAYA, JANGKAT, KELILING DANAU, KUMUN DEBAI, MANDIANGIN, MARGO TABIR, MARO SEBO ULU, MERLUNG, MERSAM, MESTONG, MUARA BULIAN, MUARA PAPALIK, PAMENANG, PAMENANG BARAT, PANGKALAN JAMBU, PAUH, PELEPAT ILIR, RENAH MENDALUH, RENAH PEMBARAP, SAROLANGUN, SENYERANG, SUNGAI BAHAR, SUNGAI MANAU, TABIR, TABIR ILIR, TABIR SELATAN, TEBING TINGGI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 00:31 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-13T22:21:00+07:00",
+      "effective": "2026-12-13T22:31:00+07:00",
+      "expires": "2026-12-14T00:31:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75537,7 +75570,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76"
+  ],
   "last_checked_at": "2026-12-13T17:02:31.515167+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
@@ -176033,11 +176068,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T17:02:21.157562+00:00",
-  "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T17:02:31.515167+00:00",
-  "last_collection_at": "2026-12-13T17:02:31.515167+00:00",
+  "website_checked_at": "2026-12-13T17:12:19.944286+00:00",
+  "website_active_count": 8,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76"
+  ],
+  "last_collection_attempt_at": "2026-12-13T17:12:30.433190+00:00",
+  "last_collection_at": "2026-12-13T17:12:30.433190+00:00",
   "runner_id": "49111828912",
   "active_province_count": 9,
   "status_updates": {
