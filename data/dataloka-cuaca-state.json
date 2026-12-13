@@ -63872,7 +63872,24 @@
       "marker_key": "5fa644c1f6c8a119001d"
     }
   },
-  "pending": {},
+  "pending": {
+    "517d3ab91864c43b": {
+      "key": "517d3ab91864c43b",
+      "identifier": "2.49.0.1.360.0.2026.12.13.13.32.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261213006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 18:25 WIB di sebagian wilayah Jawa Barat, khususnya di BANJAR, BANTARKALONG, BLANAKAN, CIBEUREUM, CIBINGBIN, CILEDUG, CIMAHI, CISAYONG, JATIWARAS, LAKBOK, LANGENSARI, LANGKAPLANCAR, LEUWISARI, PABEDILAN, PASALEMAN, PATARUMAN, PURWAHARJA, SARIWANGI, SUKAHENING, SUKARATU, SUKASARI, SUKRA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 20:30 WIB.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-13T18:15:00+07:00",
+      "effective": "2026-12-13T18:25:00+07:00",
+      "expires": "2026-12-13T20:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75017,7 +75034,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
+  ],
   "last_checked_at": "2026-12-13T13:02:46.603725+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
@@ -174972,11 +174991,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T13:02:29.675665+00:00",
+  "website_checked_at": "2026-12-13T13:12:27.774450+00:00",
   "website_active_count": 15,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T13:02:46.603725+00:00",
-  "last_collection_at": "2026-12-13T13:02:46.603725+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32"
+  ],
+  "last_collection_attempt_at": "2026-12-13T13:12:45.371128+00:00",
+  "last_collection_at": "2026-12-13T13:12:45.371128+00:00",
   "runner_id": "49111828912",
   "active_province_count": 16,
   "status_updates": {
