@@ -59390,27 +59390,25 @@
       "published_at": "2026-12-13T01:45:17",
       "modified_at": "2026-12-13T01:45:17",
       "marker_key": "559b62855bc25d9e4726"
-    }
-  },
-  "pending": {
+    },
     "77489751129f5755": {
-      "key": "77489751129f5755",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-13T08:40:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jawa Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Batu Putih. Potensi perluasan wilayah: Kabupaten Sidoarjo: Candi, Sidoarjo, Buduran, Gedangan, Sedati, Waru, Kabupaten Tuban: Semanding, Tuban, Palang, Kabupaten Lamongan: Brondong, Laren, Paciran, Solokuro, Kabupaten Gresik: Dukun, Panceng, Ujungpangkah, Sidayu, Bungah, Sangkapura, Tambak, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Larangan, Kadur, Kabupaten Sumenep: Kota Sumenep, Kalianget, Manding, Talango, Pragaan, Dasuk, Batang Batang, Dungkek, Gapura, Kota Surabaya: Rungkut, Jambangan, Gunung Anyar.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-13T08:40:00+07:00",
-      "effective": "2026-12-13T08:50:00+07:00",
+      "fingerprint": "18c9447efc5adb99478fc0d0eee31398881d84f20f2b94ae3352adbf41523e37",
+      "editorial_version": 5,
+      "province_period_key": "516bccba15287254410d",
       "expires": "2026-12-13T11:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20362,
+      "media_id": 11584,
+      "last_wp_digest": "ae888e96f204fff0af1bad55024d808350c43adf7dd5c018eb2bf556bb6478b6",
+      "yoast_meta_digest": "3b794802f5102b7f4967cf85126a43f3da236e15ee7a1a3d59ef7e773bdfdb85",
+      "status": "publish",
+      "last_payload_digest": "da39bde1db96a8f6fdae49091250e6eab50584910884c98e2e33cbebcb8d2c99",
+      "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
+      "published_at": "2026-12-12T23:33:10",
+      "modified_at": "2026-12-13T01:53:01",
+      "marker_key": "516bccba15287254410d"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70300,7 +70298,7 @@
     "Kalimantan Utara": "2026-12-13T00:23:28.680344+00:00",
     "Bengkulu": "2026-12-13T00:53:41.914990+00:00",
     "Sumatera Barat": "2026-12-12T16:10:14.916368+00:00",
-    "Jawa Timur": "2026-12-12T23:33:15.151885+00:00",
+    "Jawa Timur": "2026-12-13T01:53:08.209165+00:00",
     "Aceh": "2026-12-13T00:23:08.784301+00:00",
     "Papua": "2026-12-13T00:03:35.664002+00:00",
     "Papua Barat": "2026-12-12T16:00:56.112309+00:00",
@@ -163055,18 +163053,18 @@
     "516bccba15287254410d": {
       "post_id": 20362,
       "media_id": 11584,
-      "last_wp_digest": "ebac75f55684fd4339d6b7547be365565beb96b2af00edcd6628b1dcc1b46c34",
-      "yoast_meta_digest": "9547f58788c27b0a7eae626d88bfb319bc8a0247a5139425c33a1d0e928a61f2",
+      "last_wp_digest": "ae888e96f204fff0af1bad55024d808350c43adf7dd5c018eb2bf556bb6478b6",
+      "yoast_meta_digest": "3b794802f5102b7f4967cf85126a43f3da236e15ee7a1a3d59ef7e773bdfdb85",
       "status": "publish",
-      "last_payload_digest": "35c911e85b123cb6bbbeff6297d17cd5bf4b572b57a02670179aef2474d7e940",
+      "last_payload_digest": "da39bde1db96a8f6fdae49091250e6eab50584910884c98e2e33cbebcb8d2c99",
       "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
       "published_at": "2026-12-12T23:33:10",
-      "modified_at": "2026-12-13T01:37:35",
+      "modified_at": "2026-12-13T01:53:01",
       "marker_key": "516bccba15287254410d",
       "region": "Jawa Timur",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "764654a1ee10a2ad",
+      "latest_key": "77489751129f5755",
       "entries": [
         {
           "key": "764654a1ee10a2ad",
@@ -163084,10 +163082,26 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "77489751129f5755",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-13T08:40:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Jawa Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumenep: Batu Putih. Potensi perluasan wilayah: Kabupaten Sidoarjo: Candi, Sidoarjo, Buduran, Gedangan, Sedati, Waru, Kabupaten Tuban: Semanding, Tuban, Palang, Kabupaten Lamongan: Brondong, Laren, Paciran, Solokuro, Kabupaten Gresik: Dukun, Panceng, Ujungpangkah, Sidayu, Bungah, Sangkapura, Tambak, Kabupaten Pamekasan: Tlanakan, Pademawu, Galis, Larangan, Kadur, Kabupaten Sumenep: Kota Sumenep, Kalianget, Manding, Talango, Pragaan, Dasuk, Batang Batang, Dungkek, Gapura, Kota Surabaya: Rungkut, Jambangan, Gunung Anyar.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-13T08:40:00+07:00",
+          "effective": "2026-12-13T08:50:00+07:00",
+          "expires": "2026-12-13T11:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "b0e739d9f6e8908bd123": {
       "post_id": 20372,
@@ -163435,18 +163449,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "516bccba15287254410d": [
-      {
-        "digest": "ae888e96f204fff0af1bad55024d808350c43adf7dd5c018eb2bf556bb6478b6",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 11.00 WIB."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-13T01:52:05.232537+00:00",
@@ -163460,11 +163462,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1075,
-    "updated": 1646
+    "updated": 1647
   },
-  "last_publication_at": "2026-12-13T01:45:30.421247+00:00",
-  "last_publication_post_id": 20412,
-  "last_publish_cycle_at": "2026-12-13T01:45:30.212488+00:00",
+  "last_publication_at": "2026-12-13T01:53:08.209139+00:00",
+  "last_publication_post_id": 20362,
+  "last_publish_cycle_at": "2026-12-13T01:53:08.514297+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
