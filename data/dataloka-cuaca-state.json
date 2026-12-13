@@ -64048,7 +64048,25 @@
       "marker_key": "92e604976597a4b79d80"
     }
   },
-  "pending": {},
+  "pending": {
+    "c16a374f607bda31": {
+      "key": "c16a374f607bda31",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-13T21:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok Selatan: Sangir, Sungai Pagu, Sangir Jujuan, Pauh Duo, Sangir Balai Janggo, Kabupaten Pasaman Barat: Kinali. Potensi perluasan wilayah: Kabupaten Pesisir Selatan: Pancung Soal, Ranah Pesisir, Lengayang, Linggo Sari Baganti, Lunang, Basa Ampek Balai Tapan, Ranah Ampek Hulu Tapan, Silaut, Kabupaten Agam: Tanjung Mutiara, Ampek Nagari, Kabupaten Dharmasraya: Asam Jujuhan, Kabupaten Solok Selatan: Koto Parik Gadang Diateh, Sangir Batang Hari, Kabupaten Pasaman Barat: Luhak Nan Duo, Sasak Ranah Pesisir.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-13T21:30:00+07:00",
+      "effective": "2026-12-13T21:40:00+07:00",
+      "expires": "2026-12-13T23:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75206,10 +75224,15 @@
       "region": "Bengkulu",
       "expires": "2026-12-13T21:30:00+07:00",
       "reason": "expired"
+    },
+    "cae47d60a36a5dc9": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-13T22:40:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T14:32:42.000424+00:00",
+  "last_checked_at": "2026-12-13T14:42:41.389747+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175363,13 +175386,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T14:32:26.355709+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-13T14:42:28.173228+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T14:32:42.000424+00:00",
-  "last_collection_at": "2026-12-13T14:32:42.000424+00:00",
+  "last_collection_attempt_at": "2026-12-13T14:42:41.389747+00:00",
+  "last_collection_at": "2026-12-13T14:42:41.389747+00:00",
   "runner_id": "49111828912",
-  "active_province_count": 14,
+  "active_province_count": 13,
   "status_updates": {
     "8a8271c2835b5fc027b4": "berakhir",
     "5c5b73d2c44a8532950a": "berakhir",
