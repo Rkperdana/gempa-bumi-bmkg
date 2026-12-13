@@ -64160,7 +64160,25 @@
       "marker_key": "40d78870e35affefb302"
     }
   },
-  "pending": {},
+  "pending": {
+    "5f4308c278e4996d": {
+      "key": "5f4308c278e4996d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-13T22:21:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Keliling Danau, Bukitkerman, Kabupaten Merangin: Jangkat, Sungai Manau, Tabir, Pamenang, Tabir Selatan, Pamenang Barat, Tabir Ilir, Renah Pembarap, Pangkalan Jambu, Margo Tabir, Kabupaten Sarolangun: Sarolangun, Pauh, Mandiangin, Air Hitam, Bathin Viii, Kabupaten Batanghari: Mersam, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Mestong, Sungai Bahar, Bahar Utara, Bahar Selatan, Kabupaten Tanjung Jabung Barat: Merlung, Tebing Tinggi, Renah Mendaluh, Muara Papalik, Senyerang, Kabupaten Bungo: Pelepat Ilir, Kota Sungai Penuh: Kumun Debai. Potensi perluasan wilayah: Kabupaten Merangin: Muara Siau, Lembah Masurai, Nalo Tatan, Tabir Timur, Jangkat Timur, Renah Pamenang, Tabir Barat, Kabupaten Sarolangun: Pelawan, Singkut, Kabupaten Batanghari: Muara Tembesi, Kabupaten Tanjung Jabung Barat: Tungkal Ulu, Batang Asam, Kabupaten Bungo: Pelepat, Kabupaten Tebo: Tebo Tengah, Tebo Ilir, Tengah Ilir, Muara Tabir.",
+      "region": "Jambi",
+      "issued": "2026-12-13T22:21:00+07:00",
+      "effective": "2026-12-13T22:31:00+07:00",
+      "expires": "2026-12-14T00:31:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75323,10 +75341,20 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-13T22:40:00+08:00",
       "reason": "expired"
+    },
+    "b55ea0a3cd682421": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-13T22:30:00+07:00",
+      "reason": "expired"
+    },
+    "865a42e9441ef7db": {
+      "region": "Jawa Barat",
+      "expires": "2026-12-13T22:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T15:22:34.024413+00:00",
+  "last_checked_at": "2026-12-13T15:32:31.898522+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175606,13 +175634,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T15:22:21.611006+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-13T15:32:22.622927+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T15:22:34.024413+00:00",
-  "last_collection_at": "2026-12-13T15:22:34.024413+00:00",
+  "last_collection_attempt_at": "2026-12-13T15:32:31.898522+00:00",
+  "last_collection_at": "2026-12-13T15:32:31.898522+00:00",
   "runner_id": "49111828912",
-  "active_province_count": 10,
+  "active_province_count": 8,
   "status_updates": {
     "22f6b538ffa5defdf863": "berakhir",
     "c4007dcd3155f826763a": "berakhir",
@@ -175637,7 +175665,9 @@
     "2ffeaab2605db567625c": "berakhir",
     "f6f77920eed8fe1b71d9": "berakhir",
     "40d78870e35affefb302": "berakhir",
-    "ad49b1e873f8a5cffdb0": "berakhir"
+    "ad49b1e873f8a5cffdb0": "berakhir",
+    "48efcb9495ffc7482c55": "berakhir",
+    "13f4e1adec3bcc7540b1": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
