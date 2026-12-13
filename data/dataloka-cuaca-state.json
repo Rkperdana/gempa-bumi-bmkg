@@ -64176,7 +64176,41 @@
       "marker_key": "48efcb9495ffc7482c55"
     }
   },
-  "pending": {},
+  "pending": {
+    "22b9d068536e1caa": {
+      "key": "22b9d068536e1caa",
+      "identifier": "2.49.0.1.360.0.2026.12.13.15.76.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261213008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 00:04 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, ARALLE, BAMBAIRA, BAMBALAMOTU, BARAS, BINUANG, BUDONG-BUDONG, BULU TABA, DAPURANG, DURIPOKU, KALUKKU, KAROSSA, LARIANG, MALUNDA, MAMUJU, MESSAWA, NOSU, PAMBOANG, PANA, PANGALE, PAPALANG, PASANGKAYU, PEDONGGA, POLEWALI, SAMPAGA, SARUDU, SENDANA, SIMBORO, SUMARORONG, TABULAHAN, TAMMERODO SENDANA, TAPALANG, TAPALANG BARAT, TIKKE RAYA, TOBADAK, TOMMO, TOPOYO, TUBO SENDANA, ULUMANDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 01:30 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-13T23:34:00+08:00",
+      "effective": "2026-12-14T00:04:00+08:00",
+      "expires": "2026-12-14T01:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "90327d0f3b27a3c8": {
+      "key": "90327d0f3b27a3c8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-13T23:23:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Poso: Lore Selatan, Lore Barat, Kabupaten Donggala: Rio Pakava, Kabupaten Parigi Moutong: Tinombo Selatan, Kabupaten Sigi: Kulawi, Pipikoro, Kabupaten Morowali Utara: Petasia, Petasia Barat. Potensi perluasan wilayah: Kabupaten Poso: Danau Poso, Pamona Puselemba, Pamona Timur, Pamona Selatan, Lore Utara, Lore Tengah, Poso Pesisir Utara, Pamona Barat, Lore Piore, Pamona Tenggara, Kabupaten Donggala: Dampelas, Banawa, Balaesang, Banawa Selatan, Pinembani, Banawa Tengah, Kabupaten Morowali: Wita Ponda, Kabupaten Parigi Moutong: Parigi, Ampibabo, Sausu, Kasimbar, Torue, Parigi Selatan, Toribulu, Balinggi, Parigi Barat, Siniu, Parigi Utara, Parigi Tengah, Kabupaten Sigi: Sigi Biromaru, Palolo, Nokilalaki, Lindu, Kulawi Selatan, Gumbasa, Dolo Selatan, Tanambulava, Dolo Barat, Dolo, Kinovaro, Marawola Barat, Kabupaten Morowali Utara: Petasia Timur, Lembo Raya, Lembo, Mori Atas, Mori Utara, Soyo Jaya, Bungku Utara.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-13T23:23:00+08:00",
+      "effective": "2026-12-13T23:35:00+08:00",
+      "expires": "2026-12-14T01:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75352,7 +75386,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T15:32:31.898522+00:00",
+  "last_checked_at": "2026-12-13T15:42:37.363896+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175651,13 +175685,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T15:32:22.622927+00:00",
+  "website_checked_at": "2026-12-13T15:42:28.105259+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T15:32:31.898522+00:00",
-  "last_collection_at": "2026-12-13T15:32:31.898522+00:00",
+  "last_collection_attempt_at": "2026-12-13T15:42:37.363896+00:00",
+  "last_collection_at": "2026-12-13T15:42:37.363896+00:00",
   "runner_id": "49111828912",
-  "active_province_count": 8,
+  "active_province_count": 9,
   "status_updates": {
     "8bbb88baf0b51b55c874": "berakhir",
     "cd174926fafd4cd14b05": "berakhir",
