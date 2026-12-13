@@ -59408,7 +59408,42 @@
       "marker_key": "516bccba15287254410d"
     }
   },
-  "pending": {},
+  "pending": {
+    "accc96856bd8b5e8": {
+      "key": "accc96856bd8b5e8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T10:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kupang: Semau Selatan, Kabupaten Rote Ndao: Rote Tengah, Rote Timur, Landu Leko, Kota Kupang: Alak, Maulafa. Potensi perluasan wilayah: Kabupaten Kupang: Semau, Kupang Barat, Kupang Tengah, Nekamese, Amarasi Barat, Taebenu, Kabupaten Rote Ndao: Lobalain, Pantai Baru, Rote Selatan, Kota Kupang: Kelapa Lima, Oebobo, Kota Raja, Kota Lama.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-13T10:00:00+08:00",
+      "effective": "2026-12-13T10:15:00+08:00",
+      "expires": "2026-12-13T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "016a15b1c8811ab8": {
+      "key": "016a15b1c8811ab8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-13T09:03:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Belitung: Tanjung Pandan, Sijuk. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Kabupaten Belitung: Badau, Kabupaten Bangka Selatan: Lepar Pongok, Tukak Sadai, Kabupaten Bangka Barat: Jebus, Parittiga.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-13T09:03:00+07:00",
+      "effective": "2026-12-13T09:15:00+07:00",
+      "expires": "2026-12-13T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70294,7 +70329,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T02:12:12.111178+00:00",
+  "last_checked_at": "2026-12-13T02:22:16.695014+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -163457,13 +163492,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T02:11:59.769131+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-13T02:22:02.171526+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T02:12:12.111178+00:00",
-  "last_collection_at": "2026-12-13T02:12:12.111178+00:00",
+  "last_collection_attempt_at": "2026-12-13T02:22:16.695014+00:00",
+  "last_collection_at": "2026-12-13T02:22:16.695014+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 10,
+  "active_province_count": 12,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
