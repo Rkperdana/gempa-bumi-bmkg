@@ -64988,24 +64988,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-14T06:00:00+07:00"
     },
-    "c80cc59403aa2955": {
-      "key": "c80cc59403aa2955",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-14T04:10:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Barat: Mentok. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Bakam, Riau Silip, Kabupaten Bangka Tengah: Koba, Namang, Lubuk Besar, Kabupaten Bangka Barat: Simpang Teritip, Jebus, Kelapa, Tempilang, Parittiga.",
-      "region": "Kepulauan Bangka Belitung",
-      "issued": "2026-12-14T04:10:00+07:00",
-      "effective": "2026-12-14T04:20:00+07:00",
-      "expires": "2026-12-14T06:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-14T06:00:00+07:00"
-    },
     "f1b63afa64808ef7": {
       "key": "f1b63afa64808ef7",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-14T03:20:00+07:00",
@@ -65040,6 +65022,39 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "edfb00050310222b": {
+      "key": "edfb00050310222b",
+      "identifier": "2.49.0.1.360.0.2026.12.13.23.19.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261213008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 06:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di PARITTIGA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 08:30 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-14T06:15:00+07:00",
+      "effective": "2026-12-14T06:30:00+07:00",
+      "expires": "2026-12-14T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "e5c66fa4ae265dac": {
+      "key": "e5c66fa4ae265dac",
+      "identifier": "2.49.0.1.360.0.2026.12.13.23.19.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261213007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 04:20 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di MENTOK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 06:30 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-14T04:10:00+07:00",
+      "effective": "2026-12-14T04:20:00+07:00",
+      "expires": "2026-12-14T06:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-14T06:00:00+07:00"
     }
   },
   "skipped": {
@@ -76368,10 +76383,15 @@
       "region": "Jambi",
       "expires": "2026-12-14T06:28:00+07:00",
       "reason": "BMKG website bulletin is not currently active"
+    },
+    "c80cc59403aa2955": {
+      "region": "Kepulauan Bangka Belitung",
+      "expires": "2026-12-14T06:30:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T23:13:14.582090+00:00",
+  "last_checked_at": "2026-12-13T23:23:15.556362+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -177599,11 +177619,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T23:13:00.978137+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-13T23:23:03.738619+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T23:13:14.582090+00:00",
-  "last_collection_at": "2026-12-13T23:13:14.582090+00:00",
+  "last_collection_attempt_at": "2026-12-13T23:23:15.556362+00:00",
+  "last_collection_at": "2026-12-13T23:23:15.556362+00:00",
   "runner_id": "49174096787",
   "active_province_count": 11,
   "status_updates": {
@@ -177613,7 +177633,8 @@
     "68bce23f8948eb07b91e": "berakhir",
     "656bb23456ff903cd43c": "berakhir",
     "399fe44f2fb2168d208d": "berakhir",
-    "ab74247db6aa606e9deb": "berakhir"
+    "ab74247db6aa606e9deb": "berakhir",
+    "2250c61f18983d6f1717": "berakhir"
   },
   "publish_failures": 1,
   "publication_totals": {
