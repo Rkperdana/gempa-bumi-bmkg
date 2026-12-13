@@ -59648,7 +59648,40 @@
       "marker_key": "b0e739d9f6e8908bd123"
     }
   },
-  "pending": {},
+  "pending": {
+    "1d13769181c7a4f2": {
+      "key": "1d13769181c7a4f2",
+      "identifier": "2.49.0.1.360.0.2026.12.13.03.53.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261213003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:30 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMANATUN SELATAN, AMANUBAN TIMUR, AMFOANG BARAT LAUT, AMFOANG SELATAN, AMFOANG UTARA, FATULEU BARAT, FAUTMOLO, KI'E, KUPANG BARAT, LAMAKNEN SELATAN, LOBALAIN, NEKAMESE, PANTAI BARU, ROTE BARAT LAUT, ROTE TENGAH, ROTE TIMUR, SABU BARAT, TAEBENU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-13T11:00:00+08:00",
+      "effective": "2026-12-13T11:30:00+08:00",
+      "expires": "2026-12-13T14:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "9187e891304232d6": {
+      "key": "9187e891304232d6",
+      "identifier": "2.49.0.1.360.0.2026.12.13.03.35.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261213002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 09:40 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, BATU PUTIH, CAMPLONG, KETAPANG, MANDING, PALENGGAAN, RUBARU, SOKOBANAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 12:00 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-13T09:30:00+07:00",
+      "effective": "2026-12-13T09:40:00+07:00",
+      "expires": "2026-12-13T12:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70551,12 +70584,15 @@
       "region": "DI Yogyakarta",
       "expires": "2026-12-13T10:00:00+07:00",
       "reason": "expired"
+    },
+    "9d4320f52f0a2359": {
+      "region": "Kep. Riau",
+      "expires": "2026-12-13T10:08:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
-  ],
-  "last_checked_at": "2026-12-13T03:02:22.011154+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T03:15:44.696267+00:00",
   "last_served": {
     "Bali": "2026-12-13T02:53:39.972060+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -164049,16 +164085,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T03:05:31.585777+00:00",
-  "website_active_count": 12,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36"
-  ],
-  "last_collection_attempt_at": "2026-12-13T03:05:46.877002+00:00",
-  "last_collection_at": "2026-12-13T03:05:46.877002+00:00",
+  "website_checked_at": "2026-12-13T03:15:33.859638+00:00",
+  "website_active_count": 8,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T03:15:44.696267+00:00",
+  "last_collection_at": "2026-12-13T03:15:44.696267+00:00",
   "runner_id": "49059662658",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "cf566ee501914fb8b105": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1079,
