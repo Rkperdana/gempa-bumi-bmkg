@@ -61022,26 +61022,25 @@
       "published_at": "2026-12-13T04:09:45",
       "modified_at": "2026-12-13T06:17:09",
       "marker_key": "f1f208fbe9390bf4322d"
-    }
-  },
-  "pending": {
+    },
     "b8243ca76e954095": {
-      "key": "b8243ca76e954095",
-      "identifier": "2.49.0.1.360.0.2026.12.13.06.96.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261213002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Barat Daya",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:20 WIT di sebagian wilayah Papua Barat Daya, khususnya di AIMAS, AYAMARU UTARA, BAMUSBAMA, BATANTA SELATAN, BERAUR, BUK, KAIS, KAIS DARAT, KLAMONO, KLAYILI, KONHIR, MAKBON, MALABOTOM, MARE SELATAN, MARIAT, MAUDUS, MAYAMUK, SALAWATI SELATAN, SALAWATI TENGAH, SALAWATI UTARA, SAYOSA, SEGET, SELEMKAI, WEMAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 18:20 WIT.",
-      "region": "Papua Barat Daya",
-      "issued": "2026-12-13T14:49:00+09:00",
-      "effective": "2026-12-13T15:20:00+09:00",
+      "fingerprint": "c238455484f6cca5393de87c462a70456addf6cc315d30ef0f8dae76121c38e2",
+      "editorial_version": 5,
+      "province_period_key": "74ceb7353cb44455d471",
       "expires": "2026-12-13T18:20:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20476,
+      "media_id": 11587,
+      "last_wp_digest": "6f0a2321de0b77fc1abaca3b7c4136a5476dfe68409a06e0efef8ddb87620fb1",
+      "yoast_meta_digest": "265e03b40b0d7d1a69de4456842ab88e9e8322f279b48c28528649e992ce4f55",
+      "status": "publish",
+      "last_payload_digest": "4009fe2a637f3eae7a629ebdd4ed58d1d5f6a2f7994b825797518d06257e7318",
+      "link": "https://dataloka.id/berita/20476/peringatan-dini-cuaca-papua-barat-daya-13-desember-2026-siang/",
+      "published_at": "2026-12-13T03:57:11",
+      "modified_at": "2026-12-13T06:17:29",
+      "marker_key": "74ceb7353cb44455d471"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -72044,7 +72043,7 @@
     "Jabodetabek": "2026-12-13T05:39:34.857325+00:00",
     "Kepulauan Bangka Belitung": "2026-12-13T06:01:15.437745+00:00",
     "Kepulauan Riau": "2026-12-13T05:18:23.503980+00:00",
-    "Papua Barat Daya": "2026-12-13T03:57:18.833569+00:00"
+    "Papua Barat Daya": "2026-12-13T06:17:35.646054+00:00"
   },
   "province_days": {
     "948f60a2ce5defecd489": {
@@ -165930,18 +165929,18 @@
     "74ceb7353cb44455d471": {
       "post_id": 20476,
       "media_id": 11587,
-      "last_wp_digest": "e02a2fc32444722dc53ecd0439446c6b8a2fcc08fc4d709f65974c52a4abfe83",
-      "yoast_meta_digest": "4d51418a36534d9aec1d53ae5269ef17e59d7c09f04c98b9d0979301c8286699",
+      "last_wp_digest": "6f0a2321de0b77fc1abaca3b7c4136a5476dfe68409a06e0efef8ddb87620fb1",
+      "yoast_meta_digest": "265e03b40b0d7d1a69de4456842ab88e9e8322f279b48c28528649e992ce4f55",
       "status": "publish",
-      "last_payload_digest": "5256357c56568c06598a0af9b82f67811816b4d6ca601acf9067961084ea1383",
+      "last_payload_digest": "4009fe2a637f3eae7a629ebdd4ed58d1d5f6a2f7994b825797518d06257e7318",
       "link": "https://dataloka.id/berita/20476/peringatan-dini-cuaca-papua-barat-daya-13-desember-2026-siang/",
       "published_at": "2026-12-13T03:57:11",
-      "modified_at": "2026-12-13T03:57:11",
+      "modified_at": "2026-12-13T06:17:29",
       "marker_key": "74ceb7353cb44455d471",
       "region": "Papua Barat Daya",
       "day": "2026-12-13",
       "period": "Siang",
-      "latest_key": "676dca591bd14ae6",
+      "latest_key": "b8243ca76e954095",
       "entries": [
         {
           "key": "676dca591bd14ae6",
@@ -165959,6 +165958,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "b8243ca76e954095",
+          "identifier": "2.49.0.1.360.0.2026.12.13.06.96.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261213002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua Barat Daya",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:20 WIT di sebagian wilayah Papua Barat Daya, khususnya di AIMAS, AYAMARU UTARA, BAMUSBAMA, BATANTA SELATAN, BERAUR, BUK, KAIS, KAIS DARAT, KLAMONO, KLAYILI, KONHIR, MAKBON, MALABOTOM, MARE SELATAN, MARIAT, MAUDUS, MAYAMUK, SALAWATI SELATAN, SALAWATI TENGAH, SALAWATI UTARA, SAYOSA, SEGET, SELEMKAI, WEMAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 18:20 WIT.",
+          "region": "Papua Barat Daya",
+          "issued": "2026-12-13T14:49:00+09:00",
+          "effective": "2026-12-13T15:20:00+09:00",
+          "expires": "2026-12-13T18:20:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -167655,18 +167670,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "74ceb7353cb44455d471": [
-      {
-        "digest": "6f0a2321de0b77fc1abaca3b7c4136a5476dfe68409a06e0efef8ddb87620fb1",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua Barat Daya, Siang (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat Daya",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat Daya 13 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat Daya 13 Desember 2026 siang. Sebanyak 24 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 18.20 WIT."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-13T06:15:50.628148+00:00",
@@ -167680,13 +167683,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1115,
-    "updated": 1706
+    "updated": 1707
   },
-  "last_publication_at": "2026-12-13T06:17:13.595008+00:00",
-  "last_publication_post_id": 20488,
-  "last_publish_cycle_at": "2026-12-13T06:11:11.874001+00:00",
+  "last_publication_at": "2026-12-13T06:17:35.646032+00:00",
+  "last_publication_post_id": 20476,
+  "last_publish_cycle_at": "2026-12-13T06:17:35.875264+00:00",
   "last_publish_cycle": {
-    "processed": 6,
+    "processed": 3,
     "pending": 0,
     "failures": []
   },
