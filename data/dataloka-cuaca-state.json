@@ -59200,7 +59200,41 @@
       "marker_key": "1a7f2b1009811b8e33c8"
     }
   },
-  "pending": {},
+  "pending": {
+    "90fa5fd6bef32521": {
+      "key": "90fa5fd6bef32521",
+      "identifier": "2.49.0.1.360.0.2026.12.13.00.65.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261212006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 07:13 WITA di sebagian wilayah Kalimantan Utara, khususnya di TANJUNG PALAS TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 09:00 WITA.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-13T07:01:00+08:00",
+      "effective": "2026-12-13T07:13:00+08:00",
+      "expires": "2026-12-13T09:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "1ad28d06a590ca4a": {
+      "key": "1ad28d06a590ca4a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-13T06:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Way Jepara, Labuhan Ratu, Kabupaten Lampung Selatan: Raja Basa, Kabupaten Lampung Tengah: Seputih Surabaya, Bandar Mataram, Bumi Nabung, Kabupaten Tulang Bawang: Dente Teladas. Potensi perluasan wilayah: Kabupaten Lampung Selatan: Kalianda, Penengahan, Ketapang, Bakauheni, Kabupaten Lampung Tengah: Rumbia, Seputih Mataram, Way Seputih, Bandar Surabaya, Putra Rumbia, Kabupaten Tulang Bawang: Gedung Meneng, Rawa Jitu Selatan, Rawa Jitu Timur, Rawa Pitu, Penawar Aji, Gedung Aji Baru, Kabupaten Tanggamus: Pematang Sawa, Kabupaten Lampung Timur: Sukadana, Labuhan Maringgai, Jabung, Marga Tiga, Sekampung Udik, Bumi Agung, Bandar Sribhawono, Mataram Baru, Melinting, Gunung Pelindung, Braja Selebah, Marga Sekampung, Kabupaten Pesisir Barat: Bengkunat Belimbing.",
+      "region": "Lampung",
+      "issued": "2026-12-13T06:55:00+07:00",
+      "effective": "2026-12-13T07:05:00+07:00",
+      "expires": "2026-12-13T08:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70055,7 +70089,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
+  ],
   "last_checked_at": "2026-12-13T00:02:05.112096+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
@@ -162858,11 +162894,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T00:01:56.619990+00:00",
-  "website_active_count": 6,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T00:02:05.112096+00:00",
-  "last_collection_at": "2026-12-13T00:02:05.112096+00:00",
+  "website_checked_at": "2026-12-13T00:11:57.594476+00:00",
+  "website_active_count": 7,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
+  ],
+  "last_collection_attempt_at": "2026-12-13T00:12:05.625229+00:00",
+  "last_collection_at": "2026-12-13T00:12:05.625229+00:00",
   "runner_id": "49032804224",
   "active_province_count": 7,
   "status_updates": {
