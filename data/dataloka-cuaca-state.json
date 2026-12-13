@@ -59232,7 +59232,42 @@
       "marker_key": "b0e739d9f6e8908bd123"
     }
   },
-  "pending": {},
+  "pending": {
+    "d8956645ef2b983d": {
+      "key": "d8956645ef2b983d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-13T08:02:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Tengah. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Barat, Tanjung Palas Utara, Tanjung Selor, Peso Hilir.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-13T08:02:00+08:00",
+      "effective": "2026-12-13T08:14:00+08:00",
+      "expires": "2026-12-13T10:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "ab9e3304146f3c16": {
+      "key": "ab9e3304146f3c16",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-13T07:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Aceh",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Besar: Mesjid Raya, Darussalam, Kota Sabang: Sukakarya, Sukajaya. Potensi perluasan wilayah: Kabupaten Aceh Besar: Indrapuri, Seulimeum, Kuta Baro, Kota Cot Glie, Baitussalam, Blang Bintang, Kabupaten Pidie: Muara Tiga, Kota Banda Aceh: Syiah Kuala.",
+      "region": "Aceh",
+      "issued": "2026-12-13T07:05:00+07:00",
+      "effective": "2026-12-13T07:15:00+07:00",
+      "expires": "2026-12-13T09:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70087,10 +70122,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
-  ],
-  "last_checked_at": "2026-12-13T00:02:05.112096+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T00:22:08.656144+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -162927,15 +162960,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T00:11:57.594476+00:00",
-  "website_active_count": 7,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
-  ],
-  "last_collection_attempt_at": "2026-12-13T00:12:05.625229+00:00",
-  "last_collection_at": "2026-12-13T00:12:05.625229+00:00",
+  "website_checked_at": "2026-12-13T00:21:58.223669+00:00",
+  "website_active_count": 8,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T00:22:08.656144+00:00",
+  "last_collection_at": "2026-12-13T00:22:08.656144+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 7,
+  "active_province_count": 8,
   "status_updates": {
     "ab759ff484b6bb001755": "berakhir"
   },
