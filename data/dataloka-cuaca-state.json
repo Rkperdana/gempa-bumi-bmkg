@@ -63598,25 +63598,25 @@
       "published_at": "2026-12-13T11:40:33",
       "modified_at": "2026-12-13T11:40:33",
       "marker_key": "13f4e1adec3bcc7540b1"
+    },
+    "186cae5f77bf14ef": {
+      "fingerprint": "8f7d6786954a58c794bea8d7aaccd5d9682b83a5a80f544e0dd47fd1a0ff8672",
+      "editorial_version": 5,
+      "province_period_key": "c203f88e8ed7d9943a1e",
+      "expires": "2026-12-13T20:30:00+07:00",
+      "post_id": 20969,
+      "media_id": 11609,
+      "last_wp_digest": "b7d0707f7890b1800a5a1dfb73ed615f99e8206eb9bd17f5d1926a494a7695a0",
+      "yoast_meta_digest": "66cdcee9f5d2daa1c9812133e0b1f3871844de7d9e924160fce27c813be870b5",
+      "status": "publish",
+      "last_payload_digest": "c3a9e339d45aa235c8c5e17d18aecb982448398b1c1bd7dd9c54aeb2164700bf",
+      "link": "https://dataloka.id/berita/20969/peringatan-dini-cuaca-kepulauan-riau-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:50:47",
+      "modified_at": "2026-12-13T11:50:47",
+      "marker_key": "c203f88e8ed7d9943a1e"
     }
   },
   "pending": {
-    "186cae5f77bf14ef": {
-      "key": "186cae5f77bf14ef",
-      "identifier": "2.49.0.1.360.0.2026.12.13.11.21.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261213005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 18:50 WIB di sebagian wilayah Kep. Riau, khususnya di MORO, SENAYANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 20:30 WIB.",
-      "region": "Kep. Riau",
-      "issued": "2026-12-13T18:40:00+07:00",
-      "effective": "2026-12-13T18:50:00+07:00",
-      "expires": "2026-12-13T20:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "2a908271595d2851": {
       "key": "2a908271595d2851",
       "identifier": "2.49.0.1.360.0.2026.12.13.11.61.003",
@@ -74791,7 +74791,7 @@
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T11:17:45.138192+00:00",
-    "Kep. Riau": "2026-12-13T07:17:30.096413+00:00",
+    "Kep. Riau": "2026-12-13T11:50:53.322286+00:00",
     "Kep. Bangka Belitung": "2026-12-13T07:28:16.190164+00:00",
     "Kalimantan Utara": "2026-12-13T00:23:28.680344+00:00",
     "Bengkulu": "2026-12-13T11:16:47.529450+00:00",
@@ -174373,6 +174373,41 @@
         }
       ],
       "editorial_version": 5
+    },
+    "c203f88e8ed7d9943a1e": {
+      "post_id": 20969,
+      "media_id": 11609,
+      "last_wp_digest": "b7d0707f7890b1800a5a1dfb73ed615f99e8206eb9bd17f5d1926a494a7695a0",
+      "yoast_meta_digest": "66cdcee9f5d2daa1c9812133e0b1f3871844de7d9e924160fce27c813be870b5",
+      "status": "publish",
+      "last_payload_digest": "c3a9e339d45aa235c8c5e17d18aecb982448398b1c1bd7dd9c54aeb2164700bf",
+      "link": "https://dataloka.id/berita/20969/peringatan-dini-cuaca-kepulauan-riau-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:50:47",
+      "modified_at": "2026-12-13T11:50:47",
+      "marker_key": "c203f88e8ed7d9943a1e",
+      "region": "Kep. Riau",
+      "day": "2026-12-13",
+      "period": "Malam",
+      "latest_key": "186cae5f77bf14ef",
+      "entries": [
+        {
+          "key": "186cae5f77bf14ef",
+          "identifier": "2.49.0.1.360.0.2026.12.13.11.21.005",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261213005_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 18:50 WIB di sebagian wilayah Kep. Riau, khususnya di MORO, SENAYANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 20:30 WIB.",
+          "region": "Kep. Riau",
+          "issued": "2026-12-13T18:40:00+07:00",
+          "effective": "2026-12-13T18:50:00+07:00",
+          "expires": "2026-12-13T20:30:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -174400,16 +174435,16 @@
         "media_id": 11584
       }
     ],
-    "c203f88e8ed7d9943a1e": [
+    "63a541cf39c8fbd5569c": [
       {
-        "digest": "b7d0707f7890b1800a5a1dfb73ed615f99e8206eb9bd17f5d1926a494a7695a0",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kep. Riau, Malam (13 Desember 2026)",
+        "digest": "6f3e70ea812231cd92ff1ab88953be1e7f3df433262947f81dbfe9b757d0689f",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Barat, Malam (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kep. Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kep. Riau 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kep. Riau 13 Desember 2026 malam. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 20.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 13 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 13 Desember 2026 malam. Sebanyak 23 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 21.20 WITA."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   },
@@ -174471,11 +174506,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1177,
+    "created": 1178,
     "updated": 1803
   },
-  "last_publication_at": "2026-12-13T11:40:42.747623+00:00",
-  "last_publication_post_id": 20964,
+  "last_publication_at": "2026-12-13T11:50:53.322262+00:00",
+  "last_publication_post_id": 20969,
   "last_publish_cycle_at": "2026-12-13T11:40:42.588956+00:00",
   "last_publish_cycle": {
     "processed": 1,
