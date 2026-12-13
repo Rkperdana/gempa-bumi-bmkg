@@ -64320,7 +64320,42 @@
       "marker_key": "13f4e1adec3bcc7540b1"
     }
   },
-  "pending": {},
+  "pending": {
+    "712faa6d9fd7008c": {
+      "key": "712faa6d9fd7008c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-14T00:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bone: Cenrana, Kabupaten Wajo: Takkalalla, Sajoanging, Bola, Penrang, Kabupaten Luwu: Ponrang, Kamanre, Ponrang Selatan. Potensi perluasan wilayah: Kabupaten Bone: Tellu Siattinge, Ajangale, Dua Boccoe, Kabupaten Wajo: Pammana, Majauleng, Gilireng, Keera, Kabupaten Luwu: Bajo, Bua Ponrang, Belopa, Bua, Belopa Utara, Bajo Barat.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-14T00:30:00+08:00",
+      "effective": "2026-12-14T01:00:00+08:00",
+      "expires": "2026-12-14T03:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "7f12723d0e349fcd": {
+      "key": "7f12723d0e349fcd",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-13T23:49:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tasikmalaya: Cikalong. Potensi perluasan wilayah: Kabupaten Garut: Cibalong, Kabupaten Tasikmalaya: Cipatujah, Karangnunggal, Pancatengah, Cikatomas, Cibalong, Parungponteng, Bantarkalong, Bojongasih, Culamega, Bojonggambir, Salopa, Jatiwaras, Kabupaten Pangandaran: Parigi, Cijulang, Cimerak, Cigugur, Langkaplancar.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-13T23:49:00+07:00",
+      "effective": "2026-12-13T23:59:00+07:00",
+      "expires": "2026-12-14T02:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75506,7 +75541,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T16:52:33.446392+00:00",
+  "last_checked_at": "2026-12-13T17:02:31.515167+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175965,13 +176000,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T16:52:24.179604+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T17:02:21.157562+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T16:52:33.446392+00:00",
-  "last_collection_at": "2026-12-13T16:52:33.446392+00:00",
+  "last_collection_attempt_at": "2026-12-13T17:02:31.515167+00:00",
+  "last_collection_at": "2026-12-13T17:02:31.515167+00:00",
   "runner_id": "49111828912",
-  "active_province_count": 10,
+  "active_province_count": 9,
   "status_updates": {
     "2250c61f18983d6f1717": "berakhir",
     "c203f88e8ed7d9943a1e": "berakhir",
@@ -175981,7 +176016,8 @@
     "ad49b1e873f8a5cffdb0": "berakhir",
     "48efcb9495ffc7482c55": "berakhir",
     "13f4e1adec3bcc7540b1": "berakhir",
-    "dbb36c83acbd8e76e2e0": "berakhir"
+    "dbb36c83acbd8e76e2e0": "berakhir",
+    "92e604976597a4b79d80": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
