@@ -63678,27 +63678,25 @@
       "published_at": "2026-12-13T10:22:33",
       "modified_at": "2026-12-13T12:00:03",
       "marker_key": "63a541cf39c8fbd5569c"
-    }
-  },
-  "pending": {
+    },
     "1909e168c8f22503": {
-      "key": "1909e168c8f22503",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-13T18:40:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Moro, Kabupaten Lingga: Senayang. Potensi perluasan wilayah: Kabupaten Karimun: Tebing, Buru, Meral Barat, Belat.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-13T18:40:00+07:00",
-      "effective": "2026-12-13T18:50:00+07:00",
+      "fingerprint": "263d23704d627b3f920d10a68dbd88a0ed0b9e0397a2e55978a08facf57f5143",
+      "editorial_version": 5,
+      "province_period_key": "c203f88e8ed7d9943a1e",
       "expires": "2026-12-13T20:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20969,
+      "media_id": 11609,
+      "last_wp_digest": "a5015d0e4064e4739fcc77f69697bf57fcb795a88b4367b075e38f81d72c739b",
+      "yoast_meta_digest": "0108bc44e906019008c12e5ea280b4161c40b99abc49f3182381648da7ccd962",
+      "status": "publish",
+      "last_payload_digest": "74e43c71cba052df5f4f7de7500006138176afd52af9ab19dac5f3e5bdcbc558",
+      "link": "https://dataloka.id/berita/20969/peringatan-dini-cuaca-kepulauan-riau-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:50:47",
+      "modified_at": "2026-12-13T12:00:25",
+      "marker_key": "c203f88e8ed7d9943a1e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -74865,7 +74863,7 @@
     "Papua Pegunungan": "2026-12-11T11:41:19.532985+00:00",
     "Jabodetabek": "2026-12-13T08:24:32.814892+00:00",
     "Kepulauan Bangka Belitung": "2026-12-13T08:22:23.287137+00:00",
-    "Kepulauan Riau": "2026-12-13T08:13:36.623389+00:00",
+    "Kepulauan Riau": "2026-12-13T12:00:38.925524+00:00",
     "Papua Barat Daya": "2026-12-13T09:11:18.578340+00:00"
   },
   "province_days": {
@@ -174482,18 +174480,18 @@
     "c203f88e8ed7d9943a1e": {
       "post_id": 20969,
       "media_id": 11609,
-      "last_wp_digest": "b7d0707f7890b1800a5a1dfb73ed615f99e8206eb9bd17f5d1926a494a7695a0",
-      "yoast_meta_digest": "66cdcee9f5d2daa1c9812133e0b1f3871844de7d9e924160fce27c813be870b5",
+      "last_wp_digest": "a5015d0e4064e4739fcc77f69697bf57fcb795a88b4367b075e38f81d72c739b",
+      "yoast_meta_digest": "0108bc44e906019008c12e5ea280b4161c40b99abc49f3182381648da7ccd962",
       "status": "publish",
-      "last_payload_digest": "c3a9e339d45aa235c8c5e17d18aecb982448398b1c1bd7dd9c54aeb2164700bf",
+      "last_payload_digest": "74e43c71cba052df5f4f7de7500006138176afd52af9ab19dac5f3e5bdcbc558",
       "link": "https://dataloka.id/berita/20969/peringatan-dini-cuaca-kepulauan-riau-13-desember-2026-malam/",
       "published_at": "2026-12-13T11:50:47",
-      "modified_at": "2026-12-13T11:50:47",
+      "modified_at": "2026-12-13T12:00:25",
       "marker_key": "c203f88e8ed7d9943a1e",
-      "region": "Kep. Riau",
+      "region": "Kepulauan Riau",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "186cae5f77bf14ef",
+      "latest_key": "1909e168c8f22503",
       "entries": [
         {
           "key": "186cae5f77bf14ef",
@@ -174510,6 +174508,23 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "1909e168c8f22503",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-13T18:40:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Moro, Kabupaten Lingga: Senayang. Potensi perluasan wilayah: Kabupaten Karimun: Tebing, Buru, Meral Barat, Belat.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-13T18:40:00+07:00",
+          "effective": "2026-12-13T18:50:00+07:00",
+          "expires": "2026-12-13T20:30:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -174540,14 +174555,14 @@
         "media_id": 11584
       }
     ],
-    "c203f88e8ed7d9943a1e": [
+    "cb8493c69ea857f58ad4": [
       {
-        "digest": "a5015d0e4064e4739fcc77f69697bf57fcb795a88b4367b075e38f81d72c739b",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Malam (13 Desember 2026)",
+        "digest": "21012e44aca3f2eefbc0d563434b44b8469dc50f93b867b334c2c4ca0729c302",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tengah, Siang (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.30 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tengah 13 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tengah 13 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 17.30 WITA."
         },
         "media_id": 11609
       }
@@ -174612,13 +174627,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1178,
-    "updated": 1807
+    "updated": 1808
   },
-  "last_publication_at": "2026-12-13T12:00:07.973072+00:00",
-  "last_publication_post_id": 20878,
-  "last_publish_cycle_at": "2026-12-13T11:52:05.293598+00:00",
+  "last_publication_at": "2026-12-13T12:00:38.925496+00:00",
+  "last_publication_post_id": 20969,
+  "last_publish_cycle_at": "2026-12-13T12:00:39.222037+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
