@@ -59550,26 +59550,25 @@
       "published_at": "2026-12-13T02:23:26",
       "modified_at": "2026-12-13T02:53:56",
       "marker_key": "e9a9a9c2775d438f124d"
-    }
-  },
-  "pending": {
+    },
     "3038c956084d6357": {
-      "key": "3038c956084d6357",
-      "identifier": "2.49.0.1.360.0.2026.12.13.02.53.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261213002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ALOK BARAT, ALOK TIMUR, BOLA, DORENG, KANGAE, MAGEPANDA, MAPITARA, NITA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WITA.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-13T10:35:00+08:00",
-      "effective": "2026-12-13T11:00:00+08:00",
+      "fingerprint": "437410ef86e364708343fe691ee65b0e451f3e0fa8a4da91b0075b3ab2f90ab0",
+      "editorial_version": 5,
+      "province_period_key": "46b5495f19dac8014570",
       "expires": "2026-12-13T14:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20428,
+      "media_id": 11584,
+      "last_wp_digest": "5d27a71d3e890c467c33b1fdd3109206f4a1376a0a68eedcefdab355cb77f1a2",
+      "yoast_meta_digest": "dfdf879b32f53b752ca279bc66d67600cb4345e26f94de0289edce932c039fd1",
+      "status": "publish",
+      "last_payload_digest": "d8677e79a3ba949cccc4f9cfd9472f871fa2bb66cc586b007628f180bccfe981",
+      "link": "https://dataloka.id/berita/20428/peringatan-dini-cuaca-nusa-tenggara-timur-13-desember-2026-pagi/",
+      "published_at": "2026-12-13T02:24:13",
+      "modified_at": "2026-12-13T02:54:15",
+      "marker_key": "46b5495f19dac8014570"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70503,7 +70502,7 @@
     "Maluku": "2026-12-13T00:43:17.590532+00:00",
     "Jambi": "2026-12-12T14:11:28.295062+00:00",
     "Papua Tengah": "2026-12-12T17:52:32.523169+00:00",
-    "Nusa Tenggara Timur": "2026-12-13T02:42:42.758157+00:00",
+    "Nusa Tenggara Timur": "2026-12-13T02:54:19.889486+00:00",
     "Papua Selatan": "2026-12-12T21:42:41.410868+00:00",
     "Papua Pegunungan": "2026-12-11T11:41:19.532985+00:00",
     "Jabodetabek": "2026-12-12T14:30:32.819958+00:00",
@@ -163727,18 +163726,18 @@
     "46b5495f19dac8014570": {
       "post_id": 20428,
       "media_id": 11584,
-      "last_wp_digest": "b3cd68ade99d363f62211583fcc981831ec1c9c082a75e87129c22bd26040443",
-      "yoast_meta_digest": "249bfed53261ab1eb2db255d58aa5a7c9cc4a4f368eb696107dafe227f91aed0",
+      "last_wp_digest": "5d27a71d3e890c467c33b1fdd3109206f4a1376a0a68eedcefdab355cb77f1a2",
+      "yoast_meta_digest": "dfdf879b32f53b752ca279bc66d67600cb4345e26f94de0289edce932c039fd1",
       "status": "publish",
-      "last_payload_digest": "bab98a33c729766eb8e84f9d560ed30dfebb5dac881dbf3a4929d1c1c15699ac",
+      "last_payload_digest": "d8677e79a3ba949cccc4f9cfd9472f871fa2bb66cc586b007628f180bccfe981",
       "link": "https://dataloka.id/berita/20428/peringatan-dini-cuaca-nusa-tenggara-timur-13-desember-2026-pagi/",
       "published_at": "2026-12-13T02:24:13",
-      "modified_at": "2026-12-13T02:42:38",
+      "modified_at": "2026-12-13T02:54:15",
       "marker_key": "46b5495f19dac8014570",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "ced3f02355603b7e",
+      "latest_key": "3038c956084d6357",
       "entries": [
         {
           "key": "accc96856bd8b5e8",
@@ -163768,6 +163767,22 @@
           "issued": "2026-12-13T10:00:00+08:00",
           "effective": "2026-12-13T10:15:00+08:00",
           "expires": "2026-12-13T12:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "3038c956084d6357",
+          "identifier": "2.49.0.1.360.0.2026.12.13.02.53.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261213002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ALOK BARAT, ALOK TIMUR, BOLA, DORENG, KANGAE, MAGEPANDA, MAPITARA, NITA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WITA.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-13T10:35:00+08:00",
+          "effective": "2026-12-13T11:00:00+08:00",
+          "expires": "2026-12-13T14:00:00+08:00",
           "severity": "Moderate",
           "urgency": "Immediate",
           "certainty": "Observed",
@@ -163837,18 +163852,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "46b5495f19dac8014570": [
-      {
-        "digest": "5d27a71d3e890c467c33b1fdd3109206f4a1376a0a68eedcefdab355cb77f1a2",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Timur, Pagi (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 13 Desember 2026 pagi. Sebanyak 8 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.00 WITA."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-13T02:52:07.133135+00:00",
@@ -163864,13 +163867,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1078,
-    "updated": 1653
+    "updated": 1654
   },
-  "last_publication_at": "2026-12-13T02:54:00.379134+00:00",
-  "last_publication_post_id": 20426,
-  "last_publish_cycle_at": "2026-12-13T02:43:41.441856+00:00",
+  "last_publication_at": "2026-12-13T02:54:19.889458+00:00",
+  "last_publication_post_id": 20428,
+  "last_publish_cycle_at": "2026-12-13T02:54:20.188723+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 3,
     "pending": 0,
     "failures": []
   },
