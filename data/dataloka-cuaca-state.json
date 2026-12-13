@@ -64640,7 +64640,25 @@
       "marker_key": "dbb36c83acbd8e76e2e0"
     }
   },
-  "pending": {},
+  "pending": {
+    "017dcbd68bd2d6b9": {
+      "key": "017dcbd68bd2d6b9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-14T03:53:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Donggala: Rio Pakava, Balaesang, Tanantovea, Pinembani, Kabupaten Parigi Moutong: Kasimbar, Tinombo Selatan, Toribulu, Kabupaten Sigi: Kulawi, Dolo Selatan, Kota Palu: Palu Utara, Tawaeli. Potensi perluasan wilayah: Kabupaten Poso: Lore Utara, Lore Tengah, Lore Selatan, Lore Barat, Lore Piore, Kabupaten Donggala: Dampelas, Banawa, Labuan, Sindue, Sirenja, Banawa Selatan, Sindue Tombusabora, Sindue Tobata, Banawa Tengah, Balaesang Tanjung, Kabupaten Parigi Moutong: Parigi, Ampibabo, Sausu, Torue, Parigi Selatan, Balinggi, Parigi Barat, Siniu, Parigi Utara, Parigi Tengah, Sidoan, Kabupaten Sigi: Sigi Biromaru, Palolo, Nokilalaki, Lindu, Kulawi Selatan, Pipikoro, Gumbasa, Tanambulava, Dolo Barat, Dolo, Kinovaro, Marawola Barat, Kota Palu: Ulujadi, Mantikulore.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-14T03:53:00+08:00",
+      "effective": "2026-12-14T04:05:00+08:00",
+      "expires": "2026-12-14T06:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75886,7 +75904,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T20:01:36.061145+00:00",
+  "last_checked_at": "2026-12-13T20:11:33.269259+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176725,13 +176743,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T20:01:25.912730+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T20:11:21.992716+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T20:01:36.061145+00:00",
-  "last_collection_at": "2026-12-13T20:01:36.061145+00:00",
+  "last_collection_attempt_at": "2026-12-13T20:11:33.269259+00:00",
+  "last_collection_at": "2026-12-13T20:11:33.269259+00:00",
   "runner_id": "49143027546",
-  "active_province_count": 8,
+  "active_province_count": 9,
   "status_updates": {
     "40d78870e35affefb302": "berakhir"
   },
