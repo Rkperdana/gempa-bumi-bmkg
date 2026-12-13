@@ -64256,7 +64256,25 @@
       "marker_key": "f6f77920eed8fe1b71d9"
     }
   },
-  "pending": {},
+  "pending": {
+    "d6bfd5568232a934": {
+      "key": "d6bfd5568232a934",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-13T23:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok: Payung Sekaki, Gunung Talang, Bukit Sundi, Ix Koto Sungai Lasi, Tigo Lurah, Kabupaten Dharmasraya: Koto Baru, Sitiung, Sembilan Koto, Timpeh, Tiumang, Padang Laweh, Koto Besar, Kabupaten Solok Selatan: Sangir, Koto Parik Gadang Diateh, Sangir Jujuan, Sangir Batang Hari, Sangir Balai Janggo. Potensi perluasan wilayah: Kabupaten Pesisir Selatan: Pancung Soal, Koto Xi Tarusan, Lunang, Basa Ampek Balai Tapan, Ranah Ampek Hulu Tapan, Silaut, Kabupaten Solok: Pantai Cermin, Lembah Gumanti, Lembang Jaya, Kubung, X Koto Singkarak, X Koto Diatas, Junjung Sirih, Hiliran Gumanti, Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Kamang Baru, Lubuak Tarok, Kabupaten Tanah Datar: Batipuh, Rambatan, Lima Kaum, Tanjung Emas, Sungayang, Sungai Tarab, Pariangan, Batipuah Selatan, Kabupaten Dharmasraya: Pulau Punjung, Sungai Rumbai, Koto Salak, Kabupaten Solok Selatan: Sungai Pagu, Pauh Duo, Kota Padang: Padang Selatan, Padang Timur, Padang Barat, Padang Utara, Bungus Teluk Kabung, Lubuk Begalung, Lubuk Kilangan, Pauh, Kuranji, Nanggalo, Koto Tangah, Kota Solok: Lubuk Sikarah, Tanjung Harapan.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-13T23:30:00+07:00",
+      "effective": "2026-12-13T23:40:00+07:00",
+      "expires": "2026-12-14T03:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75442,7 +75460,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T16:32:29.094485+00:00",
+  "last_checked_at": "2026-12-13T16:42:33.393037+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175833,11 +175851,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T16:32:18.711936+00:00",
+  "website_checked_at": "2026-12-13T16:42:23.032962+00:00",
   "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T16:32:29.094485+00:00",
-  "last_collection_at": "2026-12-13T16:32:29.094485+00:00",
+  "last_collection_attempt_at": "2026-12-13T16:42:33.393037+00:00",
+  "last_collection_at": "2026-12-13T16:42:33.393037+00:00",
   "runner_id": "49111828912",
   "active_province_count": 9,
   "status_updates": {
@@ -175852,7 +175870,8 @@
     "40d78870e35affefb302": "berakhir",
     "ad49b1e873f8a5cffdb0": "berakhir",
     "48efcb9495ffc7482c55": "berakhir",
-    "13f4e1adec3bcc7540b1": "berakhir"
+    "13f4e1adec3bcc7540b1": "berakhir",
+    "dbb36c83acbd8e76e2e0": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
