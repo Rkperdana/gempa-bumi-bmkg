@@ -59646,6 +59646,22 @@
       "published_at": "2026-12-13T00:03:04",
       "modified_at": "2026-12-13T03:06:30",
       "marker_key": "b0e739d9f6e8908bd123"
+    },
+    "9187e891304232d6": {
+      "fingerprint": "ca3f28202eb64dcd96800fedb8522c2bca7e16019266e703164869aac7f4b9d4",
+      "editorial_version": 5,
+      "province_period_key": "516bccba15287254410d",
+      "expires": "2026-12-13T12:00:00+07:00",
+      "post_id": 20362,
+      "media_id": 11584,
+      "last_wp_digest": "6cd82bcc12aa47beed141b9dd4015dc70e9ec90c691ff777a3a2ef1c16393725",
+      "yoast_meta_digest": "16667b638e092a09a8c63d3c34772b35c3cf65576277d8de3ad4cfcf249490a3",
+      "status": "publish",
+      "last_payload_digest": "8f92752f413182e49621362bb88d3777eae6cdb611768a88942af2aa8793d973",
+      "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
+      "published_at": "2026-12-12T23:33:10",
+      "modified_at": "2026-12-13T03:16:09",
+      "marker_key": "516bccba15287254410d"
     }
   },
   "pending": {
@@ -59660,22 +59676,6 @@
       "issued": "2026-12-13T11:00:00+08:00",
       "effective": "2026-12-13T11:30:00+08:00",
       "expires": "2026-12-13T14:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "9187e891304232d6": {
-      "key": "9187e891304232d6",
-      "identifier": "2.49.0.1.360.0.2026.12.13.03.35.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261213002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 09:40 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, BATU PUTIH, CAMPLONG, KETAPANG, MANDING, PALENGGAAN, RUBARU, SOKOBANAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 12:00 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-13T09:30:00+07:00",
-      "effective": "2026-12-13T09:40:00+07:00",
-      "expires": "2026-12-13T12:00:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -70601,7 +70601,7 @@
     "Kalimantan Utara": "2026-12-13T00:23:28.680344+00:00",
     "Bengkulu": "2026-12-13T00:53:41.914990+00:00",
     "Sumatera Barat": "2026-12-12T16:10:14.916368+00:00",
-    "Jawa Timur": "2026-12-13T02:43:41.140876+00:00",
+    "Jawa Timur": "2026-12-13T03:16:13.680788+00:00",
     "Aceh": "2026-12-13T00:23:08.784301+00:00",
     "Papua": "2026-12-13T03:03:25.232613+00:00",
     "Papua Barat": "2026-12-12T16:00:56.112309+00:00",
@@ -163373,18 +163373,18 @@
     "516bccba15287254410d": {
       "post_id": 20362,
       "media_id": 11584,
-      "last_wp_digest": "2da6a143cc05e36d2883aa63cfcc4ef2022bfc34776e7ee273c5433ccdef32b8",
+      "last_wp_digest": "6cd82bcc12aa47beed141b9dd4015dc70e9ec90c691ff777a3a2ef1c16393725",
       "yoast_meta_digest": "16667b638e092a09a8c63d3c34772b35c3cf65576277d8de3ad4cfcf249490a3",
       "status": "publish",
-      "last_payload_digest": "f29167be86fba6adcd4473da94b9163f8f09d01ec150375ca8e286876497070c",
+      "last_payload_digest": "8f92752f413182e49621362bb88d3777eae6cdb611768a88942af2aa8793d973",
       "link": "https://dataloka.id/berita/20362/peringatan-dini-cuaca-jawa-timur-13-desember-2026-pagi/",
       "published_at": "2026-12-12T23:33:10",
-      "modified_at": "2026-12-13T02:43:37",
+      "modified_at": "2026-12-13T03:16:09",
       "marker_key": "516bccba15287254410d",
       "region": "Jawa Timur",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "c005265843762c7d",
+      "latest_key": "9187e891304232d6",
       "entries": [
         {
           "key": "764654a1ee10a2ad",
@@ -163419,6 +163419,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "9187e891304232d6",
+          "identifier": "2.49.0.1.360.0.2026.12.13.03.35.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261213002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 09:40 WIB di sebagian wilayah Jawa Timur, khususnya di AMBUNTEN, BATU PUTIH, CAMPLONG, KETAPANG, MANDING, PALENGGAAN, RUBARU, SOKOBANAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 12:00 WIB.",
+          "region": "Jawa Timur",
+          "issued": "2026-12-13T09:30:00+07:00",
+          "effective": "2026-12-13T09:40:00+07:00",
+          "expires": "2026-12-13T12:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         },
         {
           "key": "c005265843762c7d",
@@ -164084,14 +164100,14 @@
         "media_id": 11584
       }
     ],
-    "516bccba15287254410d": [
+    "46b5495f19dac8014570": [
       {
-        "digest": "6cd82bcc12aa47beed141b9dd4015dc70e9ec90c691ff777a3a2ef1c16393725",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Pagi (13 Desember 2026)",
+        "digest": "9b2fce31542790fceffddf9c35eaaaffc08cbd12416ff589a371ea65c90c115f",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Nusa Tenggara Timur, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 12.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 13 Desember 2026 pagi. Sebanyak 18 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.00 WITA."
         },
         "media_id": 11584
       }
@@ -164110,10 +164126,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1079,
-    "updated": 1658
+    "updated": 1659
   },
-  "last_publication_at": "2026-12-13T03:06:34.626820+00:00",
-  "last_publication_post_id": 20372,
+  "last_publication_at": "2026-12-13T03:16:13.680767+00:00",
+  "last_publication_post_id": 20362,
   "last_publish_cycle_at": "2026-12-13T03:06:34.853029+00:00",
   "last_publish_cycle": {
     "processed": 2,
