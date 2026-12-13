@@ -64430,6 +64430,22 @@
       "published_at": "2026-12-13T11:11:09",
       "modified_at": "2026-12-13T17:34:33",
       "marker_key": "92e604976597a4b79d80"
+    },
+    "e17ff6524cd9de14": {
+      "fingerprint": "5744d42d10aeb463aee97031fb24e2759c3f8ec52e53d1a2434f202ed82a03aa",
+      "editorial_version": 5,
+      "province_period_key": "dcf666da76b45b36017d",
+      "expires": "2026-12-14T04:30:00+09:00",
+      "post_id": 21165,
+      "media_id": 11584,
+      "last_wp_digest": "bcaf738f4962e1663b881394446c3611ccad00912c6a27c5e29d01aee5274b34",
+      "yoast_meta_digest": "23fc191b4051078f66bfc96b9e0b8b339294be368fb05e2e62338ab93259a339",
+      "status": "publish",
+      "last_payload_digest": "6fd2e0aff71c7b764795f5e9853670fce815015f4493f087beb91ab0eec26a1f",
+      "link": "https://dataloka.id/berita/21165/peringatan-dini-cuaca-papua-tengah-13-desember-2026-malam/",
+      "published_at": "2026-12-13T17:48:14",
+      "modified_at": "2026-12-13T17:48:14",
+      "marker_key": "dcf666da76b45b36017d"
     }
   },
   "pending": {
@@ -64448,23 +64464,6 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
-    "e17ff6524cd9de14": {
-      "key": "e17ff6524cd9de14",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-14T02:32:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mimika: Tembagapura, Mimika Timur Jauh, Kuala Kencana. Potensi perluasan wilayah: Kabupaten Mimika: Kwamki Narama, Hoya, Iwaka.",
-      "region": "Papua Tengah",
-      "issued": "2026-12-14T02:32:00+09:00",
-      "effective": "2026-12-14T02:35:00+09:00",
-      "expires": "2026-12-14T04:30:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
     },
     "0ef8abcb4b626fed": {
       "key": "0ef8abcb4b626fed",
@@ -75736,7 +75735,7 @@
     "Maluku Utara": "2026-12-13T10:50:59.158795+00:00",
     "Maluku": "2026-12-13T09:13:35.371055+00:00",
     "Jambi": "2026-12-13T17:26:25.742157+00:00",
-    "Papua Tengah": "2026-12-12T17:52:32.523169+00:00",
+    "Papua Tengah": "2026-12-13T17:48:48.567535+00:00",
     "Nusa Tenggara Timur": "2026-12-13T16:34:47.641969+00:00",
     "Papua Selatan": "2026-12-13T09:21:59.714050+00:00",
     "Papua Pegunungan": "2026-12-11T11:41:19.532985+00:00",
@@ -176251,6 +176250,42 @@
       ],
       "editorial_version": 5,
       "expiry_noted": "berakhir"
+    },
+    "dcf666da76b45b36017d": {
+      "post_id": 21165,
+      "media_id": 11584,
+      "last_wp_digest": "bcaf738f4962e1663b881394446c3611ccad00912c6a27c5e29d01aee5274b34",
+      "yoast_meta_digest": "23fc191b4051078f66bfc96b9e0b8b339294be368fb05e2e62338ab93259a339",
+      "status": "publish",
+      "last_payload_digest": "6fd2e0aff71c7b764795f5e9853670fce815015f4493f087beb91ab0eec26a1f",
+      "link": "https://dataloka.id/berita/21165/peringatan-dini-cuaca-papua-tengah-13-desember-2026-malam/",
+      "published_at": "2026-12-13T17:48:14",
+      "modified_at": "2026-12-13T17:48:14",
+      "marker_key": "dcf666da76b45b36017d",
+      "region": "Papua Tengah",
+      "day": "2026-12-13",
+      "period": "Malam",
+      "latest_key": "e17ff6524cd9de14",
+      "entries": [
+        {
+          "key": "e17ff6524cd9de14",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-14T02:32:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mimika: Tembagapura, Mimika Timur Jauh, Kuala Kencana. Potensi perluasan wilayah: Kabupaten Mimika: Kwamki Narama, Hoya, Iwaka.",
+          "region": "Papua Tengah",
+          "issued": "2026-12-14T02:32:00+09:00",
+          "effective": "2026-12-14T02:35:00+09:00",
+          "expires": "2026-12-14T04:30:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -176278,16 +176313,16 @@
         "media_id": 11584
       }
     ],
-    "dcf666da76b45b36017d": [
+    "63a541cf39c8fbd5569c": [
       {
-        "digest": "bcaf738f4962e1663b881394446c3611ccad00912c6a27c5e29d01aee5274b34",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Tengah, Malam (13 Desember 2026)",
+        "digest": "e03c3ea6cf2b5eba41c91627ce7aafd459771e5ed8de2e17807676cd452241bf",
+        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Barat, Malam (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Tengah 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Tengah 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 04.30 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Barat 13 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Barat 13 Desember 2026 malam. Sebanyak 10 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 03.00 WITA."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -176306,11 +176341,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1179,
+    "created": 1180,
     "updated": 1850
   },
-  "last_publication_at": "2026-12-13T17:35:02.734475+00:00",
-  "last_publication_post_id": 20930,
+  "last_publication_at": "2026-12-13T17:48:48.567509+00:00",
+  "last_publication_post_id": 21165,
   "last_publish_cycle_at": "2026-12-13T17:35:03.049502+00:00",
   "last_publish_cycle": {
     "processed": 1,
