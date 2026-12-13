@@ -59824,7 +59824,25 @@
       "marker_key": "46b5495f19dac8014570"
     }
   },
-  "pending": {},
+  "pending": {
+    "d0765c8fc63292b0": {
+      "key": "d0765c8fc63292b0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-13T10:26:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lingga: Lingga, Senayang, Kepulauan Posek. Potensi perluasan wilayah: Kabupaten Bintan: Seri Kuala Lobam, Kabupaten Karimun: Durai, Kabupaten Lingga: Lingga Timur, Selayar, Kota Batam: Galang.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-13T10:26:00+07:00",
+      "effective": "2026-12-13T10:36:00+07:00",
+      "expires": "2026-12-13T12:02:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70732,10 +70750,15 @@
       "region": "Kep. Riau",
       "expires": "2026-12-13T10:08:00+07:00",
       "reason": "expired"
+    },
+    "48428ba6f8917318": {
+      "region": "Banten",
+      "expires": "2026-12-13T10:40:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T03:35:57.247911+00:00",
+  "last_checked_at": "2026-12-13T03:45:58.269819+00:00",
   "last_served": {
     "Bali": "2026-12-13T02:53:39.972060+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -164445,14 +164468,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T03:35:40.444767+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-13T03:45:41.258552+00:00",
+  "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T03:35:57.247911+00:00",
-  "last_collection_at": "2026-12-13T03:35:57.247911+00:00",
+  "last_collection_attempt_at": "2026-12-13T03:45:58.269819+00:00",
+  "last_collection_at": "2026-12-13T03:45:58.269819+00:00",
   "runner_id": "49059662658",
-  "active_province_count": 16,
-  "status_updates": {},
+  "active_province_count": 15,
+  "status_updates": {
+    "559b62855bc25d9e4726": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1081,
