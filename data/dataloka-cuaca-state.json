@@ -63086,27 +63086,25 @@
       "published_at": "2026-12-13T08:23:44",
       "modified_at": "2026-12-13T10:31:16",
       "marker_key": "9c8a203da380bb14e26d"
-    }
-  },
-  "pending": {
+    },
     "d2ec7dd2bceafe49": {
-      "key": "d2ec7dd2bceafe49",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-13T18:50:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Moskona Utara, Kuri, Masyeta, Moskona Timur, Kabupaten Teluk Wondama: Wasior, Windesi, Teluk Duairi, Wondiboy, Naikere, Rasiei, Kuri Wamesa, Roon, Nikiwar. Potensi perluasan wilayah: Kabupaten Teluk Bintuni: Merdey, Moskona Selatan, Wamesa, Fafurwar, Kaitaro, Biscoop, Moskona Barat, Meyado, Kabupaten Teluk Wondama: Wamesa, Roswar, Kabupaten Kaimana: Teluk Arguni Atas, Kabupaten Pegunungan Arfak: Testega.",
-      "region": "Papua Barat",
-      "issued": "2026-12-13T18:50:00+09:00",
-      "effective": "2026-12-13T19:00:00+09:00",
+      "fingerprint": "d25d0ade554ace8091f047711943fe7323f465a465873bee5e938ab16d254d0b",
+      "editorial_version": 5,
+      "province_period_key": "ec31b6c1065c992bf9dc",
       "expires": "2026-12-13T22:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20768,
+      "media_id": 11584,
+      "last_wp_digest": "80bcd54f9a057a61ed1782504cb5dbb4b46cae2391ae56e14c4db7fb68f92854",
+      "yoast_meta_digest": "b251ac04d1b0702c99718c6b7e4df69259d6ec683155c783df2ae857dbc4fe69",
+      "status": "publish",
+      "last_payload_digest": "665fa0199b7e987a9141f822b5e533da11ae26d5191ac6d4b949b374461d0e16",
+      "link": "https://dataloka.id/berita/20768/peringatan-dini-cuaca-papua-barat-13-desember-2026-malam/",
+      "published_at": "2026-12-13T09:15:07",
+      "modified_at": "2026-12-13T10:31:41",
+      "marker_key": "ec31b6c1065c992bf9dc"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -74179,7 +74177,7 @@
     "Jawa Timur": "2026-12-13T10:04:10.186117+00:00",
     "Aceh": "2026-12-13T09:35:19.408614+00:00",
     "Papua": "2026-12-13T06:08:18.784177+00:00",
-    "Papua Barat": "2026-12-13T10:02:56.816721+00:00",
+    "Papua Barat": "2026-12-13T10:31:48.748508+00:00",
     "Riau": "2026-12-13T09:44:06.803262+00:00",
     "Sulawesi Tengah": "2026-12-13T10:12:29.593125+00:00",
     "Kalimantan Barat": "2026-12-13T09:42:24.203547+00:00",
@@ -172264,18 +172262,18 @@
     "ec31b6c1065c992bf9dc": {
       "post_id": 20768,
       "media_id": 11584,
-      "last_wp_digest": "f8bd0e3910b965f47ec37818032cda1f8b55f15c53538bb1ec43f474e5bce2d7",
-      "yoast_meta_digest": "7ebbbd0369dff328288815fcf6e37ff61c31748e7c5b3797a6bf02e90e08fb4f",
+      "last_wp_digest": "80bcd54f9a057a61ed1782504cb5dbb4b46cae2391ae56e14c4db7fb68f92854",
+      "yoast_meta_digest": "b251ac04d1b0702c99718c6b7e4df69259d6ec683155c783df2ae857dbc4fe69",
       "status": "publish",
-      "last_payload_digest": "ca34deb52ff0a199b15f17534542d25582832688e60769136d1a5892ef7f46a8",
+      "last_payload_digest": "665fa0199b7e987a9141f822b5e533da11ae26d5191ac6d4b949b374461d0e16",
       "link": "https://dataloka.id/berita/20768/peringatan-dini-cuaca-papua-barat-13-desember-2026-malam/",
       "published_at": "2026-12-13T09:15:07",
-      "modified_at": "2026-12-13T10:02:42",
+      "modified_at": "2026-12-13T10:31:41",
       "marker_key": "ec31b6c1065c992bf9dc",
       "region": "Papua Barat",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "0b69e99134a62435",
+      "latest_key": "d2ec7dd2bceafe49",
       "entries": [
         {
           "key": "0b69e99134a62435",
@@ -172311,6 +172309,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-13T18:00:00+09:00"
+        },
+        {
+          "key": "d2ec7dd2bceafe49",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-13T18:50:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Barat",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Moskona Utara, Kuri, Masyeta, Moskona Timur, Kabupaten Teluk Wondama: Wasior, Windesi, Teluk Duairi, Wondiboy, Naikere, Rasiei, Kuri Wamesa, Roon, Nikiwar. Potensi perluasan wilayah: Kabupaten Teluk Bintuni: Merdey, Moskona Selatan, Wamesa, Fafurwar, Kaitaro, Biscoop, Moskona Barat, Meyado, Kabupaten Teluk Wondama: Wamesa, Roswar, Kabupaten Kaimana: Teluk Arguni Atas, Kabupaten Pegunungan Arfak: Testega.",
+          "region": "Papua Barat",
+          "issued": "2026-12-13T18:50:00+09:00",
+          "effective": "2026-12-13T19:00:00+09:00",
+          "expires": "2026-12-13T22:00:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -172951,16 +172966,16 @@
         "media_id": 11584
       }
     ],
-    "ec31b6c1065c992bf9dc": [
+    "287b5cb6ae4de72524dd": [
       {
-        "digest": "80bcd54f9a057a61ed1782504cb5dbb4b46cae2391ae56e14c4db7fb68f92854",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua Barat, Malam (13 Desember 2026)",
+        "digest": "8ecef72078a16900a30644f87b78a53dbc859d6f84f9208142e7085e42934bff",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Timur, Siang (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Barat 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 22.00 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 13 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 13 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 16.30 WITA."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -173012,14 +173027,14 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1163,
-    "updated": 1785
+    "updated": 1786
   },
-  "last_publication_at": "2026-12-13T10:31:21.546773+00:00",
-  "last_publication_post_id": 20725,
-  "last_publish_cycle_at": "2026-12-13T10:28:16.333585+00:00",
+  "last_publication_at": "2026-12-13T10:31:48.748485+00:00",
+  "last_publication_post_id": 20768,
+  "last_publish_cycle_at": "2026-12-13T10:31:48.995744+00:00",
   "last_publish_cycle": {
-    "processed": 7,
-    "pending": 3,
+    "processed": 6,
+    "pending": 0,
     "failures": []
   },
   "jakarta_15701_restored": 15701
