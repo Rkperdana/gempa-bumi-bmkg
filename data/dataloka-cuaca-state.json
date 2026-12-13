@@ -61326,6 +61326,22 @@
       "published_at": "2026-12-13T07:14:42",
       "modified_at": "2026-12-13T07:14:42",
       "marker_key": "cd174926fafd4cd14b05"
+    },
+    "a7498176a25c04c6": {
+      "fingerprint": "be7ea57550fc3dc89fbc125e6944608b8ef8e6e544eaa0b4a273c8bad54ed0eb",
+      "editorial_version": 5,
+      "province_period_key": "bd2a464f89f3e813ce6f",
+      "expires": "2026-12-13T16:00:00+08:00",
+      "post_id": 20640,
+      "media_id": 11584,
+      "last_wp_digest": "3e6a9745af8dafc2119bc9fc937d6de987266aec52760d127c297319b22ae66b",
+      "yoast_meta_digest": "a762121110784d1719eb35341db504b2edf72b3349dba525c4f6df33565b9778",
+      "status": "publish",
+      "last_payload_digest": "b6b45c39061b93f3efa8560a95c52818b5c42ccc43fa9a5dc25cc9ed87e4f920",
+      "link": "https://dataloka.id/berita/20640/peringatan-dini-cuaca-sulawesi-selatan-13-desember-2026-sore/",
+      "published_at": "2026-12-13T07:16:58",
+      "modified_at": "2026-12-13T07:16:58",
+      "marker_key": "bd2a464f89f3e813ce6f"
     }
   },
   "pending": {
@@ -61345,23 +61361,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "a7498176a25c04c6": {
-      "key": "a7498176a25c04c6",
-      "identifier": "2.49.0.1.360.0.2026.12.13.07.73.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261213001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 13:45 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BALUSU, BANTAENG, BARRU, BENGO, BONTOLEMPANGANG, BONTOSIKUYU, BULUKUMPA, BUNGAYA, EREMERASA, LAMURU, LAPPARIAJA, LEMBANG, LIBURENG, LIUKANG TANGAYA, MARIORIWAWO, PARIGI, PONRE, RUMBIA, SINJAI SELATAN, SINOA, TOMPO BULU, TOMPOBULLU, TOWUTI, ULUERE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 16:00 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-13T13:20:00+08:00",
-      "effective": "2026-12-13T13:45:00+08:00",
-      "expires": "2026-12-13T16:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-13T15:00:00+08:00"
     },
     "12bb31b0659b9602": {
       "key": "12bb31b0659b9602",
@@ -72441,7 +72440,7 @@
     "Kalimantan Timur": "2026-12-13T07:12:22.027147+00:00",
     "Sulawesi Barat": "2026-12-13T07:08:21.327609+00:00",
     "Lampung": "2026-12-13T05:12:32.436914+00:00",
-    "Sulawesi Selatan": "2026-12-13T05:48:07.445321+00:00",
+    "Sulawesi Selatan": "2026-12-13T07:17:07.511466+00:00",
     "Jakarta": "2026-12-13T05:39:55.307313+00:00",
     "Banten": "2026-12-13T05:49:47.705308+00:00",
     "Jawa Barat": "2026-12-13T06:57:26.465916+00:00",
@@ -168571,6 +168570,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "bd2a464f89f3e813ce6f": {
+      "post_id": 20640,
+      "media_id": 11584,
+      "last_wp_digest": "3e6a9745af8dafc2119bc9fc937d6de987266aec52760d127c297319b22ae66b",
+      "yoast_meta_digest": "a762121110784d1719eb35341db504b2edf72b3349dba525c4f6df33565b9778",
+      "status": "publish",
+      "last_payload_digest": "b6b45c39061b93f3efa8560a95c52818b5c42ccc43fa9a5dc25cc9ed87e4f920",
+      "link": "https://dataloka.id/berita/20640/peringatan-dini-cuaca-sulawesi-selatan-13-desember-2026-sore/",
+      "published_at": "2026-12-13T07:16:58",
+      "modified_at": "2026-12-13T07:16:58",
+      "marker_key": "bd2a464f89f3e813ce6f",
+      "region": "Sulawesi Selatan",
+      "day": "2026-12-13",
+      "period": "Sore",
+      "latest_key": "a7498176a25c04c6",
+      "entries": [
+        {
+          "key": "a7498176a25c04c6",
+          "identifier": "2.49.0.1.360.0.2026.12.13.07.73.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261213001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 13:45 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BALUSU, BANTAENG, BARRU, BENGO, BONTOLEMPANGANG, BONTOSIKUYU, BULUKUMPA, BUNGAYA, EREMERASA, LAMURU, LAPPARIAJA, LEMBANG, LIBURENG, LIUKANG TANGAYA, MARIORIWAWO, PARIGI, PONRE, RUMBIA, SINJAI SELATAN, SINOA, TOMPO BULU, TOMPOBULLU, TOWUTI, ULUERE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 16:00 WITA.",
+          "region": "Sulawesi Selatan",
+          "issued": "2026-12-13T13:20:00+08:00",
+          "effective": "2026-12-13T13:45:00+08:00",
+          "expires": "2026-12-13T16:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "edition_at": "2026-12-13T15:00:00+08:00"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -168598,16 +168633,16 @@
         "media_id": 11584
       }
     ],
-    "bd2a464f89f3e813ce6f": [
+    "d8fc8141080ef8a107f8": [
       {
-        "digest": "3e6a9745af8dafc2119bc9fc937d6de987266aec52760d127c297319b22ae66b",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Sulawesi Selatan, Sore (13 Desember 2026)",
+        "digest": "de692cd7c545cfa30439ead49c1688c9f948764f978c8568118c2b3f435269e8",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kepulauan Riau, Siang (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Selatan",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Selatan 13 Desember 2026 Sore - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Selatan 13 Desember 2026 sore. Sebanyak 24 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 16.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 13 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 13 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 14.23 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -168633,11 +168668,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1126,
+    "created": 1127,
     "updated": 1713
   },
-  "last_publication_at": "2026-12-13T07:14:49.171635+00:00",
-  "last_publication_post_id": 20649,
+  "last_publication_at": "2026-12-13T07:17:07.511445+00:00",
+  "last_publication_post_id": 20640,
   "last_publish_cycle_at": "2026-12-13T07:14:49.401637+00:00",
   "last_publish_cycle": {
     "processed": 9,
