@@ -64576,7 +64576,41 @@
       "marker_key": "ca89cbd8e11b33d7fcad"
     }
   },
-  "pending": {},
+  "pending": {
+    "f66694c447d1e2fa": {
+      "key": "f66694c447d1e2fa",
+      "identifier": "2.49.0.1.360.0.2026.12.13.19.71.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSR20261213002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 03:42 WITA di sebagian wilayah Sulawesi Utara, khususnya di AERTEMBAGA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 06:00 WITA.",
+      "region": "Sulawesi Utara",
+      "issued": "2026-12-14T03:27:00+08:00",
+      "effective": "2026-12-14T03:42:00+08:00",
+      "expires": "2026-12-14T06:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "da5c6bfde3578e2b": {
+      "key": "da5c6bfde3578e2b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-14T02:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bengkulu",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Selatan: Kedurang Ilir, Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Sindang Beliti Ilir, Kabupaten Bengkulu Utara: Lais, Batik Nau. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Kedurang, Seginim, Manna, Kota Manna, Air Nipis, Bunga Mas, Pasar Manna, Kabupaten Rejang Lebong: Sindang Kelingi, Selupu Rejang, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Kabupaten Bengkulu Utara: Kerkap, Ketahun, Air Besi, Hulu Palik, Air Padang, Arma Jaya, Tanjung Agung Palik, Pinang Raya, Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Utara, Kaur Tengah, Kaur Selatan, Maje, Semidang Gumay, Kelam Tengah, Luas, Tetap, Lungkang Kule, Padang Guci Hilir, Kabupaten Seluma: Semidang Alas, Ulu Talo, Kabupaten Kepahiang: Muara Kemumu.",
+      "region": "Bengkulu",
+      "issued": "2026-12-14T02:25:00+07:00",
+      "effective": "2026-12-14T02:30:00+07:00",
+      "expires": "2026-12-14T04:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75812,7 +75846,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T19:31:33.526128+00:00",
+  "last_checked_at": "2026-12-13T19:41:37.262929+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176565,13 +176599,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T19:31:23.373102+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T19:41:26.042277+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T19:31:33.526128+00:00",
-  "last_collection_at": "2026-12-13T19:31:33.526128+00:00",
+  "last_collection_attempt_at": "2026-12-13T19:41:37.262929+00:00",
+  "last_collection_at": "2026-12-13T19:41:37.262929+00:00",
   "runner_id": "49143027546",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
