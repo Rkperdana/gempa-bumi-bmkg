@@ -62785,23 +62785,6 @@
     }
   },
   "pending": {
-    "de21860b8b8e534d": {
-      "key": "de21860b8b8e534d",
-      "identifier": "2.49.0.1.360.0.2026.12.13.09.17.004",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261213004_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bengkulu",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR BESI, AIR PADANG, ARMA JAYA, BANG HAJI, BATIK NAU, GIRI MULYA, HULU PALIK, KAUR UTARA, KEDURANG, KINAL, LUBUK SANDI, MUARA SAHUNG, NAPAL PUTIH, PADANG GUCI HULU, PADANG JAYA, PAGAR JATI, PEMATANG TIGA, SELUMA BARAT, SELUMA UTARA, SUKARAJA, ULOK KUPAI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 17:00 WIB.",
-      "region": "Bengkulu",
-      "issued": "2026-12-13T14:50:00+07:00",
-      "effective": "2026-12-13T15:00:00+07:00",
-      "expires": "2026-12-13T17:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-13T15:00:00+07:00"
-    },
     "0b69e99134a62435": {
       "key": "0b69e99134a62435",
       "identifier": "2.49.0.1.360.0.2026.12.13.09.92.002",
@@ -73891,6 +73874,11 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-13T16:45:00+07:00",
       "reason": "expired"
+    },
+    "de21860b8b8e534d": {
+      "region": "Bengkulu",
+      "expires": "2026-12-13T17:00:00+07:00",
+      "reason": "BMKG revised or expired this alert"
     }
   },
   "unread_urls": [
@@ -172169,6 +172157,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 13 Desember 2026 sore. Sebanyak 21 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 17.00 WIB."
         },
         "media_id": 11584
+      }
+    ],
+    "fa5c24921577f2bbbac8": [
+      {
+        "digest": "99ba11714156171f98710b2166a30632cc74fa79f94da3147bb0d29ff4b6afec",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Sore (13 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 13 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 13 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 18.50 WIB."
+        },
+        "media_id": 11587
       }
     ]
   },
