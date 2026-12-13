@@ -59264,7 +59264,42 @@
       "marker_key": "777282591794360a2883"
     }
   },
-  "pending": {},
+  "pending": {
+    "f9f4446a90a485c3": {
+      "key": "f9f4446a90a485c3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-13T08:22:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Barat Daya: Damer, Pulau-Pulau Babar, Pulau Wetang. Potensi perluasan wilayah: Kabupaten Kepulauan Tanimbar: Wer Maktian, Kabupaten Maluku Barat Daya: Mndona Hiera, Pulau-Pulau Babar Timur, Kepulauan Romang.",
+      "region": "Maluku",
+      "issued": "2026-12-13T08:22:00+09:00",
+      "effective": "2026-12-13T08:35:00+09:00",
+      "expires": "2026-12-13T11:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "f7260e594d1a98bb": {
+      "key": "f7260e594d1a98bb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-13T07:29:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Temon, Wates, Panjatan. Potensi perluasan wilayah: Kabupaten Kulon Progo: Galur, Lendah, Sentolo, Pengasih, Kokap, Girimulyo, Nanggulan, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Pajangan, Bantul, Jetis, Imogiri, Dlingo, Banguntapan, Pleret, Piyungan, Sewon, Kasihan, Sedayu, Kabupaten Gunungkidul: Wonosari, Playen, Patuk, Paliyan, Panggang, Tepus, Semanu, Karangmojo, Ponjong, Rongkop, Saptosari, Girisubo, Tanjungsari, Purwosari.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-13T07:29:00+07:00",
+      "effective": "2026-12-13T07:35:00+07:00",
+      "expires": "2026-12-13T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70120,7 +70155,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T00:32:09.026551+00:00",
+  "last_checked_at": "2026-12-13T00:42:11.742654+00:00",
   "last_served": {
     "Bali": "2026-12-12T13:21:07.351125+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -163011,13 +163046,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T00:31:58.905125+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T00:41:59.600138+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T00:32:09.026551+00:00",
-  "last_collection_at": "2026-12-13T00:32:09.026551+00:00",
+  "last_collection_attempt_at": "2026-12-13T00:42:11.742654+00:00",
+  "last_collection_at": "2026-12-13T00:42:11.742654+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
