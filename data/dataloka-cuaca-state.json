@@ -64542,27 +64542,25 @@
       "published_at": "2026-12-13T11:12:37",
       "modified_at": "2026-12-13T18:33:22",
       "marker_key": "2250c61f18983d6f1717"
-    }
-  },
-  "pending": {
+    },
     "a951e34d7dd62297": {
-      "key": "a951e34d7dd62297",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-14T03:25:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Kaureh, Ebungfao, Kota Jayapura: Heram. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani Barat, Kemtuk, Kemtuk Gresi, Waibu, Kabupaten Sarmi: Pantai Timur, Kota Jayapura: Jayapura Utara, Jayapura Selatan, Abepura.",
-      "region": "Papua",
-      "issued": "2026-12-14T03:25:00+09:00",
-      "effective": "2026-12-14T03:30:00+09:00",
+      "fingerprint": "26fcc13e9a1465e98607dc91e920d2644a88c992843e6ff3ad52ff7a5293a1ec",
+      "editorial_version": 5,
+      "province_period_key": "ad49b1e873f8a5cffdb0",
       "expires": "2026-12-14T05:30:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 21006,
+      "media_id": 11609,
+      "last_wp_digest": "ffddbd8640d4c41e3cee105375604086fa7985b874a5c2500ec1ca6705d22921",
+      "yoast_meta_digest": "81833a447a703c7452eb1f0712930e6e30cb04204c5a528ce8ef3deef8d0e62f",
+      "status": "publish",
+      "last_payload_digest": "bc3042df2e7845e7d3156326f134a19f44fccd5a904efa677797620e655b927e",
+      "link": "https://dataloka.id/berita/21006/peringatan-dini-cuaca-papua-13-desember-2026-malam/",
+      "published_at": "2026-12-13T13:03:43",
+      "modified_at": "2026-12-13T18:43:47",
+      "marker_key": "ad49b1e873f8a5cffdb0"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75779,7 +75777,7 @@
     "Sumatera Barat": "2026-12-13T16:44:52.162131+00:00",
     "Jawa Timur": "2026-12-13T11:26:22.704250+00:00",
     "Aceh": "2026-12-13T15:23:20.948035+00:00",
-    "Papua": "2026-12-13T18:14:21.525720+00:00",
+    "Papua": "2026-12-13T18:44:19.847643+00:00",
     "Papua Barat": "2026-12-13T10:31:48.748508+00:00",
     "Riau": "2026-12-13T11:30:44.633046+00:00",
     "Sulawesi Tengah": "2026-12-13T17:54:28.449911+00:00",
@@ -176369,18 +176367,18 @@
     "ad49b1e873f8a5cffdb0": {
       "post_id": 21006,
       "media_id": 11609,
-      "last_wp_digest": "8dba4214ca99c58882586d9c69fb82950d46e503a8598e0af07842a65e1da9ca",
-      "yoast_meta_digest": "3fd3c64b49378e4a57d8d8dc60dc8ce58cb045597a57d10d13bfff573b2caf0c",
+      "last_wp_digest": "ffddbd8640d4c41e3cee105375604086fa7985b874a5c2500ec1ca6705d22921",
+      "yoast_meta_digest": "81833a447a703c7452eb1f0712930e6e30cb04204c5a528ce8ef3deef8d0e62f",
       "status": "publish",
-      "last_payload_digest": "c9c25f88121160ed137100e7630978aaca45434a5ccbf3ce5945f8e864e8ef58",
+      "last_payload_digest": "bc3042df2e7845e7d3156326f134a19f44fccd5a904efa677797620e655b927e",
       "link": "https://dataloka.id/berita/21006/peringatan-dini-cuaca-papua-13-desember-2026-malam/",
       "published_at": "2026-12-13T13:03:43",
-      "modified_at": "2026-12-13T18:13:47",
+      "modified_at": "2026-12-13T18:43:47",
       "marker_key": "ad49b1e873f8a5cffdb0",
       "region": "Papua",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "fcdffb88bf8d5c0c",
+      "latest_key": "a951e34d7dd62297",
       "entries": [
         {
           "key": "0c9caa860a05c687",
@@ -176411,6 +176409,23 @@
           "issued": "2026-12-14T03:00:00+09:00",
           "effective": "2026-12-14T03:08:00+09:00",
           "expires": "2026-12-14T05:00:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        },
+        {
+          "key": "a951e34d7dd62297",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-14T03:25:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Kaureh, Ebungfao, Kota Jayapura: Heram. Potensi perluasan wilayah: Kabupaten Jayapura: Sentani Barat, Kemtuk, Kemtuk Gresi, Waibu, Kabupaten Sarmi: Pantai Timur, Kota Jayapura: Jayapura Utara, Jayapura Selatan, Abepura.",
+          "region": "Papua",
+          "issued": "2026-12-14T03:25:00+09:00",
+          "effective": "2026-12-14T03:30:00+09:00",
+          "expires": "2026-12-14T05:30:00+09:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -176480,18 +176495,6 @@
         },
         "media_id": 11584
       }
-    ],
-    "ad49b1e873f8a5cffdb0": [
-      {
-        "digest": "ffddbd8640d4c41e3cee105375604086fa7985b874a5c2500ec1ca6705d22921",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Malam (13 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 05.30 WIT."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-13T18:41:26.786687+00:00",
@@ -176505,11 +176508,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1180,
-    "updated": 1856
+    "updated": 1857
   },
-  "last_publication_at": "2026-12-13T18:33:53.138813+00:00",
-  "last_publication_post_id": 20934,
-  "last_publish_cycle_at": "2026-12-13T18:33:53.492619+00:00",
+  "last_publication_at": "2026-12-13T18:44:19.847617+00:00",
+  "last_publication_post_id": 21006,
+  "last_publish_cycle_at": "2026-12-13T18:44:20.194732+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
