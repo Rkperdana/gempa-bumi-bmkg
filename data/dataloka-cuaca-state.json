@@ -64846,6 +64846,22 @@
       "published_at": "2026-12-13T11:23:16",
       "modified_at": "2026-12-13T22:24:58",
       "marker_key": "dbb36c83acbd8e76e2e0"
+    },
+    "71e3372657cf1372": {
+      "fingerprint": "6b97379bd31837eb12a5c1ce4fb5fe5c9586acf346b4ce8266a3bd0529b51416",
+      "editorial_version": 5,
+      "province_period_key": "cdcf612aa428ab0b3bfb",
+      "expires": "2026-12-14T10:00:00+09:00",
+      "post_id": 21248,
+      "media_id": 11587,
+      "last_wp_digest": "d031105831e403e5f6537ee51eb2897ee8961a7b19afb6c342d2ab5367166b32",
+      "yoast_meta_digest": "07a6a243a5499a4a8495caa72d81b40ac1172fd30985436f8285131024220f33",
+      "status": "publish",
+      "last_payload_digest": "0326085a4c8b41532f6e4015b2d06c2d5580a95defac46830714093438f48512",
+      "link": "https://dataloka.id/berita/21248/peringatan-dini-cuaca-papua-14-desember-2026-pagi/",
+      "published_at": "2026-12-13T23:00:54",
+      "modified_at": "2026-12-13T23:00:54",
+      "marker_key": "cdcf612aa428ab0b3bfb"
     }
   },
   "pending": {
@@ -64865,22 +64881,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
-    },
-    "71e3372657cf1372": {
-      "key": "71e3372657cf1372",
-      "identifier": "2.49.0.1.360.0.2026.12.13.22.91.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261213007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua",
-      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 08:00 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, PULAU YERUI, TELUK AMPIMOI, YAPEN BARAT, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 10:00 WIT.",
-      "region": "Papua",
-      "issued": "2026-12-14T07:47:00+09:00",
-      "effective": "2026-12-14T08:00:00+09:00",
-      "expires": "2026-12-14T10:00:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
     "cb04e431eb77cf9e": {
       "key": "cb04e431eb77cf9e",
@@ -76242,7 +76242,7 @@
     "Sumatera Barat": "2026-12-13T22:25:03.563944+00:00",
     "Jawa Timur": "2026-12-13T11:26:22.704250+00:00",
     "Aceh": "2026-12-13T15:23:20.948035+00:00",
-    "Papua": "2026-12-13T18:44:19.847643+00:00",
+    "Papua": "2026-12-13T23:01:26.550548+00:00",
     "Papua Barat": "2026-12-13T10:31:48.748508+00:00",
     "Riau": "2026-12-13T22:24:40.143301+00:00",
     "Sulawesi Tengah": "2026-12-13T22:10:03.202465+00:00",
@@ -177360,6 +177360,41 @@
         }
       ],
       "editorial_version": 5
+    },
+    "cdcf612aa428ab0b3bfb": {
+      "post_id": 21248,
+      "media_id": 11587,
+      "last_wp_digest": "d031105831e403e5f6537ee51eb2897ee8961a7b19afb6c342d2ab5367166b32",
+      "yoast_meta_digest": "07a6a243a5499a4a8495caa72d81b40ac1172fd30985436f8285131024220f33",
+      "status": "publish",
+      "last_payload_digest": "0326085a4c8b41532f6e4015b2d06c2d5580a95defac46830714093438f48512",
+      "link": "https://dataloka.id/berita/21248/peringatan-dini-cuaca-papua-14-desember-2026-pagi/",
+      "published_at": "2026-12-13T23:00:54",
+      "modified_at": "2026-12-13T23:00:54",
+      "marker_key": "cdcf612aa428ab0b3bfb",
+      "region": "Papua",
+      "day": "2026-12-14",
+      "period": "Pagi",
+      "latest_key": "71e3372657cf1372",
+      "entries": [
+        {
+          "key": "71e3372657cf1372",
+          "identifier": "2.49.0.1.360.0.2026.12.13.22.91.007",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261213007_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Papua",
+          "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 08:00 WIT di sebagian wilayah Papua, khususnya di ANGKAISERA, ANOTAUREI, KEPULAUAN AMBAI, PULAU YERUI, TELUK AMPIMOI, YAPEN BARAT, YAWAKUKAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 10:00 WIT.",
+          "region": "Papua",
+          "issued": "2026-12-14T07:47:00+09:00",
+          "effective": "2026-12-14T08:00:00+09:00",
+          "expires": "2026-12-14T10:00:00+09:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -177398,18 +177433,6 @@
         },
         "media_id": null
       }
-    ],
-    "cdcf612aa428ab0b3bfb": [
-      {
-        "digest": "d031105831e403e5f6537ee51eb2897ee8961a7b19afb6c342d2ab5367166b32",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Papua, Pagi (14 Desember 2026)",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 14 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 14 Desember 2026 pagi. Sebanyak 7 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 10.00 WIT."
-        },
-        "media_id": 11587
-      }
     ]
   },
   "website_checked_at": "2026-12-13T22:52:53.662744+00:00",
@@ -177430,15 +177453,15 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1186,
+    "created": 1187,
     "updated": 1869
   },
-  "last_publication_at": "2026-12-13T22:25:03.563922+00:00",
-  "last_publication_post_id": 20947,
-  "last_publish_cycle_at": "2026-12-13T22:43:29.802353+00:00",
+  "last_publication_at": "2026-12-13T23:01:26.550525+00:00",
+  "last_publication_post_id": 21248,
+  "last_publish_cycle_at": "2026-12-13T23:01:26.958315+00:00",
   "last_publish_cycle": {
-    "processed": 0,
-    "pending": 1,
+    "processed": 1,
+    "pending": 3,
     "failures": []
   },
   "jakarta_15701_restored": 15701
