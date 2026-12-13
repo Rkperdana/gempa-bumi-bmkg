@@ -64000,7 +64000,56 @@
       "marker_key": "8bbb88baf0b51b55c874"
     }
   },
-  "pending": {},
+  "pending": {
+    "b0f98c1463b01f26": {
+      "key": "b0f98c1463b01f26",
+      "identifier": "2.49.0.1.360.0.2026.12.13.14.76.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261213007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 22:56 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, BAMBAIRA, BAMBALAMOTU, BARAS, BINUANG, DAPURANG, DURIPOKU, KALUKKU, MAMUJU, MESSAWA, NOSU, PAMBOANG, PANA, PAPALANG, PASANGKAYU, POLEWALI, SAMPAGA, SARJO, SARUDU, SENDANA, SIMBORO, SUMARORONG, TAMMERODO SENDANA, TAPALANG BARAT, TOMMO, TUBO SENDANA, ULUMANDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 00:00 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-13T22:26:00+08:00",
+      "effective": "2026-12-13T22:56:00+08:00",
+      "expires": "2026-12-14T00:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "823b18ee28842dcc": {
+      "key": "823b18ee28842dcc",
+      "identifier": "2.49.0.1.360.0.2026.12.13.14.61.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261213004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 21:55 WIB di sebagian wilayah Kalimantan Barat, khususnya di BATU AMPAR, BIKA, BUNUT HILIR, EMBALOH HILIR, KAYAN HULU, KEPULAUAN KARIMATA, MATAN HILIR UTARA, PINOH UTARA, SUKADANA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 00:00 WIB.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-13T21:25:00+07:00",
+      "effective": "2026-12-13T21:55:00+07:00",
+      "expires": "2026-12-14T00:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "7aae32425e3cb844": {
+      "key": "7aae32425e3cb844",
+      "identifier": "2.49.0.1.360.0.2026.12.13.14.76.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261213006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 21:24 WITA di sebagian wilayah Sulawesi Barat, khususnya di ANREAPI, BAMBAIRA, BAMBALAMOTU, BINUANG, KALUKKU, MAMUJU, MESSAWA, NOSU, PAMBOANG, PANA, PAPALANG, PASANGKAYU, POLEWALI, SAMPAGA, SARJO, SENDANA, SIMBORO, SUMARORONG, TAMMERODO SENDANA, TAPALANG BARAT, TOMMO, TUBO SENDANA, ULUMANDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 22:54 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-13T20:54:00+08:00",
+      "effective": "2026-12-13T21:24:00+08:00",
+      "expires": "2026-12-13T22:54:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75153,10 +75202,15 @@
       "region": "Sulawesi Tengah",
       "expires": "2026-12-13T21:30:00+08:00",
       "reason": "expired"
+    },
+    "e5aaec923430fdd9": {
+      "region": "Bengkulu",
+      "expires": "2026-12-13T21:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T14:22:43.750828+00:00",
+  "last_checked_at": "2026-12-13T14:32:42.000424+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -175260,11 +175314,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T14:22:27.413614+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-13T14:32:26.355709+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T14:22:43.750828+00:00",
-  "last_collection_at": "2026-12-13T14:22:43.750828+00:00",
+  "last_collection_attempt_at": "2026-12-13T14:32:42.000424+00:00",
+  "last_collection_at": "2026-12-13T14:32:42.000424+00:00",
   "runner_id": "49111828912",
   "active_province_count": 14,
   "status_updates": {
