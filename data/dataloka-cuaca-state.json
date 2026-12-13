@@ -60992,7 +60992,58 @@
       "marker_key": "f1f208fbe9390bf4322d"
     }
   },
-  "pending": {},
+  "pending": {
+    "b8243ca76e954095": {
+      "key": "b8243ca76e954095",
+      "identifier": "2.49.0.1.360.0.2026.12.13.06.96.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261213002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Papua Barat Daya",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 15:20 WIT di sebagian wilayah Papua Barat Daya, khususnya di AIMAS, AYAMARU UTARA, BAMUSBAMA, BATANTA SELATAN, BERAUR, BUK, KAIS, KAIS DARAT, KLAMONO, KLAYILI, KONHIR, MAKBON, MALABOTOM, MARE SELATAN, MARIAT, MAUDUS, MAYAMUK, SALAWATI SELATAN, SALAWATI TENGAH, SALAWATI UTARA, SAYOSA, SEGET, SELEMKAI, WEMAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 18:20 WIT.",
+      "region": "Papua Barat Daya",
+      "issued": "2026-12-13T14:49:00+09:00",
+      "effective": "2026-12-13T15:20:00+09:00",
+      "expires": "2026-12-13T18:20:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "76c1453a67966f4c": {
+      "key": "76c1453a67966f4c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-13T14:03:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Limboto, Tabongo. Potensi perluasan wilayah: Kabupaten Gorontalo: Danau Limboto, Telaga, Batudaa, Batudaa Pantai, Telaga Biru, Bongomeme, Limboto Barat, Tilango, Biluhu, Talaga Jaya, Dungaliyo, Kabupaten Boalemo: Mananggu, Botumoita, Kabupaten Bone Bolango: Tapa, Suwawa, Bonepantai, Bulango Utara, Tilongkabila, Bone Raya, Suwawa Timur, Bulango Ulu, Bulango Selatan, Bulango Timur, Bulawa, Kabupaten Pahuwato: Lemito, Randangan, Paguat, Patilanggio, Taluditi, Dengilo, Buntulia, Wanggarasi, Popayato Timur, Kota Gorontalo: Kota Barat, Kota Utara, Dungingi, Kota Timur, Kota Tengah, Sipatana.",
+      "region": "Gorontalo",
+      "issued": "2026-12-13T14:03:00+08:00",
+      "effective": "2026-12-13T14:15:00+08:00",
+      "expires": "2026-12-13T16:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "2ddde82ae71caaec": {
+      "key": "2ddde82ae71caaec",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-13T13:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Bambalamotu, Pasangkayu, Kabupaten Mamasa: Aralle, Tabulahan, Kabupaten Mamuju Tengah: Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Dapurang, Bulu Taba, Pedongga, Kabupaten Mamuju: Mamuju, Tapalang, Kalukku, Bonehau, Kabupaten Mamasa: Mambi, Bambang, Buntumalangka, Kabupaten Majene: Malunda, Kabupaten Mamuju Tengah: Topoyo.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-13T13:40:00+08:00",
+      "effective": "2026-12-13T14:10:00+08:00",
+      "expires": "2026-12-13T15:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -71952,10 +72003,8 @@
       "reason": "Alert has left the active BMKG feed"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_checked_at": "2026-12-13T05:56:32.793543+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T06:16:24.853152+00:00",
   "last_served": {
     "Bali": "2026-12-13T05:38:34.416060+00:00",
     "Sumatera Utara": "2026-12-13T05:38:09.554716+00:00",
@@ -167576,13 +167625,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T06:06:03.279328+00:00",
-  "website_active_count": 27,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_collection_attempt_at": "2026-12-13T06:06:39.817001+00:00",
-  "last_collection_at": "2026-12-13T06:06:39.817001+00:00",
+  "website_checked_at": "2026-12-13T06:15:50.628148+00:00",
+  "website_active_count": 28,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T06:16:24.853152+00:00",
+  "last_collection_at": "2026-12-13T06:16:24.853152+00:00",
   "runner_id": "49059662658",
   "active_province_count": 30,
   "status_updates": {},
