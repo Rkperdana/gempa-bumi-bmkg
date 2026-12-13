@@ -59598,27 +59598,25 @@
       "published_at": "2026-12-13T02:23:26",
       "modified_at": "2026-12-13T03:03:40",
       "marker_key": "e9a9a9c2775d438f124d"
-    }
-  },
-  "pending": {
+    },
     "86a8ce64625febf9": {
-      "key": "86a8ce64625febf9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T10:35:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Nita, Bola, Magepanda, Alok Barat, Alok Timur, Kangae, Doreng, Mapitara. Potensi perluasan wilayah: Kabupaten Sikka: Paga, Mego, Lela, Alok, Nelle, Waigete, Kewapante, Koting, Tana Wawo, Hewokloang, Kabupaten Ende: Wolowaru, Lio Timur, Kota Baru, Ndori, Lepembusu Kelisoke.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-13T10:35:00+08:00",
-      "effective": "2026-12-13T11:00:00+08:00",
+      "fingerprint": "79aa5f34ac002905ddf1bc1426a58bc00dba1f83833de64a427d90779206b9c8",
+      "editorial_version": 5,
+      "province_period_key": "46b5495f19dac8014570",
       "expires": "2026-12-13T14:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20428,
+      "media_id": 11584,
+      "last_wp_digest": "63a6099d5952d3855acb8e720449cf0abf64b7ccea17799c9edfd46389acec74",
+      "yoast_meta_digest": "bfdbb10a11eedb60a258f35290f32786137b5e701ada4bba1eb7bb80dc6c116f",
+      "status": "publish",
+      "last_payload_digest": "2f39ae03eb9d716dee2dc258a0e20fd307d72562af54b4029486c034a1ff758a",
+      "link": "https://dataloka.id/berita/20428/peringatan-dini-cuaca-nusa-tenggara-timur-13-desember-2026-pagi/",
+      "published_at": "2026-12-13T02:24:13",
+      "modified_at": "2026-12-13T03:03:59",
+      "marker_key": "46b5495f19dac8014570"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70560,7 +70558,7 @@
     "Maluku": "2026-12-13T00:43:17.590532+00:00",
     "Jambi": "2026-12-12T14:11:28.295062+00:00",
     "Papua Tengah": "2026-12-12T17:52:32.523169+00:00",
-    "Nusa Tenggara Timur": "2026-12-13T02:54:19.889486+00:00",
+    "Nusa Tenggara Timur": "2026-12-13T03:04:03.840676+00:00",
     "Papua Selatan": "2026-12-12T21:42:41.410868+00:00",
     "Papua Pegunungan": "2026-12-11T11:41:19.532985+00:00",
     "Jabodetabek": "2026-12-12T14:30:32.819958+00:00",
@@ -163801,18 +163799,18 @@
     "46b5495f19dac8014570": {
       "post_id": 20428,
       "media_id": 11584,
-      "last_wp_digest": "5d27a71d3e890c467c33b1fdd3109206f4a1376a0a68eedcefdab355cb77f1a2",
-      "yoast_meta_digest": "dfdf879b32f53b752ca279bc66d67600cb4345e26f94de0289edce932c039fd1",
+      "last_wp_digest": "63a6099d5952d3855acb8e720449cf0abf64b7ccea17799c9edfd46389acec74",
+      "yoast_meta_digest": "bfdbb10a11eedb60a258f35290f32786137b5e701ada4bba1eb7bb80dc6c116f",
       "status": "publish",
-      "last_payload_digest": "d8677e79a3ba949cccc4f9cfd9472f871fa2bb66cc586b007628f180bccfe981",
+      "last_payload_digest": "2f39ae03eb9d716dee2dc258a0e20fd307d72562af54b4029486c034a1ff758a",
       "link": "https://dataloka.id/berita/20428/peringatan-dini-cuaca-nusa-tenggara-timur-13-desember-2026-pagi/",
       "published_at": "2026-12-13T02:24:13",
-      "modified_at": "2026-12-13T02:54:15",
+      "modified_at": "2026-12-13T03:03:59",
       "marker_key": "46b5495f19dac8014570",
       "region": "Nusa Tenggara Timur",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "3038c956084d6357",
+      "latest_key": "86a8ce64625febf9",
       "entries": [
         {
           "key": "accc96856bd8b5e8",
@@ -163862,6 +163860,23 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+        },
+        {
+          "key": "86a8ce64625febf9",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T10:35:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Nita, Bola, Magepanda, Alok Barat, Alok Timur, Kangae, Doreng, Mapitara. Potensi perluasan wilayah: Kabupaten Sikka: Paga, Mego, Lela, Alok, Nelle, Waigete, Kewapante, Koting, Tana Wawo, Hewokloang, Kabupaten Ende: Wolowaru, Lio Timur, Kota Baru, Ndori, Lepembusu Kelisoke.",
+          "region": "Nusa Tenggara Timur",
+          "issued": "2026-12-13T10:35:00+08:00",
+          "effective": "2026-12-13T11:00:00+08:00",
+          "expires": "2026-12-13T14:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -163965,16 +163980,16 @@
         "media_id": 11584
       }
     ],
-    "46b5495f19dac8014570": [
+    "b0e739d9f6e8908bd123": [
       {
-        "digest": "63a6099d5952d3855acb8e720449cf0abf64b7ccea17799c9edfd46389acec74",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Nusa Tenggara Timur, Pagi (13 Desember 2026)",
+        "digest": "bf9a7ae9d6878b124ddf45fd57f2e463eb808e1a801f51ea867fdf521b80340b",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Nusa Tenggara Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Nusa Tenggara Timur 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 14.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 10.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11587
       }
     ]
   },
@@ -163992,11 +164007,11 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1079,
-    "updated": 1655
+    "updated": 1656
   },
-  "last_publication_at": "2026-12-13T03:03:44.856039+00:00",
-  "last_publication_post_id": 20426,
-  "last_publish_cycle_at": "2026-12-13T02:54:20.188723+00:00",
+  "last_publication_at": "2026-12-13T03:04:03.840645+00:00",
+  "last_publication_post_id": 20428,
+  "last_publish_cycle_at": "2026-12-13T03:04:04.157047+00:00",
   "last_publish_cycle": {
     "processed": 3,
     "pending": 0,
