@@ -60913,23 +60913,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "3288343a55e0f371": {
-      "key": "3288343a55e0f371",
-      "identifier": "2.49.0.1.360.0.2026.12.13.05.96.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPD20261213001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Barat Daya",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 12:45 WIT di sebagian wilayah Papua Barat Daya, khususnya di AIMAS, BAGUN, FOKOUR, KLASO, KLAURUNG, MALAIMSIMSA, MARIAT, MAUDUS, MAYAMUK, MISOOL (MISOOL UTARA), MOISEGEN, SAENGKEDUK, SALAWATI, SALAWATI SELATAN, SALAWATI TENGAH, SALAWATI UTARA, SAYOSA TIMUR, SEGET, SEGUN, SORONG, SORONG, SORONG BARAT, SORONG KOTA, SORONG MANOI, SORONG TIMUR, SORONG UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 15:45 WIT.",
-      "region": "Papua Barat Daya",
-      "issued": "2026-12-13T12:44:00+09:00",
-      "effective": "2026-12-13T12:45:00+09:00",
-      "expires": "2026-12-13T15:45:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-13T15:00:00+09:00"
-    },
     "e3e76ce17784f058": {
       "key": "e3e76ce17784f058",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-13T13:55:00+09:00",
@@ -71971,6 +71954,11 @@
       "region": "Gorontalo",
       "expires": "2026-12-13T14:05:00+08:00",
       "reason": "expired"
+    },
+    "3288343a55e0f371": {
+      "region": "Papua Barat Daya",
+      "expires": "2026-12-13T15:45:00+09:00",
+      "reason": "Alert has left the active BMKG feed"
     }
   },
   "unread_urls": [
@@ -167431,6 +167419,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Barat Daya 13 Desember 2026 sore. Sebanyak 25 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 15.45 WIT."
         },
         "media_id": 11587
+      }
+    ],
+    "6553626e5d9ae17c5a7b": [
+      {
+        "digest": "ad1c0dfa76febfa458f87737a5f4e5b1e4257d85bfbc31d2ea51e734c684bf65",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Papua, Sore (13 Desember 2026)",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 13 Desember 2026 Sore - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 13 Desember 2026 sore. Potensi hujan sedang hingga lebat hingga pukul 16.00 WIT."
+        },
+        "media_id": null
       }
     ]
   },
