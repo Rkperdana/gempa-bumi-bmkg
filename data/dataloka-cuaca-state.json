@@ -59198,25 +59198,25 @@
       "published_at": "2026-12-12T21:02:22",
       "modified_at": "2026-12-13T00:03:31",
       "marker_key": "1a7f2b1009811b8e33c8"
+    },
+    "90fa5fd6bef32521": {
+      "fingerprint": "78eaeebd184be274a1371d2a148de15c7aa049fec26f8eb08c01d7d636d8f904",
+      "editorial_version": 5,
+      "province_period_key": "777282591794360a2883",
+      "expires": "2026-12-13T09:00:00+08:00",
+      "post_id": 20357,
+      "media_id": 11609,
+      "last_wp_digest": "f0d7e407a2a1e1b291fb4198ecdede6debf919713244ec7ee27c44ea4b4a20e7",
+      "yoast_meta_digest": "13684dc0ae8c94f21bcbec2a86d2f356e77bd79a7b09de73e196c06f6de7627c",
+      "status": "publish",
+      "last_payload_digest": "b24cc010e37fed3318760e00583dc2277afc65f2e94ca265116beb2aa7606acd",
+      "link": "https://dataloka.id/berita/20357/peringatan-dini-cuaca-kalimantan-utara-13-desember-2026-pagi/",
+      "published_at": "2026-12-12T23:23:08",
+      "modified_at": "2026-12-13T00:12:28",
+      "marker_key": "777282591794360a2883"
     }
   },
   "pending": {
-    "90fa5fd6bef32521": {
-      "key": "90fa5fd6bef32521",
-      "identifier": "2.49.0.1.360.0.2026.12.13.00.65.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261212006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 07:13 WITA di sebagian wilayah Kalimantan Utara, khususnya di TANJUNG PALAS TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 09:00 WITA.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-13T07:01:00+08:00",
-      "effective": "2026-12-13T07:13:00+08:00",
-      "expires": "2026-12-13T09:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "1ad28d06a590ca4a": {
       "key": "1ad28d06a590ca4a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-13T06:55:00+07:00",
@@ -70098,7 +70098,7 @@
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
     "Kep. Riau": "2026-12-12T11:58:53.034428+00:00",
     "Kep. Bangka Belitung": "2026-12-12T07:25:24.928338+00:00",
-    "Kalimantan Utara": "2026-12-12T23:23:16.493342+00:00",
+    "Kalimantan Utara": "2026-12-13T00:12:32.884120+00:00",
     "Bengkulu": "2026-12-12T23:03:23.131051+00:00",
     "Sumatera Barat": "2026-12-12T16:10:14.916368+00:00",
     "Jawa Timur": "2026-12-12T23:33:15.151885+00:00",
@@ -162763,18 +162763,18 @@
     "777282591794360a2883": {
       "post_id": 20357,
       "media_id": 11609,
-      "last_wp_digest": "69f095a9de1337d41a8cd1d2217ddcf6000fcf04f553b75215f54cc673b19707",
-      "yoast_meta_digest": "e5b67a6ff4b3bf6ba3f5de6e9a3c2cb56d0284e30e2b11ed08e378419633fef7",
+      "last_wp_digest": "f0d7e407a2a1e1b291fb4198ecdede6debf919713244ec7ee27c44ea4b4a20e7",
+      "yoast_meta_digest": "13684dc0ae8c94f21bcbec2a86d2f356e77bd79a7b09de73e196c06f6de7627c",
       "status": "publish",
-      "last_payload_digest": "10444990a40171368eeca77b31d382708b558716757ee2619d727e233372eede",
+      "last_payload_digest": "b24cc010e37fed3318760e00583dc2277afc65f2e94ca265116beb2aa7606acd",
       "link": "https://dataloka.id/berita/20357/peringatan-dini-cuaca-kalimantan-utara-13-desember-2026-pagi/",
       "published_at": "2026-12-12T23:23:08",
-      "modified_at": "2026-12-12T23:23:08",
+      "modified_at": "2026-12-13T00:12:28",
       "marker_key": "777282591794360a2883",
       "region": "Kalimantan Utara",
       "day": "2026-12-13",
       "period": "Pagi",
-      "latest_key": "3bfd50f5c1171e9b",
+      "latest_key": "90fa5fd6bef32521",
       "entries": [
         {
           "key": "3bfd50f5c1171e9b",
@@ -162792,6 +162792,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "90fa5fd6bef32521",
+          "identifier": "2.49.0.1.360.0.2026.12.13.00.65.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261212006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 07:13 WITA di sebagian wilayah Kalimantan Utara, khususnya di TANJUNG PALAS TENGAH. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 09:00 WITA.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-13T07:01:00+08:00",
+          "effective": "2026-12-13T07:13:00+08:00",
+          "expires": "2026-12-13T09:00:00+08:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -162893,16 +162909,16 @@
         "media_id": 11584
       }
     ],
-    "777282591794360a2883": [
+    "b0e739d9f6e8908bd123": [
       {
-        "digest": "f0d7e407a2a1e1b291fb4198ecdede6debf919713244ec7ee27c44ea4b4a20e7",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Kalimantan Utara, Pagi (13 Desember 2026)",
+        "digest": "335d88e0214bd8217bb5951e5abb64ed68e4746fc4119d7abbb6eb7b3a1f611a",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 13 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 13 Desember 2026 pagi. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 09.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 08.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11587
       }
     ]
   },
@@ -162923,10 +162939,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1068,
-    "updated": 1641
+    "updated": 1642
   },
-  "last_publication_at": "2026-12-13T00:03:36.177755+00:00",
-  "last_publication_post_id": 20309,
+  "last_publication_at": "2026-12-13T00:12:32.884088+00:00",
+  "last_publication_post_id": 20357,
   "last_publish_cycle_at": "2026-12-13T00:03:35.971291+00:00",
   "last_publish_cycle": {
     "processed": 2,
