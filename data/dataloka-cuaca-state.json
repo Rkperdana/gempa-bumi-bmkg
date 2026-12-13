@@ -64416,7 +64416,24 @@
       "marker_key": "48efcb9495ffc7482c55"
     }
   },
-  "pending": {},
+  "pending": {
+    "a274936cbb7a0b0f": {
+      "key": "a274936cbb7a0b0f",
+      "identifier": "2.49.0.1.360.0.2026.12.13.17.61.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261213005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 00:50 WIB di sebagian wilayah Kalimantan Barat, khususnya di BELITANG, BELITANG HILIR, BELITANG HULU, BINJAI HULU, BOYAN TANJUNG, BUNUT HULU, HULU GURUNG, KALIS, KELAM PERMAI, KETUNGAU HILIR, MENTEBAH, PENGKADAN, SEBERUANG, SEPAUK, SILAT HILIR, SILAT HULU, SINTANG, SUNGAI TEBELIAN, TEMPUNAK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 03:30 WIB.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-14T00:20:00+07:00",
+      "effective": "2026-12-14T00:50:00+07:00",
+      "expires": "2026-12-14T03:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75599,10 +75616,25 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-13T23:00:00+07:00",
       "reason": "expired"
+    },
+    "7a05065ff504b319": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-14T01:30:00+08:00",
+      "reason": "expired"
+    },
+    "db063b55386ccbac": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-14T01:30:00+08:00",
+      "reason": "expired"
+    },
+    "58cf00f78a300b9b": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-14T00:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T17:22:31.001760+00:00",
+  "last_checked_at": "2026-12-13T17:32:29.736252+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176164,18 +176196,20 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T17:22:20.155614+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T17:32:22.653009+00:00",
+  "website_active_count": 6,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T17:22:31.001760+00:00",
-  "last_collection_at": "2026-12-13T17:22:31.001760+00:00",
+  "last_collection_attempt_at": "2026-12-13T17:32:29.736252+00:00",
+  "last_collection_at": "2026-12-13T17:32:29.736252+00:00",
   "runner_id": "49111828912",
-  "active_province_count": 9,
+  "active_province_count": 8,
   "status_updates": {
     "48efcb9495ffc7482c55": "berakhir",
     "13f4e1adec3bcc7540b1": "berakhir",
     "dbb36c83acbd8e76e2e0": "berakhir",
-    "92e604976597a4b79d80": "berakhir"
+    "92e604976597a4b79d80": "berakhir",
+    "656bb23456ff903cd43c": "berakhir",
+    "8bbb88baf0b51b55c874": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
