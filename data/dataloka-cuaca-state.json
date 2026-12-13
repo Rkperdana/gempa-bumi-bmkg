@@ -61102,27 +61102,25 @@
       "published_at": "2026-12-13T06:37:30",
       "modified_at": "2026-12-13T06:37:30",
       "marker_key": "287b5cb6ae4de72524dd"
-    }
-  },
-  "pending": {
+    },
     "b4f6738fc2a01dfd": {
-      "key": "b4f6738fc2a01dfd",
-      "identifier": "2.49.0.1.360.0.2026.12.13.06.34.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261213002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:50 WIB di sebagian wilayah DI Yogyakarta, khususnya di CANGKRINGAN, PAKEM, TURI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WIB.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-13T11:40:00+07:00",
-      "effective": "2026-12-13T11:50:00+07:00",
+      "fingerprint": "aeee0198e05748c54062638993751b9baa4f85f0623bbf2334d13e988997d8e0",
+      "editorial_version": 5,
+      "province_period_key": "e96dcac1d3c8b3e22c6a",
       "expires": "2026-12-13T14:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "edition_at": "2026-12-13T12:00:00+07:00"
+      "post_id": 20536,
+      "media_id": 11584,
+      "last_wp_digest": "14b08fe634eb90c9d42d531358a11f70d1b1dcf96070a279b672afc5123815f3",
+      "yoast_meta_digest": "39f855c735c55ba8a7920a44c39753586c54ec91758ed0fa18d1d37081e520e8",
+      "status": "publish",
+      "last_payload_digest": "bf24933e165978766e63a1ff8ff3441d0da48c7175b23c1e1efe347265d3e3de",
+      "link": "https://dataloka.id/berita/20536/peringatan-dini-cuaca-diy-13-desember-2026-siang/",
+      "published_at": "2026-12-13T05:11:40",
+      "modified_at": "2026-12-13T06:37:51",
+      "marker_key": "e96dcac1d3c8b3e22c6a"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -72111,7 +72109,7 @@
     "Sulawesi Utara": "2026-12-13T05:59:06.372237+00:00",
     "Jawa Tengah": "2026-12-13T05:10:55.137007+00:00",
     "Kalimantan Selatan": "2026-12-13T05:47:19.737255+00:00",
-    "DI Yogyakarta": "2026-12-13T05:11:46.800720+00:00",
+    "DI Yogyakarta": "2026-12-13T06:37:55.855196+00:00",
     "Sumatera Selatan": "2026-12-13T05:38:54.795807+00:00",
     "Gorontalo": "2026-12-13T06:17:13.595028+00:00",
     "Sulawesi Tenggara": "2026-12-13T06:00:33.848047+00:00",
@@ -166967,18 +166965,18 @@
     "e96dcac1d3c8b3e22c6a": {
       "post_id": 20536,
       "media_id": 11584,
-      "last_wp_digest": "0c0d45a01baf1afaf785424e0f11e5f58329252a0b687deb0b53c6b25462ff2e",
-      "yoast_meta_digest": "f5968af5de4692ded4df7b008bffa4dc717eeba3b78f480679fe8072a3e9acc0",
+      "last_wp_digest": "14b08fe634eb90c9d42d531358a11f70d1b1dcf96070a279b672afc5123815f3",
+      "yoast_meta_digest": "39f855c735c55ba8a7920a44c39753586c54ec91758ed0fa18d1d37081e520e8",
       "status": "publish",
-      "last_payload_digest": "5f9bd5aabbdb0529c18d9eb7e6a1713136109411de8c572bd3771a0423e9966c",
+      "last_payload_digest": "bf24933e165978766e63a1ff8ff3441d0da48c7175b23c1e1efe347265d3e3de",
       "link": "https://dataloka.id/berita/20536/peringatan-dini-cuaca-diy-13-desember-2026-siang/",
       "published_at": "2026-12-13T05:11:40",
-      "modified_at": "2026-12-13T05:11:40",
+      "modified_at": "2026-12-13T06:37:51",
       "marker_key": "e96dcac1d3c8b3e22c6a",
       "region": "DI Yogyakarta",
       "day": "2026-12-13",
       "period": "Siang",
-      "latest_key": "0f3846439a9f8c15",
+      "latest_key": "b4f6738fc2a01dfd",
       "entries": [
         {
           "key": "0f3846439a9f8c15",
@@ -166996,6 +166994,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "edition_at": "2026-12-13T12:00:00+07:00"
+        },
+        {
+          "key": "b4f6738fc2a01dfd",
+          "identifier": "2.49.0.1.360.0.2026.12.13.06.34.002",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261213002_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:50 WIB di sebagian wilayah DI Yogyakarta, khususnya di CANGKRINGAN, PAKEM, TURI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WIB.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-13T11:40:00+07:00",
+          "effective": "2026-12-13T11:50:00+07:00",
+          "expires": "2026-12-13T14:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "edition_at": "2026-12-13T12:00:00+07:00"
         }
       ],
@@ -167855,16 +167870,16 @@
         "media_id": 11584
       }
     ],
-    "e96dcac1d3c8b3e22c6a": [
+    "a27b977017ec4a58b265": [
       {
-        "digest": "14b08fe634eb90c9d42d531358a11f70d1b1dcf96070a279b672afc5123815f3",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di DI Yogyakarta, Siang (13 Desember 2026)",
+        "digest": "091e466b20f7c7d9f5f9bd40cb438e5719b1063b9b9f1730144ed9426d990e86",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sumatera Selatan, Pagi (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 13 Desember 2026 Siang - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 13 Desember 2026 siang. Sebanyak 3 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 14.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Selatan 13 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Selatan 13 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 13.30 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -167885,13 +167900,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1117,
-    "updated": 1709
+    "updated": 1710
   },
-  "last_publication_at": "2026-12-13T06:37:36.629919+00:00",
-  "last_publication_post_id": 20618,
-  "last_publish_cycle_at": "2026-12-13T06:27:54.850141+00:00",
+  "last_publication_at": "2026-12-13T06:37:55.855174+00:00",
+  "last_publication_post_id": 20536,
+  "last_publish_cycle_at": "2026-12-13T06:37:56.081365+00:00",
   "last_publish_cycle": {
-    "processed": 3,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
