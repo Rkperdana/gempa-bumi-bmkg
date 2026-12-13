@@ -64738,6 +64738,56 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-14T06:00:00+09:00"
+    },
+    "7b04ff878927dda2": {
+      "key": "7b04ff878927dda2",
+      "identifier": "2.49.0.1.360.0.2026.12.13.21.15.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261213006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jambi",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 04:28 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, BAJUBANG, BANGKO, BANGKO BARAT, BATANG ASAI, BATANG MASUMAI, BATANG MERANGIN, BATHIN III ULU, BATHIN VIII, BATIN XXIV, BRAM ITAM, CERMIN NAN GEDANG, GUNUNG RAYA, JANGKAT TIMUR, KUALA BETARA, LEMBAH MASURAI, LIMBUR LUBUK MENGKUANG, LIMUN, MANDIANGIN, MARGO TABIR, MARO SEBO ULU, MUARA SIAU, MUARA TABIR, NALO TATAN, PAMENANG, PAMENANG BARAT, PAMENANG SELATAN, PANGKALAN JAMBU, PAUH, PELAWAN, RANTAU PANDAN, RENAH PAMENANG, RENAH PEMBARAP, SADU, SAROLANGUN, SEBERANG KOTA, SINGKUT, SUMAY, SUNGAI MANAU, TABIR LINTAS, TABIR SELATAN, TABIR ULU, TANAH TUMBUH, TEBO TENGAH, TENGAH ILIR, TIANG PUMPUNG, TUNGKAL ILIR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 06:28 WIB.",
+      "region": "Jambi",
+      "issued": "2026-12-14T03:58:00+07:00",
+      "effective": "2026-12-14T04:28:00+07:00",
+      "expires": "2026-12-14T06:28:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "42d80ad88f147dbb": {
+      "key": "42d80ad88f147dbb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-14T04:45:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat, Ndao Nuse. Potensi perluasan wilayah: Kabupaten Rote Ndao: Rote Barat Laut, Lobalain, Rote Tengah, Pantai Baru, Rote Timur, Rote Selatan, Landu Leko.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-14T04:45:00+08:00",
+      "effective": "2026-12-14T05:15:00+08:00",
+      "expires": "2026-12-14T08:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "849e795822d133ea": {
+      "key": "849e795822d133ea",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-14T04:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka Barat: Mentok. Potensi perluasan wilayah: Kabupaten Bangka: Belinyu, Bakam, Riau Silip, Kabupaten Bangka Tengah: Koba, Namang, Lubuk Besar, Kabupaten Bangka Barat: Simpang Teritip, Jebus, Kelapa, Tempilang, Parittiga.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-14T04:10:00+07:00",
+      "effective": "2026-12-14T04:20:00+07:00",
+      "expires": "2026-12-14T06:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -76019,7 +76069,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T21:11:31.304563+00:00",
+  "last_checked_at": "2026-12-13T21:21:37.350932+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176976,13 +177026,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T21:11:20.816859+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-13T21:21:24.311959+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T21:11:31.304563+00:00",
-  "last_collection_at": "2026-12-13T21:11:31.304563+00:00",
+  "last_collection_attempt_at": "2026-12-13T21:21:37.350932+00:00",
+  "last_collection_at": "2026-12-13T21:21:37.350932+00:00",
   "runner_id": "49143027546",
-  "active_province_count": 8,
+  "active_province_count": 11,
   "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
