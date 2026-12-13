@@ -64465,22 +64465,6 @@
     }
   },
   "pending": {
-    "a62578df607e44b7": {
-      "key": "a62578df607e44b7",
-      "identifier": "2.49.0.1.360.0.2026.12.13.17.72.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSG20261213005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 01:50 WITA di sebagian wilayah Sulawesi Tengah, khususnya di AMPIBABO, KULAWI, KULAWI SELATAN, PARIGI UTARA, PIPIKORO, RIO PAKAVA, SINIU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 04:00 WITA.",
-      "region": "Sulawesi Tengah",
-      "issued": "2026-12-14T01:38:00+08:00",
-      "effective": "2026-12-14T01:50:00+08:00",
-      "expires": "2026-12-14T04:00:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "edc0387183f76cce": {
       "key": "edc0387183f76cce",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-14T00:20:00+07:00",
@@ -64492,6 +64476,40 @@
       "region": "Sumatera Selatan",
       "issued": "2026-12-14T00:20:00+07:00",
       "effective": "2026-12-14T00:35:00+07:00",
+      "expires": "2026-12-14T03:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "253fa85c9c246701": {
+      "key": "253fa85c9c246701",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-14T01:38:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Donggala: Rio Pakava, Kabupaten Parigi Moutong: Ampibabo, Siniu, Parigi Utara, Kabupaten Sigi: Kulawi, Kulawi Selatan, Pipikoro. Potensi perluasan wilayah: Kabupaten Poso: Danau Poso, Pamona Puselemba, Pamona Selatan, Lore Utara, Lore Tengah, Lore Selatan, Pamona Barat, Lore Barat, Lore Timur, Lore Piore, Pamona Tenggara, Kabupaten Donggala: Dampelas, Labuan, Sindue, Balaesang, Banawa Selatan, Tanantovea, Pinembani, Sindue Tombusabora, Kabupaten Morowali: Wita Ponda, Kabupaten Parigi Moutong: Parigi, Tinombo, Sausu, Kasimbar, Torue, Tinombo Selatan, Parigi Selatan, Toribulu, Balinggi, Parigi Barat, Parigi Tengah, Sidoan, Kabupaten Sigi: Palolo, Nokilalaki, Lindu, Gumbasa, Dolo Selatan, Tanambulava, Dolo Barat, Marawola Barat, Kabupaten Morowali Utara: Lembo Raya, Lembo, Mori Atas, Kota Palu: Palu Utara, Tawaeli.",
+      "region": "Sulawesi Tengah",
+      "issued": "2026-12-14T01:38:00+08:00",
+      "effective": "2026-12-14T01:50:00+08:00",
+      "expires": "2026-12-14T04:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "cf999d8701bc0a36": {
+      "key": "cf999d8701bc0a36",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-14T00:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sintang: Sintang, Tempunak, Sepauk, Ketungau Hilir, Kelam Permai, Sungai Tebelian, Binjai Hulu, Kabupaten Kapuas Hulu: Bunut Hulu, Hulu Gurung, Seberuang, Silat Hilir, Silat Hulu, Kalis, Boyan Tanjung, Mentebah, Pengkadan, Kabupaten Sekadau: Belitang Hilir, Belitang Hulu, Belitang. Potensi perluasan wilayah: Kabupaten Kapuas Hulu: Danau Sentarum, Putussibau Utara, Bika, Embaloh Hilir, Bunut Hilir, Jongkong, Selimbau, Semitau, Batang Lupar, Empanang, Badau, Putussibau Selatan, Suhaid, Puring Kencana, Kabupaten Sanggau: Mukok, Noyan, Jangkang, Sekayam, Kabupaten Sintang: Ketungau Tengah, Ketungau Hulu, Dedai, Kayan Hilir, Kayan Hulu, Serawai, Ambalau, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Nanga Taman, Nanga Mahap, Kabupaten Melawi: Belimbing, Nanga Pinoh, Pinoh Utara, Belimbing Hulu.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-14T00:20:00+07:00",
+      "effective": "2026-12-14T00:50:00+07:00",
       "expires": "2026-12-14T03:30:00+07:00",
       "severity": null,
       "urgency": null,
@@ -75696,10 +75714,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-14T00:30:00+07:00",
       "reason": "expired"
+    },
+    "a62578df607e44b7": {
+      "region": "Sulawesi Tengah",
+      "expires": "2026-12-14T04:00:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-13T17:42:38.865397+00:00",
+  "last_checked_at": "2026-12-13T17:51:43.583539+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176330,12 +176353,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T17:42:27.007455+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-13T17:51:31.022170+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T17:42:38.865397+00:00",
-  "last_collection_at": "2026-12-13T17:42:38.865397+00:00",
-  "runner_id": "49111828912",
+  "last_collection_attempt_at": "2026-12-13T17:51:43.583539+00:00",
+  "last_collection_at": "2026-12-13T17:51:43.583539+00:00",
+  "runner_id": "49143027546",
   "active_province_count": 11,
   "status_updates": {
     "dbb36c83acbd8e76e2e0": "berakhir",
