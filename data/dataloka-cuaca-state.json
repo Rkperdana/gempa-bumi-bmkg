@@ -64384,7 +64384,41 @@
       "marker_key": "48efcb9495ffc7482c55"
     }
   },
-  "pending": {},
+  "pending": {
+    "b5fe1f50803fc41f": {
+      "key": "b5fe1f50803fc41f",
+      "identifier": "2.49.0.1.360.0.2026.12.13.17.76.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261213009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 01:38 WITA di sebagian wilayah Sulawesi Barat, khususnya di BUDONG-BUDONG, KALUKKU, KAROSSA, MAMUJU, PANGALE, PAPALANG, SAMPAGA, TOBADAK, TOMMO, TOPOYO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 03:00 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-14T01:08:00+08:00",
+      "effective": "2026-12-14T01:38:00+08:00",
+      "expires": "2026-12-14T03:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "a824c71961563904": {
+      "key": "a824c71961563904",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-14T00:06:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Gunung Raya, Kabupaten Merangin: Bangko, Muara Siau, Tabir, Pamenang, Tabir Ulu, Tabir Selatan, Lembah Masurai, Bangko Barat, Nalo Tatan, Pamenang Barat, Tabir Ilir, Tabir Timur, Renah Pamenang, Margo Tabir, Tabir Lintas, Tiang Pumpung, Kabupaten Sarolangun: Batang Asai, Limun, Sarolangun, Pauh, Pelawan, Mandiangin, Air Hitam, Bathin Viii, Cermin Nan Gedang, Kabupaten Batanghari: Mersam, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Mestong, Sungai Bahar, Bahar Utara, Kabupaten Tanjung Jabung Barat: Batang Asam, Renah Mendaluh, Kabupaten Bungo: Pelepat, Kabupaten Tebo: Tebo Ilir, Vii Koto, Rimbo Ulu, Tengah Ilir, Muara Tabir. Potensi perluasan wilayah: Kabupaten Merangin: Batang Masumai, Renah Pembarap, Pangkalan Jambu, Jangkat Timur, Pamenang Selatan, Tabir Barat, Kabupaten Sarolangun: Singkut, Kabupaten Batanghari: Muara Bulian, Batin Xxiv, Kabupaten Tanjung Jabung Barat: Tungkal Ulu, Merlung, Kabupaten Bungo: Pelepat Ilir, Jujuhan Ilir.",
+      "region": "Jambi",
+      "issued": "2026-12-14T00:06:00+07:00",
+      "effective": "2026-12-14T00:16:00+07:00",
+      "expires": "2026-12-14T02:16:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75569,10 +75603,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76"
-  ],
-  "last_checked_at": "2026-12-13T17:02:31.515167+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T17:22:31.001760+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -176100,13 +176132,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T17:12:19.944286+00:00",
+  "website_checked_at": "2026-12-13T17:22:20.155614+00:00",
   "website_active_count": 8,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76"
-  ],
-  "last_collection_attempt_at": "2026-12-13T17:12:30.433190+00:00",
-  "last_collection_at": "2026-12-13T17:12:30.433190+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T17:22:31.001760+00:00",
+  "last_collection_at": "2026-12-13T17:22:31.001760+00:00",
   "runner_id": "49111828912",
   "active_province_count": 9,
   "status_updates": {
