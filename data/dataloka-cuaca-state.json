@@ -64302,26 +64302,25 @@
       "published_at": "2026-12-13T10:21:36",
       "modified_at": "2026-12-13T16:54:34",
       "marker_key": "048c9d38bc02d319b6b6"
-    }
-  },
-  "pending": {
+    },
     "a3ad46d473d6ff66": {
-      "key": "a3ad46d473d6ff66",
-      "identifier": "2.49.0.1.360.0.2026.12.13.16.32.008",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261213008_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 23:59 WIB di sebagian wilayah Jawa Barat, khususnya di CIKALONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 02:00 WIB.",
-      "region": "Jawa Barat",
-      "issued": "2026-12-13T23:49:00+07:00",
-      "effective": "2026-12-13T23:59:00+07:00",
+      "fingerprint": "e80bf8da905a3168fa2496270f412a560719ea3e2b497dd867b2de91fdc8fe9e",
+      "editorial_version": 5,
+      "province_period_key": "13f4e1adec3bcc7540b1",
       "expires": "2026-12-14T02:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+      "post_id": 20964,
+      "media_id": 11578,
+      "last_wp_digest": "c6aebff2810af7af835bcf1d1b49a3e816bc7463c743d06153a004debb861179",
+      "yoast_meta_digest": "272b4622fb37b45091d482fe5da33317ad531052fb4cec304ad28b35aa076d0e",
+      "status": "publish",
+      "last_payload_digest": "5b823b010d94c6f39183f5fec0b2fd8bd18cfc6f796b9c7f187502eb33de8e02",
+      "link": "https://dataloka.id/berita/20964/peringatan-dini-cuaca-jawa-barat-13-desember-2026-malam/",
+      "published_at": "2026-12-13T11:40:33",
+      "modified_at": "2026-12-13T16:56:45",
+      "marker_key": "13f4e1adec3bcc7540b1"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -75538,7 +75537,7 @@
     "Sulawesi Selatan": "2026-12-13T16:55:03.720446+00:00",
     "Jakarta": "2026-12-13T08:25:31.760717+00:00",
     "Banten": "2026-12-13T11:10:32.319100+00:00",
-    "Jawa Barat": "2026-12-13T13:23:54.641369+00:00",
+    "Jawa Barat": "2026-12-13T16:57:16.759316+00:00",
     "Maluku Utara": "2026-12-13T10:50:59.158795+00:00",
     "Maluku": "2026-12-13T09:13:35.371055+00:00",
     "Jambi": "2026-12-13T15:33:01.329629+00:00",
@@ -175767,18 +175766,18 @@
     "13f4e1adec3bcc7540b1": {
       "post_id": 20964,
       "media_id": 11578,
-      "last_wp_digest": "e253c01281f76f75e5a56279ef64b72676f95bf0a45248e3f57dbbe0fd6e1d80",
-      "yoast_meta_digest": "1566ac82f7722cac8d595af3d052cef0766c4507fda67e7b4a24156ba14cbccc",
+      "last_wp_digest": "c6aebff2810af7af835bcf1d1b49a3e816bc7463c743d06153a004debb861179",
+      "yoast_meta_digest": "272b4622fb37b45091d482fe5da33317ad531052fb4cec304ad28b35aa076d0e",
       "status": "publish",
-      "last_payload_digest": "dc1e55948cb9bcef88af239d78b4e86d03548fab5c2fcd2d8a863c980c2faf44",
+      "last_payload_digest": "5b823b010d94c6f39183f5fec0b2fd8bd18cfc6f796b9c7f187502eb33de8e02",
       "link": "https://dataloka.id/berita/20964/peringatan-dini-cuaca-jawa-barat-13-desember-2026-malam/",
       "published_at": "2026-12-13T11:40:33",
-      "modified_at": "2026-12-13T13:23:50",
+      "modified_at": "2026-12-13T16:56:45",
       "marker_key": "13f4e1adec3bcc7540b1",
       "region": "Jawa Barat",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "d765bad4e3bf00fa",
+      "latest_key": "a3ad46d473d6ff66",
       "entries": [
         {
           "key": "517d3ab91864c43b",
@@ -175829,6 +175828,22 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG"
+        },
+        {
+          "key": "a3ad46d473d6ff66",
+          "identifier": "2.49.0.1.360.0.2026.12.13.16.32.008",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJB20261213008_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Jawa Barat",
+          "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 23:59 WIB di sebagian wilayah Jawa Barat, khususnya di CIKALONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 02:00 WIB.",
+          "region": "Jawa Barat",
+          "issued": "2026-12-13T23:49:00+07:00",
+          "effective": "2026-12-13T23:59:00+07:00",
+          "expires": "2026-12-14T02:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika"
         }
       ],
       "editorial_version": 5
@@ -175947,16 +175962,16 @@
         "media_id": 11584
       }
     ],
-    "13f4e1adec3bcc7540b1": [
+    "dcfce43beab63793b3a5": [
       {
-        "digest": "c6aebff2810af7af835bcf1d1b49a3e816bc7463c743d06153a004debb861179",
-        "title": "BMKG: Peringatan Hujan Lebat dan Petir di Jawa Barat, Malam (13 Desember 2026)",
+        "digest": "793bf595f36b1c758a534b1390a099720a3f50f17d89d8e3e9306824a4d7dd1d",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Jawa Timur, Malam (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Barat",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Barat 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Barat 13 Desember 2026 malam. Sebanyak 1 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 02.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jawa Timur",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jawa Timur 13 Desember 2026 Malam - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jawa Timur 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.00 WIB."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -175983,13 +175998,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1179,
-    "updated": 1843
+    "updated": 1844
   },
-  "last_publication_at": "2026-12-13T16:55:03.720420+00:00",
-  "last_publication_post_id": 20876,
-  "last_publish_cycle_at": "2026-12-13T16:44:52.458986+00:00",
+  "last_publication_at": "2026-12-13T16:57:16.759292+00:00",
+  "last_publication_post_id": 20964,
+  "last_publish_cycle_at": "2026-12-13T16:57:17.017912+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
