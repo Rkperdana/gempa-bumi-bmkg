@@ -63150,27 +63150,25 @@
       "published_at": "2026-12-13T10:26:59",
       "modified_at": "2026-12-13T10:41:27",
       "marker_key": "f6f77920eed8fe1b71d9"
-    }
-  },
-  "pending": {
+    },
     "e983770be7c0857d": {
-      "key": "e983770be7c0857d",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-13T18:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wolo, Iwoimendaa, Kabupaten Konawe: Latoma, Kabupaten Kolaka Utara: Rante Angin, Wawo, Lambai, Kabupaten Kolaka Timur: Ueesi, Kabupaten Buton Selatan: Batauga, Kadatua, Kota Bau Bau: Betoambari, Wolio, Murhum, Batupoaro. Potensi perluasan wilayah: Kabupaten Kolaka Utara: Lasusua, Pakue, Kodeoha, Ngapa, Watunohu, Pakue Tengah, Katoi, Tiwu, Kabupaten Buton Tengah: Lakudo.",
-      "region": "Sulawesi Tenggara",
-      "issued": "2026-12-13T18:10:00+08:00",
-      "effective": "2026-12-13T18:30:00+08:00",
+      "fingerprint": "feb3d06f548c86a1e1af94b59b5f4f42bc9a1b44ed6bf90122c9f072162ec1ad",
+      "editorial_version": 5,
+      "province_period_key": "29fb4be915cd735e655f",
       "expires": "2026-12-13T20:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
+      "post_id": 20872,
+      "media_id": 11609,
+      "last_wp_digest": "a4b3fb732a274bc985ce7dd3d33a9f4b89befc3a353d32dd1cf4ab22e032e1e8",
+      "yoast_meta_digest": "5a79225a1b85f49e15db4268e48f01c16ca0f8ce82f631952565566b870383af",
+      "status": "publish",
+      "last_payload_digest": "b973da21143fd8020810c7e6398b3dc425afb9ea4fe7962776d541b4b20807b7",
+      "link": "https://dataloka.id/berita/20872/peringatan-dini-cuaca-sulawesi-tenggara-13-desember-2026-malam/",
+      "published_at": "2026-12-13T10:14:32",
+      "modified_at": "2026-12-13T10:42:03",
+      "marker_key": "29fb4be915cd735e655f"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -74262,7 +74260,7 @@
     "DI Yogyakarta": "2026-12-13T10:40:57.881369+00:00",
     "Sumatera Selatan": "2026-12-13T10:01:49.999636+00:00",
     "Gorontalo": "2026-12-13T10:24:39.537397+00:00",
-    "Sulawesi Tenggara": "2026-12-13T10:29:59.785322+00:00",
+    "Sulawesi Tenggara": "2026-12-13T10:42:18.188174+00:00",
     "Kalimantan Timur": "2026-12-13T10:26:10.615810+00:00",
     "Sulawesi Barat": "2026-12-13T10:31:01.630912+00:00",
     "Lampung": "2026-12-13T08:30:09.189970+00:00",
@@ -172685,18 +172683,18 @@
     "29fb4be915cd735e655f": {
       "post_id": 20872,
       "media_id": 11609,
-      "last_wp_digest": "38eda12225c85ce21f92fd3b84c0bd96d7a17dd3ebf220a16736060e0c959792",
-      "yoast_meta_digest": "c344fa9eccd16640c66db3fe92721e0e6e58f3a9750bea86e9aa181dc11bfe54",
+      "last_wp_digest": "a4b3fb732a274bc985ce7dd3d33a9f4b89befc3a353d32dd1cf4ab22e032e1e8",
+      "yoast_meta_digest": "5a79225a1b85f49e15db4268e48f01c16ca0f8ce82f631952565566b870383af",
       "status": "publish",
-      "last_payload_digest": "2d23a6ea2014527bffcf61dff62fc979b02b3c2b28fa9f18936019026c26650f",
+      "last_payload_digest": "b973da21143fd8020810c7e6398b3dc425afb9ea4fe7962776d541b4b20807b7",
       "link": "https://dataloka.id/berita/20872/peringatan-dini-cuaca-sulawesi-tenggara-13-desember-2026-malam/",
       "published_at": "2026-12-13T10:14:32",
-      "modified_at": "2026-12-13T10:29:54",
+      "modified_at": "2026-12-13T10:42:03",
       "marker_key": "29fb4be915cd735e655f",
       "region": "Sulawesi Tenggara",
       "day": "2026-12-13",
       "period": "Malam",
-      "latest_key": "0ef5f9ea8869fb43",
+      "latest_key": "e983770be7c0857d",
       "entries": [
         {
           "key": "0ef5f9ea8869fb43",
@@ -172732,6 +172730,23 @@
           "certainty": null,
           "sender": "BMKG",
           "edition_at": "2026-12-13T18:00:00+08:00"
+        },
+        {
+          "key": "e983770be7c0857d",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-13T18:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wolo, Iwoimendaa, Kabupaten Konawe: Latoma, Kabupaten Kolaka Utara: Rante Angin, Wawo, Lambai, Kabupaten Kolaka Timur: Ueesi, Kabupaten Buton Selatan: Batauga, Kadatua, Kota Bau Bau: Betoambari, Wolio, Murhum, Batupoaro. Potensi perluasan wilayah: Kabupaten Kolaka Utara: Lasusua, Pakue, Kodeoha, Ngapa, Watunohu, Pakue Tengah, Katoi, Tiwu, Kabupaten Buton Tengah: Lakudo.",
+          "region": "Sulawesi Tenggara",
+          "issued": "2026-12-13T18:10:00+08:00",
+          "effective": "2026-12-13T18:30:00+08:00",
+          "expires": "2026-12-13T20:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
         }
       ],
       "editorial_version": 5
@@ -173090,16 +173105,16 @@
         "media_id": 11584
       }
     ],
-    "29fb4be915cd735e655f": [
+    "da39caa7753eedbc2f06": [
       {
-        "digest": "a4b3fb732a274bc985ce7dd3d33a9f4b89befc3a353d32dd1cf4ab22e032e1e8",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Sulawesi Tenggara, Malam (13 Desember 2026)",
+        "digest": "ab796d53ed08965369781a7793e8c514aa0abd34830527d1f4d8ef401e7b7a5f",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Lampung, Siang (13 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sulawesi Tenggara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sulawesi Tenggara 13 Desember 2026 Malam - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sulawesi Tenggara 13 Desember 2026 malam. Potensi hujan sedang hingga lebat hingga pukul 20.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Lampung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Lampung 13 Desember 2026 Siang - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Lampung 13 Desember 2026 siang. Potensi hujan sedang hingga lebat hingga pukul 15.40 WIB."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -173113,7 +173128,6 @@
   "runner_id": "49084547597",
   "active_province_count": 26,
   "status_updates": {
-    "f104e90639d0dc6a40e9": "berakhir",
     "da39caa7753eedbc2f06": "berakhir",
     "19cf0683644eca3d6b79": "berakhir",
     "5c5b73d2c44a8532950a": "berakhir",
@@ -173155,13 +173169,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1163,
-    "updated": 1789
+    "updated": 1790
   },
-  "last_publication_at": "2026-12-13T10:41:32.256488+00:00",
-  "last_publication_post_id": 20887,
-  "last_publish_cycle_at": "2026-12-13T10:31:48.995744+00:00",
+  "last_publication_at": "2026-12-13T10:42:18.188144+00:00",
+  "last_publication_post_id": 20872,
+  "last_publish_cycle_at": "2026-12-13T10:42:18.457744+00:00",
   "last_publish_cycle": {
-    "processed": 6,
+    "processed": 4,
     "pending": 0,
     "failures": []
   },
