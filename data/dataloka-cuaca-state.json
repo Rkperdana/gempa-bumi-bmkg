@@ -59568,7 +59568,60 @@
       "marker_key": "46b5495f19dac8014570"
     }
   },
-  "pending": {},
+  "pending": {
+    "e362f627b74db85e": {
+      "key": "e362f627b74db85e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-13T11:50:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Keerom: Arso, Skanto, Arso Barat, Kota Jayapura: Jayapura Utara. Potensi perluasan wilayah: Kabupaten Keerom: Mannem, Kota Jayapura: Jayapura Selatan.",
+      "region": "Papua",
+      "issued": "2026-12-13T11:50:00+09:00",
+      "effective": "2026-12-13T11:55:00+09:00",
+      "expires": "2026-12-13T13:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "edition_at": "2026-12-13T12:00:00+09:00"
+    },
+    "86a8ce64625febf9": {
+      "key": "86a8ce64625febf9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-13T10:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Nita, Bola, Magepanda, Alok Barat, Alok Timur, Kangae, Doreng, Mapitara. Potensi perluasan wilayah: Kabupaten Sikka: Paga, Mego, Lela, Alok, Nelle, Waigete, Kewapante, Koting, Tana Wawo, Hewokloang, Kabupaten Ende: Wolowaru, Lio Timur, Kota Baru, Ndori, Lepembusu Kelisoke.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-13T10:35:00+08:00",
+      "effective": "2026-12-13T11:00:00+08:00",
+      "expires": "2026-12-13T14:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "d6d7c17614f4272c": {
+      "key": "d6d7c17614f4272c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-13T09:44:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Bangka Belitung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bangka: Belinyu, Kabupaten Bangka Barat: Mentok. Potensi perluasan wilayah: Kabupaten Bangka: Sungailiat, Kabupaten Belitung: Tanjung Pandan, Sijuk, Badau, Kabupaten Bangka Barat: Simpang Teritip, Jebus, Parittiga, Kabupaten Belitung Timur: Kelapa Kampit, Simpang Renggiang.",
+      "region": "Kepulauan Bangka Belitung",
+      "issued": "2026-12-13T09:44:00+07:00",
+      "effective": "2026-12-13T09:50:00+07:00",
+      "expires": "2026-12-13T12:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -70461,12 +70514,20 @@
       "region": "Maluku",
       "expires": "2026-12-13T11:30:00+09:00",
       "reason": "expired"
+    },
+    "2a47156db8b21b25": {
+      "region": "Lampung",
+      "expires": "2026-12-13T10:00:00+07:00",
+      "reason": "expired"
+    },
+    "e86197a49d9105cf": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-13T10:00:00+07:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
-  ],
-  "last_checked_at": "2026-12-13T02:32:14.654156+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-13T03:02:22.011154+00:00",
   "last_served": {
     "Bali": "2026-12-13T02:53:39.972060+00:00",
     "Sumatera Utara": "2026-12-12T23:04:57.603166+00:00",
@@ -163854,16 +163915,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T02:52:07.133135+00:00",
+  "website_checked_at": "2026-12-13T03:02:09.475321+00:00",
   "website_active_count": 11,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
-  ],
-  "last_collection_attempt_at": "2026-12-13T02:52:20.594867+00:00",
-  "last_collection_at": "2026-12-13T02:52:20.594867+00:00",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-13T03:02:22.011154+00:00",
+  "last_collection_at": "2026-12-13T03:02:22.011154+00:00",
   "runner_id": "49032804224",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "b0e739d9f6e8908bd123": "berakhir",
+    "50ad93b898cf7c1d6c05": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1078,
