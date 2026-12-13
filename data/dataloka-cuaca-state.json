@@ -61088,7 +61088,42 @@
       "marker_key": "66a89b68f798abbdde62"
     }
   },
-  "pending": {},
+  "pending": {
+    "b4f6738fc2a01dfd": {
+      "key": "b4f6738fc2a01dfd",
+      "identifier": "2.49.0.1.360.0.2026.12.13.06.34.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261213002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 13 December 2026, 11:50 WIB di sebagian wilayah DI Yogyakarta, khususnya di CANGKRINGAN, PAKEM, TURI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 13 December 2026, 14:00 WIB.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-13T11:40:00+07:00",
+      "effective": "2026-12-13T11:50:00+07:00",
+      "expires": "2026-12-13T14:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-13T12:00:00+07:00"
+    },
+    "108d97648a828728": {
+      "key": "108d97648a828728",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-13T14:25:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Penajam Paser Utara: Penajam, Waru. Potensi perluasan wilayah: Kabupaten Paser: Batu Sopang, Long Ikis, Muara Komam, Long Kali, Kabupaten Penajam Paser Utara: Babulu.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-13T14:25:00+08:00",
+      "effective": "2026-12-13T14:35:00+08:00",
+      "expires": "2026-12-13T16:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -72046,9 +72081,16 @@
       "region": "Papua Barat Daya",
       "expires": "2026-12-13T15:45:00+09:00",
       "reason": "Alert has left the active BMKG feed"
+    },
+    "3931f5e0f6a494cc": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-13T14:30:00+08:00",
+      "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+  ],
   "last_checked_at": "2026-12-13T06:26:27.166613+00:00",
   "last_served": {
     "Bali": "2026-12-13T05:38:34.416060+00:00",
@@ -167779,14 +167821,20 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T06:25:51.959473+00:00",
+  "website_checked_at": "2026-12-13T06:35:55.842211+00:00",
   "website_active_count": 29,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T06:26:27.166613+00:00",
-  "last_collection_at": "2026-12-13T06:26:27.166613+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+  ],
+  "last_collection_attempt_at": "2026-12-13T06:36:31.492394+00:00",
+  "last_collection_at": "2026-12-13T06:36:31.492394+00:00",
   "runner_id": "49059662658",
   "active_province_count": 30,
-  "status_updates": {},
+  "status_updates": {
+    "a27b977017ec4a58b265": "berakhir",
+    "e9a9a9c2775d438f124d": "berakhir",
+    "2b6d2c229daafeee29f3": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1116,
