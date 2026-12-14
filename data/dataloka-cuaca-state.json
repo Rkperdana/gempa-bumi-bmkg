@@ -65569,6 +65569,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "57dd70e2461552a8": {
+      "key": "57dd70e2461552a8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-15T01:30:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Makimi, Wapoga, Napan, Wanggar, Nabire, Uwapa, Menou, Moora, Siriwo, Nabire Barat, Teluk Kimi, Kabupaten Mimika: Kwamki Narama, Mimika Timur Jauh, Wania, Mimika Timur, Mimika Baru. Potensi perluasan wilayah: Kabupaten Nabire: Yaro, Dipa, Kabupaten Mimika: Tembagapura, Kuala Kencana, Iwaka, Kabupaten Intan Jaya: Biandoga.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-15T01:30:00+09:00",
+      "effective": "2026-12-15T01:40:00+09:00",
+      "expires": "2026-12-15T05:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -78865,10 +78882,8 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94"
-  ],
-  "last_checked_at": "2026-12-14T16:35:48.595925+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-14T16:47:02.776006+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180754,15 +180769,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T16:45:35.145627+00:00",
+  "website_checked_at": "2026-12-14T16:46:41.277876+00:00",
   "website_active_count": 18,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94"
-  ],
-  "last_collection_attempt_at": "2026-12-14T16:45:57.247808+00:00",
-  "last_collection_at": "2026-12-14T16:45:57.247808+00:00",
-  "runner_id": "49280336241",
-  "active_province_count": 17,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-14T16:47:02.776006+00:00",
+  "last_collection_at": "2026-12-14T16:47:02.776006+00:00",
+  "runner_id": "49339036083",
+  "active_province_count": 18,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
