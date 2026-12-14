@@ -65551,23 +65551,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
     },
-    "3be2b75ebe8ebe81": {
-      "key": "3be2b75ebe8ebe81",
-      "identifier": "2.49.0.1.360.0.2026.12.14.17.62.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261214009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 22:20 WIB di sebagian wilayah Kalimantan Tengah, khususnya di KARAU KUALA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 00:20 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-14T22:13:00+07:00",
-      "effective": "2026-12-14T22:20:00+07:00",
-      "expires": "2026-12-15T00:20:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-15"
-    },
     "11d84ea94a9808be": {
       "key": "11d84ea94a9808be",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-15T00:55:00+08:00",
@@ -65615,6 +65598,24 @@
       "region": "Riau",
       "issued": "2026-12-14T23:50:00+07:00",
       "effective": "2026-12-15T00:00:00+07:00",
+      "expires": "2026-12-15T03:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "0ce3ffd713b2d556": {
+      "key": "0ce3ffd713b2d556",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-15T00:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Barito Selatan: Dusun Hilir, Karau Kuala, Kabupaten Barito Utara: Montallat, Kabupaten Katingan: Bukit Raya. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Arut Utara, Kabupaten Kotawaringin Timur: Antang Kalang, Bukit Santuai, Telaga Antang, Kabupaten Kapuas: Mantangai, Timpah, Kapuas Tengah, Kapuas Hulu, Pasak Talawang, Mandau Talawang, Kabupaten Barito Selatan: Dusun Utara, Gn. Bintang Awai, Dusun Selatan, Kabupaten Barito Utara: Gunung Timang, Teweh Timur, Teweh Tengah, Lahei, Teweh Baru, Teweh Selatan, Lahei Barat, Kabupaten Katingan: Katingan Tengah, Sanaman Mantikei, Marikit, Katingan Hulu, Mendawai, Katingan Kuala, Petak Malai, Kabupaten Seruyan: Seruyan Tengah, Seruyan Hulu, Suling Tambun, Kabupaten Lamandau: Lamandau, Delang, Bulik, Bulik Timur, Menthobi Raya, Sematu Jaya, Belantikan Raya, Batang Kawa, Kabupaten Gunung Mas: Sepang Simin, Kurun, Mihing Raya, Kabupaten Pulang Pisau: Kahayan Tengah, Banama Tingang, Jabiren, Kabupaten Murung Raya: Murung, Permata Intan, Sumber Barito, Seribu Riam, Kota Palangkaraya: Pahandut, Sabangau.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-15T00:10:00+07:00",
+      "effective": "2026-12-15T00:20:00+07:00",
       "expires": "2026-12-15T03:00:00+07:00",
       "severity": null,
       "urgency": null,
@@ -79030,10 +79031,15 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-15T00:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "3be2b75ebe8ebe81": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-15T00:20:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-14T17:17:07.791430+00:00",
+  "last_checked_at": "2026-12-14T17:27:08.815903+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180919,11 +180925,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T17:16:46.086666+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-14T17:26:46.321429+00:00",
+  "website_active_count": 19,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T17:17:07.791430+00:00",
-  "last_collection_at": "2026-12-14T17:17:07.791430+00:00",
+  "last_collection_attempt_at": "2026-12-14T17:27:08.815903+00:00",
+  "last_collection_at": "2026-12-14T17:27:08.815903+00:00",
   "runner_id": "49339036083",
   "active_province_count": 19,
   "status_updates": {
