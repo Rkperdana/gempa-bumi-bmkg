@@ -65442,6 +65442,23 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
+    },
+    "ec5e6cbae1629d21": {
+      "key": "ec5e6cbae1629d21",
+      "identifier": "2.49.0.1.360.0.2026.12.14.23.19.011",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261214011_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 06:05 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di LEPAR PONGOK, LUBUK BESAR, SIJUK. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 08:00 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-15T05:55:00+07:00",
+      "effective": "2026-12-15T06:05:00+07:00",
+      "expires": "2026-12-15T08:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
     }
   },
   "skipped": {
@@ -79068,7 +79085,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
   "last_checked_at": "2026-12-14T23:37:30.913844+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
@@ -180955,11 +180974,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T23:37:20.030010+00:00",
+  "website_checked_at": "2026-12-14T23:47:19.579776+00:00",
   "website_active_count": 9,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T23:37:30.913844+00:00",
-  "last_collection_at": "2026-12-14T23:37:30.913844+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
+  "last_collection_attempt_at": "2026-12-14T23:47:30.968303+00:00",
+  "last_collection_at": "2026-12-14T23:47:30.968303+00:00",
   "runner_id": "49398979872",
   "active_province_count": 9,
   "status_updates": {
