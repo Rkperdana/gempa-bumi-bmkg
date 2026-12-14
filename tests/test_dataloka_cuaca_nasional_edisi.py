@@ -103,3 +103,14 @@ class NationalEdition(unittest.TestCase):
         self.assertIn("Buletin Pagi",body)
         self.assertLess(body.index("dataloka-weather-protected:start"),body.index("<details"))
         self.assertLess(body.index("</details>"),body.index("dataloka-weather-protected:end"))
+
+
+class DailyWarningCutoverTest(unittest.TestCase):
+    def test_national_wib_boundary_and_identity(self):
+        before = dt.datetime.fromisoformat("2026-12-14T23:59:59+07:00")
+        after = dt.datetime.fromisoformat("2026-12-15T00:00:00+07:00")
+        self.assertTrue(edition(before)[0].endswith("-malam"))
+        self.assertTrue(edition(after)[0].endswith("2026-12-15"))
+        self.assertEqual(edition(after), edition(after + dt.timedelta(hours=23)))
+        with self.assertRaises(ValueError):
+            same_edition(after + dt.timedelta(days=1), edition(after)[0])

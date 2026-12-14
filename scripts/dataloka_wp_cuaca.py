@@ -320,6 +320,8 @@ def canonical_province(entry):
         "babel": "kep. bangka belitung",
         "kep bangka belitung": "kep. bangka belitung",
     }
+    if entry.get("daily_wib") and province == "jabodetabek":
+        return "jakarta"
     return aliases.get(province, province)
 
 
@@ -334,8 +336,13 @@ def province_zone(entry):
     return WIB
 
 
+DAILY_WARNING_FROM = dt.date(2026, 12, 15)
+
+
 def period_details(entry):
     """Use the CAP's local time; 00.00–05.59 belongs to the previous night."""
+    if entry.get("daily_wib"):
+        return dt.date.fromisoformat(entry["daily_wib"]), ""
     issued = instant(entry.get("edition_at", entry["issued"]))
     if issued.utcoffset() not in (dt.timedelta(hours=7), dt.timedelta(hours=8),
                                   dt.timedelta(hours=9)):
@@ -354,6 +361,14 @@ def period_details(entry):
 
 def morning_handoff(entry, now):
     """Carry active warnings across every local period boundary."""
+    day = now.astimezone(WIB).date()
+    if day >= DAILY_WARNING_FROM:
+        if not active(entry, now) or instant(entry["effective"]) > now:
+            return entry
+        key = hashlib.sha256(
+            f"daily|{day.isoformat()}|{entry['key']}".encode()
+        ).hexdigest()[:16]
+        return dict(entry, key=key, daily_wib=day.isoformat())
     issued = instant(entry["issued"])
     zone = issued.tzinfo if issued.utcoffset() in (
         dt.timedelta(hours=7), dt.timedelta(hours=8), dt.timedelta(hours=9)) else province_zone(entry)
@@ -385,14 +400,14 @@ def display_region(entry):
     return region
 
 
-def article(entries, marker_key=None):
+def article(entries, marker_key=None, current=None):
     """Build a source-grounded provincial bulletin for one local time period."""
     if isinstance(entries, dict):
         entries = [entries]
     entries = sorted(entries, key=lambda e: (instant(e["issued"]), e["key"]))
     if not entries:
         raise ValueError("Cannot build a weather article without CAP alerts")
-    latest = entries[-1]
+    latest = current or entries[-1]
     region = display_region(latest)
     event = latest["event"]
     period_day, period = period_details(latest)
@@ -409,7 +424,12 @@ def article(entries, marker_key=None):
     if len(headline) > 150:
         headline = headline_base
 
-    if latest.get("edition_at"):
+    if latest.get("daily_wib"):
+        title_region = ("Jakarta dan Sekitarnya" if canonical_province(latest) == "jakarta" else region)
+        headline = f"BMKG: Peringatan Dini Cuaca {title_region}, {date}"
+        lead_time = (f"yang masih berlaku pada {date} (WIB), berdasarkan peringatan "
+                     f"yang diterbitkan {dated_time_label(latest['issued'])}")
+    elif latest.get("edition_at"):
         lead_time = (f"yang masih berlaku pada {WEEKDAYS[period_day.weekday()]} "
                      f"({period_day:%d/%m/%Y}) {period.lower()}, berdasarkan peringatan "
                      f"yang diterbitkan {dated_time_label(latest['issued'])}")
@@ -433,7 +453,8 @@ def article(entries, marker_key=None):
             f'{html.escape(item["description"], quote=True)}</li>'
             for item in reversed(entries)
         )
-        history = f'<h2>Riwayat Peringatan BMKG pada Periode {period}</h2><ul>{items}</ul>'
+        label = f" pada Periode {period}" if period else " Hari Ini"
+        history = f'<h2>Riwayat Peringatan BMKG{label}</h2><ul>{items}</ul>'
     source_urls = sorted({item["url"] for item in entries})
     links = ", ".join(
         f'<a href="{html.escape(url, quote=True)}">dokumen peringatan BMKG</a>'
@@ -499,6 +520,10 @@ def article(entries, marker_key=None):
                  else f"{period_day.day}-{MONTHS[period_day.month-1].lower()}-{period_day.year}")
     slug = (f"peringatan-dini-cuaca-{slugify(canonical_province(latest))[:45].rstrip('-')}-"
             f"{date_slug}-{period.casefold()}")
+    if latest.get("daily_wib"):
+        slug = slug.rstrip("-")
+        title_seo = f"Peringatan Dini Cuaca {title_region} {date} - BMKG"
+        summary = summary.replace(f"{date} .", f"{date}.").replace(f"{date} ,", f"{date},")
     return {
         "title": html.escape(headline, quote=True),
         "content": content, "excerpt": html.escape(summary, quote=True),
@@ -520,6 +545,11 @@ class WeatherWordPress(WordPress):
                 "published_at": post.get("date_gmt"), "modified_at": post.get("modified_gmt")}
 
     def call(self, method, route, params=None, payload=None):
+        current_alert = getattr(self, "current_alert", None)
+        if method == "POST" and route.split("/")[0] == "posts" and current_alert:
+            now = dt.datetime.now(UTC)
+            if current_alert.get("daily_wib") and current_alert["daily_wib"] != now.astimezone(WIB).date().isoformat():
+                raise AlertChanged("Daily warning rolled across the WIB boundary")
         # The parent publisher creates a draft, verifies Yoast and then switches
         # to publish. The image is required; the Featured taxonomy term is not.
         if (method == "POST" and route.startswith("posts/") and
@@ -1009,6 +1039,9 @@ def collect(entries, state, now, failed_urls=(), cancelled=()):
             del pending[key]
     for key, entry in newest.items():
         old = state["alerts"].get(key, {})
+        if now.astimezone(WIB).date() >= DAILY_WARNING_FROM and not entry.get("daily_wib"):
+            pending.pop(key, None)
+            continue
         period_record = state.get("province_periods", {}).get(province_period_key(entry), {})
         prior_entries = period_record.get("entries", [])
         latest_prior = max(prior_entries, key=lambda e: instant(e["issued"]), default=None)
@@ -1177,7 +1210,13 @@ def process(entries, mode, now=None, wp=None, state=None):
         return 0
     province_periods = state.setdefault("province_periods", {})
     last_served = state.setdefault("last_served", {})
-    candidates = [e for e in pending.values() if e["url"] not in state.get("unread_urls", [])]
+    today = clock().astimezone(WIB).date()
+    if today >= DAILY_WARNING_FROM:
+        for key, item in list(pending.items()):
+            if item.get("daily_wib") != today.isoformat():
+                pending.pop(key)
+    candidates = [e for e in pending.values() if e["url"] not in state.get("unread_urls", [])
+                  and (today < DAILY_WARNING_FROM or e.get("daily_wib") == today.isoformat())]
     grouped = {}
     for entry in candidates:
         grouped.setdefault(province_period_key(entry), []).append(entry)
@@ -1198,6 +1237,8 @@ def process(entries, mode, now=None, wp=None, state=None):
             ),
         )
         groups.remove((group_key, group_entries))
+        if clock().astimezone(WIB).date() != today:
+            break
         region = group_entries[0]["region"]
         eligible = [e for e in group_entries if active(e, clock())]
         if not eligible:
@@ -1250,7 +1291,7 @@ def process(entries, mode, now=None, wp=None, state=None):
         article_entries = sorted(
             combined.values(), key=lambda e: (instant(e["issued"]), e["key"])
         )
-        payload = article(article_entries, marker_key)
+        payload = article(article_entries, marker_key, current=entry if entry.get("daily_wib") else None)
         print(
             f"{mode}: {payload['title']} | {len(article_entries)} alert(s) | "
             f"{entry['url']}",
@@ -1391,6 +1432,10 @@ def process_status_updates(wp, state, checkpoint, now=None, maximum=2):
     count = 0
     for group, reason in list(state.get("status_updates", {}).items())[:maximum]:
         old = state["province_periods"].get(group, {})
+        if (now.astimezone(WIB).date() >= DAILY_WARNING_FROM
+                and not any(e.get("daily_wib") for e in old.get("entries", []))):
+            state["status_updates"].pop(group, None)
+            continue
         if not old.get("post_id") or old.get("expiry_noted"):
             state["status_updates"].pop(group, None)
             continue

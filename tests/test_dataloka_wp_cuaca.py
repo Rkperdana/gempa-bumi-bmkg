@@ -955,5 +955,24 @@ class WeatherTests(unittest.TestCase):
         self.assertFalse(wp.calls)
 
 
+    def test_daily_warning_reuses_post_within_wib_day(self):
+        start = dt.datetime.fromisoformat("2026-12-15T00:10:00+07:00")
+        def cap(key, now):
+            return dict(example(), key=key, identifier=key, region="Jawa Barat",
+                        issued=now.isoformat(), effective=now.isoformat(),
+                        expires=(now + dt.timedelta(hours=3)).isoformat())
+        state = {"alerts": {}}
+        wp = DummyWP()
+        for key, now in (("first", start), ("second", start + dt.timedelta(hours=12)),
+                         ("third", start + dt.timedelta(days=1))):
+            self.assertEqual(pub.process([cap(key, now)], "live", wp=wp, now=now, state=state), 1)
+        first, second, third = wp.calls
+        self.assertEqual(first[0]["slug"], second[0]["slug"])
+        self.assertEqual(first[0]["title"], second[0]["title"])
+        self.assertIn("15-desember-2026", first[0]["slug"])
+        self.assertIsNotNone(second[1].get("post_id"))
+        self.assertNotEqual(first[0]["slug"], third[0]["slug"])
+        self.assertFalse(third[1].get("post_id"))
+
 if __name__ == "__main__":
     unittest.main()

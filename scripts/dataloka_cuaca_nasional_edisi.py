@@ -9,7 +9,7 @@ import re
 from dataloka_cuaca_nasional import (CLIENT, NOWCAST_WEB, STATE, UTC, WIB,
     WeatherWordPress, condition, cover, details, digest, eligible, fetch_web,
     stamp, web_listing)
-from dataloka_wp_cuaca import MONTHS
+from dataloka_wp_cuaca import DAILY_WARNING_FROM, MONTHS
 
 MARK = re.compile(r"\A<!-- dataloka-national-edition-v1:([0-9]+):([0-9a-f]{64}) -->\n")
 CUTS = ((18, "Malam"), (15,"Sore"), (12,"Siang"), (6,"Pagi"), (0,"Malam"))
@@ -17,6 +17,10 @@ CUTS = ((18, "Malam"), (15,"Sore"), (12,"Siang"), (6,"Pagi"), (0,"Malam"))
 
 def edition(now):
     local=now.astimezone(WIB)
+    if local.date() >= DAILY_WARNING_FROM:
+        day=local.date()
+        return (f"peringatan-dini-cuaca-bmkg-nasional-{day.isoformat()}",
+                f"Peringatan Dini Cuaca BMKG Nasional {day.day} {MONTHS[day.month-1]} {day.year}", "")
     day=local.date() if local.hour>=6 else local.date()-dt.timedelta(days=1)
     period=next(name for hour,name in CUTS if local.hour>=hour)
     slug=f"peringatan-dini-cuaca-bmkg-nasional-{day.isoformat()}-{period.lower()}"
@@ -67,7 +71,7 @@ def markup(rows, missing, now, period):
            f'<div id="dataloka-nowcast-national" class="dataloka-weather-dashboard dataloka-no-related" '
            f'data-checked="{now.isoformat()}" style="width:100%;max-width:850px;margin:0 auto;color:#132856;">',
            f'<div style="padding:15px 16px;margin:0 0 18px;background:#edf5fc;border:1px solid #dce5ef;border-radius:12px;">'
-           f'<p style="margin:0 0 7px;"><strong>Dataloka.id · Edisi {period}</strong></p>'
+           f'<p style="margin:0 0 7px;"><strong>Dataloka.id · {("Edisi " + period) if period else "Pembaruan Harian"}</strong></p>'
            f'<p data-summary="1" style="margin:0 0 7px;"><strong>{len(rows)} wilayah memiliki peringatan aktif saat diperiksa.</strong></p>'
            f'<p style="margin:0;">Pembaruan: {checked}.</p></div>',
            f'<p>{lead}</p>',
@@ -206,7 +210,7 @@ def refresh(wp,state,listing,now,clock=None):
     content=f"<!-- dataloka-national-edition-v1:{media}:{digest(body)} -->\n{body}"
     category=wp.berita_category_id()
     data={"title":title,"content":content,"featured_media":media,
-          "excerpt":f"Cek peringatan dini cuaca aktif dari BMKG di Indonesia edisi {period}, lengkap dengan wilayah dan jam berlaku.",
+          "excerpt":f"Cek peringatan dini cuaca aktif dari BMKG di Indonesia{(" edisi " + period) if period else " hari ini"}, lengkap dengan wilayah dan jam berlaku.",
           "categories":[category]}
     same_edition(clock(),slug)
     if not old:
@@ -252,11 +256,6 @@ def main():
         listing=None
     now=lambda:dt.datetime.now(UTC)
     wp=WeatherWordPress(os.getenv("WP_USERNAME"),os.getenv("WP_APP_PASSWORD"))
-    if os.getenv("EVENT_NAME")=="push":
-        try:
-            backfill_recent_tags(wp,now())
-        except (ValueError,RuntimeError,OSError,TypeError,KeyError) as exc:
-            print(f"National tag backfill deferred: {type(exc).__name__}",flush=True)
     refresh(wp,state,listing,now(),clock=now)
 
 
