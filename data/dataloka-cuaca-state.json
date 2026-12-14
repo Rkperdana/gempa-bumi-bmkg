@@ -65104,7 +65104,58 @@
       "marker_key": "2212c46d609c307c0dac"
     }
   },
-  "pending": {},
+  "pending": {
+    "b8654c6e92c9f778": {
+      "key": "b8654c6e92c9f778",
+      "identifier": "2.49.0.1.360.0.2026.12.14.00.19.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBB20261213008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Bangka Belitung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 06:30 WIB di sebagian wilayah Kep. Bangka Belitung, khususnya di PARITTIGA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 08:30 WIB.",
+      "region": "Kep. Bangka Belitung",
+      "issued": "2026-12-14T06:15:00+07:00",
+      "effective": "2026-12-14T06:30:00+07:00",
+      "expires": "2026-12-14T08:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "30b85643c21245c8": {
+      "key": "30b85643c21245c8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-14T07:53:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Sekatak, Kabupaten Malinau: Malinau Barat. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Tengah, Kota Tarakan: Tarakan Barat, Tarakan Tengah, Tarakan Timur, Tarakan Utara.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-14T07:53:00+08:00",
+      "effective": "2026-12-14T07:55:00+08:00",
+      "expires": "2026-12-14T10:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "47303e0029ed9ece": {
+      "key": "47303e0029ed9ece",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-14T06:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok: Bukit Sundi, Ix Koto Sungai Lasi, X Koto Singkarak, X Koto Diatas, Kabupaten Sijunjung: Sijunjung, Iv Nagari, Kabupaten Lima Puluh Kota: Pangkalan Koto Baru, Kapur Ix, Bukik Barisan, Kabupaten Pasaman: Lubuk Sikaping, Panti, Mapat Tunggul Selatan, Kota Padang: Bungus Teluk Kabung, Lubuk Begalung, Lubuk Kilangan, Pauh. Potensi perluasan wilayah: Kabupaten Solok: Payung Sekaki, Gunung Talang, Kubung, Junjung Sirih, Kabupaten Sijunjung: Tanjung Gadang, Kamang Baru, Lubuak Tarok, Kupitan, Kabupaten Tanah Datar: Batipuah Selatan, Kabupaten Padang Pariaman: Lubuk Alung, 2 X 11 Kayu Tanam, Kabupaten Lima Puluh Kota: Suliki, Gunuang Omeh, Kabupaten Pasaman: Bonjol, Duo Koto, Tigo Nagari, Rao, Simpang Alahan Mati, Padang Gelugur, Rao Selatan, Kabupaten Kepulauan Mentawai: Pagai Utara, Sipora Selatan, Siberut Selatan, Siberut Barat Daya, Siberut Tengah, Sikakap, Pagai Selatan, Kabupaten Dharmasraya: Koto Baru, Pulau Punjung, Sitiung, Timpeh, Koto Salak, Tiumang, Padang Laweh, Kabupaten Pasaman Barat: Talamau, Kota Padang: Padang Selatan, Padang Timur, Padang Barat, Padang Utara, Kuranji, Nanggalo, Koto Tangah, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Sawahlunto: Lembah Segar, Barangin, Silungkang.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-14T06:50:00+07:00",
+      "effective": "2026-12-14T07:00:00+07:00",
+      "expires": "2026-12-14T09:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -76439,7 +76490,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
   "last_checked_at": "2026-12-13T23:54:15.611751+00:00",
   "last_served": {
     "Bali": "2026-12-13T10:23:30.770530+00:00",
@@ -178066,13 +178119,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-13T23:54:03.166867+00:00",
-  "website_active_count": 10,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-13T23:54:15.611751+00:00",
-  "last_collection_at": "2026-12-13T23:54:15.611751+00:00",
+  "website_checked_at": "2026-12-14T00:04:31.681813+00:00",
+  "website_active_count": 9,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19"
+  ],
+  "last_collection_attempt_at": "2026-12-14T00:04:42.082018+00:00",
+  "last_collection_at": "2026-12-14T00:04:42.082018+00:00",
   "runner_id": "49174096787",
-  "active_province_count": 11,
+  "active_province_count": 9,
   "status_updates": {
     "ca89cbd8e11b33d7fcad": "berakhir",
     "7364ca27659eb6849d45": "berakhir",
@@ -178085,7 +178140,13 @@
     "48efcb9495ffc7482c55": "berakhir",
     "8bbb88baf0b51b55c874": "berakhir",
     "d22e82125cf76814f768": "berakhir",
-    "f19b5f638c6d614eae03": "berakhir"
+    "f19b5f638c6d614eae03": "berakhir",
+    "f6f77920eed8fe1b71d9": "berakhir",
+    "bfc8ea0a4e46fbfc07aa": "berakhir",
+    "6e40e242b07cd581261d": "berakhir",
+    "fcb09c93b35f2adf2aee": "berakhir",
+    "bdb3435d5b1df436389e": "berakhir",
+    "85709e55f097cec6f341": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
