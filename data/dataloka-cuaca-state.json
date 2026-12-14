@@ -65216,7 +65216,25 @@
       "marker_key": "e21f1a2166f3bfe3a0d8"
     }
   },
-  "pending": {},
+  "pending": {
+    "b67d56c3fd48ec82": {
+      "key": "b67d56c3fd48ec82",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-14T09:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Tengah: Pujut, Praya Barat, Praya Barat Daya, Kabupaten Sumbawa: Empang. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Narmada, Sekotong, Labuapi, Gunungsari, Lingsar, Lembar, Batu Layar, Kuripan, Kabupaten Lombok Tengah: Praya, Jonggat, Praya Timur, Janapria, Pringgarata, Praya Tengah, Kabupaten Lombok Timur: Keruak, Sakra, Labuhan Haji, Sakra Timur, Sakra Barat, Jerowaru, Kabupaten Sumbawa: Plampang, Labangka, Maronge, Tarano, Kabupaten Dompu: Dompu, Kempo, Kilo, Woja, Pekat, Manggalewa, Kabupaten Bima: Sanggar, Tambora, Kabupaten Lombok Utara: Tanjung, Pemenang, Kota Mataram: Ampenan, Mataram, Cakranegara, Sekarbela, Selaparang, Sandubaya.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-14T09:20:00+08:00",
+      "effective": "2026-12-14T09:30:00+08:00",
+      "expires": "2026-12-14T11:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -76569,10 +76587,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-14T08:30:00+07:00",
       "reason": "expired"
+    },
+    "7345532eb8784393": {
+      "region": "Sulawesi Tenggara",
+      "expires": "2026-12-14T09:40:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-14T01:34:39.772761+00:00",
+  "last_checked_at": "2026-12-14T01:44:41.164626+00:00",
   "last_served": {
     "Bali": "2026-12-14T01:05:48.956106+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -178354,11 +178377,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T01:34:30.688091+00:00",
+  "website_checked_at": "2026-12-14T01:44:31.723421+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T01:34:39.772761+00:00",
-  "last_collection_at": "2026-12-14T01:34:39.772761+00:00",
+  "last_collection_attempt_at": "2026-12-14T01:44:41.164626+00:00",
+  "last_collection_at": "2026-12-14T01:44:41.164626+00:00",
   "runner_id": "49174096787",
   "active_province_count": 7,
   "status_updates": {
@@ -178373,7 +178396,8 @@
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
     "654c1996443c9b32fedb": "berakhir",
-    "73c051c247642ec63e07": "berakhir"
+    "73c051c247642ec63e07": "berakhir",
+    "2212c46d609c307c0dac": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
