@@ -65620,22 +65620,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     },
-    "275301159982b66c": {
-      "key": "275301159982b66c",
-      "identifier": "2.49.0.1.360.0.2026.12.14.14.35.009",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261214009_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
-      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 18:30 WIB di sebagian wilayah Jawa Timur, khususnya di DAGANGAN, GEGER, JIWAN, KARANGJATI, KARTOHARJO, MANGUHARJO, PANGKUR, RENGEL, SOKO, TAKERAN, TAMAN, WUNGU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 21:30 WIB.",
-      "region": "Jawa Timur",
-      "issued": "2026-12-14T18:20:00+07:00",
-      "effective": "2026-12-14T18:30:00+07:00",
-      "expires": "2026-12-14T21:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
-    },
     "3cc9189984d9ab79": {
       "key": "3cc9189984d9ab79",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-14T20:55:00+07:00",
@@ -65699,6 +65683,23 @@
       "issued": "2026-12-14T20:30:00+07:00",
       "effective": "2026-12-14T21:00:00+07:00",
       "expires": "2026-12-14T23:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
+    },
+    "d8bde2b5c6a79ae1": {
+      "key": "d8bde2b5c6a79ae1",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-14T21:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Madiun: Balerejo, Kabupaten Ngawi: Kwadungan, Pangkur. Potensi perluasan wilayah: Kabupaten Ponorogo: Kauman, Badegan, Sampung, Sukorejo, Babadan, Ponorogo, Jenangan, Ngebel, Jambon, Kabupaten Malang: Poncokusumo, Jabung, Karang Ploso, Singosari, Kabupaten Lumajang: Rowokangkung, Tekung, Lumajang, Pasrujambe, Senduro, Jatiroto, Randuagung, Kabupaten Jember: Sumberbaru, Panti, Kabupaten Bondowoso: Tlogosari, Kabupaten Probolinggo: Krucil, Lumbang, Kabupaten Pasuruan: Tutur, Puspo, Prigen, Tosari, Kabupaten Mojokerto: Gondang, Pacet, Ngoro, Pungging, Mojosari, Kabupaten Jombang: Perak, Mojoagung, Diwek, Jogoroto, Kabupaten Nganjuk: Sawahan, Ngetos, Berbek, Loceret, Patianrowo, Baron, Sukomoro, Nganjuk, Bagor, Wilangan, Rejoso, Gondang, Ngluyu, Lengkong, Kabupaten Madiun: Kebon Sari, Dolopo, Geger, Dagangan, Kare, Gemarang, Wungu, Madiun, Jiwan, Mejayan, Saradan, Pilangkenceng, Sawahan, Wonoasri, Kabupaten Magetan: Poncol, Parang, Lembeyan, Takeran, Kawedanan, Magetan, Plaosan, Panekan, Sukomoro, Bendo, Maospati, Barat, Karangrejo, Karas, Kartoharjo, Ngariboyo, Nguntoronadi, Sidorejo, Kabupaten Ngawi: Sine, Ngrambe, Jogorogo, Kendal, Geneng, Karangjati, Padas, Ngawi, Paron, Kedunggalar, Widodaren, Mantingan, Bringin, Pitu, Karanganyar, Gerih, Kasreman, Kabupaten Bojonegoro: Ngraho, Tambakrejo, Ngambon, Ngasem, Bubulan, Dander, Sugihwaras, Kedungadem, Kepohbaru, Baureno, Kanor, Sumberejo, Balen, Kapas, Bojonegoro, Kalitidu, Malo, Purwosari, Padangan, Kasiman, Temayang, Margomulyo, Trucuk, Sukosewu, Kedewan, Gondang, Sekar, Gayam, Kabupaten Tuban: Kenduruan, Jatirogo, Bangilan, Senori, Singgahan, Kerek, Parengan, Montong, Soko, Rengel, Grabagan, Kota Madiun: Kartoharjo, Manguharjo, Taman, Kota Batu: Batu, Bumiaji, Junrejo.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-14T21:00:00+07:00",
+      "effective": "2026-12-14T21:10:00+07:00",
+      "expires": "2026-12-15T00:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -78747,10 +78748,15 @@
       "region": "Jambi",
       "expires": "2026-12-14T23:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "275301159982b66c": {
+      "region": "Jawa Timur",
+      "expires": "2026-12-14T21:30:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-14T14:06:07.441807+00:00",
+  "last_checked_at": "2026-12-14T14:16:13.807901+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180636,11 +180642,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T14:05:39.701033+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-14T14:15:45.732523+00:00",
+  "website_active_count": 24,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T14:06:07.441807+00:00",
-  "last_collection_at": "2026-12-14T14:06:07.441807+00:00",
+  "last_collection_attempt_at": "2026-12-14T14:16:13.807901+00:00",
+  "last_collection_at": "2026-12-14T14:16:13.807901+00:00",
   "runner_id": "49280336241",
   "active_province_count": 25,
   "status_updates": {
