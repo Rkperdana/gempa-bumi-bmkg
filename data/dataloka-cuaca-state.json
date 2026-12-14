@@ -65166,26 +65166,25 @@
       "published_at": "2026-12-13T23:26:54",
       "modified_at": "2026-12-14T00:27:08",
       "marker_key": "bdb3435d5b1df436389e"
+    },
+    "337f6b49c1ee17b6": {
+      "fingerprint": "98c5288001a55ee853d25f5a0d4f2c584f848e2b10b12e659ebc6deb31b02cfe",
+      "editorial_version": 5,
+      "province_period_key": "f32ab2522a426f0548b4",
+      "expires": "2026-12-14T10:00:00+08:00",
+      "post_id": 21286,
+      "media_id": 11584,
+      "last_wp_digest": "bb604c19cdc6c18c0af040870c53b00f99665babeac160fd76e8664863728e65",
+      "yoast_meta_digest": "4ca18fc3df4092e645f1b5f2488598058c27c0c0a5fb4751d4dabe08a6e1a3c9",
+      "status": "publish",
+      "last_payload_digest": "4c2ad6e70a1b0b50d733a00c91e09e324ac8fc06e8ae2fbaff51bf3cc06e4367",
+      "link": "https://dataloka.id/berita/21286/peringatan-dini-cuaca-bali-14-desember-2026-pagi/",
+      "published_at": "2026-12-14T01:05:40",
+      "modified_at": "2026-12-14T01:05:40",
+      "marker_key": "f32ab2522a426f0548b4"
     }
   },
   "pending": {
-    "337f6b49c1ee17b6": {
-      "key": "337f6b49c1ee17b6",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-14T08:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Badung: Kuta Selatan. Potensi perluasan wilayah: Kabupaten Badung: Kuta, Kuta Utara, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
-      "region": "Bali",
-      "issued": "2026-12-14T08:30:00+08:00",
-      "effective": "2026-12-14T08:40:00+08:00",
-      "expires": "2026-12-14T10:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "a59cc5ab8a5ff55f": {
       "key": "a59cc5ab8a5ff55f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-14T08:30:00+08:00",
@@ -76563,7 +76562,7 @@
   "unread_urls": [],
   "last_checked_at": "2026-12-14T01:04:45.263352+00:00",
   "last_served": {
-    "Bali": "2026-12-13T10:23:30.770530+00:00",
+    "Bali": "2026-12-14T01:05:48.956106+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
     "Kep. Riau": "2026-12-13T11:50:53.322286+00:00",
     "Kep. Bangka Belitung": "2026-12-13T23:24:23.748687+00:00",
@@ -178225,6 +178224,42 @@
         }
       ],
       "editorial_version": 5
+    },
+    "f32ab2522a426f0548b4": {
+      "post_id": 21286,
+      "media_id": 11584,
+      "last_wp_digest": "bb604c19cdc6c18c0af040870c53b00f99665babeac160fd76e8664863728e65",
+      "yoast_meta_digest": "4ca18fc3df4092e645f1b5f2488598058c27c0c0a5fb4751d4dabe08a6e1a3c9",
+      "status": "publish",
+      "last_payload_digest": "4c2ad6e70a1b0b50d733a00c91e09e324ac8fc06e8ae2fbaff51bf3cc06e4367",
+      "link": "https://dataloka.id/berita/21286/peringatan-dini-cuaca-bali-14-desember-2026-pagi/",
+      "published_at": "2026-12-14T01:05:40",
+      "modified_at": "2026-12-14T01:05:40",
+      "marker_key": "f32ab2522a426f0548b4",
+      "region": "Bali",
+      "day": "2026-12-14",
+      "period": "Pagi",
+      "latest_key": "337f6b49c1ee17b6",
+      "entries": [
+        {
+          "key": "337f6b49c1ee17b6",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-14T08:30:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Bali",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Badung: Kuta Selatan. Potensi perluasan wilayah: Kabupaten Badung: Kuta, Kuta Utara, Kota Denpasar: Denpasar Utara, Denpasar Selatan, Denpasar Barat, Denpasar Timur.",
+          "region": "Bali",
+          "issued": "2026-12-14T08:30:00+08:00",
+          "effective": "2026-12-14T08:40:00+08:00",
+          "expires": "2026-12-14T10:00:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -178276,16 +178311,16 @@
         "media_id": 11578
       }
     ],
-    "f32ab2522a426f0548b4": [
+    "523a2d4b7408d6b5d64c": [
       {
-        "digest": "bb604c19cdc6c18c0af040870c53b00f99665babeac160fd76e8664863728e65",
-        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Bali, Pagi (14 Desember 2026)",
+        "digest": "2486a85b25f7b19ac5e779607e3db931401528b9bcf11ca3256d25168658c645",
+        "title": "BMKG: Peringatan Hujan Sedang hingga Lebat di Kalimantan Tengah, Pagi (14 Desember 2026)",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bali",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bali 14 Desember 2026 Pagi - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bali 14 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 10.00 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Tengah",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Tengah 14 Desember 2026 Pagi - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Tengah 14 Desember 2026 pagi. Potensi hujan sedang hingga lebat hingga pukul 10.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11609
       }
     ]
   },
@@ -178316,13 +178351,13 @@
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir"
   },
-  "publish_failures": 1,
+  "publish_failures": 0,
   "publication_totals": {
-    "created": 1196,
+    "created": 1197,
     "updated": 1878
   },
-  "last_publication_at": "2026-12-14T00:34:50.782594+00:00",
-  "last_publication_post_id": 21261,
+  "last_publication_at": "2026-12-14T01:05:48.956078+00:00",
+  "last_publication_post_id": 21286,
   "last_publish_cycle_at": "2026-12-14T00:46:07.378422+00:00",
   "last_publish_cycle": {
     "processed": 0,
@@ -178331,6 +178366,5 @@
       "337f6b49c1ee17b6"
     ]
   },
-  "jakarta_15701_restored": 15701,
-  "publish_retry_at": "2026-12-14T00:56:07.136594+00:00"
+  "jakarta_15701_restored": 15701
 }
