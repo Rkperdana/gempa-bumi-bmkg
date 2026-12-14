@@ -65768,6 +65768,38 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-14T18:00:00+08:00"
+    },
+    "fad1a0222ab0bb57": {
+      "key": "fad1a0222ab0bb57",
+      "identifier": "2.49.0.1.360.0.2026.12.14.10.74.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261214003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 18:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di KATOI, KODEOHA, LAMBAI, LASALIMU SELATAN, LASUSUA, LATAMBAGA, NGAPA, PAKUE, POLEANG BARAT, SAMATURU, TINONDO, TIWU, UEESI, WOLO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 20:30 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-14T18:00:00+08:00",
+      "effective": "2026-12-14T18:30:00+08:00",
+      "expires": "2026-12-14T20:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "23e96418e03654ed": {
+      "key": "23e96418e03654ed",
+      "identifier": "2.49.0.1.360.0.2026.12.14.10.61.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKB20261214001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 15:10 WIB di sebagian wilayah Kalimantan Barat, khususnya di KENDAWANGAN, MANIS MATA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 17:30 WIB.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-14T15:00:00+07:00",
+      "effective": "2026-12-14T15:10:00+07:00",
+      "expires": "2026-12-14T17:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -78224,7 +78256,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61"
+  ],
   "last_checked_at": "2026-12-14T10:14:38.898780+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
@@ -180111,13 +180145,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T10:14:06.330664+00:00",
+  "website_checked_at": "2026-12-14T10:24:24.930332+00:00",
   "website_active_count": 28,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T10:14:38.898780+00:00",
-  "last_collection_at": "2026-12-14T10:14:38.898780+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61"
+  ],
+  "last_collection_attempt_at": "2026-12-14T10:24:57.406319+00:00",
+  "last_collection_at": "2026-12-14T10:24:57.406319+00:00",
   "runner_id": "49231959422",
-  "active_province_count": 28,
+  "active_province_count": 29,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
