@@ -65299,24 +65299,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
     },
-    "47176191bc272133": {
-      "key": "47176191bc272133",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-15T04:30:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Maluku Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Barat: Jailolo Selatan, Kabupaten Halmahera Utara: Kao Utara, Kabupaten Halmahera Selatan: Obi Selatan, Kabupaten Kepulauan Sula: Mangoli Selatan, Kabupaten Halmahera Timur: Maba Selatan, Wasile Selatan, Maba Utara, Kota Maba, Kabupaten Pulau Morotai: Morotai Selatan, Kabupaten Pulau Taliabu: Taliabu Barat Laut, Lede, Taliabu Utara, Taliabu Timur. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo, Sahu, Sahu Timur, Kabupaten Halmahera Tengah: Weda Utara, Weda Tengah, Patani Barat, Weda Timur, Patani Timur, Kabupaten Halmahera Utara: Kao, Malifut, Tobelo Timur, Tobelo Barat, Kao Barat, Kabupaten Halmahera Selatan: Obi, Obi Utara, Kabupaten Kepulauan Sula: Mangoli Utara, Kabupaten Halmahera Timur: Wasile, Maba, Wasile Tengah, Wasile Utara, Wasile Timur, Maba Tengah, Kabupaten Pulau Morotai: Morotai Selatan Barat, Kabupaten Pulau Taliabu: Taliabu Barat, Taliabu Selatan, Tabona, Kota Ternate: Pulau Ternate, Kota Ternate Utara, Kota Ternate Tengah, Kota Tidore Kepulauan: Oba Utara, Tidore Selatan, Tidore Utara, Tidore Timur.",
-      "region": "Maluku Utara",
-      "issued": "2026-12-15T04:30:00+09:00",
-      "effective": "2026-12-15T05:00:00+09:00",
-      "expires": "2026-12-15T07:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
     "ef3189e65f71bd00": {
       "key": "ef3189e65f71bd00",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-15T02:50:00+07:00",
@@ -65477,6 +65459,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "7abca31d2e56cba2": {
+      "key": "7abca31d2e56cba2",
+      "identifier": "2.49.0.1.360.0.2026.12.14.21.82.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CMU20261214005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Maluku Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 05:00 WIT di sebagian wilayah Maluku Utara, khususnya di JAILOLO SELATAN, KAO UTARA, KOTA MABA, LEDE, MABA SELATAN, MABA UTARA, MANGOLI SELATAN, MOROTAI SELATAN, OBI SELATAN, TALIABU BARAT LAUT, TALIABU TIMUR, TALIABU UTARA, WASILE SELATAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 07:00 WIT.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-15T04:30:00+09:00",
+      "effective": "2026-12-15T05:00:00+09:00",
+      "expires": "2026-12-15T07:00:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-15"
     }
   },
@@ -79037,10 +79036,15 @@
       "region": "Papua",
       "expires": "2026-12-15T07:00:00+09:00",
       "reason": "withdrawn"
+    },
+    "47176191bc272133": {
+      "region": "Maluku Utara",
+      "expires": "2026-12-15T07:00:00+09:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-14T21:47:32.314889+00:00",
+  "last_checked_at": "2026-12-14T21:57:34.235589+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180926,13 +180930,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T21:47:18.831741+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-14T21:57:21.399178+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T21:47:32.314889+00:00",
-  "last_collection_at": "2026-12-14T21:47:32.314889+00:00",
+  "last_collection_attempt_at": "2026-12-14T21:57:34.235589+00:00",
+  "last_collection_at": "2026-12-14T21:57:34.235589+00:00",
   "runner_id": "49398979872",
-  "active_province_count": 11,
+  "active_province_count": 12,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
