@@ -65315,23 +65315,6 @@
       "certainty": null,
       "sender": "BMKG"
     },
-    "2898e9a2da3d21af": {
-      "key": "2898e9a2da3d21af",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-14T22:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pangkajene Dan Kepulauan: Liukang Tupabbiring, Kabupaten Luwu: Walenrang, Lamasi, Walenrang Barat, Walenrang Utara, Walenrang Timur, Lamasi Timur, Kabupaten Luwu Utara: Malangke, Bone Bone, Masamba, Sabbang, Sukamaju, Malangke Barat, Mappedeceng, Baebunta, Tana Lili, Kabupaten Luwu Timur: Mangkutana, Angkona, Wotu, Burau, Tomoni. Potensi perluasan wilayah: Kabupaten Luwu: Basse Sangtempe, Larompong, Suli, Bajo, Bua Ponrang, Belopa, Bua, Larompong Selatan, Ponrang, Latimojong, Kamanre, Belopa Utara, Suli Barat, Bajo Barat, Ponrang Selatan, Basse Sangtempe Utara, Kabupaten Tana Toraja: Sangalla Selatan, Sangalla Utara, Kabupaten Luwu Utara: Rongkong, Seko, Rampi, Kabupaten Luwu Timur: Tomoni Timur, Kabupaten Toraja Utara: Rantepao, Sesean, Nanggala, Rindingallo, Buntao, Sa'Dan, Sanggalangi, Tikala, Balusu, Tallunglipu, Buntu Pepasan, Baruppu, Kesu, Tondon, Bangkelekila, Rantebua, Sesean Suloara, Kapala Pitu, Kota Palopo: Wara, Wara Utara, Wara Selatan, Telluwanua, Wara Timur, Wara Barat, Sendana, Mungkajang, Bara.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-14T22:00:00+08:00",
-      "effective": "2026-12-14T22:30:00+08:00",
-      "expires": "2026-12-15T01:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG"
-    },
     "df84aa0eed1915c1": {
       "key": "df84aa0eed1915c1",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-14T23:35:00+09:00",
@@ -65586,6 +65569,38 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG"
+    },
+    "1bc7f69e38fe2b5d": {
+      "key": "1bc7f69e38fe2b5d",
+      "identifier": "2.49.0.1.360.0.2026.12.14.16.73.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261214007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 22:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di ANGKONA, BAEBUNTA, BONE BONE, BURAU, LAMASI, LAMASI TIMUR, LIUKANG TUPABBIRING, MALANGKE, MALANGKE BARAT, MANGKUTANA, MAPPEDECENG, MASAMBA, SABBANG, SUKAMAJU, TANA LILI, TOMONI, WALENRANG, WALENRANG BARAT, WALENRANG TIMUR, WALENRANG UTARA, WOTU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 01:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-14T22:00:00+08:00",
+      "effective": "2026-12-14T22:30:00+08:00",
+      "expires": "2026-12-15T01:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
+    },
+    "b1e9d1e42b11abc2": {
+      "key": "b1e9d1e42b11abc2",
+      "identifier": "2.49.0.1.360.0.2026.12.14.16.18.007",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261214007_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Lampung",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 21:05 WIB di sebagian wilayah Lampung, khususnya di BENGKUNAT BELIMBING, PEMATANG SAWA, SELAGAI LINGGA, ULU BELU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 00:00 WIB.",
+      "region": "Lampung",
+      "issued": "2026-12-14T20:55:00+07:00",
+      "effective": "2026-12-14T21:05:00+07:00",
+      "expires": "2026-12-15T00:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika"
     }
   },
   "skipped": {
@@ -78880,9 +78895,16 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-15T00:10:00+08:00",
       "reason": "expired"
+    },
+    "2898e9a2da3d21af": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-15T01:00:00+08:00",
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
   "last_checked_at": "2026-12-14T16:47:02.776006+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
@@ -180769,11 +180791,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T16:46:41.277876+00:00",
-  "website_active_count": 18,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T16:47:02.776006+00:00",
-  "last_collection_at": "2026-12-14T16:47:02.776006+00:00",
+  "website_checked_at": "2026-12-14T16:56:43.951008+00:00",
+  "website_active_count": 17,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
+  ],
+  "last_collection_attempt_at": "2026-12-14T16:57:03.933630+00:00",
+  "last_collection_at": "2026-12-14T16:57:03.933630+00:00",
   "runner_id": "49339036083",
   "active_province_count": 18,
   "status_updates": {
