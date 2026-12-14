@@ -65388,24 +65388,6 @@
       "sender": "BMKG",
       "edition_at": "2026-12-14T18:00:00+08:00"
     },
-    "34f36216b1b639f4": {
-      "key": "34f36216b1b639f4",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-14T16:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Mamuju: Tapalang, Kabupaten Mamasa: Mambi, Aralle, Tabulahan, Sumarorong, Tanduk Kalua, Bambang, Balla, Rantebulahan Timur, Buntumalangka, Mehalaan, Kabupaten Polewali Mandar: Matakali, Kabupaten Majene: Malunda, Ulumanda. Potensi perluasan wilayah: Kabupaten Mamuju: Mamuju, Kalukku, Kalumpang, Tommo, Simboro, Tapalang Barat, Bonehau, Kabupaten Mamasa: Mamasa, Pana, Messawa, Sesenapadang, Tabang, Nosu, Tawalian, Kabupaten Polewali Mandar: Wonomulyo, Polewali, Tutar, Binuang, Tapango, Mapilli, Matangnga, Luyo, Anreapi, Allu, Bulo, Kabupaten Majene: Sendana, Tammerodo Sendana, Tubo Sendana.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-14T16:10:00+08:00",
-      "effective": "2026-12-14T16:30:00+08:00",
-      "expires": "2026-12-14T19:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "edition_at": "2026-12-14T18:00:00+08:00"
-    },
     "3766b5517eb9ba0d": {
       "key": "3766b5517eb9ba0d",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-14T18:00:00+08:00",
@@ -65794,6 +65776,40 @@
       "certainty": null,
       "sender": "BMKG",
       "edition_at": "2026-12-14T18:00:00+07:00"
+    },
+    "9179285e46fadab4": {
+      "key": "9179285e46fadab4",
+      "identifier": "2.49.0.1.360.0.2026.12.14.11.76.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261214002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 14 December 2026, 16:30 WITA di sebagian wilayah Sulawesi Barat, khususnya di ARALLE, BALLA, BAMBANG, BUNTUMALANGKA, MALUNDA, MAMBI, MATAKALI, MEHALAAN, RANTEBULAHAN TIMUR, SUMARORONG, TABULAHAN, TANDUK KALUA, TAPALANG, ULUMANDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 14 December 2026, 19:30 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-14T16:10:00+08:00",
+      "effective": "2026-12-14T16:30:00+08:00",
+      "expires": "2026-12-14T19:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "edition_at": "2026-12-14T18:00:00+08:00"
+    },
+    "b0dd8234806a30ff": {
+      "key": "b0dd8234806a30ff",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-14T18:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karimun: Karimun, Tebing. Potensi perluasan wilayah: Kabupaten Karimun: Meral, Buru, Kundur Utara, Kundur Barat, Meral Barat, Belat, Kabupaten Natuna: Bunguran Barat, Bunguran Timur, Pulau Tiga, Bunguran Selatan, Pulau Tiga Barat, Kota Batam: Galang.",
+      "region": "Kepulauan Riau",
+      "issued": "2026-12-14T18:00:00+07:00",
+      "effective": "2026-12-14T18:10:00+07:00",
+      "expires": "2026-12-14T19:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG"
     }
   },
   "skipped": {
@@ -78438,10 +78454,15 @@
       "region": "Lampung",
       "expires": "2026-12-14T18:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "34f36216b1b639f4": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-14T19:30:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-14T11:14:34.102615+00:00",
+  "last_checked_at": "2026-12-14T11:24:40.938507+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180327,13 +180348,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-14T11:14:01.941972+00:00",
+  "website_checked_at": "2026-12-14T11:24:08.774875+00:00",
   "website_active_count": 28,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-14T11:14:34.102615+00:00",
-  "last_collection_at": "2026-12-14T11:14:34.102615+00:00",
+  "last_collection_attempt_at": "2026-12-14T11:24:40.938507+00:00",
+  "last_collection_at": "2026-12-14T11:24:40.938507+00:00",
   "runner_id": "49231959422",
-  "active_province_count": 29,
+  "active_province_count": 30,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
