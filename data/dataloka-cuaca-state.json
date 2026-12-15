@@ -69328,7 +69328,26 @@
       "marker_key": "1597e93b9183d5330b9e"
     }
   },
-  "pending": {},
+  "pending": {
+    "fbd06e1d1453528f": {
+      "key": "fbd06e1d1453528f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-16T03:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Kampar, Xiii Koto Kampar, Kampar Kiri, Kampar Kiri Hilir, Kampar Kiri Hulu, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Bengkalis: Siak Kecil, Kabupaten Pelalawan: Langgam, Teluk Meranti, Kuala Kampar, Kabupaten Rokan Hulu: Bangun Purba, Kabupaten Rokan Hilir: Kubu, Kabupaten Siak: Siak, Sungai Apit, Minas, Sungai Mandau, Dayun, Bunga Raya, Koto Gasib, Pusako, Kabupaten Kuantan Singingi: Singingi, Singingi Hilir, Pangean, Logas Tanah Darat, Sentajo Raya, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Rangsang, Tebing Tinggi Barat, Merbau, Pulaumerbau, Tebing Tinggi Timur, Rangsang Pesisir, Kota Pekanbaru: Rumbai, Payung Sekaki. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Tambang, Kuok, Siak Hulu, Tapung, Tapung Hilir, Tapung Hulu, Salo, Rumbio Jaya, Bangkinang, Perhentian Raja, Kampar Timur, Kampar Utara, Koto Kampar Hulu, Kabupaten Indragiri Hulu: Batang Peranap, Kabupaten Bengkalis: Pinggir, Kabupaten Indragiri Hilir: Kateman, Pulau Burung, Kabupaten Pelalawan: Ukui, Pangkalan Kerinci, Pangkalan Kuras, Pangkalan Lesung, Pelalawan, Kerumutan, Bunut, Bandar Sei Kijang, Bandar Petalangan, Kabupaten Rokan Hulu: Rokan Iv Koto, Rambah, Tambusai, Rambah Hilir, Tambusai Utara, Tandun, Kabun, Pendalian Iv Koto, Kabupaten Rokan Hilir: Bangko, Pasir Limau Kapas, Sinaboi, Simpang Kanan, Pekaitan, Kubu Babussalam, Kabupaten Siak: Tualang, Kerinci Kanan, Kandis, Lubuk Dalam, Sabak Auh, Mempura, Kabupaten Kuantan Singingi: Kuantan Mudik, Kuantan Tengah, Kuantan Hilir, Cerenti, Benai, Gunungtoar, Inuman, Hulu Kuantan, Kuantan Hilir Seberang, Kabupaten Kepulauan Meranti: Tasik Putri Puyu, Kota Pekanbaru: Sukajadi, Pekanbaru Kota, Sail, Lima Puluh, Senapelan, Bukit Raya, Tampan, Marpoyan Damai, Tenayan Raya, Rumbai Pesisir.",
+      "region": "Riau",
+      "issued": "2026-12-16T03:50:00+07:00",
+      "effective": "2026-12-16T04:00:00+07:00",
+      "expires": "2026-12-16T07:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83079,7 +83098,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T20:53:40.228246+00:00",
+  "last_checked_at": "2026-12-15T21:03:26.590484+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T17:22:40.965773+00:00",
@@ -190653,17 +190672,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T20:53:27.107563+00:00",
-  "website_active_count": 10,
+  "website_checked_at": "2026-12-15T21:03:15.204438+00:00",
+  "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T20:53:40.228246+00:00",
-  "last_collection_at": "2026-12-15T20:53:40.228246+00:00",
+  "last_collection_attempt_at": "2026-12-15T21:03:26.590484+00:00",
+  "last_collection_at": "2026-12-15T21:03:26.590484+00:00",
   "runner_id": "49601546429",
-  "active_province_count": 10,
+  "active_province_count": 9,
   "status_updates": {
     "82b9df231b19763d5372": "berakhir",
     "82150a985d3f5a4b1c8e": "berakhir",
-    "0b2a8cafb68ab23f7896": "berakhir"
+    "0b2a8cafb68ab23f7896": "berakhir",
+    "c3e88ca715c968a36103": "berakhir",
+    "304faf58955050291464": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
