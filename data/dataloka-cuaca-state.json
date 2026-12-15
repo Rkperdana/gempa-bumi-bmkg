@@ -68560,7 +68560,26 @@
       "marker_key": "6bedb0061a853787c23c"
     }
   },
-  "pending": {},
+  "pending": {
+    "b01ace941c424a52": {
+      "key": "b01ace941c424a52",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-16T01:12:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Yaro, Teluk Umar, Moora, Yaur. Potensi perluasan wilayah: Kabupaten Nabire: Makimi, Wapoga, Dipa, Napan, Wanggar, Nabire, Uwapa, Menou, Siriwo, Nabire Barat, Teluk Kimi, Kabupaten Dogiyai: Piyaiye, Mapia.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-16T01:12:00+09:00",
+      "effective": "2026-12-16T01:25:00+09:00",
+      "expires": "2026-12-16T03:25:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82306,7 +82325,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T16:23:49.700599+00:00",
+  "last_checked_at": "2026-12-15T16:33:50.672220+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T16:14:27.734580+00:00",
@@ -188517,14 +188536,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T16:23:28.523449+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-15T16:33:31.391139+00:00",
+  "website_active_count": 17,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T16:23:49.700599+00:00",
-  "last_collection_at": "2026-12-15T16:23:49.700599+00:00",
+  "last_collection_attempt_at": "2026-12-15T16:33:50.672220+00:00",
+  "last_collection_at": "2026-12-15T16:33:50.672220+00:00",
   "runner_id": "49539016405",
-  "active_province_count": 19,
-  "status_updates": {},
+  "active_province_count": 18,
+  "status_updates": {
+    "826c04bf500f7c255726": "berakhir",
+    "3239875591511a5abfaa": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1233,
