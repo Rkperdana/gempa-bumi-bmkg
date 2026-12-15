@@ -67457,18 +67457,71 @@
     }
   },
   "pending": {
-    "37c59511eb64b639": {
-      "key": "37c59511eb64b639",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-15T16:55:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Teluk Bintan, Toapaya, Bintan Pesisir, Kabupaten Karimun: Moro, Kabupaten Natuna: Subi, Kota Batam: Galang, Kota Tanjungpinang: Tanjung Pinang Timur, Tanjung Pinang Kota, Bukit Bestari. Potensi perluasan wilayah: Kabupaten Bintan: Gunung Kijang, Bintan Timur, Kabupaten Karimun: Kundur, Kundur Utara, Durai, Ungar, Belat.",
-      "region": "Kepulauan Riau",
+    "931ba11d5ca52ccf": {
+      "key": "931ba11d5ca52ccf",
+      "identifier": "2.49.0.1.360.0.2026.12.15.10.21.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKR20261215004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kep. Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 17:05 WIB di sebagian wilayah Kep. Riau, khususnya di BINTAN PESISIR, BUKIT BESTARI, GALANG, MORO, SUBI, TANJUNG PINANG KOTA, TANJUNG PINANG TIMUR, TELUK BINTAN, TOAPAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 19:00 WIB.",
+      "region": "Kep. Riau",
       "issued": "2026-12-15T16:55:00+07:00",
       "effective": "2026-12-15T17:05:00+07:00",
       "expires": "2026-12-15T19:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "dc21a0f8025e8561": {
+      "key": "dc21a0f8025e8561",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-15T18:48:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nunukan: Sebuku, Sei Menggaris, Tulin Onsoi, Lumbis Ogong. Potensi perluasan wilayah: Kabupaten Malinau: Malinau Utara, Mentarang Hulu, Kabupaten Nunukan: Lumbis, Sembakung Atulai, Krayan Timur.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-15T18:48:00+08:00",
+      "effective": "2026-12-15T19:00:00+08:00",
+      "expires": "2026-12-15T22:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "9592c5f4f181b49d": {
+      "key": "9592c5f4f181b49d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-15T18:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pasangkayu: Baras, Dapurang, Duripoku, Bulu Taba, Kabupaten Mamuju: Mamuju, Kalukku, Kabupaten Mamuju Tengah: Tobadak, Budong-Budong, Karossa. Potensi perluasan wilayah: Kabupaten Pasangkayu: Sarudu, Tikke Raya, Pedongga, Lariang, Kabupaten Mamuju: Tapalang, Kalumpang, Papalang, Sampaga, Tommo, Simboro, Tapalang Barat, Bonehau, Kabupaten Mamasa: Aralle, Tabulahan, Buntumalangka, Kabupaten Mamuju Tengah: Pangale, Topoyo.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-15T18:30:00+08:00",
+      "effective": "2026-12-15T19:00:00+08:00",
+      "expires": "2026-12-15T21:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "9dd38b54c9401afd": {
+      "key": "9dd38b54c9401afd",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35:2026-12-15T17:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pacitan: Ngadirojo, Kabupaten Kediri: Ngadiluwih, Puncu, Plosoklaten, Gurah, Pagu, Gampengrejo, Pare, Kepung, Kandangan, Banyakan, Ngasem, Badas, Kabupaten Malang: Gondanglegi, Kepanjen, Pakis, Wagir, Karang Ploso, Pagelaran, Kabupaten Lumajang: Kunir, Rowokangkung, Tekung, Lumajang, Gucialit, Sukodono, Kedungjajang, Jatiroto, Randuagung, Klakah, Ranuyoso, Sumbersuko, Kabupaten Jember: Sumberbaru, Tanggul, Rambipuji, Panti, Kabupaten Banyuwangi: Wongsorejo, Kabupaten Bondowoso: Sukosari, Pujer, Wonosari, Tapen, Bondowoso, Cermee, Jambesari Darus Sholah, Kabupaten Situbondo: Kendit, Bungatan, Kabupaten Probolinggo: Sumber, Kuripan, Maron, Kabupaten Pasuruan: Prigen, Pandaan, Kabupaten Mojokerto: Jetis, Kabupaten Jombang: Perak, Gudo, Ngoro, Mojowarno, Diwek, Kabupaten Nganjuk: Loceret, Pace, Prambon, Ngronggot, Tanjunganom, Sukomoro, Nganjuk, Bagor, Kabupaten Gresik: Benjeng, Duduksampeyan, Kedamean, Cerme, Menganti, Kabupaten Sampang: Sreseh, Kabupaten Sumenep: Kota Sumenep, Manding, Gapura, Kota Kediri: Mojoroto, Kota, Pesantren, Kota Malang: Blimbing, Klojen, Sukun, Lowokwaru, Kota Surabaya: Genteng, Simokerto, Krembangan, Benowo, Asem Rowo, Kota Batu: Bumiaji. Potensi perluasan wilayah: Kabupaten Pacitan: Donorojo, Pringkuku, Punung, Pacitan, Kebonagung, Arjosari, Tegalombo, Tulakan, Sudimoro, Kabupaten Ponorogo: Ngrayun, Babadan, Jenangan, Ngebel, Pudak, Kabupaten Trenggalek: Panggul, Munjungan, Pule, Dongko, Karangan, Kampak, Watulimo, Gandusari, Pogalan, Durenan, Suruh, Kabupaten Tulungagung: Ngantru, Sendang, Karangrejo, Besuki, Campurdarat, Bandung, Pakel, Tanggunggunung, Kabupaten Blitar: Udanawu, Ponggok, Sanankulon, Nglegok, Kanigoro, Garum, Talun, Gandusari, Wlingi, Doko, Kesamben, Selorejo, Selopuro, Kabupaten Kediri: Semen, Mojo, Kras, Kandat, Wates, Ngancar, Grogol, Papar, Purwoasri, Plemahan, Tarokan, Kunjang, Ringinrejo, Kayen Kidul, Kabupaten Malang: Donomulyo, Pagak, Bantur, Sumbermanjing Wetan, Dampit, Poncokusumo, Wajak, Turen, Kalipare, Sumberpucung, Bululawang, Tajinan, Tumpang, Jabung, Pakisaji, Ngajum, Dau, Singosari, Lawang, Pujon, Ngantang, Kasembon, Gedangan, Kromengan, Wonosari, Kabupaten Lumajang: Candipuro, Pasirian, Tempeh, Yosowilangun, Pasrujambe, Senduro, Padang, Kabupaten Jember: Jombang, Kencong, Gumukmas, Umbulsari, Semboro, Puger, Bangsalsari, Balung, Wuluhan, Ambulu, Sukorambi, Jenggawah, Ajung, Tempurejo, Kaliwates, Patrang, Sumbersari, Arjasa, Mumbulsari, Pakusari, Jelbuk, Mayang, Kalisat, Ledokombo, Sukowono, Silo, Sumberjambe, Kabupaten Banyuwangi: Pesanggaran, Bangorejo, Purwoharjo, Tegaldlimo, Muncar, Cluring, Gambiran, Srono, Genteng, Glenmore, Kalibaru, Singojuruh, Rogojampi, Kabat, Glagah, Banyuwangi, Giri, Songgon, Sempu, Kalipuro, Siliragung, Tegalsari, Licin, Kabupaten Bondowoso: Maesan, Tamanan, Tlogosari, Grujugan, Curahdami, Tenggarang, Wringin, Tegalampel, Klabang, Prajekan, Pakem, Sumberwringin, Sempol, Binakal, Taman Krocok, Botolinggo, Kabupaten Situbondo: Jatibanteng, Besuki, Suboh, Mlandingan, Panarukan, Situbondo, Panji, Mangaran, Kapongan, Arjasa, Jangkar, Asembagus, Banyuputih, Sumbermalang, Banyuglugur, Kabupaten Probolinggo: Sukapura, Bantaran, Leces, Banyuanyar, Tiris, Krucil, Gading, Pakuniran, Kotaanyar, Paiton, Besuk, Kraksaan, Krejengan, Pejarakan, Gending, Dringu, Tegalsiwalan, Sumberasih, Wonomerto, Tongas, Lumbang, Kabupaten Pasuruan: Purwodadi, Tutur, Puspo, Lumbang, Pasrepan, Kejayan, Wonorejo, Purwosari, Sukorejo, Gempol, Beji, Bangil, Rembang, Kraton, Pohjentrek, Gondangwetan, Winongan, Grati, Nguling, Lekok, Rejoso, Tosari, Kabupaten Sidoarjo: Tarik, Prambon, Krembung, Porong, Jabon, Tanggulangin, Candi, Sidoarjo, Tulangan, Wonoayu, Krian, Balongbendo, Taman, Sukodono, Buduran, Gedangan, Sedati, Waru, Kabupaten Mojokerto: Jatirejo, Gondang, Pacet, Trawas, Ngoro, Pungging, Kutorejo, Mojosari, Dlanggu, Bangsal, Puri, Trowulan, Sooko, Gedeg, Kemlagi, Dawarblandong, Mojoanyar, Kabupaten Jombang: Bareng, Wonosalam, Mojoagung, Jombang, Peterongan, Sumobito, Kesamben, Tembelang, Ploso, Plandaan, Kabuh, Kudu, Bandarkedungmulyo, Jogoroto, Megaluh, Ngusikan, Kabupaten Nganjuk: Sawahan, Ngetos, Berbek, Kertosono, Patianrowo, Baron, Wilangan, Rejoso, Gondang, Ngluyu, Lengkong, Jatikalen, Kabupaten Madiun: Kebon Sari, Dolopo, Geger, Dagangan, Kare, Gemarang, Wungu, Madiun, Jiwan, Balerejo, Mejayan, Saradan, Pilangkenceng, Sawahan, Wonoasri, Kabupaten Magetan: Poncol, Parang, Lembeyan, Takeran, Kawedanan, Magetan, Plaosan, Panekan, Sukomoro, Bendo, Maospati, Barat, Karangrejo, Karas, Kartoharjo, Ngariboyo, Nguntoronadi, Sidorejo, Kabupaten Ngawi: Sine, Ngrambe, Jogorogo, Kendal, Geneng, Kwadungan, Ngawi, Paron, Kedunggalar, Widodaren, Mantingan, Pangkur, Pitu, Karanganyar, Gerih, Kabupaten Lamongan: Sambeng, Mantup, Sukodadi, Karanggeneng, Kembangbahu, Kalitengah, Turi, Lamongan, Tikung, Karangbinangun, Deket, Glagah, Sarirejo, Kabupaten Gresik: Balongpanggang, Wringinanom, Manyar, Kebomas, Driyorejo, Gresik, Sangkapura, Tambak, Kabupaten Bangkalan: Kwanyar, Blega, Modung, Konang, Galis, Kabupaten Sampang: Jrengik, Pangarengan, Kabupaten Pamekasan: Pakong, Waru, Pasean, Kabupaten Sumenep: Kalianget, Talango, Bluto, Saronggi, Lenteng, Gili Ginting, Guluk-Guluk, Ganding, Pragaan, Ambunten, Pasongsongan, Dasuk, Rubaru, Batang Batang, Batu Putih, Dungkek, Batuan, Kota Blitar: Kepanjenkidul, Sukorejo, Sananwetan, Kota Malang: Kedungkandang, Kota Probolinggo: Kademangan, Wonoasih, Mayangan, Kanigaran, Kedopak, Kota Pasuruan: Purworejo, Bugul Kidul, Panggungrejo, Gadingrejo, Kota Mojokerto: Prajurit Kulon, Magersari, Kranggan, Kota Madiun: Kartoharjo, Manguharjo, Taman, Kota Surabaya: Karangpilang, Wonocolo, Rungkut, Wonokromo, Tegalsari, Sawahan, Gubeng, Sukolilo, Tambaksari, Pabean Cantikan, Bubutan, Tandes, Semampir, Kenjeran, Lakarsantri, Wiyung, Dukuhpakis, Gayungan, Jambangan, Tenggilis Mejoyo, Gunung Anyar, Mulyorejo, Sukomanunggal, Bulak, Pakal, Sambikerep, Kota Batu: Batu, Junrejo.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-15T17:30:00+07:00",
+      "effective": "2026-12-15T18:00:00+07:00",
+      "expires": "2026-12-15T21:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -81217,17 +81270,11 @@
     "37c59511eb64b639": {
       "region": "Kepulauan Riau",
       "expires": "2026-12-15T19:00:00+07:00",
-      "reason": "editorial conflict",
-      "fingerprint": "8cb302558abc2d6c9f8d88836aa64e16a0fa8dfea9f5815b50cd47cd6bf21671",
-      "detail": "Title on post 21362 edited manually; refusing overwrite",
-      "attempts": 5,
-      "last_attempt_at": "2026-12-15T10:51:23.941879+00:00"
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
-  ],
-  "last_checked_at": "2026-12-15T10:41:04.376206+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-15T11:01:09.047458+00:00",
   "last_served": {
     "Bali": "2026-12-15T08:52:14.342425+00:00",
     "Sumatera Utara": "2026-12-15T10:02:56.694602+00:00",
@@ -186212,15 +186259,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T10:50:33.365393+00:00",
-  "website_active_count": 26,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
-  ],
-  "last_collection_attempt_at": "2026-12-15T10:51:06.215660+00:00",
-  "last_collection_at": "2026-12-15T10:51:06.215660+00:00",
+  "website_checked_at": "2026-12-15T11:00:39.018673+00:00",
+  "website_active_count": 22,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-15T11:01:09.047458+00:00",
+  "last_collection_at": "2026-12-15T11:01:09.047458+00:00",
   "runner_id": "49488443068",
-  "active_province_count": 28,
+  "active_province_count": 23,
   "status_updates": {
     "6bedb0061a853787c23c": "berakhir",
     "8db8a5843af742feb377": "berakhir",
@@ -186228,7 +186273,13 @@
     "03262dc849a00a3e16b4": "berakhir",
     "8fd7ac9e3e668571969a": "berakhir",
     "041a41dc9a81c3b184fe": "berakhir",
-    "795bc12bcd8c4d8e6d93": "berakhir"
+    "795bc12bcd8c4d8e6d93": "berakhir",
+    "70740d25f6377aeeb3cf": "berakhir",
+    "65f4b1bbd94710c17259": "berakhir",
+    "acd6aaa10fac33590d7a": "berakhir",
+    "4954b91a76915e4c3cc5": "berakhir",
+    "1805e7e8b7c25cc11b22": "berakhir",
+    "6bc4d38be7c52ec67579": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
