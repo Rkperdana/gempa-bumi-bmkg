@@ -65317,24 +65317,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
     },
-    "6c1e7005144af373": {
-      "key": "6c1e7005144af373",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-15T05:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Lampung",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Timur: Labuhan Maringgai, Jabung, Bandar Sribhawono, Mataram Baru, Melinting, Gunung Pelindung, Marga Sekampung. Potensi perluasan wilayah: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Sukadana, Sekampung, Way Jepara, Purbolinggo, Marga Tiga, Sekampung Udik, Bumi Agung, Pasir Sakti, Waway Karya, Labuhan Ratu, Braja Selebah, Way Bungur, Kabupaten Lampung Selatan: Tanjung Bintang, Kalianda, Sidomulyo, Katibung, Penengahan, Palas, Ketapang, Sragi, Raja Basa, Candipuro, Merbau Mataram, Tanjung Sari, Way Sulan, Way Panji, Kabupaten Lampung Tengah: Rumbia, Seputih Banyak, Seputih Surabaya, Bandar Mataram, Bumi Nabung, Way Seputih, Bandar Surabaya, Putra Rumbia, Kabupaten Tulang Bawang: Gedung Aji, Gedung Meneng, Rawa Jitu Selatan, Rawa Jitu Timur, Rawa Pitu, Dente Teladas, Gedung Aji Baru, Kabupaten Mesuji: Rawa Jitu Utara.",
-      "region": "Lampung",
-      "issued": "2026-12-15T05:50:00+07:00",
-      "effective": "2026-12-15T06:00:00+07:00",
-      "expires": "2026-12-15T08:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
     "17095bc56a0d46a9": {
       "key": "17095bc56a0d46a9",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-15T06:17:00+07:00",
@@ -65347,24 +65329,6 @@
       "issued": "2026-12-15T06:17:00+07:00",
       "effective": "2026-12-15T06:20:00+07:00",
       "expires": "2026-12-15T08:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
-    "5df9c42ac53375a5": {
-      "key": "5df9c42ac53375a5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-15T06:57:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Bintan Timur, Bintan Utara, Teluk Bintan, Telok Sebong, Toapaya, Mantang, Seri Kuala Lobam, Kota Tanjungpinang: Tanjung Pinang Timur, Tanjung Pinang Kota. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Pesisir, Kabupaten Lingga: Senayang, Kota Batam: Nongsa, Galang, Kota Tanjungpinang: Bukit Bestari.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-15T06:57:00+07:00",
-      "effective": "2026-12-15T07:07:00+07:00",
-      "expires": "2026-12-15T08:04:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -79065,10 +79029,20 @@
       "region": "Sumatera Utara",
       "expires": "2026-12-15T07:30:00+07:00",
       "reason": "expired"
+    },
+    "6c1e7005144af373": {
+      "region": "Lampung",
+      "expires": "2026-12-15T08:00:00+07:00",
+      "reason": "expired"
+    },
+    "5df9c42ac53375a5": {
+      "region": "Kepulauan Riau",
+      "expires": "2026-12-15T08:04:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T00:57:25.500222+00:00",
+  "last_checked_at": "2026-12-15T01:07:20.113011+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180954,13 +180928,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T00:57:17.428213+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-15T01:07:13.250360+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T00:57:25.500222+00:00",
-  "last_collection_at": "2026-12-15T00:57:25.500222+00:00",
+  "last_collection_attempt_at": "2026-12-15T01:07:20.113011+00:00",
+  "last_collection_at": "2026-12-15T01:07:20.113011+00:00",
   "runner_id": "49398979872",
-  "active_province_count": 7,
+  "active_province_count": 5,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
