@@ -66816,7 +66816,43 @@
       "marker_key": "04a836be1f5a19a4d0ff"
     }
   },
-  "pending": {},
+  "pending": {
+    "c019366ebf3822b5": {
+      "key": "c019366ebf3822b5",
+      "identifier": "2.49.0.1.360.0.2026.12.15.08.73.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261215002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 15:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BALOCCI, BANGKALA, BANTIMURUNG, BELAWA, BENGO, BIRINGBULU, BONTOA, BONTOCANI, BONTOLEMPANGANG, BUNGAYA, BUNGORO, CAMBA, CENRANA, DUA PITUE, KAHU, LABAKKANG, LAMURU, LAU, MALLLAWA, MANGGALA, MANIANGPAJO, MANUJU, MARIORIWAWO, MASANDA, MINASA TENE, MONCONG LOE, PANGKAJENE, PARANGLOE, PATTALASANG, PITU RIAWA, PONRE, PUJANANTING, SEKO, SIMBANG, SINJAI SELATAN, TANASITOLO, TANETE RIAJA, TANRALILI, TELLULIMPOE, TOMPOBULLU, TOMPOBULU, TONDONG TALLASA, TURIKALE. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 17:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-15T14:30:00+08:00",
+      "effective": "2026-12-15T15:00:00+08:00",
+      "expires": "2026-12-15T17:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "e6038388393c0848": {
+      "key": "e6038388393c0848",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-15T16:37:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Badung: Abiansemal. Potensi perluasan wilayah: Kabupaten Jembrana: Pekutatan, Kabupaten Tabanan: Selemadeg, Salamadeg Timur, Salemadeg Barat, Kerambitan, Tabanan, Kediri, Marga, Penebel, Baturiti, Pupuan, Kabupaten Badung: Mengwi, Petang, Kuta Utara, Kabupaten Gianyar: Sukawati, Blahbatuh, Gianyar, Tampaksiring, Ubud, Tegallalang, Payangan, Kabupaten Klungkung: Banjarangkan, Kabupaten Bangli: Susut, Bangli, Tembuku, Kintamani, Kabupaten Buleleng: Gerokgak, Seririt, Busungbiu, Banjar, Sukasada, Sawan, Kubutambahan, Kota Denpasar: Denpasar Utara, Denpasar Barat, Denpasar Timur.",
+      "region": "Bali",
+      "issued": "2026-12-15T16:37:00+08:00",
+      "effective": "2026-12-15T16:40:00+08:00",
+      "expires": "2026-12-15T18:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -80556,7 +80592,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
+  ],
   "last_checked_at": "2026-12-15T08:40:54.573183+00:00",
   "last_served": {
     "Bali": "2026-12-15T06:48:22.780479+00:00",
@@ -184749,13 +184787,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T08:40:26.925990+00:00",
-  "website_active_count": 23,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T08:40:54.573183+00:00",
-  "last_collection_at": "2026-12-15T08:40:54.573183+00:00",
+  "website_checked_at": "2026-12-15T08:50:29.610076+00:00",
+  "website_active_count": 24,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
+  ],
+  "last_collection_attempt_at": "2026-12-15T08:50:59.714062+00:00",
+  "last_collection_at": "2026-12-15T08:50:59.714062+00:00",
   "runner_id": "49488443068",
-  "active_province_count": 23,
+  "active_province_count": 25,
   "status_updates": {
     "5e8ac16dd6e49f42ce3b": "berakhir",
     "041a41dc9a81c3b184fe": "berakhir",
