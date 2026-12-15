@@ -65617,9 +65617,9 @@
     }
   },
   "pending": {
-    "05cb3ca9ee9ee4fd": {
-      "key": "05cb3ca9ee9ee4fd",
-      "identifier": "2.49.0.1.360.0.2026.12.15.03.31.001",
+    "7fb68e813fb29a8f": {
+      "key": "7fb68e813fb29a8f",
+      "identifier": "2.49.0.1.360.0.2026.12.15.04.31.001",
       "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261215001_alert.xml",
       "event": "Hujan Lebat dan Petir",
       "headline": "Hujan Lebat disertai Petir di Jakarta",
@@ -65632,6 +65632,95 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "81e083d68cadd1e1": {
+      "key": "81e083d68cadd1e1",
+      "identifier": "2.49.0.1.360.0.2026.12.15.04.53.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261215002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 11:00 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ADONARA, ADONARA BARAT, ADONARA TENGAH, ADONARA TIMUR, AMANUBAN SELATAN, AMFOANG TENGAH, AMFOANG TIMUR, ATADEI, BOLA, BUYASURI, DEMON PAGONG, FATUMNASI, HEWOKLOANG, ILE APE, ILE APE TIMUR, ILE BOLENG, ILE MANDIRI, KELUBAGOLIT, KOLBANO, KOT OLIN, KUALIN, KUANFATU, KUPANG BARAT, LANDU LEKO, LARANTUKA, LEBATUKAN, LELA, LEWOLEMA, LOBALAIN, MEGO, MUTIS, NAGA WUTUNG, NEKAMESE, NITA, NUBATUKAN, NUNKOLO, OMESURI, PAGA, PANTAI BARU, PANTAR BARAT, PANTAR BARU LAUT, PANTAR TENGAH, ROTE SELATAN, ROTE BARAT, ROTE BARAT DAYA, ROTE BARAT LAUT, ROTE TENGAH, ROTE TIMUR, SEMAU SELATAN, TANJUNG BUNGA, TITEHENA, WITIHAMA, WOTAN ULUMANDO, WULANDONI, WULANGGITANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 14:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-15T10:30:00+08:00",
+      "effective": "2026-12-15T11:00:00+08:00",
+      "expires": "2026-12-15T14:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "bd220bda79becae7": {
+      "key": "bd220bda79becae7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-15T12:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bone Bolango: Bulango Utara. Potensi perluasan wilayah: Kabupaten Gorontalo: Limboto, Telaga, Telaga Biru, Limboto Barat, Kabupaten Boalemo: Mananggu, Kabupaten Bone Bolango: Tapa, Suwawa, Tilongkabila, Bulango Ulu, Bulango Selatan, Bulango Timur, Kabupaten Pahuwato: Lemito, Patilanggio, Taluditi, Dengilo, Buntulia, Wanggarasi.",
+      "region": "Gorontalo",
+      "issued": "2026-12-15T12:00:00+08:00",
+      "effective": "2026-12-15T12:10:00+08:00",
+      "expires": "2026-12-15T14:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "92a6c94744789697": {
+      "key": "92a6c94744789697",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-15T12:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Narmada, Sekotong, Gunungsari, Lingsar, Kabupaten Lombok Tengah: Batukliang Utara, Kabupaten Lombok Timur: Sikur, Montong Gading, Pringgasela, Sembalun, Kabupaten Sumbawa: Empang, Buer, Rhee, Tarano, Lenangguar, Kabupaten Dompu: Kempo, Hu'U, Kilo, Pekat, Kabupaten Bima: Wawo, Sape, Wera, Sanggar, Langgudu, Lambu, Tambora, Soromandi, Parado, Lambitu, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Labuapi, Lembar, Batu Layar, Kabupaten Lombok Tengah: Batukliang, Praya Barat, Pringgarata, Kopang, Praya Barat Daya, Kabupaten Lombok Timur: Sakra, Terara, Masbagik, Sukamulia, Pringgabaya, Aikmel, Sambelia, Suralaga, Wanasaba, Suwela, Kabupaten Sumbawa: Lunyuk, Alas, Utan, Batu Lanteh, Sumbawa, Moyo Hilir, Moyo Hulu, Ropang, Lape, Plampang, Alas Barat, Labuhan Badas, Labangka, Unter Iwes, Moyo Utara, Maronge, Lopok, Orong Telu, Lantung, Kabupaten Dompu: Dompu, Woja, Manggalewa, Pajo, Kabupaten Bima: Monta, Woha, Belo, Donggo, Ambalawi, Madapangga, Palibelo, Kabupaten Sumbawa Barat: Jereweh, Sekongkang, Brang Rea, Brang Ene, Kabupaten Lombok Utara: Tanjung, Pemenang, Kota Mataram: Ampenan, Mataram, Cakranegara, Sekarbela, Selaparang, Sandubaya, Kota Bima: Rasanae Barat, Rasanae Timur, Asakota, Raba, Mpunda.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-15T12:00:00+08:00",
+      "effective": "2026-12-15T12:10:00+08:00",
+      "expires": "2026-12-15T15:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "9fd34c43c4e7de09": {
+      "key": "9fd34c43c4e7de09",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-15T11:00:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karawang: Kutawaluya, Rawamerta, Tempuran. Potensi perluasan wilayah: Kabupaten Sukabumi: Pelabuhanratu, Cikakak, Cisolok, Cikidang, Kalapanunggal, Kabandungan, Kabupaten Kuningan: Pancalang, Kabupaten Cirebon: Karangsembung, Lemahabang, Astanajapura, Pangenan, Mundu, Beber, Talun, Sumber, Palimanan, Plumbon, Weru, Kedawung, Gunung Jati, Kapetakan, Klangenan, Arjawinangun, Panguragan, Gegesik, Kaliwedi, Depok, Tengah Tani, Plered, Greged, Suranenggala, Jamblang, Kabupaten Indramayu: Kertasemaya, Krangkeng, Karangampel, Juntinyuat, Sliyeg, Jatibarang, Balongan, Indramayu, Sindang, Cantigi, Sukra, Kedokan Bunder, Pasekan, Kabupaten Subang: Ciasem, Pusakanagara, Pamanukan, Blanakan, Patokbeusi, Legonkulon, Sukasari, Tambakdahan, Pusakajaya, Kabupaten Karawang: Karawang Barat, Pangkalan, Telukjambe Timur, Ciampel, Klari, Rengasdengklok, Batujaya, Tirtajaya, Pedes, Cibuaya, Pakisjaya, Cikampek, Jatisari, Cilamaya Wetan, Tirtamulya, Telagasari, Lemahabang, Majalaya, Jayakerta, Cilamaya Kulon, Banyusari, Kota Baru, Karawang Timur, Telukjambe Barat, Tegalwaru, Purwasari, Cilebar, Kota Cirebon: Kejaksan, Lemah Wungkuk, Harjamukti, Kesambi.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-15T11:00:00+07:00",
+      "effective": "2026-12-15T11:10:00+07:00",
+      "expires": "2026-12-15T14:25:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "57e21782b8a97fc0": {
+      "key": "57e21782b8a97fc0",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-15T10:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bekasi: Cikarang Pusat, Kota Tangerang Selatan: Serpong, Pondok Aren, Ciputat, Ciputat Timur, Pamulang. Potensi perluasan wilayah: Kota Jakarta Pusat: Tanah Abang, Kota Jakarta Barat: Kebon Jeruk, Kembangan, Kota Jakarta Selatan: Tebet, Setiabudi, Mampang Prapatan, Pasar Minggu, Kebayoran Lama, Cilandak, Kebayoran Baru, Pancoran, Jagakarsa, Pesanggrahan, Kota Jakarta Timur: Jatinegara, Kramatjati, Pasar Rebo, Duren Sawit, Makasar, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Cileungsi, Parung, Gunung Sindur, Kemang, Bojong Gede, Leuwiliang, Ciampea, Cibungbulang, Rumpin, Parung Panjang, Dramaga, Klapanunggal, Ciseeng, Ranca Bungur, Tajurhalang, Kabupaten Bekasi: Tambun Selatan, Cibitung, Cikarang Barat, Cikarang Utara, Cikarang Timur, Setu, Cikarang Selatan, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Timur, Bekasi Barat, Bekasi Selatan, Rawa Lumbu, Bantar Gebang, Pondok Gede, Jatiasih, Jati Sempurna, Mustika Jaya, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Limo, Sukmajaya, Beji, Cipayung, Cilodong, Cinere, Tapos, Bojongsari, Kabupaten Tangerang: Curug, Cikupa, Panongan, Legok, Pagedangan, Cisauk, Kelapa Dua, Kota Tangerang: Ciledug, Pinang, Karang Tengah, Larangan, Kota Tangerang Selatan: Serpong Utara, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-15T10:20:00+07:00",
+      "effective": "2026-12-15T10:30:00+07:00",
+      "expires": "2026-12-15T11:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
       "daily_wib": "2026-12-15"
     }
   },
@@ -79328,14 +79417,14 @@
       "expires": "2026-12-15T09:00:00+07:00",
       "reason": "withdrawn"
     },
-    "57e21782b8a97fc0": {
+    "05cb3ca9ee9ee4fd": {
       "region": "Jakarta",
       "expires": "2026-12-15T11:30:00+07:00",
-      "reason": "BMKG website bulletin changed"
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T04:05:54.874254+00:00",
+  "last_checked_at": "2026-12-15T04:15:57.866014+00:00",
   "last_served": {
     "Bali": "2026-12-15T04:07:48.473975+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -181876,13 +181965,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T04:05:40.186070+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-15T04:15:41.732983+00:00",
+  "website_active_count": 13,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T04:05:54.874254+00:00",
-  "last_collection_at": "2026-12-15T04:05:54.874254+00:00",
+  "last_collection_attempt_at": "2026-12-15T04:15:57.866014+00:00",
+  "last_collection_at": "2026-12-15T04:15:57.866014+00:00",
   "runner_id": "49447977380",
-  "active_province_count": 12,
+  "active_province_count": 14,
   "status_updates": {
     "70740d25f6377aeeb3cf": "berakhir",
     "85709e55f097cec6f341": "berakhir",
