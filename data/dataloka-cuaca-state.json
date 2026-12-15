@@ -65758,6 +65758,22 @@
       "published_at": "2026-12-15T02:30:32",
       "modified_at": "2026-12-15T04:36:28",
       "marker_key": "65f4b1bbd94710c17259"
+    },
+    "21189580c9c60241": {
+      "fingerprint": "26b5bbe793cdbacdc00171b1b0519cef39c0eb23a5864d58d7c0b28dbc987cbc",
+      "editorial_version": 5,
+      "province_period_key": "8fd7ac9e3e668571969a",
+      "expires": "2026-12-15T13:00:00+07:00",
+      "post_id": 21424,
+      "media_id": 11587,
+      "last_wp_digest": "c87f87345096c981d22c1435b0c80803cb8f0ae20b008280e916383f98128243",
+      "yoast_meta_digest": "036715065b32043ea77a4c0c9a5c75a34ba83bfcef551f78661a7b97a018d93b",
+      "status": "publish",
+      "last_payload_digest": "642cbfa0668a1a7f263e2c22d062d505e55af09e26c1835c1dd5bc33d18b47b1",
+      "link": "https://dataloka.id/berita/21424/peringatan-dini-cuaca-diy-15-desember-2026/",
+      "published_at": "2026-12-15T04:47:26",
+      "modified_at": "2026-12-15T04:47:26",
+      "marker_key": "8fd7ac9e3e668571969a"
     }
   },
   "pending": {
@@ -65826,24 +65842,6 @@
       "issued": "2026-12-15T11:30:00+07:00",
       "effective": "2026-12-15T11:40:00+07:00",
       "expires": "2026-12-15T13:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
-    "21189580c9c60241": {
-      "key": "21189580c9c60241",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-15T11:28:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sleman: Pakem, Cangkringan. Potensi perluasan wilayah: Kabupaten Sleman: Ngemplak, Turi.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-15T11:28:00+07:00",
-      "effective": "2026-12-15T11:40:00+07:00",
-      "expires": "2026-12-15T13:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -79577,7 +79575,7 @@
     "Sulawesi Utara": "2026-12-15T02:35:08.083630+00:00",
     "Jawa Tengah": "2026-12-13T13:23:36.010169+00:00",
     "Kalimantan Selatan": "2026-12-13T11:30:05.112433+00:00",
-    "DI Yogyakarta": "2026-12-13T11:13:49.214809+00:00",
+    "DI Yogyakarta": "2026-12-15T04:47:37.277083+00:00",
     "Sumatera Selatan": "2026-12-15T03:38:00.572515+00:00",
     "Gorontalo": "2026-12-15T04:18:07.087221+00:00",
     "Sulawesi Tenggara": "2026-12-14T00:01:16.004052+00:00",
@@ -182251,6 +182249,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "8fd7ac9e3e668571969a": {
+      "post_id": 21424,
+      "media_id": 11587,
+      "last_wp_digest": "c87f87345096c981d22c1435b0c80803cb8f0ae20b008280e916383f98128243",
+      "yoast_meta_digest": "036715065b32043ea77a4c0c9a5c75a34ba83bfcef551f78661a7b97a018d93b",
+      "status": "publish",
+      "last_payload_digest": "642cbfa0668a1a7f263e2c22d062d505e55af09e26c1835c1dd5bc33d18b47b1",
+      "link": "https://dataloka.id/berita/21424/peringatan-dini-cuaca-diy-15-desember-2026/",
+      "published_at": "2026-12-15T04:47:26",
+      "modified_at": "2026-12-15T04:47:26",
+      "marker_key": "8fd7ac9e3e668571969a",
+      "region": "DI Yogyakarta",
+      "day": "2026-12-15",
+      "period": "",
+      "latest_key": "21189580c9c60241",
+      "entries": [
+        {
+          "key": "21189580c9c60241",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-15T11:28:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sleman: Pakem, Cangkringan. Potensi perluasan wilayah: Kabupaten Sleman: Ngemplak, Turi.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-15T11:28:00+07:00",
+          "effective": "2026-12-15T11:40:00+07:00",
+          "expires": "2026-12-15T13:00:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-15"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -182302,16 +182337,16 @@
         "media_id": 11587
       }
     ],
-    "8fd7ac9e3e668571969a": [
+    "f7fa51fcdcba7fd6274e": [
       {
-        "digest": "c87f87345096c981d22c1435b0c80803cb8f0ae20b008280e916383f98128243",
-        "title": "BMKG: Peringatan Dini Cuaca DI Yogyakarta, 15 Desember 2026",
+        "digest": "814f5000aee3b0bcc43c303913701efeee93b7c1fa16ad311da1722087fec052",
+        "title": "BMKG: Peringatan Dini Cuaca Jambi, 15 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 15 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 13.00 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jambi",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jambi 15 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jambi 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 13.40 WIB."
         },
-        "media_id": 11587
+        "media_id": null
       }
     ]
   },
@@ -182331,11 +182366,11 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1215,
+    "created": 1216,
     "updated": 1894
   },
-  "last_publication_at": "2026-12-15T04:36:34.228589+00:00",
-  "last_publication_post_id": 21371,
+  "last_publication_at": "2026-12-15T04:47:37.277057+00:00",
+  "last_publication_post_id": 21424,
   "last_publish_cycle_at": "2026-12-15T04:36:33.991535+00:00",
   "last_publish_cycle": {
     "processed": 1,
