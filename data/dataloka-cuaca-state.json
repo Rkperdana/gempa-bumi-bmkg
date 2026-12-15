@@ -69342,28 +69342,25 @@
       "published_at": "2026-12-15T17:05:41",
       "modified_at": "2026-12-15T21:03:53",
       "marker_key": "ff402fcf43350e41d286"
-    }
-  },
-  "pending": {
+    },
     "e22bcf589b7b3d78": {
-      "key": "e22bcf589b7b3d78",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-16T05:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Barat, Tanjung Palas Utara, Tanjung Selor, Tanjung Palas Tengah, Peso Hilir, Kabupaten Malinau: Malinau Selatan, Kota Tarakan: Tarakan Tengah, Tarakan Timur, Tarakan Utara. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Sekatak, Kota Tarakan: Tarakan Barat.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-16T05:10:00+08:00",
-      "effective": "2026-12-16T05:15:00+08:00",
+      "fingerprint": "f9a23b962a0f6bd7c95d429b14a377bc0165badd899cd3ed2411efcbed26dd88",
+      "editorial_version": 5,
+      "province_period_key": "b54eee9ad64081c17727",
       "expires": "2026-12-16T06:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
+      "post_id": 21916,
+      "media_id": 11584,
+      "last_wp_digest": "05c20ec6d267fe0978987985637830a29f85e2b8af23420723a5a40a9d501a6b",
+      "yoast_meta_digest": "a2d2dbc035527f637fbef2ae9340d6910c641b808e55f6babe00adb3d0d6bca4",
+      "status": "publish",
+      "last_payload_digest": "272b3206769c72d8e1ec5191bb71ddcd4f77dab7d4fffd7ad867153c18335d14",
+      "link": "https://dataloka.id/berita/21916/peringatan-dini-cuaca-kalimantan-utara-16-desember-2026/",
+      "published_at": "2026-12-15T20:24:43",
+      "modified_at": "2026-12-15T21:23:57",
+      "marker_key": "b54eee9ad64081c17727"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83120,7 +83117,7 @@
     "Sumatera Utara": "2026-12-15T17:22:40.965773+00:00",
     "Kep. Riau": "2026-12-15T17:31:02.100779+00:00",
     "Kep. Bangka Belitung": "2026-12-15T05:38:24.467530+00:00",
-    "Kalimantan Utara": "2026-12-15T20:24:52.119375+00:00",
+    "Kalimantan Utara": "2026-12-15T21:24:01.935303+00:00",
     "Bengkulu": "2026-12-15T20:54:14.411480+00:00",
     "Sumatera Barat": "2026-12-15T20:34:30.677609+00:00",
     "Jawa Timur": "2026-12-15T17:25:56.906212+00:00",
@@ -190622,18 +190619,18 @@
     "b54eee9ad64081c17727": {
       "post_id": 21916,
       "media_id": 11584,
-      "last_wp_digest": "a283db34cc3ab3fa3e3406e5e41fdc5cf762cf37f1923011d4f56e1a03527495",
+      "last_wp_digest": "05c20ec6d267fe0978987985637830a29f85e2b8af23420723a5a40a9d501a6b",
       "yoast_meta_digest": "a2d2dbc035527f637fbef2ae9340d6910c641b808e55f6babe00adb3d0d6bca4",
       "status": "publish",
-      "last_payload_digest": "0840638b60a6b1635d5744c2a269250079c38f25edef5588131cee7265e6f163",
+      "last_payload_digest": "272b3206769c72d8e1ec5191bb71ddcd4f77dab7d4fffd7ad867153c18335d14",
       "link": "https://dataloka.id/berita/21916/peringatan-dini-cuaca-kalimantan-utara-16-desember-2026/",
       "published_at": "2026-12-15T20:24:43",
-      "modified_at": "2026-12-15T20:24:43",
+      "modified_at": "2026-12-15T21:23:57",
       "marker_key": "b54eee9ad64081c17727",
       "region": "Kalimantan Utara",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "742261f9c5822d08",
+      "latest_key": "e22bcf589b7b3d78",
       "entries": [
         {
           "key": "742261f9c5822d08",
@@ -190646,6 +190643,24 @@
           "region": "Kalimantan Utara",
           "issued": "2026-12-16T04:10:00+08:00",
           "effective": "2026-12-16T04:15:00+08:00",
+          "expires": "2026-12-16T06:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "e22bcf589b7b3d78",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-16T05:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Barat, Tanjung Palas Utara, Tanjung Selor, Tanjung Palas Tengah, Peso Hilir, Kabupaten Malinau: Malinau Selatan, Kota Tarakan: Tarakan Tengah, Tarakan Timur, Tarakan Utara. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Sekatak, Kota Tarakan: Tarakan Barat.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-16T05:10:00+08:00",
+          "effective": "2026-12-16T05:15:00+08:00",
           "expires": "2026-12-16T06:30:00+08:00",
           "severity": null,
           "urgency": null,
@@ -190706,16 +190721,16 @@
         "media_id": 11587
       }
     ],
-    "b54eee9ad64081c17727": [
+    "304faf58955050291464": [
       {
-        "digest": "05c20ec6d267fe0978987985637830a29f85e2b8af23420723a5a40a9d501a6b",
-        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Utara, 16 Desember 2026",
+        "digest": "63b6589882d469493642c407f4bc9141a29f7b1de49a6f3c749caef820799e6b",
+        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Barat, 16 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 06.30 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Barat",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Barat 16 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Barat 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 04.00 WIB."
         },
-        "media_id": 11584
+        "media_id": 11578
       }
     ]
   },
@@ -190733,13 +190748,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
-    "updated": 2070
+    "updated": 2071
   },
-  "last_publication_at": "2026-12-15T21:13:30.012572+00:00",
-  "last_publication_post_id": 21809,
-  "last_publish_cycle_at": "2026-12-15T21:13:29.740388+00:00",
+  "last_publication_at": "2026-12-15T21:24:01.935274+00:00",
+  "last_publication_post_id": 21916,
+  "last_publish_cycle_at": "2026-12-15T21:24:02.316217+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
