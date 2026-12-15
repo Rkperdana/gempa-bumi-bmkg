@@ -69200,7 +69200,26 @@
       "marker_key": "bc6935f84a9c7f52ff88"
     }
   },
-  "pending": {},
+  "pending": {
+    "6595e203e2589a9f": {
+      "key": "6595e203e2589a9f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-16T03:50:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Yaro, Teluk Umar, Moora, Yaur, Kabupaten Mimika: Tembagapura, Agimuga, Hoya. Potensi perluasan wilayah: Kabupaten Nabire: Makimi, Wapoga, Dipa, Napan, Wanggar, Nabire, Uwapa, Menou, Siriwo, Nabire Barat, Teluk Kimi, Kabupaten Dogiyai: Piyaiye, Mapia, Kabupaten Mimika: Kwamki Narama, Wania, Kuala Kencana, Mimika Baru.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-16T03:50:00+09:00",
+      "effective": "2026-12-16T04:00:00+09:00",
+      "expires": "2026-12-16T05:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82950,10 +82969,8 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94"
-  ],
-  "last_checked_at": "2026-12-15T18:43:57.450433+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-15T19:03:54.419918+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T17:22:40.965773+00:00",
@@ -190351,16 +190368,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T18:53:34.780979+00:00",
-  "website_active_count": 20,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94"
-  ],
-  "last_collection_attempt_at": "2026-12-15T18:54:00.168661+00:00",
-  "last_collection_at": "2026-12-15T18:54:00.168661+00:00",
+  "website_checked_at": "2026-12-15T19:03:31.057990+00:00",
+  "website_active_count": 19,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-15T19:03:54.419918+00:00",
+  "last_collection_at": "2026-12-15T19:03:54.419918+00:00",
   "runner_id": "49601546429",
-  "active_province_count": 20,
-  "status_updates": {},
+  "active_province_count": 19,
+  "status_updates": {
+    "8db8a5843af742feb377": "berakhir",
+    "6bedb0061a853787c23c": "berakhir",
+    "bc6935f84a9c7f52ff88": "berakhir",
+    "ad80b0287c476dc3a7ea": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1257,
