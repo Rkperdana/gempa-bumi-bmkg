@@ -66305,24 +66305,6 @@
     }
   },
   "pending": {
-    "8b98f031361aa1f8": {
-      "key": "8b98f031361aa1f8",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-15T14:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sikka: Mego, Lela, Nita, Kewapante, Magepanda, Hewokloang, Doreng. Potensi perluasan wilayah: Kabupaten Sikka: Alok, Nelle, Talibura, Waigete, Bola, Waiblama, Alok Barat, Alok Timur, Koting, Kangae, Mapitara.",
-      "region": "Nusa Tenggara Timur",
-      "issued": "2026-12-15T14:00:00+08:00",
-      "effective": "2026-12-15T14:30:00+08:00",
-      "expires": "2026-12-15T17:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
     "cdfbc630e5d36233": {
       "key": "cdfbc630e5d36233",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-15T13:30:00+07:00",
@@ -80087,6 +80069,11 @@
       "region": "Jawa Barat",
       "expires": "2026-12-15T15:28:00+07:00",
       "reason": "withdrawn"
+    },
+    "8b98f031361aa1f8": {
+      "region": "Nusa Tenggara Timur",
+      "expires": "2026-12-15T17:30:00+08:00",
+      "reason": "BMKG website bulletin is not currently active"
     }
   },
   "unread_urls": [
@@ -183763,6 +183750,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Nusa Tenggara Timur 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 17.30 WITA."
         },
         "media_id": 11587
+      }
+    ],
+    "fa9928e2445e6d2c24f8": [
+      {
+        "digest": "66f22fa072c74426c9bb9f2bc41c56fa59e03cc2264f4cdeaa326a3297850cbd",
+        "title": "BMKG: Peringatan Dini Cuaca Riau, 15 Desember 2026",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Riau",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Riau 15 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Riau 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 16.30 WIB."
+        },
+        "media_id": 11609
       }
     ]
   },
