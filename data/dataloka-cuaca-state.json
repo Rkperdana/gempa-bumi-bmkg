@@ -67204,6 +67204,41 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
+    },
+    "4bd5b1a63c8b4dab": {
+      "key": "4bd5b1a63c8b4dab",
+      "identifier": "2.49.0.1.360.0.2026.12.15.09.12.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSU20261215002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 13:55 WIB di sebagian wilayah Sumatera Utara, khususnya di ANDAM DEWI, ARAMO, BARUS, BARUS UTARA, BOTOMUZOI, GIDO, GUNUNGSITOLI IDANOI, LAHEWA, MORO'O, NAMOHALU ESIWA, O'O'U, PALIPI, PANGURURAN, SEI DADAP, SIRANDORUNG, SUNGGAL, UJUNG PADANG, ULUSUSUA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 16:55 WIB.",
+      "region": "Sumatera Utara",
+      "issued": "2026-12-15T13:45:00+07:00",
+      "effective": "2026-12-15T13:55:00+07:00",
+      "expires": "2026-12-15T16:55:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "4167ed72aa2a5cb2": {
+      "key": "4167ed72aa2a5cb2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-15T17:30:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ngada: Aimere, Bajawa, Soa, Riung, Riung Barat, Bajawa Utara, Wolomeze, Golewa Barat, Inerie, Kabupaten Manggarai: Wae Rii, Ruteng, Satar Mese, Cibal, Langke Rembong, Satar Mese Barat, Rahong Utara, Lelak, Cibal Barat, Kabupaten Sumba Timur: Kota Waingapu, Nggaha Ori Angu, Tabundung, Kambata Mapambuhang, Katala Hamu Lingu, Kabupaten Sumba Barat: Laboya Barat, Kabupaten Rote Ndao: Rote Tengah, Pantai Baru, Rote Timur, Rote Selatan, Landu Leko, Kabupaten Sumba Barat Daya: Wewewa Timur, Wewewa Selatan, Kodi Balaghar, Kabupaten Manggarai Timur: Borong, Poco Ranaka, Lamba Leda, Sambi Rampas, Elar, Kota Komba, Rana Mese, Poco Ranaka Timur. Potensi perluasan wilayah: Kabupaten Ngada: Golewa, Jerebuu, Golewa Selatan, Kabupaten Manggarai: Reok, Reok Barat, Kabupaten Sumba Timur: Haharu, Lewa, Pinu Pahar, Pandawai, Umalulu, Rindi, Pahunga Lodu, Wulla Waijelu, Paberiwai, Karera, Kahaungu Eti, Matawai La Pawu, Kambera, Lewa Tidahu, Kanatang, Ngadu Ngala, Mahu, Kabupaten Sumba Barat: Loli, Wanokaka, Lamboya, Kota Waikabubak, Kabupaten Rote Ndao: Rote Barat Daya, Rote Barat Laut, Lobalain, Rote Barat, Ndao Nuse, Kabupaten Sumba Tengah: Katiku Tana, Umbu Ratu Nggay Barat, Umbu Ratu Nggay, Katiku Tana Selatan, Kabupaten Sumba Barat Daya: Kodi Bangedo, Kodi, Kodi Utara, Kabupaten Manggarai Timur: Elar Selatan.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-15T17:30:00+08:00",
+      "effective": "2026-12-15T17:45:00+08:00",
+      "expires": "2026-12-15T20:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
     }
   },
   "skipped": {
@@ -80945,7 +80980,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+  ],
   "last_checked_at": "2026-12-15T09:41:04.426753+00:00",
   "last_served": {
     "Bali": "2026-12-15T08:52:14.342425+00:00",
@@ -185578,11 +185615,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T09:40:30.842978+00:00",
+  "website_checked_at": "2026-12-15T09:50:31.374425+00:00",
   "website_active_count": 27,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T09:41:04.426753+00:00",
-  "last_collection_at": "2026-12-15T09:41:04.426753+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12"
+  ],
+  "last_collection_attempt_at": "2026-12-15T09:51:05.026284+00:00",
+  "last_collection_at": "2026-12-15T09:51:05.026284+00:00",
   "runner_id": "49488443068",
   "active_province_count": 27,
   "status_updates": {
