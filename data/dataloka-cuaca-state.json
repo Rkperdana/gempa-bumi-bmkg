@@ -65299,42 +65299,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
     },
-    "d9f6345027edec76": {
-      "key": "d9f6345027edec76",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-15T07:45:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Yaro, Dipa, Wanggar, Nabire, Uwapa, Menou, Teluk Umar, Moora, Yaur, Nabire Barat, Teluk Kimi, Kabupaten Puncak: Dervos, Doufo. Potensi perluasan wilayah: Kabupaten Nabire: Makimi, Napan, Siriwo, Kabupaten Puncak Jaya: Fawi, Dagai, Kiyage.",
-      "region": "Papua Tengah",
-      "issued": "2026-12-15T07:45:00+09:00",
-      "effective": "2026-12-15T08:00:00+09:00",
-      "expires": "2026-12-15T10:30:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
-    "17095bc56a0d46a9": {
-      "key": "17095bc56a0d46a9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-15T06:17:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Timur: Antang Kalang, Kabupaten Katingan: Katingan Tengah. Potensi perluasan wilayah: Kabupaten Kotawaringin Timur: Kota Besi, Cempaga, Mentaya Hulu, Parenggean, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Cempaga Hulu, Bukit Santuai, Tualan Hulu, Telaga Antang, Kabupaten Katingan: Kamipang, Katingan Hilir, Tewang Sangalang Garing, Pulau Malan, Sanaman Mantikei, Marikit, Katingan Hulu, Mendawai, Katingan Kuala, Tasik Payawan, Petak Malai, Kabupaten Seruyan: Seruyan Hilir, Seruyan Hilir Timur, Kabupaten Gunung Mas: Manuhing, Mahuning Raya, Kabupaten Pulang Pisau: Sebangau Kuala.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-15T06:17:00+07:00",
-      "effective": "2026-12-15T06:20:00+07:00",
-      "expires": "2026-12-15T08:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
     "c04d17d64d5fe90f": {
       "key": "c04d17d64d5fe90f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/19:2026-12-15T06:45:00+07:00",
@@ -79075,10 +79039,20 @@
       "region": "Kepulauan Riau",
       "expires": "2026-12-15T08:04:00+07:00",
       "reason": "expired"
+    },
+    "d9f6345027edec76": {
+      "region": "Papua Tengah",
+      "expires": "2026-12-15T10:30:00+09:00",
+      "reason": "expired"
+    },
+    "17095bc56a0d46a9": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-15T08:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T01:27:24.545110+00:00",
+  "last_checked_at": "2026-12-15T01:37:22.592641+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180964,13 +180938,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T01:27:15.487955+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-15T01:37:15.696426+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T01:27:24.545110+00:00",
-  "last_collection_at": "2026-12-15T01:27:24.545110+00:00",
+  "last_collection_attempt_at": "2026-12-15T01:37:22.592641+00:00",
+  "last_collection_at": "2026-12-15T01:37:22.592641+00:00",
   "runner_id": "49398979872",
-  "active_province_count": 7,
+  "active_province_count": 5,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
