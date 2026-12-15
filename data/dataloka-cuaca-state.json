@@ -68558,28 +68558,25 @@
       "published_at": "2026-12-15T05:09:17",
       "modified_at": "2026-12-15T16:14:21",
       "marker_key": "6bedb0061a853787c23c"
-    }
-  },
-  "pending": {
+    },
     "b01ace941c424a52": {
-      "key": "b01ace941c424a52",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-16T01:12:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Yaro, Teluk Umar, Moora, Yaur. Potensi perluasan wilayah: Kabupaten Nabire: Makimi, Wapoga, Dipa, Napan, Wanggar, Nabire, Uwapa, Menou, Siriwo, Nabire Barat, Teluk Kimi, Kabupaten Dogiyai: Piyaiye, Mapia.",
-      "region": "Papua Tengah",
-      "issued": "2026-12-16T01:12:00+09:00",
-      "effective": "2026-12-16T01:25:00+09:00",
+      "fingerprint": "363125be9aeb622e2e41af8530e8ea75b71acb8aba9bfe11d839802372513146",
+      "editorial_version": 5,
+      "province_period_key": "249a34b15a47cec0b497",
       "expires": "2026-12-16T03:25:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
+      "post_id": 21794,
+      "media_id": 11609,
+      "last_wp_digest": "288f198d7a1fb8ca9fc9db711fcb2767fd3fccd814ce1081bf451935ef7fa15e",
+      "yoast_meta_digest": "485ecc775b2a58470d738c480b6ae6dfd0637c2b4cbb7c242ad83041ec2ecb87",
+      "status": "publish",
+      "last_payload_digest": "73c335d1811c3a1bef954419b48b0edf08792ff4c42e7a3eb717513e10506601",
+      "link": "https://dataloka.id/berita/21794/peringatan-dini-cuaca-papua-tengah-15-desember-2026/",
+      "published_at": "2026-12-15T16:35:05",
+      "modified_at": "2026-12-15T16:35:05",
+      "marker_key": "249a34b15a47cec0b497"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82360,7 +82357,7 @@
     "Maluku Utara": "2026-12-15T04:49:23.862540+00:00",
     "Maluku": "2026-12-15T06:07:56.602374+00:00",
     "Jambi": "2026-12-15T10:13:26.145780+00:00",
-    "Papua Tengah": "2026-12-13T21:19:22.115098+00:00",
+    "Papua Tengah": "2026-12-15T16:35:16.020714+00:00",
     "Nusa Tenggara Timur": "2026-12-15T12:21:35.737140+00:00",
     "Papua Selatan": "2026-12-13T09:21:59.714050+00:00",
     "Papua Pegunungan": "2026-12-15T11:22:21.810412+00:00",
@@ -188484,6 +188481,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "249a34b15a47cec0b497": {
+      "post_id": 21794,
+      "media_id": 11609,
+      "last_wp_digest": "288f198d7a1fb8ca9fc9db711fcb2767fd3fccd814ce1081bf451935ef7fa15e",
+      "yoast_meta_digest": "485ecc775b2a58470d738c480b6ae6dfd0637c2b4cbb7c242ad83041ec2ecb87",
+      "status": "publish",
+      "last_payload_digest": "73c335d1811c3a1bef954419b48b0edf08792ff4c42e7a3eb717513e10506601",
+      "link": "https://dataloka.id/berita/21794/peringatan-dini-cuaca-papua-tengah-15-desember-2026/",
+      "published_at": "2026-12-15T16:35:05",
+      "modified_at": "2026-12-15T16:35:05",
+      "marker_key": "249a34b15a47cec0b497",
+      "region": "Papua Tengah",
+      "day": "2026-12-15",
+      "period": "",
+      "latest_key": "b01ace941c424a52",
+      "entries": [
+        {
+          "key": "b01ace941c424a52",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-16T01:12:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua Tengah",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Nabire: Yaro, Teluk Umar, Moora, Yaur. Potensi perluasan wilayah: Kabupaten Nabire: Makimi, Wapoga, Dipa, Napan, Wanggar, Nabire, Uwapa, Menou, Siriwo, Nabire Barat, Teluk Kimi, Kabupaten Dogiyai: Piyaiye, Mapia.",
+          "region": "Papua Tengah",
+          "issued": "2026-12-16T01:12:00+09:00",
+          "effective": "2026-12-16T01:25:00+09:00",
+          "expires": "2026-12-16T03:25:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-15"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -188535,16 +188569,16 @@
         "media_id": 11587
       }
     ],
-    "249a34b15a47cec0b497": [
+    "826c04bf500f7c255726": [
       {
-        "digest": "288f198d7a1fb8ca9fc9db711fcb2767fd3fccd814ce1081bf451935ef7fa15e",
-        "title": "BMKG: Peringatan Dini Cuaca Papua Tengah, 15 Desember 2026",
+        "digest": "63c43b8ac43d0d1a144d022fcd4fd0936c108d1db44f532409f28840757494b0",
+        "title": "BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua Tengah",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua Tengah 15 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua Tengah 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 03.25 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Jabodetabek",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Jakarta dan Sekitarnya 15 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 15 Desember 2026. Sebanyak 17 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 23.30 WIB."
         },
-        "media_id": 11609
+        "media_id": 11584
       }
     ]
   },
@@ -188561,14 +188595,14 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1233,
+    "created": 1234,
     "updated": 2046
   },
-  "last_publication_at": "2026-12-15T16:14:27.734554+00:00",
-  "last_publication_post_id": 21434,
-  "last_publish_cycle_at": "2026-12-15T16:23:55.121701+00:00",
+  "last_publication_at": "2026-12-15T16:35:16.020687+00:00",
+  "last_publication_post_id": 21794,
+  "last_publish_cycle_at": "2026-12-15T16:35:16.414287+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
