@@ -68528,7 +68528,26 @@
       "marker_key": "b11d220f91dc2a221e2d"
     }
   },
-  "pending": {},
+  "pending": {
+    "2bf39e3b5eca101b": {
+      "key": "2bf39e3b5eca101b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-16T00:50:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Teluk Bintuni: Fafurwar, Kabupaten Teluk Wondama: Wasior, Teluk Duairi, Wondiboy, Naikere, Rasiei, Roon, Kabupaten Kaimana: Teluk Arguni Atas, Teluk Etna, Teluk Arguni Bawah, Yamor. Potensi perluasan wilayah: Kabupaten Fakfak: Karas, Bomberay, Tomage, Kabupaten Teluk Bintuni: Kuri, Kaitaro, Aroba, Kabupaten Teluk Wondama: Windesi, Kuri Wamesa, Nikiwar, Kabupaten Kaimana: Kaimana, Buruway, Kambrau.",
+      "region": "Papua Barat",
+      "issued": "2026-12-16T00:50:00+09:00",
+      "effective": "2026-12-16T01:00:00+09:00",
+      "expires": "2026-12-16T03:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82274,7 +82293,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T15:53:56.075110+00:00",
+  "last_checked_at": "2026-12-15T16:03:49.741359+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T12:22:07.993269+00:00",
@@ -188450,14 +188469,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T15:53:34.797915+00:00",
+  "website_checked_at": "2026-12-15T16:03:30.369560+00:00",
   "website_active_count": 17,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T15:53:56.075110+00:00",
-  "last_collection_at": "2026-12-15T15:53:56.075110+00:00",
+  "last_collection_attempt_at": "2026-12-15T16:03:49.741359+00:00",
+  "last_collection_at": "2026-12-15T16:03:49.741359+00:00",
   "runner_id": "49539016405",
-  "active_province_count": 17,
-  "status_updates": {},
+  "active_province_count": 18,
+  "status_updates": {
+    "8db8a5843af742feb377": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1233,
