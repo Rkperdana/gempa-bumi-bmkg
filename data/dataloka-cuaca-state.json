@@ -66768,26 +66768,7 @@
       "marker_key": "041a41dc9a81c3b184fe"
     }
   },
-  "pending": {
-    "f9058954b608bac5": {
-      "key": "f9058954b608bac5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-15T16:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Tengah: Pujut, Batukliang Utara, Kabupaten Lombok Timur: Sambelia, Sembalun, Suwela, Jerowaru, Kabupaten Sumbawa: Lunyuk, Batu Lanteh, Moyo Hilir, Moyo Hulu, Ropang, Lape, Plampang, Labangka, Maronge, Tarano, Lopok, Lenangguar, Orong Telu, Lantung, Kabupaten Dompu: Dompu, Kilo, Woja, Pekat, Manggalewa, Pajo, Kabupaten Bima: Monta, Bolo, Woha, Belo, Wawo, Sape, Ambalawi, Langgudu, Madapangga, Tambora, Soromandi, Parado, Lambitu, Palibelo, Kabupaten Sumbawa Barat: Jereweh, Brang Rea, Brang Ene, Maluk, Kabupaten Lombok Utara: Kayangan, Bayan, Kota Mataram: Mataram, Cakranegara, Sekarbela, Sandubaya, Kota Bima: Rasanae Barat, Rasanae Timur, Mpunda. Potensi perluasan wilayah: Kabupaten Lombok Barat: Narmada, Labuapi, Gunungsari, Lingsar, Kabupaten Lombok Tengah: Praya, Praya Barat, Praya Timur, Janapria, Praya Tengah, Praya Barat Daya, Kabupaten Lombok Timur: Keruak, Sikur, Pringgabaya, Aikmel, Montong Gading, Pringgasela, Wanasaba, Kabupaten Sumbawa: Alas, Utan, Sumbawa, Empang, Alas Barat, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Kabupaten Dompu: Kempo, Hu'U, Kabupaten Bima: Wera, Donggo, Sanggar, Lambu, Kabupaten Sumbawa Barat: Taliwang, Seteluk, Sekongkang, Poto Tano, Kabupaten Lombok Utara: Tanjung, Kota Mataram: Selaparang, Kota Bima: Asakota, Raba.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-15T16:20:00+08:00",
-      "effective": "2026-12-15T16:30:00+08:00",
-      "expires": "2026-12-15T19:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    }
-  },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -80529,6 +80510,11 @@
     "2a60d6aa336875ec": {
       "region": "Jabodetabek",
       "expires": "2026-12-15T17:20:00+07:00",
+      "reason": "BMKG website bulletin changed"
+    },
+    "f9058954b608bac5": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-15T19:30:00+08:00",
       "reason": "BMKG website bulletin changed"
     }
   },
@@ -184716,9 +184702,9 @@
   },
   "last_publication_at": "2026-12-15T08:33:24.548057+00:00",
   "last_publication_post_id": 21475,
-  "last_publish_cycle_at": "2026-12-15T08:24:59.648636+00:00",
+  "last_publish_cycle_at": "2026-12-15T08:33:52.430201+00:00",
   "last_publish_cycle": {
-    "processed": 6,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
