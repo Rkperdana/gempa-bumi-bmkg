@@ -66548,6 +66548,23 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
+    },
+    "03acb54ac2f05b77": {
+      "key": "03acb54ac2f05b77",
+      "identifier": "2.49.0.1.360.0.2026.12.15.07.34.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261215002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 13:15 WIB di sebagian wilayah DI Yogyakarta, khususnya di BANGUNTAPAN, BERBAH, CANGKRINGAN, DLINGO, PAKEM, PIYUNGAN, PLAYEN, SAMIGALUH, TURI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 14:30 WIB.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-15T13:05:00+07:00",
+      "effective": "2026-12-15T13:15:00+07:00",
+      "expires": "2026-12-15T14:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
     }
   },
   "skipped": {
@@ -80284,7 +80301,9 @@
       "reason": "BMKG website bulletin is not currently active"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+  ],
   "last_checked_at": "2026-12-15T07:16:22.774984+00:00",
   "last_served": {
     "Bali": "2026-12-15T06:48:22.780479+00:00",
@@ -184190,13 +184209,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T07:15:55.433236+00:00",
-  "website_active_count": 23,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T07:16:22.774984+00:00",
-  "last_collection_at": "2026-12-15T07:16:22.774984+00:00",
+  "website_checked_at": "2026-12-15T07:26:00.028020+00:00",
+  "website_active_count": 22,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34"
+  ],
+  "last_collection_attempt_at": "2026-12-15T07:26:28.400541+00:00",
+  "last_collection_at": "2026-12-15T07:26:28.400541+00:00",
   "runner_id": "49447977380",
-  "active_province_count": 25,
+  "active_province_count": 24,
   "status_updates": {
     "826c04bf500f7c255726": "berakhir",
     "70740d25f6377aeeb3cf": "berakhir",
@@ -184207,7 +184228,8 @@
     "f7fa51fcdcba7fd6274e": "berakhir",
     "6bc4d38be7c52ec67579": "berakhir",
     "692f7c3cf151b57ab115": "berakhir",
-    "c5f75cd717fa4a343bf6": "berakhir"
+    "c5f75cd717fa4a343bf6": "berakhir",
+    "65f4b1bbd94710c17259": "berakhir"
   },
   "publish_failures": 1,
   "publication_totals": {
