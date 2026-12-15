@@ -65281,24 +65281,6 @@
     }
   },
   "pending": {
-    "4270f33feb564f4e": {
-      "key": "4270f33feb564f4e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-15T04:20:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Karo: Berastagi, Barusjahe, Tigapanah, Dolat Rayat, Kabupaten Deli Serdang: Gunung Meriah, Sibolangit, Sibiru-Biru, Stm Hilir, Stm Hulu, Percut Sei Tuan, Kabupaten Simalungun: Siantar, Jorlang Hataran, Tanah Jawa, Dolok Panribuan, Dolok Silau, Kota Medan: Medan Labuhan. Potensi perluasan wilayah: Kabupaten Tapanuli Selatan: Angkola Timur, Angkola Selatan, Batang Angkola, Sayur Matinggi, Tano Tombangan Angkola, Kabupaten Langkat: Salapian, Kuala, Sei Bingei, Binjai, Selesai, Stabat, Secanggang, Kutambaru, Kabupaten Karo: Kabanjahe, Merek, Munte, Juhar, Payung, Simpang Empat, Naman Teran, Tiganderket, Kabupaten Deli Serdang: Tanjung Morawa, Kutalimbaru, Pancur Batu, Namorambe, Bangun Purba, Galang, Patumbak, Deli Tua, Sunggal, Hamparan Perak, Labuhan Deli, Batang Kuis, Lubuk Pakam, Pagar Merbau, Pantai Labu, Beringin, Kabupaten Simalungun: Gunung Malela, Gunung Maligas, Panei, Panombeian Pane, Raya Kahean, Sidamanik, Pematang Sidamanik, Hatonduhan, Purba, Girsang Sipangan Bolon, Dolok Batu Nanggar, Huta Bayu Raja, Jawa Maraja Bah Jambi, Dolok Pardamean, Silimakuta, Silou Kahean, Tapian Dolok, Raya, Pamatang Silima Huta, Kabupaten Asahan: Air Batu, Pulau Rakyat, Bandar Pulau, Buntu Pane, Bandar Pasir Mandoge, Aek Kuasan, Aek Songsongan, Rahunig, Tinggi Raja, Teluk Dalam, Aek Ledong, Kabupaten Toba: Silaen, Habinsaran, Pintu Pohan Meranti, Kabupaten Mandailing Natal: Siabu, Kabupaten Samosir: Harian, Kabupaten Serdang Bedagai: Pantai Cermin, Perbaungan, Kotarih, Silinda, Serba Jadi, Pegajahan, Bintang Bayu, Kabupaten Padang Lawas Utara: Batang Onang, Kabupaten Padang Lawas: Sosopan, Kabupaten Labuhanbatu Utara: Kualuh Hulu, Kota Medan: Medan Kota, Medan Sunggal, Medan Helvetia, Medan Denai, Medan Barat, Medan Deli, Medan Tuntungan, Medan Belawan, Medan Amplas, Medan Area, Medan Johor, Medan Marelan, Medan Tembung, Medan Polonia, Medan Baru, Medan Perjuangan, Medan Petisah, Medan Timur, Medan Selayang, Kota Pematangsiantar: Siantar Timur, Siantar Barat, Siantar Utara, Siantar Selatan, Siantar Marihat, Siantar Martoba, Siantar Sitalasari, Siantar Marimbun, Kota Binjai: Binjai Utara, Binjai Kota, Binjai Barat, Binjai Timur, Binjai Selatan, Kota Padang Sidimpuan: Padangsidimpuan Utara, Padangsidimpuan Selatan, Padangsidimpuan Batunadua, Padangsidimpuan Tenggara.",
-      "region": "Sumatera Utara",
-      "issued": "2026-12-15T04:20:00+07:00",
-      "effective": "2026-12-15T04:30:00+07:00",
-      "expires": "2026-12-15T07:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
-    },
     "6b75649ed5c9ab64": {
       "key": "6b75649ed5c9ab64",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-15T07:30:00+09:00",
@@ -79078,10 +79060,15 @@
       "region": "Maluku Utara",
       "expires": "2026-12-15T09:20:00+09:00",
       "reason": "withdrawn"
+    },
+    "4270f33feb564f4e": {
+      "region": "Sumatera Utara",
+      "expires": "2026-12-15T07:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T00:27:27.095794+00:00",
+  "last_checked_at": "2026-12-15T00:37:26.409231+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -180967,13 +180954,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T00:27:16.895196+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-15T00:37:17.970615+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T00:27:27.095794+00:00",
-  "last_collection_at": "2026-12-15T00:27:27.095794+00:00",
+  "last_collection_attempt_at": "2026-12-15T00:37:26.409231+00:00",
+  "last_collection_at": "2026-12-15T00:37:26.409231+00:00",
   "runner_id": "49398979872",
-  "active_province_count": 8,
+  "active_province_count": 7,
   "status_updates": {
     "cdcf612aa428ab0b3bfb": "berakhir",
     "523a2d4b7408d6b5d64c": "berakhir",
