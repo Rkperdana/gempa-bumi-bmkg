@@ -69486,27 +69486,25 @@
       "published_at": "2026-12-15T17:16:16",
       "modified_at": "2026-12-15T22:55:34",
       "marker_key": "85c586cb9275799cddac"
-    }
-  },
-  "pending": {
+    },
     "84fe1a88fbceadcb": {
-      "key": "84fe1a88fbceadcb",
-      "identifier": "2.49.0.1.360.0.2026.12.15.22.17.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261215006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Bengkulu",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 03:45 WIB di sebagian wilayah Bengkulu, khususnya di AIR PERIUKAN, ILIR TALO, MALIN DEMAN, NAPAL PUTIH, PADANG GUCI HILIR, PENARIK, SEBERANG MUSI, SELUMA, SELUMA SELATAN, SELUMA TIMUR, SELUMA UTARA, TALO, TANJUNG KEMUNING, TERAMANG JAYA, ULOK KUPAI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 06:00 WIB.",
-      "region": "Bengkulu",
-      "issued": "2026-12-16T03:40:00+07:00",
-      "effective": "2026-12-16T03:45:00+07:00",
+      "fingerprint": "a49b1d8c6f33d4ecb2b7bde379fcac4d596dd243ca4c06acabfdc4cb2b60530b",
+      "editorial_version": 5,
+      "province_period_key": "1597e93b9183d5330b9e",
       "expires": "2026-12-16T06:00:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-16"
+      "post_id": 21833,
+      "media_id": 11609,
+      "last_wp_digest": "419821f0d4f7290b02f00c706f957a47366fed7e2b487c206e8048cfb4143dca",
+      "yoast_meta_digest": "a0ebc5cdea5f916f42635f984aadd230fd926f095263797186ad88123e54a875",
+      "status": "publish",
+      "last_payload_digest": "c6b0c82db51ad6605708e5562462c6e349fea9dd8df4dfd16f8e2c355614f393",
+      "link": "https://dataloka.id/berita/21833/peringatan-dini-cuaca-bengkulu-16-desember-2026/",
+      "published_at": "2026-12-15T17:19:21",
+      "modified_at": "2026-12-15T22:56:00",
+      "marker_key": "1597e93b9183d5330b9e"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83264,7 +83262,7 @@
     "Kep. Riau": "2026-12-15T22:55:40.276372+00:00",
     "Kep. Bangka Belitung": "2026-12-15T05:38:24.467530+00:00",
     "Kalimantan Utara": "2026-12-15T21:24:01.935303+00:00",
-    "Bengkulu": "2026-12-15T20:54:14.411480+00:00",
+    "Bengkulu": "2026-12-15T22:56:09.467830+00:00",
     "Sumatera Barat": "2026-12-15T22:35:45.100465+00:00",
     "Jawa Timur": "2026-12-15T17:25:56.906212+00:00",
     "Aceh": "2026-12-15T22:45:34.770943+00:00",
@@ -190368,18 +190366,18 @@
     "1597e93b9183d5330b9e": {
       "post_id": 21833,
       "media_id": 11609,
-      "last_wp_digest": "40bfc9fbf5650c4a15688a2c1c2e406250c61d836f68338e41eb8454b2abcad9",
-      "yoast_meta_digest": "b40c859adebeb7c6613ad9f4642b9d6de79df75a45bafb00c04f56b512a5cc43",
+      "last_wp_digest": "419821f0d4f7290b02f00c706f957a47366fed7e2b487c206e8048cfb4143dca",
+      "yoast_meta_digest": "a0ebc5cdea5f916f42635f984aadd230fd926f095263797186ad88123e54a875",
       "status": "publish",
-      "last_payload_digest": "41f1b8ac8bb565faacafb8ce4f948ca213f118de7de87acf6fa5ef97eab3f638",
+      "last_payload_digest": "c6b0c82db51ad6605708e5562462c6e349fea9dd8df4dfd16f8e2c355614f393",
       "link": "https://dataloka.id/berita/21833/peringatan-dini-cuaca-bengkulu-16-desember-2026/",
       "published_at": "2026-12-15T17:19:21",
-      "modified_at": "2026-12-15T20:54:09",
+      "modified_at": "2026-12-15T22:56:00",
       "marker_key": "1597e93b9183d5330b9e",
       "region": "Bengkulu",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "1f424856c054757e",
+      "latest_key": "84fe1a88fbceadcb",
       "entries": [
         {
           "key": "5ff1585d40c32ade",
@@ -190415,6 +190413,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "84fe1a88fbceadcb",
+          "identifier": "2.49.0.1.360.0.2026.12.15.22.17.006",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261215006_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di Bengkulu",
+          "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 03:45 WIB di sebagian wilayah Bengkulu, khususnya di AIR PERIUKAN, ILIR TALO, MALIN DEMAN, NAPAL PUTIH, PADANG GUCI HILIR, PENARIK, SEBERANG MUSI, SELUMA, SELUMA SELATAN, SELUMA TIMUR, SELUMA UTARA, TALO, TANJUNG KEMUNING, TERAMANG JAYA, ULOK KUPAI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 06:00 WIB.",
+          "region": "Bengkulu",
+          "issued": "2026-12-16T03:40:00+07:00",
+          "effective": "2026-12-16T03:45:00+07:00",
+          "expires": "2026-12-16T06:00:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "daily_wib": "2026-12-16"
         }
       ],
@@ -191009,18 +191024,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "1597e93b9183d5330b9e": [
-      {
-        "digest": "419821f0d4f7290b02f00c706f957a47366fed7e2b487c206e8048cfb4143dca",
-        "title": "BMKG: Peringatan Dini Cuaca Bengkulu, 16 Desember 2026",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Bengkulu",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Bengkulu 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Bengkulu 16 Desember 2026. Sebanyak 15 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 06.00 WIB."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-15T22:54:50.710882+00:00",
@@ -191034,13 +191037,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
-    "updated": 2079
+    "updated": 2080
   },
-  "last_publication_at": "2026-12-15T22:55:40.276341+00:00",
-  "last_publication_post_id": 21827,
-  "last_publish_cycle_at": "2026-12-15T22:45:35.225541+00:00",
+  "last_publication_at": "2026-12-15T22:56:09.467800+00:00",
+  "last_publication_post_id": 21833,
+  "last_publish_cycle_at": "2026-12-15T22:56:09.919880+00:00",
   "last_publish_cycle": {
-    "processed": 1,
+    "processed": 2,
     "pending": 0,
     "failures": []
   },
