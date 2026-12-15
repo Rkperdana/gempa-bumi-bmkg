@@ -67458,6 +67458,23 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-15"
+    },
+    "7863629b7836b8f5": {
+      "key": "7863629b7836b8f5",
+      "identifier": "2.49.0.1.360.0.2026.12.15.10.65.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261215004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 17:12 WITA di sebagian wilayah Kalimantan Utara, khususnya di MALINAU SELATAN, MALINAU SELATAN HULU, PESO, PESO HILIR, SEI MENGGARIS, SEMBAKUNG ATULAI, SESAYAP HILIR, TULIN ONSOI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 20:00 WITA.",
+      "region": "Kalimantan Utara",
+      "issued": "2026-12-15T17:00:00+08:00",
+      "effective": "2026-12-15T17:12:00+08:00",
+      "expires": "2026-12-15T20:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
     }
   },
   "skipped": {
@@ -81208,7 +81225,9 @@
       "last_attempt_at": "2026-12-15T10:42:00.719681+00:00"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
+  ],
   "last_checked_at": "2026-12-15T10:41:04.376206+00:00",
   "last_served": {
     "Bali": "2026-12-15T08:52:14.342425+00:00",
@@ -186177,11 +186196,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T10:40:32.894781+00:00",
+  "website_checked_at": "2026-12-15T10:50:33.365393+00:00",
   "website_active_count": 26,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T10:41:04.376206+00:00",
-  "last_collection_at": "2026-12-15T10:41:04.376206+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
+  ],
+  "last_collection_attempt_at": "2026-12-15T10:51:06.215660+00:00",
+  "last_collection_at": "2026-12-15T10:51:06.215660+00:00",
   "runner_id": "49488443068",
   "active_province_count": 28,
   "status_updates": {
