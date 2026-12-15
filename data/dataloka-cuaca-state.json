@@ -69120,7 +69120,44 @@
       "marker_key": "cda17ebc647fcd4048a8"
     }
   },
-  "pending": {},
+  "pending": {
+    "615e2353f0dd6a21": {
+      "key": "615e2353f0dd6a21",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-16T01:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mamuju: Kalumpang. Potensi perluasan wilayah: Kabupaten Mamuju: Kalukku, Papalang, Sampaga, Tommo, Bonehau, Kabupaten Mamasa: Mamasa, Pana, Tabulahan, Sesenapadang, Tanduk Kalua, Tabang, Bambang, Balla, Nosu, Tawalian, Rantebulahan Timur, Buntumalangka, Kabupaten Mamuju Tengah: Pangale.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-16T01:20:00+08:00",
+      "effective": "2026-12-16T01:35:00+08:00",
+      "expires": "2026-12-16T03:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "0e91f440182cd355": {
+      "key": "0e91f440182cd355",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-16T00:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jawa Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukabumi: Ciemas, Ciracap, Kabupaten Garut: Pameungpeuk, Cisompet, Cibalong, Cikelet, Kabupaten Tasikmalaya: Cipatujah, Karangnunggal, Cikalong, Pancatengah, Cikatomas, Cibalong, Kabupaten Pangandaran: Parigi, Cijulang, Cimerak, Cigugur, Langkaplancar. Potensi perluasan wilayah: Kabupaten Sukabumi: Pelabuhanratu, Simpenan, Cikakak, Bantargadung, Cisolok, Cikidang, Lengkong, Jampang Tengah, Warung Kiara, Kalapanunggal, Kabandungan, Waluran, Jampang Kulon, Kalibunder, Surade, Cibitung, Pabuaran, Purabaya, Nyalindung, Gegerbitung, Sagaranten, Curug Kembar, Cidolog, Cidadap, Tegal Buleud, Cimanggu, Kabupaten Cianjur: Sukanagara, Campaka, Takokak, Kadupandak, Pagelaran, Tanggeung, Cibinong, Sindangbarang, Agrabinta, Cidaun, Naringgul, Campakamulya, Cikadu, Cijati, Leles, Pasirkuda, Kabupaten Garut: Cikajang, Banjarwangi, Singajaya, Cihurip, Peundeuy, Bungbulang, Mekarmukti, Pakenjeng, Pamulihan, Cisewu, Caringin, Kabupaten Tasikmalaya: Parungponteng, Bantarkalong, Bojongasih, Culamega, Bojonggambir, Sodonghilir, Taraju, Tanjungjaya, Sukaraja, Salopa, Jatiwaras, Cineam, Karang Jaya, Manonjaya, Gunung Tanjung, Kabupaten Ciamis: Ciamis, Cijeungjing, Cidolog, Lakbok, Banjarsari, Pamarican, Cimaragas, Cisaga, Purwadadi, Kabupaten Bandung Barat: Rongga, Gununghalu, Kabupaten Pangandaran: Mangunjaya, Padaherang, Kalipucang, Pangandaran, Sidamulih, Kota Tasikmalaya: Kawalu, Cibeureum, Tamansari, Purbaratu, Kota Banjar: Banjar, Pataruman, Purwaharja, Langensari.",
+      "region": "Jawa Barat",
+      "issued": "2026-12-16T00:25:00+07:00",
+      "effective": "2026-12-16T00:35:00+07:00",
+      "expires": "2026-12-16T03:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82871,7 +82908,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T17:33:57.978051+00:00",
+  "last_checked_at": "2026-12-15T17:43:59.462202+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T17:22:40.965773+00:00",
@@ -190128,19 +190165,21 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T17:33:34.870974+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-15T17:43:34.136247+00:00",
+  "website_active_count": 21,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T17:33:57.978051+00:00",
-  "last_collection_at": "2026-12-15T17:33:57.978051+00:00",
+  "last_collection_attempt_at": "2026-12-15T17:43:59.462202+00:00",
+  "last_collection_at": "2026-12-15T17:43:59.462202+00:00",
   "runner_id": "49601546429",
-  "active_province_count": 22,
+  "active_province_count": 21,
   "status_updates": {
     "9530361d4eeaf7dbaf0a": "berakhir",
     "70740d25f6377aeeb3cf": "berakhir",
     "fa9928e2445e6d2c24f8": "berakhir",
     "4954b91a76915e4c3cc5": "berakhir",
-    "af9fe7d6122279c04b69": "berakhir"
+    "af9fe7d6122279c04b69": "berakhir",
+    "b11d220f91dc2a221e2d": "berakhir",
+    "bd2e5ced4c5a53127eff": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
