@@ -66641,23 +66641,6 @@
     }
   },
   "pending": {
-    "3cc01ad92f14353a": {
-      "key": "3cc01ad92f14353a",
-      "identifier": "2.49.0.1.360.0.2026.12.15.08.18.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CLG20261215002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Lampung",
-      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 14:30 WIB di sebagian wilayah Lampung, khususnya di BANDAR NEGERI SEMUONG, BENGKUNAT, BENGKUNAT BELIMBING, CUKUH BALAK, GISTING, LIMAU, MARGA PUNDUH, MESUJI TIMUR, PEMATANG SAWA, PUGUNG, SEMAKA, ULU BELU, WONOSOBO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 15:40 WIB.",
-      "region": "Lampung",
-      "issued": "2026-12-15T14:20:00+07:00",
-      "effective": "2026-12-15T14:30:00+07:00",
-      "expires": "2026-12-15T15:40:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-15"
-    },
     "a2d0a926aeb58b34": {
       "key": "a2d0a926aeb58b34",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-15T16:52:00+09:00",
@@ -66706,6 +66689,59 @@
       "issued": "2026-12-15T14:40:00+07:00",
       "effective": "2026-12-15T15:10:00+07:00",
       "expires": "2026-12-15T18:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "ba683554278dabd5": {
+      "key": "ba683554278dabd5",
+      "identifier": "2.49.0.1.360.0.2026.12.15.08.76.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261215001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 14:30 WITA di sebagian wilayah Sulawesi Barat, khususnya di MAMASA, MAMBI, MEHALAAN, SUMARORONG, TABULAHAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 16:30 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-15T14:00:00+08:00",
+      "effective": "2026-12-15T14:30:00+08:00",
+      "expires": "2026-12-15T16:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "984cbb04c2e0e799": {
+      "key": "984cbb04c2e0e799",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-15T16:05:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Gorontalo",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Boalemo: Dulupi. Potensi perluasan wilayah: Kabupaten Boalemo: Paguyaman, Wonosari, Tilamuta, Mananggu, Botumoita, Paguyaman Pantai, Kabupaten Pahuwato: Popayato, Lemito, Paguat, Patilanggio, Taluditi, Dengilo, Buntulia, Popayato Timur.",
+      "region": "Gorontalo",
+      "issued": "2026-12-15T16:05:00+08:00",
+      "effective": "2026-12-15T16:15:00+08:00",
+      "expires": "2026-12-15T18:15:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    },
+    "071049bac2ea1dfb": {
+      "key": "071049bac2ea1dfb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-15T15:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Lampung",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lampung Selatan: Kalianda, Sidomulyo, Kabupaten Lampung Tengah: Gunung Sugih, Seputih Raman, Seputih Mataram, Terusan Nunyai, Way Pangubuan, Bandar Mataram, Kota Gajah, Kabupaten Tanggamus: Ulu Belu, Kabupaten Lampung Timur: Jabung, Mataram Baru, Braja Selebah, Kabupaten Pesawaran: Way Ratai, Kabupaten Mesuji: Mesuji, Mesuji Timur, Kabupaten Pesisir Barat: Pesisir Selatan, Bengkunat. Potensi perluasan wilayah: Kabupaten Lampung Timur: Taman Nasional Way Kambas, Sukadana, Labuhan Maringgai, Pekalongan, Way Jepara, Purbolinggo, Raman Utara, Sekampung Udik, Batanghari Nuban, Bandar Sribhawono, Melinting, Gunung Pelindung, Pasir Sakti, Waway Karya, Labuhan Ratu, Way Bungur, Marga Sekampung, Kabupaten Lampung Selatan: Katibung, Palas, Candipuro, Merbau Mataram, Way Sulan, Way Panji, Kabupaten Lampung Tengah: Trimurjo, Punggur, Terbanggi Besar, Rumbia, Seputih Banyak, Seputih Surabaya, Bumi Ratu Nuban, Seputih Agung, Bumi Nabung, Way Seputih, Bandar Surabaya, Putra Rumbia, Kabupaten Lampung Barat: Suoh, Gedung Surian, Kebun Tebu, Air Hitam, Bandar Negeri Suoh, Kabupaten Tulang Bawang: Gedung Aji, Banjar Agung, Penawar Tama, Banjar Margo, Rawa Pitu, Penawar Aji, Meraksa Aji, Gedung Aji Baru, Banjar Baru, Menggala Timur, Kabupaten Tanggamus: Kota Agung, Talang Padang, Wonosobo, Pulau Panggung, Cukuh Balak, Pugung, Semaka, Sumber Rejo, Pematang Sawa, Klumbayan, Kota Agung Barat, Kota Agung Timur, Gisting, Gunung Alip, Limau, Bandar Negeri Semuong, Bulok, Klumbayan Barat, Kabupaten Pesawaran: Gedong Tataan, Negeri Katon, Way Lima, Padang Cermin, Punduh Pidada, Kedondong, Marga Punduh, Way Khilau, Teluk Pandan, Kabupaten Pringsewu: Pardasuka, Kabupaten Mesuji: Way Serdang, Simpang Pematang, Panca Jaya, Tanjung Raya, Kabupaten Tulang Bawang Barat: Gunung Terang, Gunung Agung, Way Kenanga, Lambu Kibang, Pagar Dewa, Kabupaten Pesisir Barat: Ngambur, Bengkunat Belimbing, Kota Bandar Lampung: Kedaton, Tanjungkarang Barat, Panjang, Tanjungkarang Timur, Tanjungkarang Pusat, Telukbetung Selatan, Telukbetung Barat, Telukbetung Utara, Rajabasa, Kemiling, Way Halim, Langkapura, Enggal, Kedamaian, Telukbetung Timur, Bumi Waras, Kota Metro: Metro Pusat, Metro Utara, Metro Barat, Metro Timur.",
+      "region": "Lampung",
+      "issued": "2026-12-15T15:05:00+07:00",
+      "effective": "2026-12-15T15:15:00+07:00",
+      "expires": "2026-12-15T16:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -80445,10 +80481,15 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-15T17:30:00+08:00",
       "reason": "BMKG website bulletin is not currently active"
+    },
+    "3cc01ad92f14353a": {
+      "region": "Lampung",
+      "expires": "2026-12-15T15:40:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T08:10:42.210936+00:00",
+  "last_checked_at": "2026-12-15T08:20:52.167309+00:00",
   "last_served": {
     "Bali": "2026-12-15T06:48:22.780479+00:00",
     "Sumatera Utara": "2026-12-15T06:59:07.722697+00:00",
@@ -184456,11 +184497,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T08:10:17.936252+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-15T08:20:23.937172+00:00",
+  "website_active_count": 21,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T08:10:42.210936+00:00",
-  "last_collection_at": "2026-12-15T08:10:42.210936+00:00",
+  "last_collection_attempt_at": "2026-12-15T08:20:52.167309+00:00",
+  "last_collection_at": "2026-12-15T08:20:52.167309+00:00",
   "runner_id": "49488443068",
   "active_province_count": 22,
   "status_updates": {
