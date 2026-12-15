@@ -68510,28 +68510,25 @@
       "published_at": "2026-12-15T05:27:29",
       "modified_at": "2026-12-15T15:44:21",
       "marker_key": "1805e7e8b7c25cc11b22"
-    }
-  },
-  "pending": {
+    },
     "4d6d48242b61f78c": {
-      "key": "4d6d48242b61f78c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-15T23:40:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mahakam Ulu: Long Bagun, Long Pahangai. Potensi perluasan wilayah: Kabupaten Mahakam Ulu: Laham, Long Apari.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-15T23:40:00+08:00",
-      "effective": "2026-12-15T23:47:00+08:00",
+      "fingerprint": "07ed03705a4ac7e583aa25e326f9322bdf749ad6af2a00242f074240cb2759c7",
+      "editorial_version": 5,
+      "province_period_key": "b11d220f91dc2a221e2d",
       "expires": "2026-12-16T01:36:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
+      "post_id": 21780,
+      "media_id": 11584,
+      "last_wp_digest": "1c0b84daf59d0d226ebb07e5c45962bc503aa1ac1ddc866e615c09fd8823e2a9",
+      "yoast_meta_digest": "9c73d9ff3c1f1e9febbce375fb828d176b9b7920fcfeb48747d4e4387ba7a322",
+      "status": "publish",
+      "last_payload_digest": "6cecd81712c742e912d7986554a1ca5787221b9dfbd95355e4ffee4dd673b4e0",
+      "link": "https://dataloka.id/berita/21780/peringatan-dini-cuaca-kalimantan-timur-15-desember-2026/",
+      "published_at": "2026-12-15T15:55:12",
+      "modified_at": "2026-12-15T15:55:12",
+      "marker_key": "b11d220f91dc2a221e2d"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82302,7 +82299,7 @@
     "Sumatera Selatan": "2026-12-15T15:34:47.323991+00:00",
     "Gorontalo": "2026-12-15T08:23:23.773532+00:00",
     "Sulawesi Tenggara": "2026-12-15T13:34:54.809563+00:00",
-    "Kalimantan Timur": "2026-12-13T10:26:10.615810+00:00",
+    "Kalimantan Timur": "2026-12-15T15:55:23.784955+00:00",
     "Sulawesi Barat": "2026-12-15T13:04:48.551469+00:00",
     "Lampung": "2026-12-15T15:35:35.806930+00:00",
     "Sulawesi Selatan": "2026-12-15T15:44:27.550224+00:00",
@@ -188363,6 +188360,43 @@
         }
       ],
       "editorial_version": 5
+    },
+    "b11d220f91dc2a221e2d": {
+      "post_id": 21780,
+      "media_id": 11584,
+      "last_wp_digest": "1c0b84daf59d0d226ebb07e5c45962bc503aa1ac1ddc866e615c09fd8823e2a9",
+      "yoast_meta_digest": "9c73d9ff3c1f1e9febbce375fb828d176b9b7920fcfeb48747d4e4387ba7a322",
+      "status": "publish",
+      "last_payload_digest": "6cecd81712c742e912d7986554a1ca5787221b9dfbd95355e4ffee4dd673b4e0",
+      "link": "https://dataloka.id/berita/21780/peringatan-dini-cuaca-kalimantan-timur-15-desember-2026/",
+      "published_at": "2026-12-15T15:55:12",
+      "modified_at": "2026-12-15T15:55:12",
+      "marker_key": "b11d220f91dc2a221e2d",
+      "region": "Kalimantan Timur",
+      "day": "2026-12-15",
+      "period": "",
+      "latest_key": "4d6d48242b61f78c",
+      "entries": [
+        {
+          "key": "4d6d48242b61f78c",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-15T23:40:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mahakam Ulu: Long Bagun, Long Pahangai. Potensi perluasan wilayah: Kabupaten Mahakam Ulu: Laham, Long Apari.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-15T23:40:00+08:00",
+          "effective": "2026-12-15T23:47:00+08:00",
+          "expires": "2026-12-16T01:36:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-15"
+        }
+      ],
+      "editorial_version": 5
     }
   },
   "draft_intents": {
@@ -188414,14 +188448,14 @@
         "media_id": 11587
       }
     ],
-    "b11d220f91dc2a221e2d": [
+    "d33bcf691a59e42ad058": [
       {
-        "digest": "1c0b84daf59d0d226ebb07e5c45962bc503aa1ac1ddc866e615c09fd8823e2a9",
-        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Timur, 15 Desember 2026",
+        "digest": "2d154e7da24a3458623bd9ae65861be77ebee794a5e364fbbd8507bd9185beb6",
+        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Utara, 15 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 15 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 01.36 WITA."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 15 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 23.40 WITA."
         },
         "media_id": 11584
       }
@@ -188439,12 +188473,12 @@
   },
   "publish_failures": 0,
   "publication_totals": {
-    "created": 1232,
+    "created": 1233,
     "updated": 2044
   },
-  "last_publication_at": "2026-12-15T15:44:28.457362+00:00",
-  "last_publication_post_id": 21445,
-  "last_publish_cycle_at": "2026-12-15T15:44:27.978771+00:00",
+  "last_publication_at": "2026-12-15T15:55:23.784930+00:00",
+  "last_publication_post_id": 21780,
+  "last_publish_cycle_at": "2026-12-15T15:55:24.175343+00:00",
   "last_publish_cycle": {
     "processed": 1,
     "pending": 0,
