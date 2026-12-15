@@ -185591,18 +185591,21 @@
     "fa79fa6ffd45d78b4735": "berakhir",
     "6bc4d38be7c52ec67579": "berakhir"
   },
-  "publish_failures": 0,
+  "publish_failures": 1,
   "publication_totals": {
     "created": 1231,
     "updated": 1964
   },
   "last_publication_at": "2026-12-15T09:42:41.683066+00:00",
   "last_publication_post_id": 21603,
-  "last_publish_cycle_at": "2026-12-15T09:32:58.881215+00:00",
+  "last_publish_cycle_at": "2026-12-15T09:43:03.056484+00:00",
   "last_publish_cycle": {
-    "processed": 4,
-    "pending": 0,
-    "failures": []
+    "processed": 1,
+    "pending": 2,
+    "failures": [
+      "4efd2ac73d1ffef1"
+    ]
   },
-  "jakarta_15701_restored": 15701
+  "jakarta_15701_restored": 15701,
+  "publish_retry_at": "2026-12-15T09:44:02.929911+00:00"
 }
