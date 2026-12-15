@@ -65424,7 +65424,26 @@
       "marker_key": "78621a774f82fa30acd6"
     }
   },
-  "pending": {},
+  "pending": {
+    "1e8cbd2908405fde": {
+      "key": "1e8cbd2908405fde",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-15T10:20:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bima: Wawo, Sape. Potensi perluasan wilayah: Kabupaten Sumbawa: Batu Lanteh, Tarano, Kabupaten Dompu: Dompu, Hu'U, Kilo, Woja, Pekat, Manggalewa, Pajo, Kabupaten Bima: Monta, Bolo, Woha, Belo, Wera, Donggo, Sanggar, Ambalawi, Langgudu, Lambu, Madapangga, Tambora, Soromandi, Parado, Lambitu, Palibelo, Kabupaten Sumbawa Barat: Jereweh, Brang Ene, Kota Bima: Rasanae Timur, Raba.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-15T10:20:00+08:00",
+      "effective": "2026-12-15T10:30:00+08:00",
+      "expires": "2026-12-15T13:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -79120,7 +79139,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T02:27:28.415615+00:00",
+  "last_checked_at": "2026-12-15T02:35:48.231822+00:00",
   "last_served": {
     "Bali": "2026-12-14T02:00:14.178734+00:00",
     "Sumatera Utara": "2026-12-13T13:05:16.025143+00:00",
@@ -181339,12 +181358,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T02:27:17.009434+00:00",
+  "website_checked_at": "2026-12-15T02:35:36.363501+00:00",
   "website_active_count": 9,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T02:27:28.415615+00:00",
-  "last_collection_at": "2026-12-15T02:27:28.415615+00:00",
-  "runner_id": "49398979872",
+  "last_collection_attempt_at": "2026-12-15T02:35:48.231822+00:00",
+  "last_collection_at": "2026-12-15T02:35:48.231822+00:00",
+  "runner_id": "49447977380",
   "active_province_count": 9,
   "status_updates": {
     "654c1996443c9b32fedb": "berakhir",
@@ -181355,7 +181374,9 @@
     "f32ab2522a426f0548b4": "berakhir",
     "29bcee22acf6f5e806a9": "berakhir",
     "85709e55f097cec6f341": "berakhir",
-    "fdc0568616e2203c57be": "berakhir"
+    "fdc0568616e2203c57be": "berakhir",
+    "523a2d4b7408d6b5d64c": "berakhir",
+    "8db8a5843af742feb377": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
