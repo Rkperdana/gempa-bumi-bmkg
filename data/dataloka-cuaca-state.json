@@ -67694,28 +67694,25 @@
       "published_at": "2026-12-15T02:37:06",
       "modified_at": "2026-12-15T11:42:21",
       "marker_key": "04a836be1f5a19a4d0ff"
-    }
-  },
-  "pending": {
+    },
     "eaa4841828d025f0": {
-      "key": "eaa4841828d025f0",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-15T20:20:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Unurum Guay, Kabupaten Sarmi: Pantai Timur, Bonggo, Kabupaten Keerom: Arso, Arso Timur, Kota Jayapura: Jayapura Selatan, Heram. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Pantai Timur Bagian Barat, Bonggo Timur, Kabupaten Keerom: Skanto, Arso Barat, Mannem, Kabupaten Mamberamo Raya: Mamberamo Hulu, Kota Jayapura: Jayapura Utara, Abepura, Muara Tami.",
-      "region": "Papua",
-      "issued": "2026-12-15T20:20:00+09:00",
-      "effective": "2026-12-15T20:25:00+09:00",
+      "fingerprint": "a69ecbc6c748011335608f5a1650da363b38b96b96556126b7ce0aa2f416f1d1",
+      "editorial_version": 5,
+      "province_period_key": "05eb0f551205574cfcab",
       "expires": "2026-12-15T22:25:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-15"
+      "post_id": 21399,
+      "media_id": 11578,
+      "last_wp_digest": "75dfc89edceb1b758f99186bb9a754db16c2516c8bd21daf05644dd918f8206a",
+      "yoast_meta_digest": "106015e19f5ea32855e5bff19e072e344946128bf41dd47cd02289aeb0934ae9",
+      "status": "publish",
+      "last_payload_digest": "48452590621818b535488db231731a64f28f6bba3b8957c064ea406c27deca23",
+      "link": "https://dataloka.id/berita/21399/peringatan-dini-cuaca-papua-15-desember-2026/",
+      "published_at": "2026-12-15T03:38:47",
+      "modified_at": "2026-12-15T11:43:00",
+      "marker_key": "05eb0f551205574cfcab"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -81472,7 +81469,7 @@
     "Sumatera Barat": "2026-12-15T09:52:45.910796+00:00",
     "Jawa Timur": "2026-12-15T11:02:39.057123+00:00",
     "Aceh": "2026-12-15T09:32:58.624920+00:00",
-    "Papua": "2026-12-15T09:53:45.232450+00:00",
+    "Papua": "2026-12-15T11:43:07.013910+00:00",
     "Papua Barat": "2026-12-15T08:24:59.393476+00:00",
     "Riau": "2026-12-15T10:33:19.581805+00:00",
     "Sulawesi Tengah": "2026-12-15T09:24:29.218446+00:00",
@@ -184668,18 +184665,18 @@
     "05eb0f551205574cfcab": {
       "post_id": 21399,
       "media_id": 11578,
-      "last_wp_digest": "b40ebc09f9882199cc7e1bec9f51697bfae4c0fe6bd0abb499e73d5db2f32306",
-      "yoast_meta_digest": "b4cffe09bfab45e690bdb547b893276bd5eadf159e7d3cbcaefada06fd5a2fa7",
+      "last_wp_digest": "75dfc89edceb1b758f99186bb9a754db16c2516c8bd21daf05644dd918f8206a",
+      "yoast_meta_digest": "106015e19f5ea32855e5bff19e072e344946128bf41dd47cd02289aeb0934ae9",
       "status": "publish",
-      "last_payload_digest": "64ae37d278c7cfe2b314938e9d81e6267dbada4e37526fbb376a9a559b327948",
+      "last_payload_digest": "48452590621818b535488db231731a64f28f6bba3b8957c064ea406c27deca23",
       "link": "https://dataloka.id/berita/21399/peringatan-dini-cuaca-papua-15-desember-2026/",
       "published_at": "2026-12-15T03:38:47",
-      "modified_at": "2026-12-15T09:53:39",
+      "modified_at": "2026-12-15T11:43:00",
       "marker_key": "05eb0f551205574cfcab",
       "region": "Papua",
       "day": "2026-12-15",
       "period": "",
-      "latest_key": "82692798cb15575a",
+      "latest_key": "eaa4841828d025f0",
       "entries": [
         {
           "key": "c590051347410ce0",
@@ -184711,6 +184708,24 @@
           "issued": "2026-12-15T18:20:00+09:00",
           "effective": "2026-12-15T18:25:00+09:00",
           "expires": "2026-12-15T20:25:00+09:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-15"
+        },
+        {
+          "key": "eaa4841828d025f0",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-15T20:20:00+09:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Papua",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Unurum Guay, Kabupaten Sarmi: Pantai Timur, Bonggo, Kabupaten Keerom: Arso, Arso Timur, Kota Jayapura: Jayapura Selatan, Heram. Potensi perluasan wilayah: Kabupaten Sarmi: Tor Atas, Pantai Timur Bagian Barat, Bonggo Timur, Kabupaten Keerom: Skanto, Arso Barat, Mannem, Kabupaten Mamberamo Raya: Mamberamo Hulu, Kota Jayapura: Jayapura Utara, Abepura, Muara Tami.",
+          "region": "Papua",
+          "issued": "2026-12-15T20:20:00+09:00",
+          "effective": "2026-12-15T20:25:00+09:00",
+          "expires": "2026-12-15T22:25:00+09:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -186682,16 +186697,16 @@
         "media_id": 11587
       }
     ],
-    "05eb0f551205574cfcab": [
+    "65f4b1bbd94710c17259": [
       {
-        "digest": "75dfc89edceb1b758f99186bb9a754db16c2516c8bd21daf05644dd918f8206a",
-        "title": "BMKG: Peringatan Dini Cuaca Papua, 15 Desember 2026",
+        "digest": "864de5e5cd7fc5cadd0af1da2c451a9dba44b8836e1ab147accf2cee83520578",
+        "title": "BMKG: Peringatan Dini Cuaca Kepulauan Bangka Belitung, 15 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Papua",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Papua 15 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Papua 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 22.25 WIT."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Bangka Belitung",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Bangka Belitung 15 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Bangka Belitung 15 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 18.00 WIB."
         },
-        "media_id": 11578
+        "media_id": 11584
       }
     ]
   },
@@ -186719,13 +186734,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1232,
-    "updated": 1995
+    "updated": 1996
   },
-  "last_publication_at": "2026-12-15T11:42:33.049314+00:00",
-  "last_publication_post_id": 21383,
-  "last_publish_cycle_at": "2026-12-15T11:31:58.811263+00:00",
+  "last_publication_at": "2026-12-15T11:43:07.013888+00:00",
+  "last_publication_post_id": 21399,
+  "last_publish_cycle_at": "2026-12-15T11:43:07.270473+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 3,
     "pending": 0,
     "failures": []
   },
