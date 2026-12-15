@@ -69440,7 +69440,26 @@
       "marker_key": "304faf58955050291464"
     }
   },
-  "pending": {},
+  "pending": {
+    "0f9f04ef08db46a4": {
+      "key": "0f9f04ef08db46a4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-16T05:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Datar: Salimpauang, Tanjuang Baru, Kabupaten Agam: Matur, Iv Koto, Banuhampu, Ampek Angkek, Baso, Tilatang Kamang, Palupuh, Kamang Magek, Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Gunuang Omeh, Lareh Sago Halaban, Situjuah Limo Nagari, Mungka, Bukik Barisan, Akabiluru, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Mapat Tunggul Selatan, Simpang Alahan Mati, Kabupaten Kepulauan Mentawai: Pagai Utara, Sipora Selatan, Siberut Utara, Siberut Tengah, Sipora Utara, Sikakap, Kota Bukittinggi: Guguak Panjang, Mandiangin K. Selayan, Aur Birugo Tigo Baleh, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Pesisir Selatan: Ranah Pesisir, Lengayang, Sutera, Silaut, Kabupaten Sijunjung: Sumpur Kudus, Kabupaten Tanah Datar: X Koto, Batipuh, Lima Kaum, Tanjung Emas, Lintau Buo, Sungayang, Sungai Tarab, Pariangan, Lintau Buo Utara, Kabupaten Padang Pariaman: Patamuan, Kabupaten Agam: Tanjung Raya, Pelembayan, Sungai Pua, Candung, Malalak, Kabupaten Lima Puluh Kota: Kapur Ix, Kabupaten Pasaman: Tigo Nagari, Kabupaten Kepulauan Mentawai: Siberut Selatan, Siberut Barat, Siberut Barat Daya, Pagai Selatan, Kota Padang Panjang: Padang Panjang Timur, Padang Panjang Barat.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-16T05:20:00+07:00",
+      "effective": "2026-12-16T05:30:00+07:00",
+      "expires": "2026-12-16T08:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83191,7 +83210,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T22:25:01.529514+00:00",
+  "last_checked_at": "2026-12-15T22:35:01.994223+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T21:44:34.611849+00:00",
@@ -190890,14 +190909,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T22:24:47.858346+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-15T22:34:48.516483+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T22:25:01.529514+00:00",
-  "last_collection_at": "2026-12-15T22:25:01.529514+00:00",
+  "last_collection_attempt_at": "2026-12-15T22:35:01.994223+00:00",
+  "last_collection_at": "2026-12-15T22:35:01.994223+00:00",
   "runner_id": "49660788126",
-  "active_province_count": 12,
-  "status_updates": {},
+  "active_province_count": 11,
+  "status_updates": {
+    "b54eee9ad64081c17727": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
