@@ -68400,7 +68400,43 @@
       "marker_key": "4954b91a76915e4c3cc5"
     }
   },
-  "pending": {},
+  "pending": {
+    "bd8977fa1db7f067": {
+      "key": "bd8977fa1db7f067",
+      "identifier": "2.49.0.1.360.0.2026.12.15.15.14.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261215006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 20:40 WIB di sebagian wilayah Riau, khususnya di BANDAR SEI KIJANG, KUALA KAMPAR, RANGSANG, RANGSANG BARAT, RANGSANG PESISIR, SUNGAI APIT, TEBING TINGGI TIMUR, TENAYAN RAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 22:30 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-15T20:30:00+07:00",
+      "effective": "2026-12-15T20:40:00+07:00",
+      "expires": "2026-12-15T22:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-15"
+    },
+    "55b8f94595a33afe": {
+      "key": "55b8f94595a33afe",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-15T22:05:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sukamara: Jelai, Pantai Lunci. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Arut Selatan, Kotawaringin Lama, Kabupaten Kotawaringin Timur: Antang Kalang, Telaga Antang, Kabupaten Kapuas: Mantangai, Timpah, Kabupaten Barito Selatan: Dusun Hilir, Karau Kuala, Kabupaten Katingan: Marikit, Katingan Hulu, Bukit Raya, Kabupaten Seruyan: Seruyan Hulu, Kabupaten Sukamara: Sukamara.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-15T22:05:00+07:00",
+      "effective": "2026-12-15T22:15:00+07:00",
+      "expires": "2026-12-16T00:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-15"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -82146,7 +82182,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T15:13:47.203721+00:00",
+  "last_checked_at": "2026-12-15T15:23:46.571557+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T12:22:07.993269+00:00",
@@ -188159,16 +188195,17 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T15:13:28.124857+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-15T15:23:29.716166+00:00",
+  "website_active_count": 15,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T15:13:47.203721+00:00",
-  "last_collection_at": "2026-12-15T15:13:47.203721+00:00",
+  "last_collection_attempt_at": "2026-12-15T15:23:46.571557+00:00",
+  "last_collection_at": "2026-12-15T15:23:46.571557+00:00",
   "runner_id": "49539016405",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "4954b91a76915e4c3cc5": "berakhir",
-    "3239875591511a5abfaa": "berakhir"
+    "3239875591511a5abfaa": "berakhir",
+    "6bedb0061a853787c23c": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
