@@ -72643,21 +72643,22 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "7cafcc062f501bbe": {
-      "key": "7cafcc062f501bbe",
-      "identifier": "2.49.0.1.360.0.2026.12.16.18.15.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJI20261216006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jambi",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 22:50 WIB di sebagian wilayah Jambi, khususnya di AIR HITAM, BANGKO BARAT, BATANG ASAI, BATHIN VIII, BATIN XXIV, CERMIN NAN GEDANG, JANGKAT TIMUR, LEMBAH MASURAI, LIMBUR LUBUK MENGKUANG, LIMUN, MANDIANGIN, MARO SEBO ULU, MENDAHARA, MENDAHARA ULU, MUARA SIAU, PAMENANG SELATAN, PANGKALAN JAMBU, PAUH, SINGKUT, SIULAK MUKAI, TABIR BARAT, TIANG PUMPUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 01:53 WIB.",
+    "b6925a4a73068fbb": {
+      "key": "b6925a4a73068fbb",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-17T01:13:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Danau Kerinci, Sitinjau Laut, Air Hangat, Air Hangat Timur, Kabupaten Merangin: Pamenang, Lembah Masurai, Kabupaten Sarolangun: Batang Asai, Limun, Sarolangun, Pauh, Pelawan, Bathin Viii, Singkut, Cermin Nan Gedang, Kabupaten Tanjung Jabung Timur: Muara Sabak Timur, Mendahara, Sadu, Berbak. Potensi perluasan wilayah: Kabupaten Kerinci: Gunung Raya, Batang Merangin, Siulak Mukai, Bukitkerman, Kabupaten Merangin: Jangkat, Bangko, Muara Siau, Tabir, Tabir Ulu, Tabir Selatan, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Tabir Ilir, Renah Pembarap, Pangkalan Jambu, Jangkat Timur, Renah Pamenang, Pamenang Selatan, Margo Tabir, Tabir Lintas, Tabir Barat, Tiang Pumpung, Kabupaten Sarolangun: Mandiangin, Air Hitam, Kabupaten Batanghari: Mersam, Muara Tembesi, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Jambi Luar Kota, Mestong, Sungai Bahar, Sungai Gelam, Bahar Utara, Kabupaten Tanjung Jabung Timur: Nipah Panjang, Rantau Rasau, Dendang, Muara Sabak Barat, Kuala Jambi, Geragai, Kabupaten Bungo: Pelepat, Limbur Lubuk Mengkuang, Pelepat Ilir, Kabupaten Tebo: Muara Tabir, Kota Jambi: Jambi Selatan, Kota Baru, Alam Barajo, Paal Merah.",
       "region": "Jambi",
-      "issued": "2026-12-16T22:20:00+07:00",
-      "effective": "2026-12-16T22:50:00+07:00",
-      "expires": "2026-12-17T01:53:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "issued": "2026-12-17T01:13:00+07:00",
+      "effective": "2026-12-17T01:43:00+07:00",
+      "expires": "2026-12-17T04:44:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
       "daily_wib": "2026-12-17"
     }
   },
@@ -86773,10 +86774,15 @@
       "region": "Jambi",
       "expires": "2026-12-17T01:53:00+07:00",
       "reason": "withdrawn"
+    },
+    "7cafcc062f501bbe": {
+      "region": "Jambi",
+      "expires": "2026-12-17T01:53:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T18:34:04.275034+00:00",
+  "last_checked_at": "2026-12-16T18:44:04.021643+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198098,11 +198104,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T18:33:53.473368+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-16T18:43:52.575463+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T18:34:04.275034+00:00",
-  "last_collection_at": "2026-12-16T18:34:04.275034+00:00",
+  "last_collection_attempt_at": "2026-12-16T18:44:04.021643+00:00",
+  "last_collection_at": "2026-12-16T18:44:04.021643+00:00",
   "runner_id": "49862688077",
   "active_province_count": 10,
   "status_updates": {
