@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "b6925a4a73068fbb": {
-      "key": "b6925a4a73068fbb",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-17T01:13:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jambi",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Danau Kerinci, Sitinjau Laut, Air Hangat, Air Hangat Timur, Kabupaten Merangin: Pamenang, Lembah Masurai, Kabupaten Sarolangun: Batang Asai, Limun, Sarolangun, Pauh, Pelawan, Bathin Viii, Singkut, Cermin Nan Gedang, Kabupaten Tanjung Jabung Timur: Muara Sabak Timur, Mendahara, Sadu, Berbak. Potensi perluasan wilayah: Kabupaten Kerinci: Gunung Raya, Batang Merangin, Siulak Mukai, Bukitkerman, Kabupaten Merangin: Jangkat, Bangko, Muara Siau, Tabir, Tabir Ulu, Tabir Selatan, Bangko Barat, Nalo Tatan, Batang Masumai, Pamenang Barat, Tabir Ilir, Renah Pembarap, Pangkalan Jambu, Jangkat Timur, Renah Pamenang, Pamenang Selatan, Margo Tabir, Tabir Lintas, Tabir Barat, Tiang Pumpung, Kabupaten Sarolangun: Mandiangin, Air Hitam, Kabupaten Batanghari: Mersam, Muara Tembesi, Muara Bulian, Batin Xxiv, Maro Sebo Ulu, Bajubang, Kabupaten Muaro Jambi: Jambi Luar Kota, Mestong, Sungai Bahar, Sungai Gelam, Bahar Utara, Kabupaten Tanjung Jabung Timur: Nipah Panjang, Rantau Rasau, Dendang, Muara Sabak Barat, Kuala Jambi, Geragai, Kabupaten Bungo: Pelepat, Limbur Lubuk Mengkuang, Pelepat Ilir, Kabupaten Tebo: Muara Tabir, Kota Jambi: Jambi Selatan, Kota Baru, Alam Barajo, Paal Merah.",
-      "region": "Jambi",
-      "issued": "2026-12-17T01:13:00+07:00",
-      "effective": "2026-12-17T01:43:00+07:00",
-      "expires": "2026-12-17T04:44:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "37a6ef6ccba2c39e": {
       "key": "37a6ef6ccba2c39e",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-17T03:20:00+07:00",
@@ -86818,10 +86800,15 @@
       "region": "Sumatera Selatan",
       "expires": "2026-12-17T04:30:00+07:00",
       "reason": "expired"
+    },
+    "b6925a4a73068fbb": {
+      "region": "Jambi",
+      "expires": "2026-12-17T04:44:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T21:43:59.193855+00:00",
+  "last_checked_at": "2026-12-16T21:54:01.520067+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198143,13 +198130,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T21:43:49.252493+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-16T21:53:52.145844+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T21:43:59.193855+00:00",
-  "last_collection_at": "2026-12-16T21:43:59.193855+00:00",
+  "last_collection_attempt_at": "2026-12-16T21:54:01.520067+00:00",
+  "last_collection_at": "2026-12-16T21:54:01.520067+00:00",
   "runner_id": "49862688077",
-  "active_province_count": 8,
+  "active_province_count": 7,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
