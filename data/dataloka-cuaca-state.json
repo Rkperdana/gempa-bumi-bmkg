@@ -70816,7 +70816,44 @@
       "marker_key": "af9fe7d6122279c04b69"
     }
   },
-  "pending": {},
+  "pending": {
+    "4ec1bda52b063bed": {
+      "key": "4ec1bda52b063bed",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-16T14:45:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Barat: Loloda, Sahu Timur, Kabupaten Halmahera Tengah: Weda Tengah, Kabupaten Halmahera Utara: Kao Barat, Kao Teluk, Kabupaten Halmahera Timur: Maba, Wasile Selatan, Kota Tidore Kepulauan: Oba Utara, Oba Tengah. Potensi perluasan wilayah: Kabupaten Halmahera Barat: Jailolo, Ibu, Sahu, Jailolo Selatan, Tabaru, Ibu Selatan, Kabupaten Halmahera Tengah: Weda Utara, Kabupaten Halmahera Utara: Kao, Malifut, Tobelo Barat, Kao Utara, Kabupaten Halmahera Timur: Wasile, Maba Tengah, Kota Maba, Kota Tidore Kepulauan: Tidore, Tidore Selatan, Tidore Timur.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-16T14:45:00+09:00",
+      "effective": "2026-12-16T15:15:00+09:00",
+      "expires": "2026-12-16T17:15:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "beffb0e12e5e4273": {
+      "key": "beffb0e12e5e4273",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-16T13:17:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kulon Progo: Kokap, Girimulyo, Samigaluh, Kalibawang, Kabupaten Bantul: Kasihan, Sedayu, Kabupaten Gunungkidul: Gedangsari, Kabupaten Sleman: Gamping, Godean, Moyudan, Minggir, Turi, Kota Yogyakarta: Tegalrejo. Potensi perluasan wilayah: Kabupaten Kulon Progo: Sentolo, Pengasih, Nanggulan, Kabupaten Bantul: Pajangan, Bantul, Banguntapan, Pleret, Piyungan, Sewon, Kabupaten Gunungkidul: Wonosari, Nglipar, Playen, Patuk, Karangmojo, Ponjong, Semin, Ngawen, Kabupaten Sleman: Seyegan, Mlati, Depok, Berbah, Prambanan, Kalasan, Ngemplak, Ngaglik, Sleman, Tempel, Pakem, Cangkringan, Kota Yogyakarta: Jetis, Gondokusuman, Danurejan, Gedongtengen, Ngampilan, Wirobrajan, Mantrijeron, Kraton, Gondomanan, Pakualaman, Mergangsan, Umbulharjo, Kotagede.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-16T13:17:00+07:00",
+      "effective": "2026-12-16T13:27:00+07:00",
+      "expires": "2026-12-16T15:27:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -84577,7 +84614,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T06:18:04.172380+00:00",
+  "last_checked_at": "2026-12-16T06:28:10.635044+00:00",
   "last_served": {
     "Bali": "2026-12-16T05:50:23.621614+00:00",
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
@@ -193950,13 +193987,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T06:17:34.182834+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-16T06:27:39.657385+00:00",
+  "website_active_count": 27,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T06:18:04.172380+00:00",
-  "last_collection_at": "2026-12-16T06:18:04.172380+00:00",
+  "last_collection_attempt_at": "2026-12-16T06:28:10.635044+00:00",
+  "last_collection_at": "2026-12-16T06:28:10.635044+00:00",
   "runner_id": "49707210980",
-  "active_province_count": 26,
+  "active_province_count": 27,
   "status_updates": {
     "02cd8f96e7de0151e379": "berakhir"
   },
