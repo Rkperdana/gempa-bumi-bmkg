@@ -71486,28 +71486,25 @@
       "published_at": "2026-12-15T17:09:27",
       "modified_at": "2026-12-16T08:42:01",
       "marker_key": "cda17ebc647fcd4048a8"
-    }
-  },
-  "pending": {
+    },
     "1db015261be46082": {
-      "key": "1db015261be46082",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-16T16:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Peso, Kabupaten Malinau: Malinau Selatan, Malinau Selatan Hulu. Potensi perluasan wilayah: Kabupaten Bulungan: Peso Hilir, Sekatak, Kabupaten Malinau: Mentarang, Pujungan, Kayan Hilir, Malinau Barat, Bahau Hulu, Malinau Selatan Hilir, Sungai Tubu, Kabupaten Tana Tidung: Muruk Rian.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-16T16:20:00+08:00",
-      "effective": "2026-12-16T16:32:00+08:00",
+      "fingerprint": "bd01f2a82fd3b1711b6990f40104c0cf135d5883f46fdab22c93974bf11b55d7",
+      "editorial_version": 5,
+      "province_period_key": "b54eee9ad64081c17727",
       "expires": "2026-12-16T19:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
+      "post_id": 21916,
+      "media_id": 11584,
+      "last_wp_digest": "94d795142c771eea9b1e4488635f5b5518583a879b357914c103008b5ce8a321",
+      "yoast_meta_digest": "7aa443eacda21e1ebabd46eb0d571ad10ca9bad255b14ed6bf97c72e2e6bc27c",
+      "status": "publish",
+      "last_payload_digest": "66a6913c1a459e6a00d62738a8045f4e2023d64421c6f83bb19bff57c133d414",
+      "link": "https://dataloka.id/berita/21916/peringatan-dini-cuaca-kalimantan-utara-16-desember-2026/",
+      "published_at": "2026-12-15T20:24:43",
+      "modified_at": "2026-12-16T08:42:30",
+      "marker_key": "b54eee9ad64081c17727"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -85289,7 +85286,7 @@
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
     "Kep. Riau": "2026-12-16T06:09:58.353521+00:00",
     "Kep. Bangka Belitung": "2026-12-15T05:38:24.467530+00:00",
-    "Kalimantan Utara": "2026-12-16T06:11:58.733192+00:00",
+    "Kalimantan Utara": "2026-12-16T08:42:36.578173+00:00",
     "Bengkulu": "2026-12-16T08:11:56.251669+00:00",
     "Sumatera Barat": "2026-12-16T08:02:32.794380+00:00",
     "Jawa Timur": "2026-12-16T07:20:29.691220+00:00",
@@ -194558,18 +194555,18 @@
     "b54eee9ad64081c17727": {
       "post_id": 21916,
       "media_id": 11584,
-      "last_wp_digest": "ed9aa7586ec502351b86f8b25ddb90dd49526daeeb2ccc338cc40047ed53b601",
-      "yoast_meta_digest": "96cc05d565c338198e7c78e486c4380846385d10fdabc41a1d9073f2a403128b",
+      "last_wp_digest": "94d795142c771eea9b1e4488635f5b5518583a879b357914c103008b5ce8a321",
+      "yoast_meta_digest": "7aa443eacda21e1ebabd46eb0d571ad10ca9bad255b14ed6bf97c72e2e6bc27c",
       "status": "publish",
-      "last_payload_digest": "d24ed5881ec26187427303061d4fb20b6a1c6cb81bbde1c01564b34fe2c65361",
+      "last_payload_digest": "66a6913c1a459e6a00d62738a8045f4e2023d64421c6f83bb19bff57c133d414",
       "link": "https://dataloka.id/berita/21916/peringatan-dini-cuaca-kalimantan-utara-16-desember-2026/",
       "published_at": "2026-12-15T20:24:43",
-      "modified_at": "2026-12-16T06:11:52",
+      "modified_at": "2026-12-16T08:42:30",
       "marker_key": "b54eee9ad64081c17727",
       "region": "Kalimantan Utara",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "79956c012ecfb7e5",
+      "latest_key": "1db015261be46082",
       "entries": [
         {
           "key": "742261f9c5822d08",
@@ -194654,6 +194651,24 @@
           "issued": "2026-12-16T13:52:00+08:00",
           "effective": "2026-12-16T14:04:00+08:00",
           "expires": "2026-12-16T16:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "1db015261be46082",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-16T16:20:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Peso, Kabupaten Malinau: Malinau Selatan, Malinau Selatan Hulu. Potensi perluasan wilayah: Kabupaten Bulungan: Peso Hilir, Sekatak, Kabupaten Malinau: Mentarang, Pujungan, Kayan Hilir, Malinau Barat, Bahau Hulu, Malinau Selatan Hilir, Sungai Tubu, Kabupaten Tana Tidung: Muruk Rian.",
+          "region": "Kalimantan Utara",
+          "issued": "2026-12-16T16:20:00+08:00",
+          "effective": "2026-12-16T16:32:00+08:00",
+          "expires": "2026-12-16T19:30:00+08:00",
           "severity": null,
           "urgency": null,
           "certainty": null,
@@ -195466,18 +195481,6 @@
         },
         "media_id": 13708
       }
-    ],
-    "b54eee9ad64081c17727": [
-      {
-        "digest": "94d795142c771eea9b1e4488635f5b5518583a879b357914c103008b5ce8a321",
-        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Utara, 16 Desember 2026",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Utara",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Utara 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Utara 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 19.30 WITA."
-        },
-        "media_id": 11584
-      }
     ]
   },
   "website_checked_at": "2026-12-16T08:40:41.605089+00:00",
@@ -195488,8 +195491,6 @@
   "runner_id": "49748850793",
   "active_province_count": 30,
   "status_updates": {
-    "161570e8f756a243869e": "berakhir",
-    "ff402fcf43350e41d286": "berakhir",
     "bd2e5ced4c5a53127eff": "berakhir",
     "e78fbf37248fbf01ce0a": "berakhir",
     "be690cbda527db89afc4": "berakhir",
@@ -195506,14 +195507,14 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1268,
-    "updated": 2191
+    "updated": 2192
   },
-  "last_publication_at": "2026-12-16T08:42:08.158620+00:00",
-  "last_publication_post_id": 21817,
-  "last_publish_cycle_at": "2026-12-16T08:32:00.299675+00:00",
+  "last_publication_at": "2026-12-16T08:42:36.578144+00:00",
+  "last_publication_post_id": 21916,
+  "last_publish_cycle_at": "2026-12-16T08:42:36.974584+00:00",
   "last_publish_cycle": {
-    "processed": 1,
-    "pending": 1,
+    "processed": 2,
+    "pending": 0,
     "failures": []
   },
   "jakarta_15701_restored": 15701
