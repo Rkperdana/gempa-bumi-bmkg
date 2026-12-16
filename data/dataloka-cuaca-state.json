@@ -69552,7 +69552,26 @@
       "marker_key": "a6350b9ab03ed70d7fc4"
     }
   },
-  "pending": {},
+  "pending": {
+    "3d7dfe49daba7b2b": {
+      "key": "3d7dfe49daba7b2b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-16T06:50:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Datar: X Koto, Salimpauang, Tanjuang Baru, Kabupaten Padang Pariaman: Iv Koto Aur Malintang, V Koto Timur, Kabupaten Agam: Lubuk Basung, Tanjung Raya, Matur, Iv Koto, Banuhampu, Ampek Angkek, Baso, Tilatang Kamang, Palupuh, Pelembayan, Sungai Pua, Ampek Nagari, Candung, Kamang Magek, Malalak, Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Luak, Harau, Pangkalan Koto Baru, Kapur Ix, Gunuang Omeh, Lareh Sago Halaban, Situjuah Limo Nagari, Mungka, Bukik Barisan, Akabiluru, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Tigo Nagari, Mapat Tunggul Selatan, Simpang Alahan Mati, Kabupaten Kepulauan Mentawai: Pagai Utara, Sipora Selatan, Siberut Selatan, Siberut Utara, Siberut Barat, Siberut Barat Daya, Siberut Tengah, Sipora Utara, Kota Padang Panjang: Padang Panjang Timur, Padang Panjang Barat, Kota Bukittinggi: Guguak Panjang, Mandiangin K. Selayan, Aur Birugo Tigo Baleh, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, X Koto Diatas, Kabupaten Pesisir Selatan: Lunang, Silaut, Kabupaten Sijunjung: Sumpur Kudus, Kabupaten Tanah Datar: Batipuh, Rambatan, Lima Kaum, Tanjung Emas, Lintau Buo, Sungayang, Sungai Tarab, Pariangan, Padang Ganting, Lintau Buo Utara, Batipuah Selatan, Kabupaten Padang Pariaman: Lubuk Alung, Nan Sabaris, 2 X 11 Enam Lingkuang, Vii Koto Sungai Sarik, V Koto Kampung Dalam, Sungai Garingging, Sungai Limau, Ulakan Tapakih, Sintuak Toboh Gadang, Padang Sago, Batang Gasan, 2 X 11 Kayu Tanam, Patamuan, Enam Lingkung, Kabupaten Agam: Tanjung Mutiara, Kabupaten Pasaman: Panti, Duo Koto, Padang Gelugur, Kabupaten Kepulauan Mentawai: Sikakap, Pagai Selatan, Kabupaten Pasaman Barat: Pasaman, Talamau, Kinali, Gunungtuleh, Luhak Nan Duo, Sasak Ranah Pesisir, Kota Pariaman: Pariaman Tengah, Pariaman Utara, Pariaman Selatan, Pariaman Timur.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-16T06:50:00+07:00",
+      "effective": "2026-12-16T07:00:00+07:00",
+      "expires": "2026-12-16T09:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83303,7 +83322,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-15T23:54:58.728472+00:00",
+  "last_checked_at": "2026-12-16T00:04:51.842037+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T21:44:34.611849+00:00",
@@ -191127,14 +191146,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-15T23:54:45.038133+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-16T00:04:43.337847+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-15T23:54:58.728472+00:00",
-  "last_collection_at": "2026-12-15T23:54:58.728472+00:00",
+  "last_collection_attempt_at": "2026-12-16T00:04:51.842037+00:00",
+  "last_collection_at": "2026-12-16T00:04:51.842037+00:00",
   "runner_id": "49660788126",
-  "active_province_count": 11,
-  "status_updates": {},
+  "active_province_count": 9,
+  "status_updates": {
+    "ff402fcf43350e41d286": "berakhir",
+    "cda17ebc647fcd4048a8": "berakhir",
+    "c3e88ca715c968a36103": "berakhir",
+    "e09f41e4b274fe1d66fe": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
