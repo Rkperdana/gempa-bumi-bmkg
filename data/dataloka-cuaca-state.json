@@ -70976,7 +70976,44 @@
       "marker_key": "304faf58955050291464"
     }
   },
-  "pending": {},
+  "pending": {
+    "66f230a056c5b79f": {
+      "key": "66f230a056c5b79f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-16T15:25:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Merauke: Animha, Ngguti, Sota, Semangga, Kabupaten Asmat: Safan. Potensi perluasan wilayah: Kabupaten Merauke: Jagebob, Muting, Ulilin, Ilwayab, Kurik, Kaptel, Elikobal, Tabonji, Tubang, Kimaam, Merauke, Naukenjerai, Okaba, Malind, Tanah Miring, Kabupaten Asmat: Der Koumur, Atsj, Agats, Ayip, Fayit, Pantai Kasuari, Kopay, Betcbamu, Kabupaten Mappi: Mambioman Bapai, Bamgi, Venaha, Syahcame, Yakomi, Edera, Haju, Minyamur, Kabupaten Boven Digoel: Subur, Ki.",
+      "region": "Papua Selatan",
+      "issued": "2026-12-16T15:25:00+09:00",
+      "effective": "2026-12-16T15:38:00+09:00",
+      "expires": "2026-12-16T19:56:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "d8537dbb6b8f405c": {
+      "key": "d8537dbb6b8f405c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-16T14:25:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Narmada, Gunungsari, Lingsar, Batu Layar, Kabupaten Lombok Tengah: Praya, Jonggat, Batukliang, Pujut, Praya Timur, Janapria, Pringgarata, Kopang, Praya Tengah, Batukliang Utara, Kabupaten Lombok Timur: Terara, Sikur, Aikmel, Montong Gading, Pringgasela, Sembalun, Kabupaten Sumbawa: Lunyuk, Alas, Batu Lanteh, Moyo Hulu, Ropang, Lape, Plampang, Empang, Alas Barat, Labangka, Maronge, Lopok, Lenangguar, Orong Telu, Lantung, Kabupaten Dompu: Dompu, Woja, Manggalewa, Pajo, Kabupaten Bima: Monta, Woha, Wawo, Sape, Donggo, Sanggar, Madapangga, Tambora, Palibelo, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Sekongkang, Brang Rea, Brang Ene, Kabupaten Lombok Utara: Gangga, Kayangan, Bayan, Kota Mataram: Ampenan, Selaparang, Kota Bima: Rasanae Timur. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Sekotong, Labuapi, Lembar, Kuripan, Kabupaten Lombok Tengah: Praya Barat, Praya Barat Daya, Kabupaten Lombok Timur: Keruak, Sakra, Masbagik, Sukamulia, Selong, Pringgabaya, Sambelia, Suralaga, Wanasaba, Suwela, Labuhan Haji, Sakra Timur, Sakra Barat, Jerowaru, Kabupaten Sumbawa: Utan, Sumbawa, Moyo Hilir, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Tarano, Kabupaten Dompu: Kempo, Hu'U, Kilo, Pekat, Kabupaten Bima: Bolo, Belo, Wera, Ambalawi, Langgudu, Lambu, Soromandi, Parado, Lambitu, Kabupaten Sumbawa Barat: Seteluk, Poto Tano, Maluk, Kabupaten Lombok Utara: Tanjung, Pemenang, Kota Mataram: Mataram, Cakranegara, Sekarbela, Sandubaya, Kota Bima: Rasanae Barat, Asakota, Raba, Mpunda.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-16T14:25:00+08:00",
+      "effective": "2026-12-16T14:30:00+08:00",
+      "expires": "2026-12-16T17:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -84731,10 +84768,8 @@
       "reason": "BMKG website bulletin changed"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
-  ],
-  "last_checked_at": "2026-12-16T06:28:10.635044+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-16T06:48:18.211415+00:00",
   "last_served": {
     "Bali": "2026-12-16T05:50:23.621614+00:00",
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
@@ -194321,13 +194356,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T06:37:42.141924+00:00",
-  "website_active_count": 28,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
-  ],
-  "last_collection_attempt_at": "2026-12-16T06:38:15.010948+00:00",
-  "last_collection_at": "2026-12-16T06:38:15.010948+00:00",
+  "website_checked_at": "2026-12-16T06:47:44.276396+00:00",
+  "website_active_count": 29,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-16T06:48:18.211415+00:00",
+  "last_collection_at": "2026-12-16T06:48:18.211415+00:00",
   "runner_id": "49707210980",
   "active_province_count": 29,
   "status_updates": {},
