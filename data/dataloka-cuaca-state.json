@@ -72384,7 +72384,25 @@
       "marker_key": "15909e630912c4a504cc"
     }
   },
-  "pending": {},
+  "pending": {
+    "9cebc80bec5c2901": {
+      "key": "9cebc80bec5c2901",
+      "identifier": "2.49.0.1.360.0.2026.12.16.12.76.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261216002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 18:11 WITA di sebagian wilayah Sulawesi Barat, khususnya di BAMBALAMOTU, BINUANG, MALUNDA, MEHALAAN, PASANGKAYU, PEDONGGA, SARJO, SUMARORONG, TANDUK KALUA, ULUMANDA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 21:00 WITA.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-16T17:59:00+08:00",
+      "effective": "2026-12-16T18:11:00+08:00",
+      "expires": "2026-12-16T21:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -86160,7 +86178,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T12:31:10.972075+00:00",
+  "last_checked_at": "2026-12-16T12:40:51.029851+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -197374,15 +197392,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T12:30:45.123321+00:00",
-  "website_active_count": 21,
-  "source_errors": [
-    "https://www.bmkg.go.id/alerts/nowcast/id/CBK20261216006_alert.xml"
-  ],
-  "last_collection_attempt_at": "2026-12-16T12:31:10.972075+00:00",
-  "last_collection_at": "2026-12-16T12:31:10.972075+00:00",
+  "website_checked_at": "2026-12-16T12:40:26.752616+00:00",
+  "website_active_count": 19,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-16T12:40:51.029851+00:00",
+  "last_collection_at": "2026-12-16T12:40:51.029851+00:00",
   "runner_id": "49748850793",
-  "active_province_count": 21,
+  "active_province_count": 20,
   "status_updates": {
     "ccde90ee3b476c4cf159": "berakhir",
     "b54eee9ad64081c17727": "berakhir",
@@ -197394,7 +197410,8 @@
     "1e2d87449d1e5bd8807a": "berakhir",
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
-    "0507820bcef01a1c3818": "berakhir"
+    "0507820bcef01a1c3818": "berakhir",
+    "72863ff7fcebd5e51280": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
