@@ -72898,23 +72898,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
     },
-    "f4d927c9589f5a6f": {
-      "key": "f4d927c9589f5a6f",
-      "identifier": "2.49.0.1.360.0.2026.12.16.14.95.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPP20261216001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua Pegunungan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 20:50 WIT di sebagian wilayah Papua Pegunungan, khususnya di EMBETPEN, IWUR, KENYAM, KIWIROK, KIWIROK TIMUR, MAPENDUMA, OKBEMTAU, OKHIKA, OKLIP, OKSAMOL, OKSEBANG, TALAMBO, TARUP, TEIRAPLU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 23:50 WIT.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-12-16T20:35:00+09:00",
-      "effective": "2026-12-16T20:50:00+09:00",
-      "expires": "2026-12-16T23:50:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-16"
-    },
     "b884a4bac2bfb9d4": {
       "key": "b884a4bac2bfb9d4",
       "identifier": "2.49.0.1.360.0.2026.12.16.14.33.006",
@@ -72977,6 +72960,40 @@
       "issued": "2026-12-16T23:15:00+09:00",
       "effective": "2026-12-16T23:30:00+09:00",
       "expires": "2026-12-17T02:00:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "b793a6d69413bc9b": {
+      "key": "b793a6d69413bc9b",
+      "identifier": "2.49.0.1.360.0.2026.12.16.14.53.012",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261216012_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 22:35 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di AMARASI SELATAN, BOTIN LEOBELE, KUALIN, MALAKA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 00:00 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-16T22:20:00+08:00",
+      "effective": "2026-12-16T22:35:00+08:00",
+      "expires": "2026-12-17T00:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "b5917374d5ee9ffc": {
+      "key": "b5917374d5ee9ffc",
+      "identifier": "2.49.0.1.360.0.2026.12.16.14.73.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261216006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 22:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BONE BONE, BURAU, MALANGKE, MANGKUTANA, SUKAMAJU, TANA LILI, TOMONI, TOMONI TIMUR, WOTU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 01:30 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-16T22:00:00+08:00",
+      "effective": "2026-12-16T22:30:00+08:00",
+      "expires": "2026-12-17T01:30:00+08:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -86765,6 +86782,11 @@
     "692060dacfa71c0d": {
       "region": "Papua",
       "expires": "2026-12-16T23:30:00+09:00",
+      "reason": "expired"
+    },
+    "f4d927c9589f5a6f": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-16T23:50:00+09:00",
       "reason": "expired"
     }
   },
@@ -198116,10 +198138,10 @@
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
   ],
-  "last_collection_attempt_at": "2026-12-16T14:42:55.277028+00:00",
-  "last_collection_at": "2026-12-16T14:42:55.277028+00:00",
+  "last_collection_attempt_at": "2026-12-16T14:52:57.647972+00:00",
+  "last_collection_at": "2026-12-16T14:52:57.647972+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 19,
+  "active_province_count": 20,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
@@ -198138,7 +198160,8 @@
     "82150a985d3f5a4b1c8e": "berakhir",
     "e78fbf37248fbf01ce0a": "berakhir",
     "ad80b0287c476dc3a7ea": "berakhir",
-    "64d0c362435dbeb14bd1": "berakhir"
+    "64d0c362435dbeb14bd1": "berakhir",
+    "ee9728fd18994472f459": "berakhir"
   },
   "publish_failures": 6,
   "publication_totals": {
