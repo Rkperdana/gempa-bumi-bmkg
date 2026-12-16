@@ -72177,24 +72177,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
-    },
-    "b284366b9d13ff1a": {
-      "key": "b284366b9d13ff1a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-16T18:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Jakarta Pusat: Kemayoran, Cempaka Putih, Tanah Abang, Johar Baru, Kota Jakarta Utara: Penjaringan, Tanjung Priok, Kelapa Gading, Kota Jakarta Barat: Kebon Jeruk, Pal Merah, Kembangan, Kota Jakarta Selatan: Tebet, Pasar Minggu, Kebayoran Lama, Cilandak, Pancoran, Jagakarsa, Pesanggrahan, Kota Jakarta Timur: Matraman, Pulogadung, Jatinegara, Kramatjati, Makasar, Kabupaten Bogor: Cibinong, Gunung Putri, Bojong Gede, Kabupaten Bekasi: Cibitung, Cikarang Barat, Sukatani, Cikarang Selatan, Kota Bekasi: Jatiasih, Jati Sempurna, Kota Depok: Sawangan, Limo, Cinere, Tapos, Bojongsari, Kabupaten Tangerang: Kronjo, Mauk, Kemiri, Sukadiri, Rajeg, Teluknaga, Kosambi, Pakuhaji. Potensi perluasan wilayah: Kota Jakarta Pusat: Gambir, Sawah Besar, Senen, Menteng, Kota Jakarta Utara: Koja, Cilincing, Pademangan, Kota Jakarta Barat: Cengkareng, Grogol Petamburan, Taman Sari, Tambora, Kalideres, Pal Merah, Kota Jakarta Selatan: Setiabudi, Mampang Prapatan, Pasar Minggu, Kebayoran Lama, Cilandak, Kebayoran Baru, Pancoran, Jagakarsa, Kota Jakarta Timur: Kramatjati, Pasar Rebo, Cakung, Duren Sawit, Ciracas, Cipayung, Kabupaten Bogor: Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Cariu, Sukamakmur, Parung, Gunung Sindur, Kemang, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Rumpin, Jasinga, Parung Panjang, Nanggung, Cigudeg, Tenjo, Ciawi, Cisarua, Megamendung, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Klapanunggal, Ciseeng, Ranca Bungur, Sukajaya, Tanjungsari, Tajurhalang, Cigombong, Leuwisadeng, Tenjolaya, Kabupaten Bekasi: Tarumajaya, Babelan, Sukawangi, Tambelang, Tambun Utara, Tambun Selatan, Cikarang Utara, Karang Bahagia, Cikarang Timur, Kedung Waringin, Pebayuran, Sukakarya, Cabangbungin, Muaragembong, Setu, Cikarang Pusat, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Timur, Bekasi Barat, Bekasi Utara, Bekasi Selatan, Rawa Lumbu, Medan Satria, Bantar Gebang, Pondok Gede, Mustika Jaya, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Limo, Sukmajaya, Beji, Cipayung, Cilodong, Cinere, Kabupaten Tangerang: Balaraja, Jayanti, Tigaraksa, Jambe, Cisoka, Kresek, Pasar Kemis, Sepatan, Curug, Cikupa, Panongan, Legok, Pagedangan, Cisauk, Sukamulya, Kelapa Dua, Sindang Jaya, Sepatan Timur, Solear, Gunung Kaler, Mekar Baru, Kota Tangerang: Tangerang, Jatiuwung, Batuceper, Benda, Cipondoh, Ciledug, Karawaci, Periuk, Cibodas, Neglasari, Pinang, Karang Tengah, Larangan, Kota Tangerang Selatan: Serpong, Serpong Utara, Pondok Aren, Ciputat, Ciputat Timur, Pamulang, Setu.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-16T18:00:00+07:00",
-      "effective": "2026-12-16T18:10:00+07:00",
-      "expires": "2026-12-16T21:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
     }
   },
   "skipped": {
@@ -85964,6 +85946,11 @@
       "region": "Jakarta",
       "expires": "2026-12-16T15:40:00+07:00",
       "reason": "expired"
+    },
+    "b284366b9d13ff1a": {
+      "region": "Jakarta",
+      "expires": "2026-12-16T21:00:00+07:00",
+      "reason": "BMKG website bulletin changed"
     }
   },
   "unread_urls": [],
@@ -196961,9 +196948,9 @@
   },
   "last_publication_at": "2026-12-16T11:42:21.348894+00:00",
   "last_publication_post_id": 21844,
-  "last_publish_cycle_at": "2026-12-16T11:32:15.244618+00:00",
+  "last_publish_cycle_at": "2026-12-16T11:42:36.223397+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 3,
     "pending": 1,
     "failures": []
   },
