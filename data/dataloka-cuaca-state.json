@@ -71776,7 +71776,60 @@
       "marker_key": "ef8ef6ee80cc0b6d1a0b"
     }
   },
-  "pending": {},
+  "pending": {
+    "9faef64c5f4737e2": {
+      "key": "9faef64c5f4737e2",
+      "identifier": "2.49.0.1.360.0.2026.12.16.09.75.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CGT20261216004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Gorontalo",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 17:10 WITA di sebagian wilayah Gorontalo, khususnya di SUWAWA TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 19:10 WITA.",
+      "region": "Gorontalo",
+      "issued": "2026-12-16T17:00:00+08:00",
+      "effective": "2026-12-16T17:10:00+08:00",
+      "expires": "2026-12-16T19:10:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "165b10b043f43be0": {
+      "key": "165b10b043f43be0",
+      "identifier": "2.49.0.1.360.0.2026.12.16.09.63.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261216002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 16:00 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ARANIO, BINTANG ARA, HANTAKAN, LOKSADO, MUARA UYA, PARAMASAN, PIANI, SATUI, TELAGA LANGSAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 18:00 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-16T15:40:00+08:00",
+      "effective": "2026-12-16T16:00:00+08:00",
+      "expires": "2026-12-16T18:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "100560abb23bd0b3": {
+      "key": "100560abb23bd0b3",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-16T17:35:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Paser: Batu Sopang, Kuaro, Long Ikis, Muara Komam, Long Kali, Muara Samu, Kabupaten Kutai Kartanegara: Kota Bangun, Kenohan, Muara Kaman, Kabupaten Berau: Sambaliung, Segah, Teluk Bayur, Kabupaten Kutai Barat: Damai, Bongan, Bentian Besar, Siluq Ngurai, Kabupaten Kutai Timur: Muara Bengkal, Batu Ampar, Long Mesangat, Kabupaten Mahakam Ulu: Long Bagun, Long Pahangai. Potensi perluasan wilayah: Kabupaten Paser: Paser Belengkong, Tanah Grogot, Batu Engau, Kabupaten Kutai Kartanegara: Muara Muntai, Kembang Janggut, Muara Wis, Kabupaten Kutai Barat: Jempang, Kabupaten Kutai Timur: Telen, Sangatta Selatan, Rantau Pulung, Kabupaten Mahakam Ulu: Long Apari.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-16T17:35:00+08:00",
+      "effective": "2026-12-16T17:45:00+08:00",
+      "expires": "2026-12-16T19:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -85547,7 +85600,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T09:41:38.875845+00:00",
+  "last_checked_at": "2026-12-16T09:51:27.395101+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
@@ -196041,13 +196094,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T09:41:06.028832+00:00",
-  "website_active_count": 27,
+  "website_checked_at": "2026-12-16T09:50:55.365688+00:00",
+  "website_active_count": 26,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T09:41:38.875845+00:00",
-  "last_collection_at": "2026-12-16T09:41:38.875845+00:00",
+  "last_collection_attempt_at": "2026-12-16T09:51:27.395101+00:00",
+  "last_collection_at": "2026-12-16T09:51:27.395101+00:00",
   "runner_id": "49748850793",
-  "active_province_count": 28,
+  "active_province_count": 29,
   "status_updates": {
     "82b9df231b19763d5372": "berakhir",
     "7af52f76340947d63fa8": "berakhir",
