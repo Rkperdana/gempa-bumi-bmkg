@@ -72553,24 +72553,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-16"
     },
-    "88891f637d27736e": {
-      "key": "88891f637d27736e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-16T21:43:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bali",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Buleleng: Tejakula. Potensi perluasan wilayah: Kabupaten Bangli: Kintamani, Kabupaten Karangasem: Karangasem, Abang, Kubu, Kabupaten Buleleng: Gerokgak, Seririt, Banjar, Sukasada, Buleleng, Sawan, Kubutambahan.",
-      "region": "Bali",
-      "issued": "2026-12-16T21:43:00+08:00",
-      "effective": "2026-12-16T21:45:00+08:00",
-      "expires": "2026-12-16T23:50:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
-    },
     "17617e85af57739f": {
       "key": "17617e85af57739f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-16T23:35:00+09:00",
@@ -72817,6 +72799,24 @@
       "issued": "2026-12-16T21:50:00+07:00",
       "effective": "2026-12-16T22:20:00+07:00",
       "expires": "2026-12-17T00:20:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "be5caf5119948557": {
+      "key": "be5caf5119948557",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-16T22:20:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kerinci: Siulak Mukai, Kabupaten Merangin: Muara Siau, Lembah Masurai, Bangko Barat, Pangkalan Jambu, Jangkat Timur, Pamenang Selatan, Tabir Barat, Tiang Pumpung, Kabupaten Sarolangun: Batang Asai, Limun, Pauh, Mandiangin, Air Hitam, Bathin Viii, Singkut, Cermin Nan Gedang, Kabupaten Batanghari: Batin Xxiv, Maro Sebo Ulu, Kabupaten Tanjung Jabung Timur: Mendahara, Mendahara Ulu, Kabupaten Bungo: Limbur Lubuk Mengkuang. Potensi perluasan wilayah: Kabupaten Kerinci: Gunung Raya, Danau Kerinci, Air Hangat, Batang Merangin, Air Hangat Timur, Kabupaten Merangin: Jangkat, Bangko, Sungai Manau, Pamenang, Tabir Ulu, Nalo Tatan, Batang Masumai, Pamenang Barat, Renah Pembarap, Renah Pamenang, Kabupaten Sarolangun: Sarolangun, Pelawan, Kabupaten Tanjung Jabung Barat: Tungkal Ilir, Betara, Kuala Betara, Kabupaten Bungo: Pelepat, Bathin Iii Ulu, Bathin Ii Pelayang.",
+      "region": "Jambi",
+      "issued": "2026-12-16T22:20:00+07:00",
+      "effective": "2026-12-16T22:50:00+07:00",
+      "expires": "2026-12-17T01:53:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -86741,10 +86741,15 @@
       "region": "Kep. Riau",
       "expires": "2026-12-17T00:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "88891f637d27736e": {
+      "region": "Bali",
+      "expires": "2026-12-16T23:50:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T15:43:27.307684+00:00",
+  "last_checked_at": "2026-12-16T15:53:26.280479+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198066,13 +198071,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T15:43:03.974615+00:00",
+  "website_checked_at": "2026-12-16T15:53:02.833445+00:00",
   "website_active_count": 20,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T15:43:27.307684+00:00",
-  "last_collection_at": "2026-12-16T15:43:27.307684+00:00",
+  "last_collection_attempt_at": "2026-12-16T15:53:26.280479+00:00",
+  "last_collection_at": "2026-12-16T15:53:26.280479+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 21,
+  "active_province_count": 20,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
