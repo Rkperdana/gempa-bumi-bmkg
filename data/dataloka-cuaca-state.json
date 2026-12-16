@@ -69646,28 +69646,25 @@
       "published_at": "2026-12-15T17:19:21",
       "modified_at": "2026-12-16T01:15:37",
       "marker_key": "1597e93b9183d5330b9e"
-    }
-  },
-  "pending": {
+    },
     "e65b6eed734f1068": {
-      "key": "e65b6eed734f1068",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-16T08:07:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kepulauan Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Gunung Kijang, Bintan Utara, Teluk Bintan, Telok Sebong, Bintan Pesisir, Seri Kuala Lobam, Kabupaten Karimun: Moro, Kota Batam: Nongsa. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Toapaya, Kota Batam: Belakang Padang, Batu Ampar, Sekupang, Bulang, Lubuk Baja, Sei Beduk, Galang, Bengkong, Batam Kota, Sagulung, Batu Aji, Kota Tanjungpinang: Tanjung Pinang Timur.",
-      "region": "Kepulauan Riau",
-      "issued": "2026-12-16T08:07:00+07:00",
-      "effective": "2026-12-16T08:17:00+07:00",
+      "fingerprint": "608f9071f72d20cbd34b7a5331ca7cf20dbe86289818a260c7bae6ef9b5616e8",
+      "editorial_version": 5,
+      "province_period_key": "85c586cb9275799cddac",
       "expires": "2026-12-16T10:15:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
+      "post_id": 21827,
+      "media_id": 11609,
+      "last_wp_digest": "8ec190125a0b1c19c7a1aeee15e9242bd3ba14ff7d02be8d8c40a5911f5181e6",
+      "yoast_meta_digest": "cfc9c21ba4bc3bdab2d302c9d1e109dddf12e9e8df96975fc39bc683163ee534",
+      "status": "publish",
+      "last_payload_digest": "a38b08c2217f59f928ba4dcbf182f146e8ab7e17562a9b54ed5939f71e1cb560",
+      "link": "https://dataloka.id/berita/21827/peringatan-dini-cuaca-kepulauan-riau-16-desember-2026/",
+      "published_at": "2026-12-15T17:16:16",
+      "modified_at": "2026-12-16T01:25:22",
+      "marker_key": "85c586cb9275799cddac"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83459,7 +83456,7 @@
     "Papua Pegunungan": "2026-12-15T11:22:21.810412+00:00",
     "Jabodetabek": "2026-12-13T08:24:32.814892+00:00",
     "Kepulauan Bangka Belitung": "2026-12-15T09:03:06.606479+00:00",
-    "Kepulauan Riau": "2026-12-15T23:05:54.554928+00:00",
+    "Kepulauan Riau": "2026-12-16T01:25:27.342254+00:00",
     "Papua Barat Daya": "2026-12-13T09:11:18.578340+00:00"
   },
   "province_days": {
@@ -190348,18 +190345,18 @@
     "85c586cb9275799cddac": {
       "post_id": 21827,
       "media_id": 11609,
-      "last_wp_digest": "6ff45b3a0b58ed42d2c792def9e26232661de76238c889c56a62791725f03507",
-      "yoast_meta_digest": "8a1a63bbe1420c5579083ec5267cef97464685261a20002642d1a9524ea0f2ff",
+      "last_wp_digest": "8ec190125a0b1c19c7a1aeee15e9242bd3ba14ff7d02be8d8c40a5911f5181e6",
+      "yoast_meta_digest": "cfc9c21ba4bc3bdab2d302c9d1e109dddf12e9e8df96975fc39bc683163ee534",
       "status": "publish",
-      "last_payload_digest": "813295dec947398b4c56e313fa2c7b1f80e98615c57f37052d6b1bc56ed3abd4",
+      "last_payload_digest": "a38b08c2217f59f928ba4dcbf182f146e8ab7e17562a9b54ed5939f71e1cb560",
       "link": "https://dataloka.id/berita/21827/peringatan-dini-cuaca-kepulauan-riau-16-desember-2026/",
       "published_at": "2026-12-15T17:16:16",
-      "modified_at": "2026-12-16T01:15:15",
+      "modified_at": "2026-12-16T01:25:22",
       "marker_key": "85c586cb9275799cddac",
-      "region": "Kep. Riau",
+      "region": "Kepulauan Riau",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "61259078d4ce1254",
+      "latest_key": "e65b6eed734f1068",
       "entries": [
         {
           "key": "114bdf0cc10ee334",
@@ -190482,6 +190479,24 @@
           "urgency": "Immediate",
           "certainty": "Observed",
           "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+          "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "e65b6eed734f1068",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-16T08:07:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kepulauan Riau",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bintan: Gunung Kijang, Bintan Utara, Teluk Bintan, Telok Sebong, Bintan Pesisir, Seri Kuala Lobam, Kabupaten Karimun: Moro, Kota Batam: Nongsa. Potensi perluasan wilayah: Kabupaten Bintan: Bintan Timur, Toapaya, Kota Batam: Belakang Padang, Batu Ampar, Sekupang, Bulang, Lubuk Baja, Sei Beduk, Galang, Bengkong, Batam Kota, Sagulung, Batu Aji, Kota Tanjungpinang: Tanjung Pinang Timur.",
+          "region": "Kepulauan Riau",
+          "issued": "2026-12-16T08:07:00+07:00",
+          "effective": "2026-12-16T08:17:00+07:00",
+          "expires": "2026-12-16T10:15:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
           "daily_wib": "2026-12-16"
         }
       ],
@@ -191351,18 +191366,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "85c586cb9275799cddac": [
-      {
-        "digest": "8ec190125a0b1c19c7a1aeee15e9242bd3ba14ff7d02be8d8c40a5911f5181e6",
-        "title": "BMKG: Peringatan Dini Cuaca Kepulauan Riau, 16 Desember 2026",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kepulauan Riau",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kepulauan Riau 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kepulauan Riau 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 10.15 WIB."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-16T01:24:44.233860+00:00",
@@ -191372,19 +191375,17 @@
   "last_collection_at": "2026-12-16T01:24:52.418915+00:00",
   "runner_id": "49660788126",
   "active_province_count": 7,
-  "status_updates": {
-    "85c586cb9275799cddac": "berakhir"
-  },
+  "status_updates": {},
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
-    "updated": 2089
+    "updated": 2090
   },
-  "last_publication_at": "2026-12-16T01:15:42.363422+00:00",
-  "last_publication_post_id": 21833,
-  "last_publish_cycle_at": "2026-12-16T01:15:42.809479+00:00",
+  "last_publication_at": "2026-12-16T01:25:27.342225+00:00",
+  "last_publication_post_id": 21827,
+  "last_publish_cycle_at": "2026-12-16T01:25:27.752795+00:00",
   "last_publish_cycle": {
-    "processed": 2,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
