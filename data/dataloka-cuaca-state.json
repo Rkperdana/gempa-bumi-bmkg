@@ -69790,28 +69790,25 @@
       "published_at": "2026-12-15T17:18:19",
       "modified_at": "2026-12-16T03:05:28",
       "marker_key": "15909e630912c4a504cc"
-    }
-  },
-  "pending": {
+    },
     "233acd9021fd056f": {
-      "key": "233acd9021fd056f",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-16T10:08:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Pundong, Kabupaten Gunungkidul: Purwosari. Potensi perluasan wilayah: Kabupaten Bantul: Sanden, Kretek, Bambanglipuro, Pandak, Jetis, Imogiri, Kabupaten Gunungkidul: Paliyan, Panggang, Saptosari.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-16T10:08:00+07:00",
-      "effective": "2026-12-16T10:18:00+07:00",
+      "fingerprint": "977c867afbd6ea16dad486e832af8374b470bd72ca5e7ac1946b1247e20bc7ce",
+      "editorial_version": 5,
+      "province_period_key": "32be268c12750d206dd0",
       "expires": "2026-12-16T11:20:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
+      "post_id": 21813,
+      "media_id": 11609,
+      "last_wp_digest": "93a383fe84356b032d7a4baba684a0f9025a7382ec394844d7318df5a083ad92",
+      "yoast_meta_digest": "52405efa31acea533da300039fb30d5ef35059906d96cd69a1e0ca2307f56571",
+      "status": "publish",
+      "last_payload_digest": "1e7a957c42fd3b5f9c896578c8628d8c5e78cedc36411cc7aa33d856a85b1238",
+      "link": "https://dataloka.id/berita/21813/peringatan-dini-cuaca-diy-16-desember-2026/",
+      "published_at": "2026-12-15T17:07:30",
+      "modified_at": "2026-12-16T03:27:52",
+      "marker_key": "32be268c12750d206dd0"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83583,7 +83580,7 @@
     "Sulawesi Utara": "2026-12-15T05:10:02.502537+00:00",
     "Jawa Tengah": "2026-12-15T17:37:08.015967+00:00",
     "Kalimantan Selatan": "2026-12-15T09:32:04.865215+00:00",
-    "DI Yogyakarta": "2026-12-15T17:07:40.418382+00:00",
+    "DI Yogyakarta": "2026-12-16T03:27:57.864875+00:00",
     "Sumatera Selatan": "2026-12-15T17:20:33.680644+00:00",
     "Gorontalo": "2026-12-15T08:23:23.773532+00:00",
     "Sulawesi Tenggara": "2026-12-15T13:34:54.809563+00:00",
@@ -190071,18 +190068,18 @@
     "32be268c12750d206dd0": {
       "post_id": 21813,
       "media_id": 11609,
-      "last_wp_digest": "b58a79ce3fa7d03d6459fa977b5abbdc430102d1e93957e65f042ee7d1283940",
-      "yoast_meta_digest": "7d4ffa208f38070bee1a6494b5af7a897c5e0c5749493e6a38c35b1b4e9de763",
+      "last_wp_digest": "93a383fe84356b032d7a4baba684a0f9025a7382ec394844d7318df5a083ad92",
+      "yoast_meta_digest": "52405efa31acea533da300039fb30d5ef35059906d96cd69a1e0ca2307f56571",
       "status": "publish",
-      "last_payload_digest": "a51859f7e94bfeeda4e53e36d8c808a8d20fe4799e11253248a021e1e4ae8aab",
+      "last_payload_digest": "1e7a957c42fd3b5f9c896578c8628d8c5e78cedc36411cc7aa33d856a85b1238",
       "link": "https://dataloka.id/berita/21813/peringatan-dini-cuaca-diy-16-desember-2026/",
       "published_at": "2026-12-15T17:07:30",
-      "modified_at": "2026-12-15T18:34:58",
+      "modified_at": "2026-12-16T03:27:52",
       "marker_key": "32be268c12750d206dd0",
       "region": "DI Yogyakarta",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "1841c17bb9d12264",
+      "latest_key": "233acd9021fd056f",
       "entries": [
         {
           "key": "1841c17bb9d12264",
@@ -190101,10 +190098,27 @@
           "certainty": null,
           "sender": "BMKG",
           "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "233acd9021fd056f",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-16T10:08:00+07:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+          "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Pundong, Kabupaten Gunungkidul: Purwosari. Potensi perluasan wilayah: Kabupaten Bantul: Sanden, Kretek, Bambanglipuro, Pandak, Jetis, Imogiri, Kabupaten Gunungkidul: Paliyan, Panggang, Saptosari.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-16T10:08:00+07:00",
+          "effective": "2026-12-16T10:18:00+07:00",
+          "expires": "2026-12-16T11:20:00+07:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-16"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "00caed30deaff5536bcd": {
       "post_id": 21815,
@@ -191675,18 +191689,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "32be268c12750d206dd0": [
-      {
-        "digest": "93a383fe84356b032d7a4baba684a0f9025a7382ec394844d7318df5a083ad92",
-        "title": "BMKG: Peringatan Dini Cuaca DI Yogyakarta, 16 Desember 2026",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 11.20 WIB."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-16T03:27:14.920539+00:00",
@@ -191700,13 +191702,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1259,
-    "updated": 2097
+    "updated": 2098
   },
-  "last_publication_at": "2026-12-16T03:17:31.120574+00:00",
-  "last_publication_post_id": 21831,
-  "last_publish_cycle_at": "2026-12-16T03:17:30.867729+00:00",
+  "last_publication_at": "2026-12-16T03:27:57.864816+00:00",
+  "last_publication_post_id": 21813,
+  "last_publish_cycle_at": "2026-12-16T03:27:58.226484+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
