@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "3551543b98da0037": {
-      "key": "3551543b98da0037",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-16T20:30:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kapuas Hulu: Danau Sentarum, Embaloh Hulu, Seberuang, Batang Lupar, Empanang, Badau, Puring Kencana, Kabupaten Ketapang: Sandai, Hulu Sungai, Kabupaten Sintang: Ketungau Tengah. Potensi perluasan wilayah: Kabupaten Mempawah: Mempawah Hilir, Toho, Sungai Pinyuh, Sungai Kunyit, Anjongan, Mempawah Timur, Kabupaten Sanggau: Noyan, Jangkang, Sekayam, Kabupaten Ketapang: Matan Hilir Utara, Kendawangan, Sungai Laur, Simpang Hulu, Nanga Tayap, Matan Hilir Selatan, Muara Pawan, Benua Kayong, Simpang Dua, Kabupaten Sintang: Sintang, Sepauk, Ketungau Hilir, Ketungau Hulu, Dedai, Kayan Hilir, Kayan Hulu, Ambalau, Kelam Permai, Binjai Hulu, Kabupaten Kapuas Hulu: Putussibau Utara, Bika, Embaloh Hilir, Bunut Hilir, Bunut Hulu, Jongkong, Hulu Gurung, Selimbau, Semitau, Silat Hilir, Silat Hulu, Putussibau Selatan, Kalis, Boyan Tanjung, Mentebah, Pengkadan, Suhaid, Kabupaten Bengkayang: Sungai Raya, Kabupaten Sekadau: Nanga Mahap, Belitang Hilir, Belitang Hulu, Belitang, Kabupaten Melawi: Sokan, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Pulau Maya, Kabupaten Kubu Raya: Batu Ampar.",
-      "region": "Kalimantan Barat",
-      "issued": "2026-12-16T20:30:00+07:00",
-      "effective": "2026-12-16T20:40:00+07:00",
-      "expires": "2026-12-16T23:40:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
-    },
     "17617e85af57739f": {
       "key": "17617e85af57739f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-16T23:35:00+09:00",
@@ -86745,10 +86727,15 @@
       "region": "Aceh",
       "expires": "2026-12-16T23:30:00+07:00",
       "reason": "expired"
+    },
+    "3551543b98da0037": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-16T23:40:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T16:33:23.518032+00:00",
+  "last_checked_at": "2026-12-16T16:43:24.525512+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198070,13 +198057,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T16:33:03.277311+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-16T16:43:03.067790+00:00",
+  "website_active_count": 17,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T16:33:23.518032+00:00",
-  "last_collection_at": "2026-12-16T16:33:23.518032+00:00",
+  "last_collection_attempt_at": "2026-12-16T16:43:24.525512+00:00",
+  "last_collection_at": "2026-12-16T16:43:24.525512+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 18,
+  "active_province_count": 17,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
