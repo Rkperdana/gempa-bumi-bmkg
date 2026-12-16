@@ -71399,24 +71399,6 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-16"
-    },
-    "edaedfa20e0b3c9a": {
-      "key": "edaedfa20e0b3c9a",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-16T13:45:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Jakarta Timur: Pasar Rebo, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Sukamakmur, Parung, Gunung Sindur, Bojong Gede, Rumpin, Parung Panjang, Nanggung, Ciawi, Megamendung, Caringin, Cijeruk, Klapanunggal, Ciseeng, Sukajaya, Tanjungsari, Tajurhalang, Cigombong, Kota Bogor: Bogor Selatan, Bogor Timur, Kota Bekasi: Jati Sempurna, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Sukmajaya, Cipayung, Cilodong, Tapos, Bojongsari, Kabupaten Tangerang: Pagedangan, Cisauk. Potensi perluasan wilayah: Kota Jakarta Selatan: Pasar Minggu, Jagakarsa, Kota Jakarta Timur: Kramatjati, Makasar, Kabupaten Bogor: Cariu, Kemang, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Jasinga, Cigudeg, Tenjo, Cisarua, Ciomas, Dramaga, Tamansari, Ranca Bungur, Leuwisadeng, Tenjolaya, Kabupaten Bekasi: Cikarang Barat, Cikarang Utara, Cikarang Timur, Kedung Waringin, Setu, Cikarang Selatan, Cikarang Pusat, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bantar Gebang, Pondok Gede, Jatiasih, Kota Depok: Limo, Beji, Cinere, Kabupaten Tangerang: Jambe, Panongan, Legok, Kelapa Dua, Kota Tangerang Selatan: Serpong, Ciputat, Pamulang, Setu.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-16T13:45:00+07:00",
-      "effective": "2026-12-16T13:55:00+07:00",
-      "expires": "2026-12-16T15:40:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
     }
   },
   "skipped": {
@@ -85170,6 +85152,11 @@
     "93f2b3317fb512c4": {
       "region": "Jakarta",
       "expires": "2026-12-16T14:15:00+07:00",
+      "reason": "BMKG website bulletin changed"
+    },
+    "edaedfa20e0b3c9a": {
+      "region": "Jakarta",
+      "expires": "2026-12-16T15:40:00+07:00",
       "reason": "BMKG website bulletin changed"
     }
   },
@@ -195178,6 +195165,18 @@
           "_yoast_wpseo_metadesc": "Peringatan dini BMKG Jabodetabek 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 15.40 WIB."
         },
         "media_id": 13708
+      }
+    ],
+    "02cd8f96e7de0151e379": [
+      {
+        "digest": "74426e16dcb9c2a872dcbc6917e3915e77c8fb581b3923ed8f3abe7de1232fee",
+        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Selatan, 16 Desember 2026",
+        "yoast": {
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Selatan",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Selatan 16 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Selatan 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 18.00 WITA."
+        },
+        "media_id": 11609
       }
     ]
   },
