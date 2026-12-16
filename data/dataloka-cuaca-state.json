@@ -72697,24 +72697,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-16"
     },
-    "77d4467ec32d87c5": {
-      "key": "77d4467ec32d87c5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-16T20:55:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Bantul, Jetis, Kabupaten Gunungkidul: Panggang, Tepus, Saptosari, Tanjungsari. Potensi perluasan wilayah: Kabupaten Kulon Progo: Galur, Lendah, Sentolo, Kabupaten Bantul: Srandakan, Sanden, Kretek, Pundong, Bambanglipuro, Pandak, Pajangan, Imogiri, Dlingo, Banguntapan, Pleret, Piyungan, Sewon, Kasihan, Sedayu, Kabupaten Gunungkidul: Wonosari, Playen, Paliyan, Semanu, Rongkop, Girisubo, Purwosari, Kabupaten Sleman: Berbah.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-16T20:55:00+07:00",
-      "effective": "2026-12-16T21:05:00+07:00",
-      "expires": "2026-12-16T23:10:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
-    },
     "cd7ee4919ff341b5": {
       "key": "cd7ee4919ff341b5",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-16T21:50:00+07:00",
@@ -86751,10 +86733,15 @@
       "region": "Riau",
       "expires": "2026-12-16T23:00:00+07:00",
       "reason": "expired"
+    },
+    "77d4467ec32d87c5": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-16T23:10:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T16:03:27.784383+00:00",
+  "last_checked_at": "2026-12-16T16:13:21.405932+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198076,13 +198063,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T16:03:04.292183+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-16T16:12:58.251387+00:00",
+  "website_active_count": 19,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T16:03:27.784383+00:00",
-  "last_collection_at": "2026-12-16T16:03:27.784383+00:00",
+  "last_collection_attempt_at": "2026-12-16T16:13:21.405932+00:00",
+  "last_collection_at": "2026-12-16T16:13:21.405932+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 20,
+  "active_province_count": 19,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
