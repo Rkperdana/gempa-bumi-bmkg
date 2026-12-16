@@ -70096,7 +70096,26 @@
       "marker_key": "ff402fcf43350e41d286"
     }
   },
-  "pending": {},
+  "pending": {
+    "08e925b8633f6612": {
+      "key": "08e925b8633f6612",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-16T12:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kota Balikpapan: Balikpapan Timur, Balikpapan Utara. Potensi perluasan wilayah: Kota Balikpapan: Balikpapan Barat, Balikpapan Tengah, Balikpapan Selatan, Balikpapan Kota.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-16T12:10:00+08:00",
+      "effective": "2026-12-16T12:20:00+08:00",
+      "expires": "2026-12-16T13:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83847,7 +83866,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T04:17:48.877596+00:00",
+  "last_checked_at": "2026-12-16T04:27:46.322873+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-16T03:59:52.621720+00:00",
@@ -192313,11 +192332,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T04:17:29.351870+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-16T04:27:24.879648+00:00",
+  "website_active_count": 18,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T04:17:48.877596+00:00",
-  "last_collection_at": "2026-12-16T04:17:48.877596+00:00",
+  "last_collection_attempt_at": "2026-12-16T04:27:46.322873+00:00",
+  "last_collection_at": "2026-12-16T04:27:46.322873+00:00",
   "runner_id": "49707210980",
   "active_province_count": 19,
   "status_updates": {},
