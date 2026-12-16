@@ -69712,7 +69712,26 @@
       "marker_key": "ff402fcf43350e41d286"
     }
   },
-  "pending": {},
+  "pending": {
+    "5fd6a3f9bf332b00": {
+      "key": "5fd6a3f9bf332b00",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-16T08:30:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sambas: Teluk Keramat, Jawai, Paloh, Kabupaten Sanggau: Kapuas, Mukok, Jangkang, Kabupaten Ketapang: Sandai, Sungai Laur, Kabupaten Sintang: Ketungau Hulu, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Kabupaten Kayong Utara: Simpang Hilir, Kepulauan Karimata. Potensi perluasan wilayah: Kabupaten Sambas: Sambas, Sejangkung, Sajingan Besar, Subah, Galing, Sajad, Tangaran, Kabupaten Sanggau: Noyan, Bonti, Beduai, Kembayan, Parindu, Tayan Hilir, Meliau, Kabupaten Ketapang: Simpang Hulu, Simpang Dua, Kabupaten Sintang: Sepauk, Kabupaten Bengkayang: Ledo, Kabupaten Sekadau: Nanga Taman, Belitang Hilir, Kabupaten Kayong Utara: Sukadana, Teluk Batang, Pulau Maya, Seponti.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-16T08:30:00+07:00",
+      "effective": "2026-12-16T09:00:00+07:00",
+      "expires": "2026-12-16T11:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83463,7 +83482,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T01:54:54.352304+00:00",
+  "last_checked_at": "2026-12-16T02:04:48.244489+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T21:44:34.611849+00:00",
@@ -191470,14 +191489,16 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T01:54:46.248177+00:00",
+  "website_checked_at": "2026-12-16T02:04:39.135220+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T01:54:54.352304+00:00",
-  "last_collection_at": "2026-12-16T01:54:54.352304+00:00",
+  "last_collection_attempt_at": "2026-12-16T02:04:48.244489+00:00",
+  "last_collection_at": "2026-12-16T02:04:48.244489+00:00",
   "runner_id": "49660788126",
-  "active_province_count": 8,
-  "status_updates": {},
+  "active_province_count": 7,
+  "status_updates": {
+    "e09f41e4b274fe1d66fe": "berakhir"
+  },
   "publish_failures": 0,
   "publication_totals": {
     "created": 1258,
