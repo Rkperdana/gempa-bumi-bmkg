@@ -72847,23 +72847,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
     },
-    "f51f8dc4c19bb83f": {
-      "key": "f51f8dc4c19bb83f",
-      "identifier": "2.49.0.1.360.0.2026.12.16.14.76.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSK20261216003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 20:41 WITA di sebagian wilayah Sulawesi Barat, khususnya di BUDONG-BUDONG, SARUDU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 22:15 WITA.",
-      "region": "Sulawesi Barat",
-      "issued": "2026-12-16T20:29:00+08:00",
-      "effective": "2026-12-16T20:41:00+08:00",
-      "expires": "2026-12-16T22:15:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-16"
-    },
     "bbb5ceb38fa5f1da": {
       "key": "bbb5ceb38fa5f1da",
       "identifier": "2.49.0.1.360.0.2026.12.16.14.52.006",
@@ -72943,6 +72926,23 @@
       "issued": "2026-12-16T20:35:00+09:00",
       "effective": "2026-12-16T20:50:00+09:00",
       "expires": "2026-12-16T23:50:00+09:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "b884a4bac2bfb9d4": {
+      "key": "b884a4bac2bfb9d4",
+      "identifier": "2.49.0.1.360.0.2026.12.16.14.33.006",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261216006_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 21:10 WIB di sebagian wilayah Jawa Tengah, khususnya di BANGSRI, BANJAREJO, BATANGAN, CEPU, GABUS, JAKEN, JAKENAN, JATI, JUWANA, KEDUNGTUBAN, KEMBANG, KUNDURAN, MLONGGO, NGARINGAN, NGAWEN, PATI, PUCAKWANGI, RANDUBLATUNG, SAMBONG, TAMBAKROMO, TODANAN, TRANGKIL, WEDARIJAKSA, WINONG, WIROSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 23:30 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-16T21:00:00+07:00",
+      "effective": "2026-12-16T21:10:00+07:00",
+      "expires": "2026-12-16T23:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -86722,6 +86722,11 @@
       "region": "Jakarta",
       "expires": "2026-12-16T21:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "f51f8dc4c19bb83f": {
+      "region": "Sulawesi Barat",
+      "expires": "2026-12-16T22:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
@@ -198072,10 +198077,10 @@
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
   ],
-  "last_collection_attempt_at": "2026-12-16T14:12:50.529994+00:00",
-  "last_collection_at": "2026-12-16T14:12:50.529994+00:00",
+  "last_collection_attempt_at": "2026-12-16T14:22:53.964752+00:00",
+  "last_collection_at": "2026-12-16T14:22:53.964752+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 18,
+  "active_province_count": 19,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
@@ -198092,7 +198097,8 @@
     "161570e8f756a243869e": "berakhir",
     "af9fe7d6122279c04b69": "berakhir",
     "82150a985d3f5a4b1c8e": "berakhir",
-    "e78fbf37248fbf01ce0a": "berakhir"
+    "e78fbf37248fbf01ce0a": "berakhir",
+    "ad80b0287c476dc3a7ea": "berakhir"
   },
   "publish_failures": 6,
   "publication_totals": {
