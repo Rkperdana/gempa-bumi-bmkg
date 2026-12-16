@@ -69664,7 +69664,44 @@
       "marker_key": "85c586cb9275799cddac"
     }
   },
-  "pending": {},
+  "pending": {
+    "a343e633ba53f7ed": {
+      "key": "a343e633ba53f7ed",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-16T08:26:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sumatera Barat",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Solok: Payung Sekaki, Ix Koto Sungai Lasi, Kabupaten Sijunjung: Iv Nagari, Kabupaten Agam: Tanjung Raya, Matur, Ampek Angkek, Baso, Tilatang Kamang, Palupuh, Pelembayan, Ampek Nagari, Kamang Magek, Kabupaten Lima Puluh Kota: Suliki, Guguak, Payakumbuh, Harau, Pangkalan Koto Baru, Gunuang Omeh, Mungka, Bukik Barisan, Akabiluru, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Tigo Nagari, Mapat Tunggul Selatan, Simpang Alahan Mati, Kabupaten Kepulauan Mentawai: Pagai Utara, Siberut Utara, Siberut Barat, Pagai Selatan, Kabupaten Pasaman Barat: Kinali, Kota Payakumbuh: Payakumbuh Barat, Payakumbuh Utara, Payakumbuh Timur, Lamposi Tigo Nagori, Payakumbuh Selatan. Potensi perluasan wilayah: Kabupaten Solok: Tigo Lurah, Kabupaten Sijunjung: Lubuak Tarok, Kupitan, Kabupaten Tanah Datar: X Koto, Sungayang, Sungai Tarab, Salimpauang, Tanjuang Baru, Kabupaten Padang Pariaman: Iv Koto Aur Malintang, Kabupaten Agam: Lubuk Basung, Iv Koto, Banuhampu, Sungai Pua, Candung, Malalak, Kabupaten Lima Puluh Kota: Luak, Kapur Ix, Lareh Sago Halaban, Situjuah Limo Nagari, Kabupaten Kepulauan Mentawai: Sipora Selatan, Siberut Selatan, Siberut Barat Daya, Siberut Tengah, Sipora Utara, Sikakap, Kota Sawahlunto: Silungkang, Kota Bukittinggi: Guguak Panjang, Mandiangin K. Selayan, Aur Birugo Tigo Baleh.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-16T08:26:00+07:00",
+      "effective": "2026-12-16T08:30:00+07:00",
+      "expires": "2026-12-16T10:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "a1cdca8312a28410": {
+      "key": "a1cdca8312a28410",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15:2026-12-16T08:24:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/15",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jambi",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Muaro Jambi: Kumpeh, Kabupaten Tanjung Jabung Barat: Tungkal Ilir, Seberang Kota, Kuala Betara, Kabupaten Tanjung Jabung Timur: Nipah Panjang, Sadu, Berbak. Potensi perluasan wilayah: Kabupaten Kerinci: Air Hangat Timur, Kabupaten Merangin: Sungai Manau, Lembah Masurai, Kabupaten Sarolangun: Batang Asai, Singkut, Kabupaten Muaro Jambi: Kumpeh Ulu, Sungai Gelam, Taman Rajo, Kabupaten Tanjung Jabung Barat: Pengabuan, Betara, Bram Itam, Kabupaten Tanjung Jabung Timur: Muara Sabak Timur, Mendahara, Rantau Rasau, Dendang, Kuala Jambi.",
+      "region": "Jambi",
+      "issued": "2026-12-16T08:24:00+07:00",
+      "effective": "2026-12-16T08:34:00+07:00",
+      "expires": "2026-12-16T10:34:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83415,7 +83452,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T01:24:52.418915+00:00",
+  "last_checked_at": "2026-12-16T01:34:50.544283+00:00",
   "last_served": {
     "Bali": "2026-12-15T11:12:43.812031+00:00",
     "Sumatera Utara": "2026-12-15T21:44:34.611849+00:00",
@@ -191368,11 +191405,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T01:24:44.233860+00:00",
+  "website_checked_at": "2026-12-16T01:34:42.399977+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T01:24:52.418915+00:00",
-  "last_collection_at": "2026-12-16T01:24:52.418915+00:00",
+  "last_collection_attempt_at": "2026-12-16T01:34:50.544283+00:00",
+  "last_collection_at": "2026-12-16T01:34:50.544283+00:00",
   "runner_id": "49660788126",
   "active_province_count": 7,
   "status_updates": {},
