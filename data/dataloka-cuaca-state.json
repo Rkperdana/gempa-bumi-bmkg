@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "add190e4c785e15f": {
-      "key": "add190e4c785e15f",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-17T04:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkalis: Siak Kecil, Bukit Batu, Kabupaten Indragiri Hilir: Teluk Belengkong, Kabupaten Pelalawan: Teluk Meranti, Kabupaten Kepulauan Meranti: Rangsang Barat, Rangsang, Tebing Tinggi Timur, Tasik Putri Puyu, Rangsang Pesisir. Potensi perluasan wilayah: Kabupaten Bengkalis: Bengkalis, Mandau, Pinggir, Kabupaten Siak: Sungai Apit, Sungai Mandau, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Merbau, Pulaumerbau, Kota Dumai: Bukit Kapur, Medang Kampai.",
-      "region": "Riau",
-      "issued": "2026-12-17T04:00:00+07:00",
-      "effective": "2026-12-17T04:05:00+07:00",
-      "expires": "2026-12-17T07:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "334177c83d1ffae3": {
       "key": "334177c83d1ffae3",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-17T06:16:00+09:00",
@@ -72601,6 +72583,24 @@
       "issued": "2026-12-17T06:27:00+07:00",
       "effective": "2026-12-17T06:30:00+07:00",
       "expires": "2026-12-17T08:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "84440d56a301415d": {
+      "key": "84440d56a301415d",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-17T06:41:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkalis: Siak Kecil, Pinggir, Kabupaten Siak: Sungai Apit, Kabupaten Kepulauan Meranti: Tebing Tinggi Barat, Merbau, Pulaumerbau, Tasik Putri Puyu, Rangsang Pesisir. Potensi perluasan wilayah: Kabupaten Bengkalis: Pinggir, Kabupaten Siak: Siak, Minas, Tualang, Sungai Mandau, Dayun, Bunga Raya, Koto Gasib, Mempura, Pusako, Kabupaten Kepulauan Meranti: Rangsang, Tebing Tinggi Timur.",
+      "region": "Riau",
+      "issued": "2026-12-17T06:41:00+07:00",
+      "effective": "2026-12-17T06:45:00+07:00",
+      "expires": "2026-12-17T09:30:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -86835,10 +86835,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-17T06:30:00+07:00",
       "reason": "expired"
+    },
+    "add190e4c785e15f": {
+      "region": "Riau",
+      "expires": "2026-12-17T07:00:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T23:44:41.720616+00:00",
+  "last_checked_at": "2026-12-16T23:54:43.164924+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198160,11 +198165,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T23:44:30.556542+00:00",
+  "website_checked_at": "2026-12-16T23:54:33.533248+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T23:44:41.720616+00:00",
-  "last_collection_at": "2026-12-16T23:44:41.720616+00:00",
+  "last_collection_attempt_at": "2026-12-16T23:54:43.164924+00:00",
+  "last_collection_at": "2026-12-16T23:54:43.164924+00:00",
   "runner_id": "49922107749",
   "active_province_count": 7,
   "status_updates": {
