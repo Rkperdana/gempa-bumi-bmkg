@@ -71744,7 +71744,44 @@
       "marker_key": "ccde90ee3b476c4cf159"
     }
   },
-  "pending": {},
+  "pending": {
+    "2bcd069d06d588b9": {
+      "key": "2bcd069d06d588b9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-16T18:05:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Amahai, Salahutu, Leihitu, Kabupaten Buru: Air Buaya, Fena Leisela, Kabupaten Seram Bagian Barat: Kairatu, Amalatu, Kairatu Barat, Elpaputih, Kabupaten Buru Selatan: Kepala Madan, Kota Ambon: Baguala. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Teluk Elpaputih, Kabupaten Seram Bagian Barat: Inamosol, Kota Ambon: Sirimau, Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-16T18:05:00+09:00",
+      "effective": "2026-12-16T18:35:00+09:00",
+      "expires": "2026-12-16T21:35:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "7ea2c9a46efc94c7": {
+      "key": "7ea2c9a46efc94c7",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-16T17:10:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jeneponto: Bangkala Barat, Kabupaten Takalar: Mangarabombang, Polombangkeng Utara, Galesong Selatan, Sanrobone, Galesong, Kabupaten Gowa: Tinggimoncong, Parangloe, Bontomarannu, Palangga, Somba Upu, Pattalasang, Manuju, Bontonompo Selatan, Kabupaten Maros: Mandai, Bantimurung, Maros Baru, Bontoa, Tanralili, Marusu, Simbang, Cenrana, Tompobulu, Lau, Moncong Loe, Turikale, Kabupaten Pangkajene Dan Kepulauan: Pangkajene, Balocci, Bungoro, Minasa Tene, Kabupaten Barru: Soppeng Riaja, Mallusetasi, Balusu, Kabupaten Pinrang: Suppa, Duampanua, Lembang, Cempa, Kabupaten Luwu Utara: Rongkong, Seko, Kota Makassar: Biringkanaya, Manggala, Tamalanrea, Kota Pare Pare: Bacukiki, Ujung, Soreang, Bacukiki Barat. Potensi perluasan wilayah: Kabupaten Jeneponto: Bangkala, Kabupaten Takalar: Mappakasunggu, Polombangkeng Selatan, Galesong Utara, Pattallassang, Kabupaten Gowa: Bontonompo, Bajeng, Bungaya, Barombong, Parigi, Bajeng Barat, Kabupaten Bone: Tellulimpoe, Kabupaten Maros: Camba, Kabupaten Pangkajene Dan Kepulauan: Labakkang, Marang, Segeri, Mandalle, Tondong Tallasa, Kabupaten Barru: Tanete Riaja, Tanete Rilau, Barru, Pujananting, Kabupaten Soppeng: Lalabata, Marioriawa, Donri Donri, Kabupaten Sidenreng Rappang: Panca Lautan, Tellu Limpoe, Watang Pulu, Kabupaten Pinrang: Matirro Sompe, Mattiro Bulu, Watang Sawito, Patampanua, Tiroang, Lansirang, Paleteang, Batu Lappa, Kabupaten Tana Toraja: Simbuang, Mappak, Kabupaten Luwu Timur: Towuti, Kota Makassar: Mariso, Mamajang, Makasar, Ujung Pandang, Wajo, Tallo, Ujung Tanah, Panakukkang, Tamalate, Rappocini.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-16T17:10:00+08:00",
+      "effective": "2026-12-16T17:40:00+08:00",
+      "expires": "2026-12-16T19:40:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -85515,7 +85552,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T09:31:16.403760+00:00",
+  "last_checked_at": "2026-12-16T09:41:38.875845+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
@@ -195953,11 +195990,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T09:30:45.231637+00:00",
-  "website_active_count": 26,
+  "website_checked_at": "2026-12-16T09:41:06.028832+00:00",
+  "website_active_count": 27,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T09:31:16.403760+00:00",
-  "last_collection_at": "2026-12-16T09:31:16.403760+00:00",
+  "last_collection_attempt_at": "2026-12-16T09:41:38.875845+00:00",
+  "last_collection_at": "2026-12-16T09:41:38.875845+00:00",
   "runner_id": "49748850793",
   "active_province_count": 28,
   "status_updates": {
@@ -195967,7 +196004,8 @@
     "7af52f76340947d63fa8": "berakhir",
     "c3e88ca715c968a36103": "berakhir",
     "161570e8f756a243869e": "berakhir",
-    "bd2e5ced4c5a53127eff": "berakhir"
+    "bd2e5ced4c5a53127eff": "berakhir",
+    "ef8ef6ee80cc0b6d1a0b": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
