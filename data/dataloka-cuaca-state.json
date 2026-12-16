@@ -72016,7 +72016,43 @@
       "marker_key": "ff402fcf43350e41d286"
     }
   },
-  "pending": {},
+  "pending": {
+    "7dbf285e83e2cf88": {
+      "key": "7dbf285e83e2cf88",
+      "identifier": "2.49.0.1.360.0.2026.12.16.11.63.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261216003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 18:00 WITA di sebagian wilayah Kalimantan Selatan, khususnya di BAJUIN, BANJARMASIN SELATAN, BANJARMASIN TIMUR, BATU AMPAR, DAHA BARAT, DAHA SELATAN, DAHA UTARA, JORONG, KERTAK HANYAR, KINTAP, PAMINGGIR, TATAH MAKMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 20:00 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-16T17:40:00+08:00",
+      "effective": "2026-12-16T18:00:00+08:00",
+      "expires": "2026-12-16T20:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "c57278ac21992d0e": {
+      "key": "c57278ac21992d0e",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74:2026-12-16T18:40:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Tenggara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kolaka: Wolo, Kabupaten Kolaka Utara: Lasusua, Pakue, Rante Angin, Kodeoha, Ngapa, Lambai, Watunohu, Katoi, Tiwu, Kabupaten Kolaka Timur: Ueesi. Potensi perluasan wilayah: Kabupaten Kolaka: Iwoimendaa, Kabupaten Kolaka Utara: Wawo, Pakue Tengah.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-16T18:40:00+08:00",
+      "effective": "2026-12-16T19:10:00+08:00",
+      "expires": "2026-12-16T21:10:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    }
+  },
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -85787,7 +85823,7 @@
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T11:01:09.186745+00:00",
+  "last_checked_at": "2026-12-16T11:11:01.630018+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -196572,18 +196608,19 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T11:00:36.561673+00:00",
-  "website_active_count": 24,
+  "website_checked_at": "2026-12-16T11:10:30.792381+00:00",
+  "website_active_count": 23,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T11:01:09.186745+00:00",
-  "last_collection_at": "2026-12-16T11:01:09.186745+00:00",
+  "last_collection_attempt_at": "2026-12-16T11:11:01.630018+00:00",
+  "last_collection_at": "2026-12-16T11:11:01.630018+00:00",
   "runner_id": "49748850793",
-  "active_province_count": 25,
+  "active_province_count": 24,
   "status_updates": {
     "ff402fcf43350e41d286": "berakhir",
     "a344b5bb7e354fc2f2de": "berakhir",
     "e78fbf37248fbf01ce0a": "berakhir",
-    "7af52f76340947d63fa8": "berakhir"
+    "7af52f76340947d63fa8": "berakhir",
+    "161570e8f756a243869e": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
