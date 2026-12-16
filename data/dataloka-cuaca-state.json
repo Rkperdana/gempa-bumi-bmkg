@@ -72864,23 +72864,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
     },
-    "692060dacfa71c0d": {
-      "key": "692060dacfa71c0d",
-      "identifier": "2.49.0.1.360.0.2026.12.16.14.91.002",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CPU20261216002_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Papua",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 21:30 WIT di sebagian wilayah Papua, khususnya di BENUKI, KIRIHI, MAMBERAMO TENGAH, RISEI SAYATI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 23:30 WIT.",
-      "region": "Papua",
-      "issued": "2026-12-16T21:15:00+09:00",
-      "effective": "2026-12-16T21:30:00+09:00",
-      "expires": "2026-12-16T23:30:00+09:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-16"
-    },
     "997b30de16bb3d51": {
       "key": "997b30de16bb3d51",
       "identifier": "2.49.0.1.360.0.2026.12.16.14.32.005",
@@ -72943,6 +72926,23 @@
       "issued": "2026-12-16T21:00:00+07:00",
       "effective": "2026-12-16T21:10:00+07:00",
       "expires": "2026-12-16T23:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-16"
+    },
+    "97f4e03b1afae98a": {
+      "key": "97f4e03b1afae98a",
+      "identifier": "2.49.0.1.360.0.2026.12.16.14.35.008",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261216008_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 21:30 WIB di sebagian wilayah Jawa Timur, khususnya di BANGILAN, DAWARBLANDONG, GAYAM, GONDANG, GURAH, JETIS, JIWAN, KABUH, KALITIDU, KARTOHARJO, KASIMAN, KAWEDANAN, KEDEWAN, KEMLAGI, KUDU, LEMBEYAN, MADIUN, MALO, MANGUHARJO, NGASEM, NGUSIKAN, PADANGAN, PADAS, PANGKUR, PARENGAN, PLOSO, SEDATI, SEKAR, SENORI, SUGIHWARAS, TAMAN, TEMAYANG, TRUCUK, WUNGU. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 00:30 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-16T21:00:00+07:00",
+      "effective": "2026-12-16T21:30:00+07:00",
+      "expires": "2026-12-17T00:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -86726,6 +86726,11 @@
     "f51f8dc4c19bb83f": {
       "region": "Sulawesi Barat",
       "expires": "2026-12-16T22:15:00+08:00",
+      "reason": "expired"
+    },
+    "692060dacfa71c0d": {
+      "region": "Papua",
+      "expires": "2026-12-16T23:30:00+09:00",
       "reason": "expired"
     }
   },
@@ -198077,10 +198082,10 @@
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18"
   ],
-  "last_collection_attempt_at": "2026-12-16T14:22:53.964752+00:00",
-  "last_collection_at": "2026-12-16T14:22:53.964752+00:00",
+  "last_collection_attempt_at": "2026-12-16T14:32:52.405812+00:00",
+  "last_collection_at": "2026-12-16T14:32:52.405812+00:00",
   "runner_id": "49801003171",
-  "active_province_count": 19,
+  "active_province_count": 18,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
@@ -198098,7 +198103,8 @@
     "af9fe7d6122279c04b69": "berakhir",
     "82150a985d3f5a4b1c8e": "berakhir",
     "e78fbf37248fbf01ce0a": "berakhir",
-    "ad80b0287c476dc3a7ea": "berakhir"
+    "ad80b0287c476dc3a7ea": "berakhir",
+    "64d0c362435dbeb14bd1": "berakhir"
   },
   "publish_failures": 6,
   "publication_totals": {
