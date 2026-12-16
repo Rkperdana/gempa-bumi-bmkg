@@ -70273,24 +70273,6 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
-    },
-    "93f2b3317fb512c4": {
-      "key": "93f2b3317fb512c4",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-16T11:45:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Sukamakmur, Pamijahan, Cisarua, Tanjungsari, Kabupaten Bekasi: Cikarang Selatan, Cikarang Pusat. Potensi perluasan wilayah: Kabupaten Bogor: Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Cariu, Leuwiliang, Ciampea, Cibungbulang, Rumpin, Nanggung, Cigudeg, Ciawi, Megamendung, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Klapanunggal, Sukajaya, Cigombong, Leuwisadeng, Tenjolaya, Kabupaten Bekasi: Cibitung, Cikarang Barat, Cikarang Utara, Karang Bahagia, Cikarang Timur, Kedung Waringin, Sukatani, Setu, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-16T11:45:00+07:00",
-      "effective": "2026-12-16T11:55:00+07:00",
-      "expires": "2026-12-16T14:15:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
     }
   },
   "skipped": {
@@ -84040,6 +84022,11 @@
       "region": "Riau",
       "expires": "2026-12-16T00:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "93f2b3317fb512c4": {
+      "region": "Jakarta",
+      "expires": "2026-12-16T14:15:00+07:00",
+      "reason": "BMKG website bulletin changed"
     }
   },
   "unread_urls": [],
@@ -192789,9 +192776,9 @@
   },
   "last_publication_at": "2026-12-16T05:19:27.323080+00:00",
   "last_publication_post_id": 22095,
-  "last_publish_cycle_at": "2026-12-16T05:08:27.131532+00:00",
+  "last_publish_cycle_at": "2026-12-16T05:19:45.687626+00:00",
   "last_publish_cycle": {
-    "processed": 0,
+    "processed": 1,
     "pending": 1,
     "failures": []
   },
