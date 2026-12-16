@@ -72588,6 +72588,41 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
+    },
+    "a19126a24ec5222a": {
+      "key": "a19126a24ec5222a",
+      "identifier": "2.49.0.1.360.0.2026.12.16.23.62.011",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261216011_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 03:30 WIB di sebagian wilayah Kalimantan Tengah, khususnya di CEMPAGA, CEMPAGA HULU, PARENGGEAN. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 06:30 WIB.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-17T03:20:00+07:00",
+      "effective": "2026-12-17T03:30:00+07:00",
+      "expires": "2026-12-17T06:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-17"
+    },
+    "225e3859d3b20607": {
+      "key": "225e3859d3b20607",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-17T07:50:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Leihitu Barat, Kabupaten Maluku Tenggara: Kei Besar Selatan, Kei Kecil Barat, Kei Besar Selatan Barat, Kei Kecil Timur Selatan, Kabupaten Buru Selatan: Namrole, Waesama, Leksula, Ambalau, Kota Ambon: Nusaniwe, Sirimau, Leitimur Selatan. Potensi perluasan wilayah: Kabupaten Buru: Waeapo, Batabual, Waelata, Teluk Kaiely, Kabupaten Buru Selatan: Fena Fafan, Kota Ambon: Baguala, Teluk Ambon.",
+      "region": "Maluku",
+      "issued": "2026-12-17T07:50:00+09:00",
+      "effective": "2026-12-17T08:20:00+09:00",
+      "expires": "2026-12-17T10:20:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
     }
   },
   "skipped": {
@@ -86804,7 +86839,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
   "last_checked_at": "2026-12-16T23:14:38.232494+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -198127,11 +198164,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T23:14:30.302059+00:00",
-  "website_active_count": 6,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T23:14:38.232494+00:00",
-  "last_collection_at": "2026-12-16T23:14:38.232494+00:00",
+  "website_checked_at": "2026-12-16T23:24:28.834516+00:00",
+  "website_active_count": 7,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62"
+  ],
+  "last_collection_attempt_at": "2026-12-16T23:24:40.481023+00:00",
+  "last_collection_at": "2026-12-16T23:24:40.481023+00:00",
   "runner_id": "49922107749",
   "active_province_count": 7,
   "status_updates": {
