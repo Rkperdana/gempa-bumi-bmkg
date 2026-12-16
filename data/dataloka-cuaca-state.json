@@ -70094,28 +70094,25 @@
       "published_at": "2026-12-15T17:05:41",
       "modified_at": "2026-12-16T04:20:09",
       "marker_key": "ff402fcf43350e41d286"
-    }
-  },
-  "pending": {
+    },
     "08e925b8633f6612": {
-      "key": "08e925b8633f6612",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-16T12:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kota Balikpapan: Balikpapan Timur, Balikpapan Utara. Potensi perluasan wilayah: Kota Balikpapan: Balikpapan Barat, Balikpapan Tengah, Balikpapan Selatan, Balikpapan Kota.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-16T12:10:00+08:00",
-      "effective": "2026-12-16T12:20:00+08:00",
+      "fingerprint": "cbce1e96de1641c2c777bb35aa0918a4a5273803dba5ec3b5e461f8983039775",
+      "editorial_version": 5,
+      "province_period_key": "bd2e5ced4c5a53127eff",
       "expires": "2026-12-16T13:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-16"
+      "post_id": 21811,
+      "media_id": 11609,
+      "last_wp_digest": "c482964c125a92c6bd6b6fbf6c3246dac08d8e82a4fc5e04187ecf90e5df66b9",
+      "yoast_meta_digest": "e78121443f89c0a71ac9c705c82b73c39571808e97e69b7528ac2f24978ca40a",
+      "status": "publish",
+      "last_payload_digest": "b387a4e637ec6eea8e0a83a52da7ae60ea5d96a18477d12cf75edd47437cea4f",
+      "link": "https://dataloka.id/berita/21811/peringatan-dini-cuaca-kalimantan-timur-16-desember-2026/",
+      "published_at": "2026-12-15T17:06:35",
+      "modified_at": "2026-12-16T04:28:28",
+      "marker_key": "bd2e5ced4c5a53127eff"
     }
   },
+  "pending": {},
   "skipped": {
     "16876fd4b23bb830": {
       "region": "Sumatera Barat",
@@ -83891,7 +83888,7 @@
     "Sumatera Selatan": "2026-12-16T03:38:06.113441+00:00",
     "Gorontalo": "2026-12-15T08:23:23.773532+00:00",
     "Sulawesi Tenggara": "2026-12-15T13:34:54.809563+00:00",
-    "Kalimantan Timur": "2026-12-15T17:06:42.929975+00:00",
+    "Kalimantan Timur": "2026-12-16T04:28:39.984623+00:00",
     "Sulawesi Barat": "2026-12-15T17:45:29.597914+00:00",
     "Lampung": "2026-12-16T03:48:11.316560+00:00",
     "Sulawesi Selatan": "2026-12-15T17:30:28.144077+00:00",
@@ -190372,18 +190369,18 @@
     "bd2e5ced4c5a53127eff": {
       "post_id": 21811,
       "media_id": 11609,
-      "last_wp_digest": "3948878b31c882ab52185482c32ef2d0d0cd6a3d6263ec91b69f225a28e4b773",
-      "yoast_meta_digest": "3c3e1071a9d4d4172cbcfe56f6c48f2ca97251769dfa3837b7512ce444a1ff11",
+      "last_wp_digest": "c482964c125a92c6bd6b6fbf6c3246dac08d8e82a4fc5e04187ecf90e5df66b9",
+      "yoast_meta_digest": "e78121443f89c0a71ac9c705c82b73c39571808e97e69b7528ac2f24978ca40a",
       "status": "publish",
-      "last_payload_digest": "4bd22f3f9a3e45c020fe916bf2133647f841a29d4efdaf990d7dd95729549f5e",
+      "last_payload_digest": "b387a4e637ec6eea8e0a83a52da7ae60ea5d96a18477d12cf75edd47437cea4f",
       "link": "https://dataloka.id/berita/21811/peringatan-dini-cuaca-kalimantan-timur-16-desember-2026/",
       "published_at": "2026-12-15T17:06:35",
-      "modified_at": "2026-12-15T18:15:37",
+      "modified_at": "2026-12-16T04:28:28",
       "marker_key": "bd2e5ced4c5a53127eff",
       "region": "Kalimantan Timur",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "42c3a223d93a19e8",
+      "latest_key": "08e925b8633f6612",
       "entries": [
         {
           "key": "42c3a223d93a19e8",
@@ -190402,10 +190399,27 @@
           "certainty": null,
           "sender": "BMKG",
           "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "08e925b8633f6612",
+          "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-16T12:10:00+08:00",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
+          "source": "bmkg-website",
+          "event": "Hujan Sedang hingga Lebat",
+          "headline": "Peringatan Dini Cuaca Kalimantan Timur",
+          "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kota Balikpapan: Balikpapan Timur, Balikpapan Utara. Potensi perluasan wilayah: Kota Balikpapan: Balikpapan Barat, Balikpapan Tengah, Balikpapan Selatan, Balikpapan Kota.",
+          "region": "Kalimantan Timur",
+          "issued": "2026-12-16T12:10:00+08:00",
+          "effective": "2026-12-16T12:20:00+08:00",
+          "expires": "2026-12-16T13:30:00+08:00",
+          "severity": null,
+          "urgency": null,
+          "certainty": null,
+          "sender": "BMKG",
+          "daily_wib": "2026-12-16"
         }
       ],
-      "editorial_version": 5,
-      "expiry_noted": "berakhir"
+      "editorial_version": 5
     },
     "32be268c12750d206dd0": {
       "post_id": 21813,
@@ -192330,18 +192344,6 @@
         },
         "media_id": 11587
       }
-    ],
-    "bd2e5ced4c5a53127eff": [
-      {
-        "digest": "c482964c125a92c6bd6b6fbf6c3246dac08d8e82a4fc5e04187ecf90e5df66b9",
-        "title": "BMKG: Peringatan Dini Cuaca Kalimantan Timur, 16 Desember 2026",
-        "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca Kalimantan Timur",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca Kalimantan Timur 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Kalimantan Timur 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 13.30 WITA."
-        },
-        "media_id": 11609
-      }
     ]
   },
   "website_checked_at": "2026-12-16T04:27:24.879648+00:00",
@@ -192355,13 +192357,13 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1260,
-    "updated": 2114
+    "updated": 2115
   },
-  "last_publication_at": "2026-12-16T04:20:17.586641+00:00",
-  "last_publication_post_id": 21809,
-  "last_publish_cycle_at": "2026-12-16T04:20:17.345403+00:00",
+  "last_publication_at": "2026-12-16T04:28:39.984590+00:00",
+  "last_publication_post_id": 21811,
+  "last_publish_cycle_at": "2026-12-16T04:28:40.350757+00:00",
   "last_publish_cycle": {
-    "processed": 4,
+    "processed": 1,
     "pending": 0,
     "failures": []
   },
