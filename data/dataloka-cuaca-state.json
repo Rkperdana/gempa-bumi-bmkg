@@ -71473,6 +71473,42 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-16"
+    },
+    "24ca51212f5a895c": {
+      "key": "24ca51212f5a895c",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-16T17:02:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mimika: Tembagapura, Kwamki Narama, Alama, Hoya, Kuala Kencana. Potensi perluasan wilayah: Kabupaten Mimika: Jila, Agimuga, Iwaka.",
+      "region": "Papua Tengah",
+      "issued": "2026-12-16T17:02:00+09:00",
+      "effective": "2026-12-16T17:05:00+09:00",
+      "expires": "2026-12-16T19:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
+    },
+    "edaedfa20e0b3c9a": {
+      "key": "edaedfa20e0b3c9a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-16T13:45:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Jabodetabek",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kota Jakarta Timur: Pasar Rebo, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Sukamakmur, Parung, Gunung Sindur, Bojong Gede, Rumpin, Parung Panjang, Nanggung, Ciawi, Megamendung, Caringin, Cijeruk, Klapanunggal, Ciseeng, Sukajaya, Tanjungsari, Tajurhalang, Cigombong, Kota Bogor: Bogor Selatan, Bogor Timur, Kota Bekasi: Jati Sempurna, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Sukmajaya, Cipayung, Cilodong, Tapos, Bojongsari, Kabupaten Tangerang: Pagedangan, Cisauk. Potensi perluasan wilayah: Kota Jakarta Selatan: Pasar Minggu, Jagakarsa, Kota Jakarta Timur: Kramatjati, Makasar, Kabupaten Bogor: Cariu, Kemang, Leuwiliang, Ciampea, Cibungbulang, Pamijahan, Jasinga, Cigudeg, Tenjo, Cisarua, Ciomas, Dramaga, Tamansari, Ranca Bungur, Leuwisadeng, Tenjolaya, Kabupaten Bekasi: Cikarang Barat, Cikarang Utara, Cikarang Timur, Kedung Waringin, Setu, Cikarang Selatan, Cikarang Pusat, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bantar Gebang, Pondok Gede, Jatiasih, Kota Depok: Limo, Beji, Cinere, Kabupaten Tangerang: Jambe, Panongan, Legok, Kelapa Dua, Kota Tangerang Selatan: Serpong, Ciputat, Pamulang, Setu.",
+      "region": "Jabodetabek",
+      "issued": "2026-12-16T13:45:00+07:00",
+      "effective": "2026-12-16T13:55:00+07:00",
+      "expires": "2026-12-16T15:40:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-16"
     }
   },
   "skipped": {
@@ -85232,15 +85268,10 @@
       "region": "Jakarta",
       "expires": "2026-12-16T15:40:00+07:00",
       "reason": "withdrawn"
-    },
-    "edaedfa20e0b3c9a": {
-      "region": "Jakarta",
-      "expires": "2026-12-16T15:40:00+07:00",
-      "reason": "BMKG website bulletin changed"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T08:21:15.068895+00:00",
+  "last_checked_at": "2026-12-16T08:31:14.668738+00:00",
   "last_served": {
     "Bali": "2026-12-16T07:30:06.952149+00:00",
     "Sumatera Utara": "2026-12-16T06:12:51.819164+00:00",
@@ -195390,13 +195421,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T08:20:37.881976+00:00",
-  "website_active_count": 30,
+  "website_checked_at": "2026-12-16T08:30:37.854166+00:00",
+  "website_active_count": 29,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T08:21:15.068895+00:00",
-  "last_collection_at": "2026-12-16T08:21:15.068895+00:00",
+  "last_collection_attempt_at": "2026-12-16T08:31:14.668738+00:00",
+  "last_collection_at": "2026-12-16T08:31:14.668738+00:00",
   "runner_id": "49748850793",
-  "active_province_count": 30,
+  "active_province_count": 29,
   "status_updates": {
     "161570e8f756a243869e": "berakhir",
     "ff402fcf43350e41d286": "berakhir",
@@ -195408,7 +195439,9 @@
     "1597e93b9183d5330b9e": "berakhir",
     "ccde90ee3b476c4cf159": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
-    "e3d7d7b050fd472a5b96": "berakhir"
+    "e3d7d7b050fd472a5b96": "berakhir",
+    "32be268c12750d206dd0": "berakhir",
+    "b54eee9ad64081c17727": "berakhir"
   },
   "publish_failures": 0,
   "publication_totals": {
