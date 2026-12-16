@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "fbc7543ff1197d7e": {
-      "key": "fbc7543ff1197d7e",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-17T01:45:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sarmi: Sarmi, Tor Atas, Pantai Timur, Apawer Hulu, Sarmi Selatan, Sarmi Timur, Pantai Timur Bagian Barat, Kabupaten Waropen: Masirei, Kirihi, Kabupaten Mamberamo Raya: Mamberamo Tengah, Rufaer, Benuki. Potensi perluasan wilayah: Kabupaten Jayapura: Unurum Guay, Kabupaten Sarmi: Pantai Barat, Bonggo, Bonggo Timur, Kabupaten Waropen: Risei Sayati, Inggerus, Oudate, Kabupaten Mamberamo Raya: Mamberamo Tengah Timur, Mamberamo Hilir, Waropen Atas, Sawai.",
-      "region": "Papua",
-      "issued": "2026-12-17T01:45:00+09:00",
-      "effective": "2026-12-17T02:00:00+09:00",
-      "expires": "2026-12-17T05:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "108dd85701a286a3": {
       "key": "108dd85701a286a3",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-16T23:35:00+07:00",
@@ -86791,10 +86773,15 @@
       "region": "Aceh",
       "expires": "2026-12-17T02:44:00+07:00",
       "reason": "expired"
+    },
+    "fbc7543ff1197d7e": {
+      "region": "Papua",
+      "expires": "2026-12-17T05:00:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T19:54:03.155761+00:00",
+  "last_checked_at": "2026-12-16T20:03:57.003817+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198116,13 +198103,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T19:53:51.250640+00:00",
-  "website_active_count": 9,
+  "website_checked_at": "2026-12-16T20:03:47.768981+00:00",
+  "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T19:54:03.155761+00:00",
-  "last_collection_at": "2026-12-16T19:54:03.155761+00:00",
+  "last_collection_attempt_at": "2026-12-16T20:03:57.003817+00:00",
+  "last_collection_at": "2026-12-16T20:03:57.003817+00:00",
   "runner_id": "49862688077",
-  "active_province_count": 9,
+  "active_province_count": 8,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
