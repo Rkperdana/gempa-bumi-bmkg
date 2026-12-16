@@ -69934,26 +69934,25 @@
       "published_at": "2026-12-16T03:58:52",
       "modified_at": "2026-12-16T03:58:52",
       "marker_key": "e78fbf37248fbf01ce0a"
+    },
+    "dcb8905f746d493a": {
+      "fingerprint": "9fec012c5eb241b8abd301f622414bd5b4bd608c990071e1208e0d648402e419",
+      "editorial_version": 5,
+      "province_period_key": "32be268c12750d206dd0",
+      "expires": "2026-12-16T11:20:00+07:00",
+      "post_id": 21813,
+      "media_id": 11609,
+      "last_wp_digest": "f25b861c5f08fb2e89ccb3f4bf1d3d0657a7dbe2b7556d54616c5ce3174f1220",
+      "yoast_meta_digest": "a02427f7841e4fc6e906983b997b8310976fad6508e87272e48ffc6a9d2113c6",
+      "status": "publish",
+      "last_payload_digest": "c16b4fc5f20e2bf70811a42a7a02a710ccc612f14f393a7cdb74c169f42c8f87",
+      "link": "https://dataloka.id/berita/21813/peringatan-dini-cuaca-diy-16-desember-2026/",
+      "published_at": "2026-12-15T17:07:30",
+      "modified_at": "2026-12-16T03:59:22",
+      "marker_key": "32be268c12750d206dd0"
     }
   },
   "pending": {
-    "dcb8905f746d493a": {
-      "key": "dcb8905f746d493a",
-      "identifier": "2.49.0.1.360.0.2026.12.16.03.34.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261216001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 10:18 WIB di sebagian wilayah DI Yogyakarta, khususnya di PUNDONG, PURWOSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 11:20 WIB.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-16T10:08:00+07:00",
-      "effective": "2026-12-16T10:18:00+07:00",
-      "expires": "2026-12-16T11:20:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-16"
-    },
     "8c789fa0549f80db": {
       "key": "8c789fa0549f80db",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-16T12:42:00+09:00",
@@ -83762,7 +83761,7 @@
     "Sulawesi Utara": "2026-12-15T05:10:02.502537+00:00",
     "Jawa Tengah": "2026-12-15T17:37:08.015967+00:00",
     "Kalimantan Selatan": "2026-12-15T09:32:04.865215+00:00",
-    "DI Yogyakarta": "2026-12-16T03:27:57.864875+00:00",
+    "DI Yogyakarta": "2026-12-16T03:59:27.582493+00:00",
     "Sumatera Selatan": "2026-12-16T03:38:06.113441+00:00",
     "Gorontalo": "2026-12-15T08:23:23.773532+00:00",
     "Sulawesi Tenggara": "2026-12-15T13:34:54.809563+00:00",
@@ -190250,18 +190249,18 @@
     "32be268c12750d206dd0": {
       "post_id": 21813,
       "media_id": 11609,
-      "last_wp_digest": "93a383fe84356b032d7a4baba684a0f9025a7382ec394844d7318df5a083ad92",
-      "yoast_meta_digest": "52405efa31acea533da300039fb30d5ef35059906d96cd69a1e0ca2307f56571",
+      "last_wp_digest": "f25b861c5f08fb2e89ccb3f4bf1d3d0657a7dbe2b7556d54616c5ce3174f1220",
+      "yoast_meta_digest": "a02427f7841e4fc6e906983b997b8310976fad6508e87272e48ffc6a9d2113c6",
       "status": "publish",
-      "last_payload_digest": "1e7a957c42fd3b5f9c896578c8628d8c5e78cedc36411cc7aa33d856a85b1238",
+      "last_payload_digest": "c16b4fc5f20e2bf70811a42a7a02a710ccc612f14f393a7cdb74c169f42c8f87",
       "link": "https://dataloka.id/berita/21813/peringatan-dini-cuaca-diy-16-desember-2026/",
       "published_at": "2026-12-15T17:07:30",
-      "modified_at": "2026-12-16T03:27:52",
+      "modified_at": "2026-12-16T03:59:22",
       "marker_key": "32be268c12750d206dd0",
       "region": "DI Yogyakarta",
       "day": "2026-12-16",
       "period": "",
-      "latest_key": "233acd9021fd056f",
+      "latest_key": "dcb8905f746d493a",
       "entries": [
         {
           "key": "1841c17bb9d12264",
@@ -190297,6 +190296,23 @@
           "urgency": null,
           "certainty": null,
           "sender": "BMKG",
+          "daily_wib": "2026-12-16"
+        },
+        {
+          "key": "dcb8905f746d493a",
+          "identifier": "2.49.0.1.360.0.2026.12.16.03.34.001",
+          "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261216001_alert.xml",
+          "event": "Hujan Lebat dan Petir",
+          "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
+          "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 10:18 WIB di sebagian wilayah DI Yogyakarta, khususnya di PUNDONG, PURWOSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 11:20 WIB.",
+          "region": "DI Yogyakarta",
+          "issued": "2026-12-16T10:08:00+07:00",
+          "effective": "2026-12-16T10:18:00+07:00",
+          "expires": "2026-12-16T11:20:00+07:00",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "sender": "Badan Meteorologi Klimatologi dan Geofisika",
           "daily_wib": "2026-12-16"
         }
       ],
@@ -192031,16 +192047,16 @@
         "media_id": 11587
       }
     ],
-    "32be268c12750d206dd0": [
+    "82b9df231b19763d5372": [
       {
-        "digest": "f25b861c5f08fb2e89ccb3f4bf1d3d0657a7dbe2b7556d54616c5ce3174f1220",
-        "title": "BMKG: Peringatan Dini Cuaca DI Yogyakarta, 16 Desember 2026",
+        "digest": "e46de6694d564d317b4f687a1ecc5b0a5ea2594f23bf7ae543afd540895bd83e",
+        "title": "BMKG: Peringatan Dini Cuaca Sumatera Utara, 16 Desember 2026",
         "yoast": {
-          "_yoast_wpseo_focuskw": "peringatan dini cuaca DI Yogyakarta",
-          "_yoast_wpseo_title": "Peringatan Dini Cuaca DI Yogyakarta 16 Desember 2026 - BMKG",
-          "_yoast_wpseo_metadesc": "Peringatan dini BMKG DI Yogyakarta 16 Desember 2026. Sebanyak 2 kecamatan berpotensi mengalami hujan lebat disertai petir hingga pukul 11.20 WIB."
+          "_yoast_wpseo_focuskw": "peringatan dini cuaca Sumatera Utara",
+          "_yoast_wpseo_title": "Peringatan Dini Cuaca Sumatera Utara 16 Desember 2026 - BMKG",
+          "_yoast_wpseo_metadesc": "Peringatan dini BMKG Sumatera Utara 16 Desember 2026. Potensi hujan sedang hingga lebat hingga pukul 13.50 WIB."
         },
-        "media_id": 11609
+        "media_id": 11578
       }
     ]
   },
@@ -192055,10 +192071,10 @@
   "publish_failures": 0,
   "publication_totals": {
     "created": 1260,
-    "updated": 2104
+    "updated": 2105
   },
-  "last_publication_at": "2026-12-16T03:59:04.881628+00:00",
-  "last_publication_post_id": 22058,
+  "last_publication_at": "2026-12-16T03:59:27.582469+00:00",
+  "last_publication_post_id": 21813,
   "last_publish_cycle_at": "2026-12-16T03:49:01.376692+00:00",
   "last_publish_cycle": {
     "processed": 3,
