@@ -72589,24 +72589,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "56cab7c5e85a7557": {
-      "key": "56cab7c5e85a7557",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-17T16:42:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Kaureh, Airu, Kabupaten Keerom: Waris, Senggi, Kaisenar, Kabupaten Waropen: Kirihi, Kabupaten Mamberamo Raya: Rufaer, Mamberamo Tengah Timur, Benuki. Potensi perluasan wilayah: Kabupaten Jayapura: Kemtuk, Kemtuk Gresi, Yapsi, Gresi Selatan, Kabupaten Keerom: Arso, Web, Skanto, Arso Timur, Arso Barat, Mannem, Yaffi, Kabupaten Waropen: Masirei, Risei Sayati, Inggerus, Oudate, Kabupaten Mamberamo Raya: Mamberamo Tengah, Waropen Atas.",
-      "region": "Papua",
-      "issued": "2026-12-17T16:42:00+09:00",
-      "effective": "2026-12-17T16:45:00+09:00",
-      "expires": "2026-12-17T18:45:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "325db481809e6d69": {
       "key": "325db481809e6d69",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/18:2026-12-17T14:40:00+07:00",
@@ -72673,24 +72655,6 @@
       "issued": "2026-12-17T15:04:00+07:00",
       "effective": "2026-12-17T15:14:00+07:00",
       "expires": "2026-12-17T18:34:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
-    "5f3b0eb17f194569": {
-      "key": "5f3b0eb17f194569",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-17T16:10:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo: Danau Limboto, Limboto, Tibawa, Boliyohuto, Limboto Barat, Asparaga, Kabupaten Boalemo: Paguyaman, Mananggu, Botumoita, Kabupaten Bone Bolango: Pinogu, Kabupaten Gorontalo Utara: Sumalata. Potensi perluasan wilayah: Kabupaten Gorontalo: Telaga, Batudaa, Batudaa Pantai, Telaga Biru, Bongomeme, Tolangohula, Pulubala, Tilango, Tabongo, Biluhu, Talaga Jaya, Dungaliyo, Kabupaten Boalemo: Wonosari, Dulupi, Paguyaman Pantai, Kabupaten Bone Bolango: Tapa, Suwawa, Bonepantai, Bulango Utara, Tilongkabila, Bone, Bone Raya, Suwawa Timur, Suwawa Selatan, Suwawa Tengah, Bulango Ulu, Bulango Selatan, Bulango Timur, Bulawa, Kabupaten Pahuwato: Patilanggio, Taluditi, Dengilo, Buntulia, Kabupaten Gorontalo Utara: Kwandang, Tolinggula, Biau, Sumalata Timur, Kota Gorontalo: Kota Barat, Kota Selatan, Kota Utara, Dungingi, Kota Tengah, Sipatana.",
-      "region": "Gorontalo",
-      "issued": "2026-12-17T16:10:00+08:00",
-      "effective": "2026-12-17T16:25:00+08:00",
-      "expires": "2026-12-17T18:25:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -87951,12 +87915,20 @@
       "region": "Jawa Barat",
       "expires": "2026-12-17T17:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "56cab7c5e85a7557": {
+      "region": "Papua",
+      "expires": "2026-12-17T18:45:00+09:00",
+      "reason": "expired"
+    },
+    "5f3b0eb17f194569": {
+      "region": "Gorontalo",
+      "expires": "2026-12-17T18:25:00+08:00",
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_checked_at": "2026-12-17T09:08:13.503867+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-17T09:47:55.848272+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199278,15 +199250,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T09:37:12.127007+00:00",
-  "website_active_count": 31,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75"
-  ],
-  "last_collection_attempt_at": "2026-12-17T09:37:50.702707+00:00",
-  "last_collection_at": "2026-12-17T09:37:50.702707+00:00",
+  "website_checked_at": "2026-12-17T09:47:17.733280+00:00",
+  "website_active_count": 29,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-17T09:47:55.848272+00:00",
+  "last_collection_at": "2026-12-17T09:47:55.848272+00:00",
   "runner_id": "50008398037",
-  "active_province_count": 31,
+  "active_province_count": 30,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
