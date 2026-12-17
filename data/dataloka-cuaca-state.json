@@ -72822,23 +72822,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-17"
     },
-    "ada7fb9a75816d0f": {
-      "key": "ada7fb9a75816d0f",
-      "identifier": "2.49.0.1.360.0.2026.12.17.14.63.003",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261217003_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 20:20 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ALUH ALUH, ARANIO, BAJUIN, BANJARBARU UTARA, BANJARMASIN BARAT, BANJARMASIN SELATAN, BANJARMASIN TIMUR, BATI BATI, BATU AMPAR, BINUANG, BUMI MAKMUR, BUNGUR, CANDI LARAS SELATAN, CANDI LARAS UTARA, CEMPAKA, CERBON, GAMBUT, HATUNGUN, JEJANGKIT, JORONG, KARANG INTAN, KERTAK HANYAR, KINTAP, LANDASAN ULIN, LIANG ANGGANG, MANDASTANA, MARTAPURA, MARTAPURA BARAT, MATARAMAN, MEKARSARI, PARAMASAN, PENGARON, SALAM BABARIS, SAMBUNG MAKMUR, SIMPANG EMPAT, SUNGAI TABUK, TABUNGANEN, TAMBAN, TAPIN SELATAN, TAPIN TENGAH, TATAH MAKMUR, TELAGA BAUNTUNG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 22:30 WITA.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-17T20:10:00+08:00",
-      "effective": "2026-12-17T20:20:00+08:00",
-      "expires": "2026-12-17T22:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-17"
-    },
     "4380111b4e01a9a3": {
       "key": "4380111b4e01a9a3",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-17T20:48:00+07:00",
@@ -72851,6 +72834,60 @@
       "issued": "2026-12-17T20:48:00+07:00",
       "effective": "2026-12-17T21:00:00+07:00",
       "expires": "2026-12-17T23:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "be882ed0ed3b96a2": {
+      "key": "be882ed0ed3b96a2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-17T23:00:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Tanimbar: Tanimbar Selatan, Selaru, Kabupaten Kepulauan Aru: Aru Tengah Selatan. Potensi perluasan wilayah: Kabupaten Kepulauan Tanimbar: Wer Tamrian, Wer Maktian, Wuar Labobar, Kormomolin, Nirunmas, Kabupaten Kepulauan Aru: Aru Selatan, Aru Tengah, Aru Tengah Timur, Aru Selatan Timur, Aru Selatan Utara, Kabupaten Maluku Barat Daya: Mndona Hiera, Pulau-Pulau Babar, Pulau-Pulau Babar Timur, Pulau Masela, Dawelor Dawera, Pulau Wetang.",
+      "region": "Maluku",
+      "issued": "2026-12-17T23:00:00+09:00",
+      "effective": "2026-12-17T23:10:00+09:00",
+      "expires": "2026-12-18T02:30:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "ad4c4289ac478d82": {
+      "key": "ad4c4289ac478d82",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-17T22:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Jorong, Pelaihari, Bati Bati, Batu Ampar, Kabupaten Banjar: Aluh Aluh, Kertak Hanyar, Gambut, Sungai Tabuk, Martapura, Karang Intan, Pengaron, Martapura Barat, Kabupaten Barito Kuala: Tabunganen, Tamban, Anjir Pasar, Alalak, Kota Banjarmasin: Banjarmasin Utara, Kota Banjarbaru: Landasan Ulin, Cempaka, Banjarbaru Utara, Banjarbaru Selatan, Liang Anggang. Potensi perluasan wilayah: Kabupaten Tanah Laut: Takisung, Kurau, Panyipatan, Tambang Ulang, Bajuin, Bumi Makmur, Kabupaten Banjar: Astambul, Simpang Empat, Mataraman, Beruntung Baru, Martapura Timur, Tatah Makmur, Kabupaten Barito Kuala: Anjir Muara, Mandastana, Mekarsari, Jejangkit, Kota Banjarmasin: Banjarmasin Selatan, Banjarmasin Timur, Banjarmasin Barat, Banjarmasin Tengah.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-17T22:00:00+08:00",
+      "effective": "2026-12-17T22:10:00+08:00",
+      "expires": "2026-12-18T01:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "98a29b02019f06a5": {
+      "key": "98a29b02019f06a5",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-17T22:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Sumbawa: Ropang, Plampang, Labangka, Kabupaten Sumbawa Barat: Brang Rea, Brang Ene. Potensi perluasan wilayah: Kabupaten Sumbawa: Lunyuk, Alas, Utan, Batu Lanteh, Sumbawa, Moyo Hilir, Moyo Hulu, Lape, Empang, Alas Barat, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Maronge, Tarano, Lopok, Lenangguar, Orong Telu, Lantung, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Seteluk, Sekongkang, Poto Tano, Maluk.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-17T22:00:00+08:00",
+      "effective": "2026-12-17T22:15:00+08:00",
+      "expires": "2026-12-18T00:00:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -88144,6 +88181,11 @@
     "31801d0c0f875095": {
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-18T02:00:00+08:00",
+      "reason": "withdrawn"
+    },
+    "ada7fb9a75816d0f": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-17T22:30:00+08:00",
       "reason": "withdrawn"
     }
   },
@@ -199472,15 +199514,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T14:08:35.052401+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-17T14:18:43.114918+00:00",
+  "website_active_count": 23,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-17T14:09:03.373244+00:00",
-  "last_collection_at": "2026-12-17T14:09:03.373244+00:00",
+  "last_collection_attempt_at": "2026-12-17T14:19:18.070912+00:00",
+  "last_collection_at": "2026-12-17T14:19:18.070912+00:00",
   "runner_id": "50060107094",
-  "active_province_count": 21,
+  "active_province_count": 23,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
