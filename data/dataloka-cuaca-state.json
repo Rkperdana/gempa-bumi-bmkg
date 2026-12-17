@@ -73073,6 +73073,41 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
+    },
+    "8ea44feec7c38328": {
+      "key": "8ea44feec7c38328",
+      "identifier": "2.49.0.1.360.0.2026.12.17.09.14.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261217003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Riau",
+      "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 14:00 WIB di sebagian wilayah Riau, khususnya di BANGKINANG, BANGKINANG KOTA, BATANG GANGSAL, GAUNG, KAMPAR, KAMPAR KIRI, KAMPAR KIRI HILIR, KAMPAR KIRI TENGAH, KATEMAN, KELAYANG, KEMPAS, KEMUNING, KUALA CENAKU, KUALA KAMPAR, KUANTAN HILIR, KUANTAN HILIR SEBERANG, KUNTO DARUSSALAM, KUOK, LOGAS TANAH DARAT, LUBUK BATU JAYA, MERBAU, PASIR PENYU, PELALAWAN, PELANGIRAN, PULAU BURUNG, RAKIT KULIM, RANGSANG PESISIR, RENGAT BARAT, RUPAT, SALO, SIBERIDA, SINGINGI, SUNGAI LALA, TAMBANG, TAMPAN, TAPUNG, TAPUNG HILIR, TAPUNG HULU, TASIK PUTRI PUYU, TEBING TINGGI BARAT, TELUK BELENGKONG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 17:00 WIB.",
+      "region": "Riau",
+      "issued": "2026-12-17T13:50:00+07:00",
+      "effective": "2026-12-17T14:00:00+07:00",
+      "expires": "2026-12-17T17:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-17"
+    },
+    "32105aea703731c8": {
+      "key": "32105aea703731c8",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51:2026-12-17T17:08:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/51",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Bali",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jembrana: Pekutatan. Potensi perluasan wilayah: Kabupaten Jembrana: Negara, Mendoyo, Melaya, Jembrana, Kabupaten Tabanan: Pupuan, Kabupaten Buleleng: Gerokgak, Seririt, Busungbiu.",
+      "region": "Bali",
+      "issued": "2026-12-17T17:08:00+08:00",
+      "effective": "2026-12-17T17:15:00+08:00",
+      "expires": "2026-12-17T19:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
     }
   },
   "skipped": {
@@ -87914,7 +87949,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
+  ],
   "last_checked_at": "2026-12-17T09:08:13.503867+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -199237,13 +199274,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T09:07:34.238966+00:00",
-  "website_active_count": 32,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T09:08:13.503867+00:00",
-  "last_collection_at": "2026-12-17T09:08:13.503867+00:00",
+  "website_checked_at": "2026-12-17T09:17:11.940956+00:00",
+  "website_active_count": 33,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14"
+  ],
+  "last_collection_attempt_at": "2026-12-17T09:17:52.821796+00:00",
+  "last_collection_at": "2026-12-17T09:17:52.821796+00:00",
   "runner_id": "50008398037",
-  "active_province_count": 32,
+  "active_province_count": 33,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
