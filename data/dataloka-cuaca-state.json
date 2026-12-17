@@ -72517,24 +72517,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "51d3ff8e04f2f5bf": {
-      "key": "51d3ff8e04f2f5bf",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-17T07:45:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Datar: Batipuah Selatan, Kabupaten Padang Pariaman: Lubuk Alung, Nan Sabaris, V Koto Kampung Dalam, Sungai Garingging, Ulakan Tapakih, V Koto Timur, 2 X 11 Kayu Tanam, Kabupaten Kepulauan Mentawai: Siberut Selatan, Siberut Barat Daya, Siberut Tengah, Sipora Utara, Kota Padang: Pauh, Koto Tangah, Kota Pariaman: Pariaman Selatan. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Kubung, Junjung Sirih, Kabupaten Padang Pariaman: Batang Anai, 2 X 11 Enam Lingkuang, Sungai Limau, Sintuak Toboh Gadang, Enam Lingkung, Kabupaten Kepulauan Mentawai: Sipora Selatan, Siberut Utara, Siberut Barat, Sikakap, Pagai Selatan, Kota Padang: Lubuk Kilangan, Kuranji, Kota Solok: Lubuk Sikarah, Kota Pariaman: Pariaman Tengah.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-17T07:45:00+07:00",
-      "effective": "2026-12-17T08:00:00+07:00",
-      "expires": "2026-12-17T10:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "e81b877810edffc2": {
       "key": "e81b877810edffc2",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-17T10:00:00+09:00",
@@ -72623,6 +72605,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "9aa251c241c4d4df": {
+      "key": "9aa251c241c4d4df",
+      "identifier": "2.49.0.1.360.0.2026.12.17.01.13.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSB20261217001_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sumatera Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 08:00 WIB di sebagian wilayah Sumatera Barat, khususnya di 2 X 11 KAYU TANAM, BATIPUAH SELATAN, KOTO TANGAH, LUBUK ALUNG, NAN SABARIS, PARIAMAN SELATAN, PAUH, SIBERUT BARAT DAYA, SIBERUT SELATAN, SIBERUT TENGAH, SIPORA UTARA, SUNGAI GARINGGING, ULAKAN TAPAKIH, V KOTO KAMPUNG DALAM, V KOTO TIMUR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 10:00 WIB.",
+      "region": "Sumatera Barat",
+      "issued": "2026-12-17T07:45:00+07:00",
+      "effective": "2026-12-17T08:00:00+07:00",
+      "expires": "2026-12-17T10:00:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-17"
     }
   },
@@ -86893,10 +86892,15 @@
       "region": "Riau",
       "expires": "2026-12-17T09:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "51d3ff8e04f2f5bf": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-17T10:00:00+07:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T01:54:48.096307+00:00",
+  "last_checked_at": "2026-12-17T02:04:40.647998+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198218,11 +198222,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T01:54:36.247625+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-17T02:04:32.553098+00:00",
+  "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T01:54:48.096307+00:00",
-  "last_collection_at": "2026-12-17T01:54:48.096307+00:00",
+  "last_collection_attempt_at": "2026-12-17T02:04:40.647998+00:00",
+  "last_collection_at": "2026-12-17T02:04:40.647998+00:00",
   "runner_id": "49922107749",
   "active_province_count": 8,
   "status_updates": {
