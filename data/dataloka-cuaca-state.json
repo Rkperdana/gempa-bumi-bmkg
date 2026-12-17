@@ -72823,23 +72823,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "6b64d7b1ea1382d3": {
-      "key": "6b64d7b1ea1382d3",
-      "identifier": "2.49.0.1.360.0.2026.12.17.13.52.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261217005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
-      "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 19:55 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di AMPENAN, BATU LAYAR, BATUKLIANG, BRANG ENE, CAKRANEGARA, GUNUNGSARI, JEREWEH, KOPANG, MATARAM, MOYO HULU, NARMADA, PEMENANG, PLAMPANG, PRINGGARATA, SELAPARANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 21:55 WITA.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-17T19:45:00+08:00",
-      "effective": "2026-12-17T19:55:00+08:00",
-      "expires": "2026-12-17T21:55:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-17"
-    },
     "9c9465910197221f": {
       "key": "9c9465910197221f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-17T19:56:00+07:00",
@@ -88102,12 +88085,15 @@
       "region": "Jambi",
       "expires": "2026-12-17T20:00:00+07:00",
       "reason": "expired"
+    },
+    "6b64d7b1ea1382d3": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-17T21:55:00+08:00",
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
-  ],
-  "last_checked_at": "2026-12-17T12:57:32.179084+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-17T13:09:03.840482+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199429,14 +199415,12 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T13:06:59.470923+00:00",
+  "website_checked_at": "2026-12-17T13:08:34.274010+00:00",
   "website_active_count": 22,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
-  ],
-  "last_collection_attempt_at": "2026-12-17T13:07:41.630768+00:00",
-  "last_collection_at": "2026-12-17T13:07:41.630768+00:00",
-  "runner_id": "50008398037",
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-17T13:09:03.840482+00:00",
+  "last_collection_at": "2026-12-17T13:09:03.840482+00:00",
+  "runner_id": "50060107094",
   "active_province_count": 22,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
