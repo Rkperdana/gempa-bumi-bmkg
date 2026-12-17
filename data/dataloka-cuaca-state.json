@@ -72535,24 +72535,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "858b06809e896a41": {
-      "key": "858b06809e896a41",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16:2026-12-18T03:40:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/16",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ogan Komering Ilir: Air Sugihan, Kabupaten Muara Enim: Benakat, Kabupaten Lahat: Kikim Timur, Kikim Tengah, Kikim Barat, Kabupaten Musi Rawas: Tugumulyo, Muara Lakitan, Muara Kelingi, Jayaloka, Muara Beliti, Stl Ulu Terawas, Selangit, Megang Sakti, Purwodadi, Bts. Ulu, Tiang Pumpung Kepungut, Sumber Harta, Tuah Negeri, Suka Karya, Kabupaten Musi Banyuasin: Sekayu, Lais, Sungai Keruh, Plakat Tinggi, Babat Supat, Kabupaten Banyuasin: Banyuasin Iii, Pulau Rimau, Betung, Muara Padang, Talang Kelapa, Rantau Bayur, Tanjung Lago, Suak Tapeh, Sembawa, Kabupaten Penukal Abab Lematang Ilir: Talang Ubi, Kabupaten Musi Rawas Utara: Karang Jaya, Kota Lubuklinggau: Lubuk Linggau Timur I, Lubuk Linggau Barat I, Lubuk Linggau Selatan I, Lubuk Linggau Utara I, Lubuk Linggau Barat Ii, Lubuk Linggau Selatan Ii, Lubuk Linggau Utara Ii. Potensi perluasan wilayah: Kabupaten Ogan Komering Ilir: Tulung Selapan, Cengal, Pangkalan Lampam, Kabupaten Muara Enim: Muara Enim, Rambang Dangku, Gunung Megang, Gelumbang, Lawang Kidul, Ujan Mas, Sungai Rotan, Lembak, Muara Belida, Belimbing, Kabupaten Lahat: Pulaupinang, Merapi Barat, Lahat, Kikim Selatan, Pseksu, Gumay Talang, Merapi Timur, Gumay Ulu, Merapi Selatan, Kabupaten Musi Banyuasin: Batang Hari Leko, Sanga Desa, Babat Toman, Sungai Lilin, Keluang, Lalan, Lawang Wetan, Kabupaten Banyuasin: Banyuasin I, Banyuasin Ii, Muara Telang, Makarti Jaya, Air Salek, Tungkal Ilir, Sumber Marga Telang, Air Kumbang, Kabupaten Ogan Ilir: Indralaya Utara, Kabupaten Empat Lawang: Tebing Tinggi, Saling, Kabupaten Penukal Abab Lematang Ilir: Penukal Utara, Penukal, Abab, Tanah Abang, Kabupaten Musi Rawas Utara: Rupit, Rawas Ulu, Nibung, Rawas Ilir, Karang Dapo, Kota Palembang: Ilir Barat I, Sukarami, Gandus, Kertapati, Alang-Alang Lebar, Kota Lubuklinggau: Lubuk Linggau Timur Ii, Kota Prabumulih: Prabumulih Barat.",
-      "region": "Sumatera Selatan",
-      "issued": "2026-12-18T03:40:00+07:00",
-      "effective": "2026-12-18T04:10:00+07:00",
-      "expires": "2026-12-18T06:10:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "b0ce325ff316292f": {
       "key": "b0ce325ff316292f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-18T06:22:00+09:00",
@@ -88440,10 +88422,15 @@
       "region": "Banten",
       "expires": "2026-12-18T06:00:00+07:00",
       "reason": "expired"
+    },
+    "858b06809e896a41": {
+      "region": "Sumatera Selatan",
+      "expires": "2026-12-18T06:10:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T23:01:02.068808+00:00",
+  "last_checked_at": "2026-12-17T23:10:57.156038+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199765,13 +199752,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T23:00:47.074734+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-17T23:10:43.649669+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T23:01:02.068808+00:00",
-  "last_collection_at": "2026-12-17T23:01:02.068808+00:00",
+  "last_collection_attempt_at": "2026-12-17T23:10:57.156038+00:00",
+  "last_collection_at": "2026-12-17T23:10:57.156038+00:00",
   "runner_id": "50176929069",
-  "active_province_count": 12,
+  "active_province_count": 11,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
