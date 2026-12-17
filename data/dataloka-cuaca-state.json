@@ -72481,42 +72481,6 @@
     }
   },
   "pending": {
-    "334177c83d1ffae3": {
-      "key": "334177c83d1ffae3",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93:2026-12-17T06:16:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/93",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Asmat: Sawa Erma, Kolf Braza, Sirets, Suru-Suru, Pulau Tiga, Suator, Kabupaten Mappi: Ti Zain, Citak-Mitak, Passue Bawah, Kaibar, Kabupaten Boven Digoel: Bomakia, Yaniruma. Potensi perluasan wilayah: Kabupaten Mappi: Obaa, Assue, Kabupaten Asmat: Atsj, Jetsy, Unir Sirau, Ayip, Akat, Joerat, Kabupaten Boven Digoel: Kawagit, Kombay.",
-      "region": "Papua Selatan",
-      "issued": "2026-12-17T06:16:00+09:00",
-      "effective": "2026-12-17T06:20:00+09:00",
-      "expires": "2026-12-17T09:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
-    "4cbc71c74cb0a221": {
-      "key": "4cbc71c74cb0a221",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-17T06:54:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Pegunungan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pegunungan Bintang: Iwur, Mofinop, Oksebang, Serambakon, Aboy, Okbape, Ok Aom, Okbibab, Oksibil, Kalomdol, Kawor, Oklip, Pepera, Kiwirok Timur, Oksop, Oksamol, Batom, Okbab, Murkim, Tarup, Okbemtau, Okhika, Kiwirok, Kabupaten Nduga: Krepkuri, Yal, Kenyam, Mapenduma, Paro, Kabupaten Yahukimo: Obio, Sumo, Seredela. Potensi perluasan wilayah: Kabupaten Pegunungan Bintang: Teiraplu, Alemsom, Awinbon, Jetfa, Bime, Weime, Borme, Kabupaten Lanny Jaya: Wano Barat, Yiginua, Kuyawage, Kabupaten Nduga: Gearek, Kegayem, Alama, Kora, Mebarok, Wosak, Pasir Putih, Embetpen, Yenggelo, Geselma, Mam, Mbua Tengah, Koroptak, Wusi, Kabupaten Yahukimo: Dekai, Kwelemdua, Kwikma, Amuma, Bomela, Suru Suru, Suntamon, Kayo, Musaik, Hilipuk.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-12-17T06:54:00+09:00",
-      "effective": "2026-12-17T06:55:00+09:00",
-      "expires": "2026-12-17T08:55:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "a141263e2f474282": {
       "key": "a141263e2f474282",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-17T05:35:00+07:00",
@@ -86840,10 +86804,20 @@
       "region": "Riau",
       "expires": "2026-12-17T07:00:00+07:00",
       "reason": "withdrawn"
+    },
+    "334177c83d1ffae3": {
+      "region": "Papua Selatan",
+      "expires": "2026-12-17T09:00:00+09:00",
+      "reason": "expired"
+    },
+    "4cbc71c74cb0a221": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-17T08:55:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-16T23:54:43.164924+00:00",
+  "last_checked_at": "2026-12-17T00:04:33.387675+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198165,13 +198139,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-16T23:54:33.533248+00:00",
-  "website_active_count": 7,
+  "website_checked_at": "2026-12-17T00:04:25.633412+00:00",
+  "website_active_count": 5,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-16T23:54:43.164924+00:00",
-  "last_collection_at": "2026-12-16T23:54:43.164924+00:00",
+  "last_collection_attempt_at": "2026-12-17T00:04:33.387675+00:00",
+  "last_collection_at": "2026-12-17T00:04:33.387675+00:00",
   "runner_id": "49922107749",
-  "active_province_count": 7,
+  "active_province_count": 5,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
