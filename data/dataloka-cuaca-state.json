@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "225e3859d3b20607": {
-      "key": "225e3859d3b20607",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-17T07:50:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Maluku",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tengah: Leihitu Barat, Kabupaten Maluku Tenggara: Kei Besar Selatan, Kei Kecil Barat, Kei Besar Selatan Barat, Kei Kecil Timur Selatan, Kabupaten Buru Selatan: Namrole, Waesama, Leksula, Ambalau, Kota Ambon: Nusaniwe, Sirimau, Leitimur Selatan. Potensi perluasan wilayah: Kabupaten Buru: Waeapo, Batabual, Waelata, Teluk Kaiely, Kabupaten Buru Selatan: Fena Fafan, Kota Ambon: Baguala, Teluk Ambon.",
-      "region": "Maluku",
-      "issued": "2026-12-17T07:50:00+09:00",
-      "effective": "2026-12-17T08:20:00+09:00",
-      "expires": "2026-12-17T10:20:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "b626071ed0727aaa": {
       "key": "b626071ed0727aaa",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-17T06:20:00+07:00",
@@ -72601,6 +72583,24 @@
       "issued": "2026-12-17T07:45:00+07:00",
       "effective": "2026-12-17T08:00:00+07:00",
       "expires": "2026-12-17T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "e81b877810edffc2": {
+      "key": "e81b877810edffc2",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82:2026-12-17T10:00:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/82",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Halmahera Utara: Tobelo Selatan. Potensi perluasan wilayah: Kabupaten Halmahera Utara: Tobelo, Tobelo Utara, Tobelo Tengah, Kabupaten Kepulauan Sula: Sulabesi Timur, Sulabesi Selatan.",
+      "region": "Maluku Utara",
+      "issued": "2026-12-17T10:00:00+09:00",
+      "effective": "2026-12-17T10:20:00+09:00",
+      "expires": "2026-12-17T11:20:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -86855,10 +86855,15 @@
       "region": "Sumatera Barat",
       "expires": "2026-12-17T07:45:00+07:00",
       "reason": "expired"
+    },
+    "225e3859d3b20607": {
+      "region": "Maluku",
+      "expires": "2026-12-17T10:20:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T01:14:40.963149+00:00",
+  "last_checked_at": "2026-12-17T01:24:41.061434+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198180,11 +198185,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T01:14:30.912730+00:00",
+  "website_checked_at": "2026-12-17T01:24:32.229665+00:00",
   "website_active_count": 7,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T01:14:40.963149+00:00",
-  "last_collection_at": "2026-12-17T01:14:40.963149+00:00",
+  "last_collection_attempt_at": "2026-12-17T01:24:41.061434+00:00",
+  "last_collection_at": "2026-12-17T01:24:41.061434+00:00",
   "runner_id": "49922107749",
   "active_province_count": 7,
   "status_updates": {
