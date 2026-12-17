@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "cb32051ddb8765a1": {
-      "key": "cb32051ddb8765a1",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-17T09:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas Timur, Tanjung Palas Tengah. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Barat, Tanjung Palas Utara, Tanjung Selor, Peso Hilir, Sekatak, Bunyu, Kabupaten Nunukan: Sembakung, Kabupaten Tana Tidung: Sesayap Hilir, Tana Lia, Betayau, Muruk Rian, Kota Tarakan: Tarakan Barat, Tarakan Tengah, Tarakan Timur, Tarakan Utara.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-17T09:30:00+08:00",
-      "effective": "2026-12-17T09:42:00+08:00",
-      "expires": "2026-12-17T12:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "ec3ff16c8e8ed7d5": {
       "key": "ec3ff16c8e8ed7d5",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-17T08:20:00+07:00",
@@ -72727,6 +72709,24 @@
       "issued": "2026-12-17T10:20:00+07:00",
       "effective": "2026-12-17T10:30:00+07:00",
       "expires": "2026-12-17T12:30:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-17"
+    },
+    "e2d43c37c4b87d53": {
+      "key": "e2d43c37c4b87d53",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34:2026-12-17T10:55:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/34",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca DI Yogyakarta",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bantul: Imogiri, Kabupaten Gunungkidul: Ponjong. Potensi perluasan wilayah: Kabupaten Bantul: Pundong, Bambanglipuro, Bantul, Jetis, Dlingo, Pleret, Kabupaten Gunungkidul: Wonosari, Playen, Paliyan, Panggang, Semanu, Karangmojo, Rongkop, Semin, Purwosari, Kabupaten Sleman: Turi, Pakem, Cangkringan.",
+      "region": "DI Yogyakarta",
+      "issued": "2026-12-17T10:55:00+07:00",
+      "effective": "2026-12-17T11:05:00+07:00",
+      "expires": "2026-12-17T13:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -87046,10 +87046,15 @@
       "region": "Nusa Tenggara Timur",
       "expires": "2026-12-17T11:30:00+08:00",
       "reason": "expired"
+    },
+    "cb32051ddb8765a1": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-17T12:00:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T03:55:51.731835+00:00",
+  "last_checked_at": "2026-12-17T04:05:48.951685+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -198371,11 +198376,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T03:55:36.021697+00:00",
+  "website_checked_at": "2026-12-17T04:05:33.245639+00:00",
   "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T03:55:51.731835+00:00",
-  "last_collection_at": "2026-12-17T03:55:51.731835+00:00",
+  "last_collection_attempt_at": "2026-12-17T04:05:48.951685+00:00",
+  "last_collection_at": "2026-12-17T04:05:48.951685+00:00",
   "runner_id": "49967437315",
   "active_province_count": 14,
   "status_updates": {
