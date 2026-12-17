@@ -72499,24 +72499,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "ebf8578a1592d469": {
-      "key": "ebf8578a1592d469",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-17T19:42:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Ketapang: Matan Hilir Selatan, Kabupaten Kubu Raya: Sungai Raya, Kota Pontianak: Pontianak Selatan, Pontianak Timur, Pontianak Barat, Pontianak Kota, Pontianak Tenggara. Potensi perluasan wilayah: Kabupaten Kapuas Hulu: Danau Sentarum, Putussibau Utara, Bika, Embaloh Hilir, Embaloh Hulu, Bunut Hilir, Bunut Hulu, Jongkong, Hulu Gurung, Selimbau, Semitau, Seberuang, Batang Lupar, Badau, Silat Hilir, Silat Hulu, Putussibau Selatan, Kalis, Boyan Tanjung, Mentebah, Pengkadan, Suhaid, Kabupaten Sambas: Teluk Keramat, Jawai, Tebas, Sejangkung, Selakau, Subah, Tekarang, Tangaran, Selakau Timur, Kabupaten Mempawah: Mempawah Hilir, Toho, Sungai Pinyuh, Siantan, Sungai Kunyit, Segedong, Anjongan, Sadaniang, Mempawah Timur, Kabupaten Sanggau: Kapuas, Mukok, Noyan, Jangkang, Bonti, Beduai, Sekayam, Kembayan, Parindu, Tayan Hulu, Tayan Hilir, Balai, Toba, Meliau, Entikong, Kabupaten Ketapang: Matan Hilir Utara, Marau, Manis Mata, Kendawangan, Sandai, Sungai Laur, Simpang Hulu, Nanga Tayap, Tumbang Titi, Jelai Hulu, Delta Pawan, Muara Pawan, Benua Kayong, Hulu Sungai, Simpang Dua, Air Upas, Singkup, Pemahan, Sungai Melayu Rayak, Kabupaten Sintang: Sintang, Tempunak, Sepauk, Ketungau Hilir, Ketungau Hulu, Dedai, Kayan Hilir, Kayan Hulu, Serawai, Ambalau, Kelam Permai, Sungai Tebelian, Binjai Hulu, Kabupaten Bengkayang: Sungai Raya, Samalantan, Ledo, Bengkayang, Seluas, Sanggau Ledo, Monterado, Teriak, Suti Semarang, Capkala, Siding, Lumar, Sungai Betung, Sungai Raya Kepulauan, Lembah Bawang, Tujuh Belas, Kabupaten Landak: Ngabang, Mempawah Hulu, Menjalin, Mandor, Air Besar, Menyuke, Sengah Temila, Meranti, Kuala Behe, Sebangki, Jelimpo, Banyuke Hulu, Sompak, Kabupaten Sekadau: Sekadau Hilir, Sekadau Hulu, Nanga Taman, Nanga Mahap, Belitang Hilir, Belitang Hulu, Belitang, Kabupaten Melawi: Belimbing, Nanga Pinoh, Ella Hilir, Sayan, Tanah Pinoh, Sokan, Pinoh Utara, Pinoh Selatan, Belimbing Hulu, Tanah Pinoh Barat, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Teluk Batang, Pulau Maya, Seponti, Kepulauan Karimata, Kabupaten Kubu Raya: Kuala Mandor B, Sungai Ambawang, Terentang, Batu Ampar, Kubu, Rasau Jaya, Teluk Pakedai, Sungai Kakap, Kota Pontianak: Pontianak Utara, Kota Singkawang: Singkawang Tengah, Singkawang Barat, Singkawang Timur, Singkawang Utara, Singkawang Selatan.",
-      "region": "Kalimantan Barat",
-      "issued": "2026-12-17T19:42:00+07:00",
-      "effective": "2026-12-17T19:55:00+07:00",
-      "expires": "2026-12-17T21:55:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "d9b8fb6e02a412cc": {
       "key": "d9b8fb6e02a412cc",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-17T19:41:00+07:00",
@@ -88167,6 +88149,11 @@
     "8cb6aaa7a876a928": {
       "region": "Sumatera Selatan",
       "expires": "2026-12-17T21:30:00+07:00",
+      "reason": "expired"
+    },
+    "ebf8578a1592d469": {
+      "region": "Kalimantan Barat",
+      "expires": "2026-12-17T21:55:00+07:00",
       "reason": "expired"
     }
   },
@@ -199495,15 +199482,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T14:48:41.425632+00:00",
-  "website_active_count": 20,
+  "website_checked_at": "2026-12-17T14:58:40.647404+00:00",
+  "website_active_count": 19,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53"
   ],
-  "last_collection_attempt_at": "2026-12-17T14:49:08.188178+00:00",
-  "last_collection_at": "2026-12-17T14:49:08.188178+00:00",
+  "last_collection_attempt_at": "2026-12-17T14:59:05.820679+00:00",
+  "last_collection_at": "2026-12-17T14:59:05.820679+00:00",
   "runner_id": "50060107094",
-  "active_province_count": 20,
+  "active_province_count": 19,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
