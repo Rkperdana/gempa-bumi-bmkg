@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "409fc0c2ed107338": {
-      "key": "409fc0c2ed107338",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-18T01:02:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Pulau Kurudu. Potensi perluasan wilayah: Kabupaten Kepulauan Yapen: Yapen Timur, Raimbawi.",
-      "region": "Papua",
-      "issued": "2026-12-18T01:02:00+09:00",
-      "effective": "2026-12-18T01:32:00+09:00",
-      "expires": "2026-12-18T04:32:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "cb8809c2cd8f43fb": {
       "key": "cb8809c2cd8f43fb",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-17T23:52:00+07:00",
@@ -88345,10 +88327,15 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-18T02:30:00+08:00",
       "reason": "expired"
+    },
+    "409fc0c2ed107338": {
+      "region": "Papua",
+      "expires": "2026-12-18T04:32:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T19:29:51.236331+00:00",
+  "last_checked_at": "2026-12-17T19:39:50.742048+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199670,13 +199657,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T19:29:37.570361+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-17T19:39:37.251659+00:00",
+  "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T19:29:51.236331+00:00",
-  "last_collection_at": "2026-12-17T19:29:51.236331+00:00",
+  "last_collection_attempt_at": "2026-12-17T19:39:50.742048+00:00",
+  "last_collection_at": "2026-12-17T19:39:50.742048+00:00",
   "runner_id": "50120354337",
-  "active_province_count": 12,
+  "active_province_count": 11,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
