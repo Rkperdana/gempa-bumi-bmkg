@@ -72643,24 +72643,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "53ffdaba39e1e5ab": {
-      "key": "53ffdaba39e1e5ab",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13:2026-12-18T01:21:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/13",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sumatera Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Pesisir Selatan: Koto Xi Tarusan, Kabupaten Solok: Lembah Gumanti, Payung Sekaki, Lembang Jaya, Gunung Talang, Bukit Sundi, Ix Koto Sungai Lasi, X Koto Diatas, Tigo Lurah, Danau Kembar, Kabupaten Sijunjung: Tanjung Gadang, Sijunjung, Iv Nagari, Kamang Baru, Lubuak Tarok, Koto Vii, Sumpur Kudus, Kupitan, Kabupaten Tanah Datar: Rambatan, Lima Kaum, Tanjung Emas, Lintau Buo, Sungayang, Sungai Tarab, Salimpauang, Tanjuang Baru, Lintau Buo Utara, Batipuah Selatan, Kabupaten Padang Pariaman: Lubuk Alung, 2 X 11 Enam Lingkuang, Sintuak Toboh Gadang, 2 X 11 Kayu Tanam, Enam Lingkung, Kabupaten Agam: Ampek Angkek, Baso, Pelembayan, Ampek Nagari, Candung, Kabupaten Lima Puluh Kota: Payakumbuh, Lareh Sago Halaban, Situjuah Limo Nagari, Akabiluru, Kabupaten Pasaman: Duo Koto, Tigo Nagari, Kabupaten Dharmasraya: Pulau Punjung, Sitiung, Sembilan Koto, Timpeh, Kabupaten Solok Selatan: Sangir Batang Hari, Kabupaten Pasaman Barat: Lembah Melintang, Pasaman, Talamau, Kinali, Gunungtuleh, Sungaiaur, Luhak Nan Duo, Kota Padang: Bungus Teluk Kabung, Lubuk Kilangan, Pauh, Kuranji, Koto Tangah, Kota Payakumbuh: Payakumbuh Barat, Lamposi Tigo Nagori. Potensi perluasan wilayah: Kabupaten Solok: Danau Singkarak, Kubung, X Koto Singkarak, Junjung Sirih, Hiliran Gumanti, Kabupaten Pesisir Selatan: Bayang, Iv Nagari Bayang Utara, Kabupaten Tanah Datar: X Koto, Batipuh, Pariangan, Padang Ganting, Kabupaten Padang Pariaman: Batang Anai, Nan Sabaris, Vii Koto Sungai Sarik, V Koto Kampung Dalam, Sungai Garingging, Sungai Limau, Iv Koto Aur Malintang, Ulakan Tapakih, Padang Sago, Batang Gasan, V Koto Timur, Patamuan, Kabupaten Agam: Lubuk Basung, Kabupaten Lima Puluh Kota: Luak, Harau, Kabupaten Pasaman: Bonjol, Lubuk Sikaping, Panti, Mapat Tunggul Selatan, Simpang Alahan Mati, Kabupaten Dharmasraya: Koto Baru, Sungai Rumbai, Koto Salak, Tiumang, Padang Laweh, Koto Besar, Kota Padang: Padang Selatan, Padang Timur, Padang Barat, Padang Utara, Lubuk Begalung, Nanggalo, Kota Solok: Lubuk Sikarah, Tanjung Harapan, Kota Sawahlunto: Lembah Segar, Barangin, Silungkang, Talawi, Kota Padang Panjang: Padang Panjang Timur, Padang Panjang Barat, Kota Payakumbuh: Payakumbuh Utara, Payakumbuh Timur, Kota Pariaman: Pariaman Tengah, Pariaman Utara, Pariaman Selatan, Pariaman Timur.",
-      "region": "Sumatera Barat",
-      "issued": "2026-12-18T01:21:00+07:00",
-      "effective": "2026-12-18T01:30:00+07:00",
-      "expires": "2026-12-18T03:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "b9f7689986332651": {
       "key": "b9f7689986332651",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T03:15:00+07:00",
@@ -88342,10 +88324,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-18T03:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "53ffdaba39e1e5ab": {
+      "region": "Sumatera Barat",
+      "expires": "2026-12-18T03:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T20:29:50.458853+00:00",
+  "last_checked_at": "2026-12-17T20:39:49.005022+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199667,13 +199654,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T20:29:37.032670+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-17T20:39:37.609702+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T20:29:50.458853+00:00",
-  "last_collection_at": "2026-12-17T20:29:50.458853+00:00",
+  "last_collection_attempt_at": "2026-12-17T20:39:49.005022+00:00",
+  "last_collection_at": "2026-12-17T20:39:49.005022+00:00",
   "runner_id": "50120354337",
-  "active_province_count": 11,
+  "active_province_count": 10,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
