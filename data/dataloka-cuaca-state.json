@@ -72697,23 +72697,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "efa1dea91f62d11d": {
-      "key": "efa1dea91f62d11d",
-      "identifier": "2.49.0.1.360.0.2026.12.17.22.62.012",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKG20261217012_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Tengah",
-      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 03:25 WIB di sebagian wilayah Kalimantan Tengah, khususnya di CEMPAGA, KOTA BESI, LAMANDAU, MENTAWA BARU KETAPANG, MENTAYA HULU, PARENGGEAN, PULAU HANAUT, SERANAU, SERUYAN HULU, SERUYAN TENGAH, TELAGA ANTANG, TELAWANG. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 05:45 WIB.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-18T03:15:00+07:00",
-      "effective": "2026-12-18T03:25:00+07:00",
-      "expires": "2026-12-18T05:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-18"
-    },
     "83441d72d9e44467": {
       "key": "83441d72d9e44467",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-18T06:00:00+08:00",
@@ -72726,6 +72709,24 @@
       "issued": "2026-12-18T06:00:00+08:00",
       "effective": "2026-12-18T06:30:00+08:00",
       "expires": "2026-12-18T08:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-18"
+    },
+    "9f4a46b52e649679": {
+      "key": "9f4a46b52e649679",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T05:35:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kotawaringin Barat: Pangkalan Banteng, Kabupaten Seruyan: Seruyan Hulu, Suling Tambun, Kabupaten Sukamara: Permata Kecubung, Kabupaten Lamandau: Lamandau, Bulik Timur, Belantikan Raya. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Kabupaten Kotawaringin Timur: Kota Besi, Mentaya Hulu, Parenggean, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Utara, Antang Kalang, Cempaga Hulu, Telawang, Bukit Santuai, Tualan Hulu, Telaga Antang, Kabupaten Katingan: Pulau Malan, Katingan Tengah, Marikit, Katingan Hulu, Petak Malai, Bukit Raya, Kabupaten Seruyan: Seruyan Hilir, Seruyan Tengah, Danau Sembuluh, Hanau, Seruyan Hilir Timur, Seruyan Raya, Danau Seluluk, Batu Ampar, Kabupaten Sukamara: Sukamara, Jelai, Balai Riam, Pantai Lunci, Kabupaten Lamandau: Delang, Bulik, Menthobi Raya, Sematu Jaya, Batang Kawa, Kabupaten Gunung Mas: Rungan, Damang Batu, Rungan Barat, Kabupaten Murung Raya: Seribu Riam.",
+      "region": "Kalimantan Tengah",
+      "issued": "2026-12-18T05:35:00+07:00",
+      "effective": "2026-12-18T05:45:00+07:00",
+      "expires": "2026-12-18T08:00:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -88455,10 +88456,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-18T05:45:00+07:00",
       "reason": "withdrawn"
+    },
+    "efa1dea91f62d11d": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-18T05:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T22:39:54.526575+00:00",
+  "last_checked_at": "2026-12-17T22:49:59.362407+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199780,13 +199786,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T22:39:38.924521+00:00",
-  "website_active_count": 13,
+  "website_checked_at": "2026-12-17T22:49:43.574189+00:00",
+  "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T22:39:54.526575+00:00",
-  "last_collection_at": "2026-12-17T22:39:54.526575+00:00",
+  "last_collection_attempt_at": "2026-12-17T22:49:59.362407+00:00",
+  "last_collection_at": "2026-12-17T22:49:59.362407+00:00",
   "runner_id": "50120354337",
-  "active_province_count": 14,
+  "active_province_count": 15,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
