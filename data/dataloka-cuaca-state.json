@@ -72571,24 +72571,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-17"
     },
-    "eb830c0fb9f70cbf": {
-      "key": "eb830c0fb9f70cbf",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-17T17:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Bengkulu",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bengkulu Selatan: Kedurang, Pino Raya, Kedurang Ilir, Air Nipis, Ulu Manna, Bunga Mas, Kabupaten Rejang Lebong: Kota Padang, Padang Ulak Tanding, Kabupaten Kaur: Kinal, Tanjung Kemuning, Kaur Utara, Kelam Tengah, Lungkang Kule, Padang Guci Hilir, Padang Guci Hulu, Kabupaten Seluma: Sukaraja, Talo, Semidang Alas, Semidang Alas Maras, Lubuk Sandi, Talo Kecil, Kabupaten Mukomuko: Selagan Raya, Penarik, Kabupaten Lebong: Pinang Belapis, Kabupaten Bengkulu Tengah: Karang Tinggi, Talang Empat, Taba Penanjung. Potensi perluasan wilayah: Kabupaten Bengkulu Selatan: Seginim, Pino, Manna, Kota Manna, Pasar Manna, Kabupaten Rejang Lebong: Sindang Kelingi, Curup, Bermani Ulu, Selupu Rejang, Curup Utara, Curup Timur, Curup Selatan, Curup Tengah, Binduriang, Sindang Beliti Ulu, Sindang Dataran, Sindang Beliti Ilir, Bermani Ulu Raya, Kabupaten Bengkulu Utara: Pulau Enggano, Kerkap, Kota Arga Makmur, Giri Mulya, Padang Jaya, Lais, Batik Nau, Ketahun, Napal Putih, Putri Hijau, Air Besi, Air Napal, Hulu Palik, Air Padang, Arma Jaya, Tanjung Agung Palik, Ulok Kupai, Pinang Raya, Marga Sakti Sebelat, Kabupaten Kaur: Kaur Tengah, Kaur Selatan, Maje, Nasal, Semidang Gumay, Luas, Muara Sahung, Tetap, Kabupaten Seluma: Seluma, Air Periukan, Seluma Barat, Seluma Timur, Seluma Utara, Seluma Selatan, Ulu Talo, Ilir Talo, Kabupaten Mukomuko: Lubuk Pinang, Kota Mukomuko, Teras Terunjam, Pondok Suguh, Ipuh, Malin Deman, Air Rami, Teramang Jaya, Xiv Koto, V Koto, Air Majunto, Air Dikit, Sungai Rumbai, Kabupaten Lebong: Lebong Utara, Lebong Atas, Lebong Tengah, Lebong Selatan, Rimbo Pengadang, Topos, Bingin Kuning, Lebong Sakti, Pelabai, Amen, Uram Jaya, Kabupaten Kepahiang: Bermani Ilir, Ujan Mas, Tebat Karai, Kepahiang, Merigi, Kebawetan, Seberang Musi, Muara Kemumu, Kabupaten Bengkulu Tengah: Pondok Kelapa, Pematang Tiga, Pagar Jati, Merigi Kelindang, Merigi Sakti, Pondok Kubang, Bang Haji, Kota Bengkulu: Selebar, Gading Cempaka, Teluk Segara, Muara Bangka Hulu, Kampung Melayu, Ratu Agung, Ratu Samban, Sungai Serut, Singaran Pati.",
-      "region": "Bengkulu",
-      "issued": "2026-12-17T17:50:00+07:00",
-      "effective": "2026-12-17T18:00:00+07:00",
-      "expires": "2026-12-17T19:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-17"
-    },
     "ff9386b76b6c5bfe": {
       "key": "ff9386b76b6c5bfe",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-17T17:50:00+07:00",
@@ -88070,10 +88052,15 @@
       "region": "Kalimantan Selatan",
       "expires": "2026-12-17T20:30:00+08:00",
       "reason": "withdrawn"
+    },
+    "eb830c0fb9f70cbf": {
+      "region": "Bengkulu",
+      "expires": "2026-12-17T19:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T12:27:37.435366+00:00",
+  "last_checked_at": "2026-12-17T12:37:29.134454+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199395,13 +199382,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T12:27:03.675187+00:00",
-  "website_active_count": 23,
+  "website_checked_at": "2026-12-17T12:37:03.258767+00:00",
+  "website_active_count": 22,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T12:27:37.435366+00:00",
-  "last_collection_at": "2026-12-17T12:27:37.435366+00:00",
+  "last_collection_attempt_at": "2026-12-17T12:37:29.134454+00:00",
+  "last_collection_at": "2026-12-17T12:37:29.134454+00:00",
   "runner_id": "50008398037",
-  "active_province_count": 23,
+  "active_province_count": 22,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
