@@ -72589,24 +72589,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
     },
-    "5ddfe2e3a15dbdc2": {
-      "key": "5ddfe2e3a15dbdc2",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75:2026-12-19T00:55:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/75",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Gorontalo",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Gorontalo Utara: Monano. Potensi perluasan wilayah: Kabupaten Gorontalo: Tolangohula, Mootilango, Kabupaten Gorontalo Utara: Sumalata Timur.",
-      "region": "Gorontalo",
-      "issued": "2026-12-19T00:55:00+08:00",
-      "effective": "2026-12-19T01:15:00+08:00",
-      "expires": "2026-12-19T03:15:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "cc3c9a80ef6a2114": {
       "key": "cc3c9a80ef6a2114",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/72:2026-12-19T01:15:00+08:00",
@@ -72672,6 +72654,24 @@
       "region": "Sulawesi Selatan",
       "issued": "2026-12-19T02:30:00+08:00",
       "effective": "2026-12-19T03:00:00+08:00",
+      "expires": "2026-12-19T05:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-19"
+    },
+    "c60f2bc521018d7a": {
+      "key": "c60f2bc521018d7a",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76:2026-12-19T02:50:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/76",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Mamuju: Simboro, Tapalang Barat. Potensi perluasan wilayah: Kabupaten Mamuju: Mamuju, Tapalang, Kalukku, Kalumpang, Papalang, Sampaga, Tommo, Bonehau, Kep. Bala Balakang, Kabupaten Mamasa: Mambi, Aralle, Mamasa, Tabulahan, Tabang, Bambang, Buntumalangka, Kabupaten Majene: Malunda, Kabupaten Mamuju Tengah: Pangale, Budong-Budong.",
+      "region": "Sulawesi Barat",
+      "issued": "2026-12-19T02:50:00+08:00",
+      "effective": "2026-12-19T03:15:00+08:00",
       "expires": "2026-12-19T05:00:00+08:00",
       "severity": null,
       "urgency": null,
@@ -89722,10 +89722,15 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-19T03:00:00+08:00",
       "reason": "expired"
+    },
+    "5ddfe2e3a15dbdc2": {
+      "region": "Gorontalo",
+      "expires": "2026-12-19T03:15:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T19:05:27.886375+00:00",
+  "last_checked_at": "2026-12-18T19:15:27.963984+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -201047,13 +201052,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T19:05:14.642786+00:00",
+  "website_checked_at": "2026-12-18T19:15:15.495865+00:00",
   "website_active_count": 11,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T19:05:27.886375+00:00",
-  "last_collection_at": "2026-12-18T19:05:27.886375+00:00",
+  "last_collection_attempt_at": "2026-12-18T19:15:27.963984+00:00",
+  "last_collection_at": "2026-12-18T19:15:27.963984+00:00",
   "runner_id": "50358256922",
-  "active_province_count": 12,
+  "active_province_count": 11,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
