@@ -72589,24 +72589,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
     },
-    "f556b214567348e5": {
-      "key": "f556b214567348e5",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-19T05:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Sekotong. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Lembar, Kabupaten Lombok Tengah: Pujut, Praya Barat, Praya Timur, Janapria, Praya Tengah, Praya Barat Daya, Kabupaten Lombok Timur: Keruak, Sakra Timur, Sakra Barat, Jerowaru.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-19T05:00:00+08:00",
-      "effective": "2026-12-19T05:10:00+08:00",
-      "expires": "2026-12-19T07:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "821f9778c6cf23eb": {
       "key": "821f9778c6cf23eb",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-19T04:15:00+07:00",
@@ -72691,6 +72673,24 @@
       "issued": "2026-12-19T05:57:00+08:00",
       "effective": "2026-12-19T06:09:00+08:00",
       "expires": "2026-12-19T08:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-19"
+    },
+    "5d85408406e18262": {
+      "key": "5d85408406e18262",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-19T06:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Narmada, Kabupaten Lombok Tengah: Pujut, Kabupaten Sumbawa: Lunyuk. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Sekotong, Labuapi, Lingsar, Lembar, Kuripan, Kabupaten Lombok Tengah: Praya, Jonggat, Batukliang, Praya Barat, Praya Timur, Janapria, Pringgarata, Kopang, Praya Tengah, Praya Barat Daya, Batukliang Utara, Kabupaten Lombok Timur: Keruak, Sakra, Sakra Timur, Sakra Barat, Jerowaru, Kabupaten Sumbawa: Ropang, Plampang, Empang, Labangka, Maronge, Tarano, Lenangguar, Orong Telu, Lantung, Kabupaten Dompu: Kempo, Woja, Pekat, Manggalewa, Kabupaten Sumbawa Barat: Jereweh, Taliwang, Sekongkang, Brang Rea, Brang Ene, Maluk, Kota Mataram: Ampenan, Mataram, Cakranegara, Sekarbela, Selaparang, Sandubaya.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-19T06:00:00+08:00",
+      "effective": "2026-12-19T06:10:00+08:00",
+      "expires": "2026-12-19T07:30:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -89845,10 +89845,15 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-19T07:22:00+08:00",
       "reason": "withdrawn"
+    },
+    "f556b214567348e5": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-19T07:00:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T22:15:28.816769+00:00",
+  "last_checked_at": "2026-12-18T22:25:30.102408+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -201170,11 +201175,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T22:15:15.282041+00:00",
+  "website_checked_at": "2026-12-18T22:25:16.505850+00:00",
   "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T22:15:28.816769+00:00",
-  "last_collection_at": "2026-12-18T22:15:28.816769+00:00",
+  "last_collection_attempt_at": "2026-12-18T22:25:30.102408+00:00",
+  "last_collection_at": "2026-12-18T22:25:30.102408+00:00",
   "runner_id": "50358256922",
   "active_province_count": 12,
   "status_updates": {
