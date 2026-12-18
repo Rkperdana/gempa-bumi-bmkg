@@ -72607,24 +72607,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "b92bbe06d81bc620": {
-      "key": "b92bbe06d81bc620",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-18T23:00:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Mamberamo Raya: Mamberamo Hulu. Potensi perluasan wilayah: Kabupaten Mamberamo Raya: Rufaer.",
-      "region": "Papua",
-      "issued": "2026-12-18T23:00:00+09:00",
-      "effective": "2026-12-18T23:10:00+09:00",
-      "expires": "2026-12-19T00:10:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "b3bdff0821e9444a": {
       "key": "b3bdff0821e9444a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/32:2026-12-18T20:57:00+07:00",
@@ -72637,24 +72619,6 @@
       "issued": "2026-12-18T20:57:00+07:00",
       "effective": "2026-12-18T21:07:00+07:00",
       "expires": "2026-12-18T23:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
-    "d6ef1f9b4b79d1ce": {
-      "key": "d6ef1f9b4b79d1ce",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95:2026-12-18T23:00:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/95",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Pegunungan",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Yalimo: Benawa, Kabupaten Jayawijaya: Ibele, Hubikosi. Potensi perluasan wilayah: Kabupaten Tolikara: Gundagi, Tagineri, Tagime, Egiam, Gika, Yuneri, Bokondini, Dundu, Bewani, Dow, Kamboneri, Wari/Taiyeve Ii, Poganeri, Kabupaten Yahukimo: Ukha, Hereapini, Talambo, Ubalihi, Yahuliambut, Nipsan, Kabupaten Jayawijaya: Silo Karno Doga, Wamena, Wame, Wesaput, Taelarek, Usilimo, Napua, Wita Waya, Libarek, Hubikiak, Bugi, Siepkosi, Walaik, Walelagama, Musatfak, Muliama, Welesi, Asolokobal, Popugoba, Asologaima, Pisugi, Kurulu, Maima, Yalengga, Wouma, Koragi, Trikora, Asotipo, Piramid, Kabupaten Yalimo: Welarek, Apalapsili, Elelim, Kabupaten Lanny Jaya: Kolawa, Pirime, Ayumnati, Gupura, Kabupaten Nduga: Wosak, Moba.",
-      "region": "Papua Pegunungan",
-      "issued": "2026-12-18T23:00:00+09:00",
-      "effective": "2026-12-18T23:13:00+09:00",
-      "expires": "2026-12-19T00:13:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -89577,10 +89541,20 @@
       "region": "Riau",
       "expires": "2026-12-18T22:00:00+07:00",
       "reason": "expired"
+    },
+    "b92bbe06d81bc620": {
+      "region": "Papua",
+      "expires": "2026-12-19T00:10:00+09:00",
+      "reason": "expired"
+    },
+    "d6ef1f9b4b79d1ce": {
+      "region": "Papua Pegunungan",
+      "expires": "2026-12-19T00:13:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T15:04:37.704156+00:00",
+  "last_checked_at": "2026-12-18T15:14:36.480263+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200902,13 +200876,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T15:04:18.605822+00:00",
-  "website_active_count": 16,
+  "website_checked_at": "2026-12-18T15:14:19.099915+00:00",
+  "website_active_count": 14,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T15:04:37.704156+00:00",
-  "last_collection_at": "2026-12-18T15:04:37.704156+00:00",
+  "last_collection_attempt_at": "2026-12-18T15:14:36.480263+00:00",
+  "last_collection_at": "2026-12-18T15:14:36.480263+00:00",
   "runner_id": "50304326083",
-  "active_province_count": 16,
+  "active_province_count": 15,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
