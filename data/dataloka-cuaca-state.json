@@ -72696,6 +72696,23 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
+    },
+    "b226bcefd1cb7cc3": {
+      "key": "b226bcefd1cb7cc3",
+      "identifier": "2.49.0.1.360.0.2026.12.18.18.73.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261218009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 01:00 WITA di sebagian wilayah Sulawesi Selatan, khususnya di BAEBUNTA, BONE BONE, LAMASI, LAMASI TIMUR, MALANGKE, MALANGKE BARAT, MAPPEDECENG, MASAMBA, SABBANG, SUKAMAJU, WALENRANG UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 03:00 WITA.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-19T00:30:00+08:00",
+      "effective": "2026-12-19T01:00:00+08:00",
+      "expires": "2026-12-19T03:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-19"
     }
   },
   "skipped": {
@@ -89727,7 +89744,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
+  ],
   "last_checked_at": "2026-12-18T18:35:33.716282+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -201050,11 +201069,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T18:35:19.347647+00:00",
+  "website_checked_at": "2026-12-18T18:45:20.459614+00:00",
   "website_active_count": 12,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T18:35:33.716282+00:00",
-  "last_collection_at": "2026-12-18T18:35:33.716282+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
+  ],
+  "last_collection_attempt_at": "2026-12-18T18:45:33.999077+00:00",
+  "last_collection_at": "2026-12-18T18:45:33.999077+00:00",
   "runner_id": "50358256922",
   "active_province_count": 12,
   "status_updates": {
