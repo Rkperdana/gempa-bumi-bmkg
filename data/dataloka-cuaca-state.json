@@ -72499,42 +72499,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "2ccf8421649956fa": {
-      "key": "2ccf8421649956fa",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-18T03:50:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Riau",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kampar Kiri, Kampar Kiri Hulu, Koto Kampar Hulu, Kabupaten Indragiri Hulu: Rengat Barat, Kabupaten Rokan Hulu: Rokan Iv Koto, Rambah Samo, Tandun, Kabun, Pendalian Iv Koto, Kabupaten Kuantan Singingi: Singingi, Singingi Hilir, Pucuk Rantau. Potensi perluasan wilayah: Kabupaten Kampar: Xiii Koto Kampar, Kuok, Kampar Kiri, Kampar Kiri Hulu, Koto Kampar Hulu, Kabupaten Indragiri Hulu: Pasir Penyu, Lirik, Sungai Lala, Kabupaten Bengkalis: Bengkalis, Bantan, Kabupaten Rokan Hulu: Rokan Iv Koto, Rambah, Tambusai, Rambah Hilir, Bangun Purba, Kabun, Pendalian Iv Koto, Kabupaten Kepulauan Meranti: Tebing Tinggi, Rangsang Barat, Rangsang, Merbau, Pulaumerbau, Tebing Tinggi Timur, Tasik Putri Puyu, Rangsang Pesisir.",
-      "region": "Riau",
-      "issued": "2026-12-18T03:50:00+07:00",
-      "effective": "2026-12-18T04:00:00+07:00",
-      "expires": "2026-12-18T07:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
-    "1918d3d4473dc086": {
-      "key": "1918d3d4473dc086",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94:2026-12-18T06:55:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/94",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua Tengah",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat. Wilayah yang berpotensi terdampak: Kabupaten Paniai: Wegee Bino, Muye, Bibida, Yatamo, Kebo, Yagai, Wegee Muka, Dogomo, Deiyai Miyo, Pugo Dagi, Paniai Timur, Ekadide. Potensi perluasan wilayah: Kabupaten Paniai: Dumadama, Paniai Barat, Nakama, Teluk Deya.",
-      "region": "Papua Tengah",
-      "issued": "2026-12-18T06:55:00+09:00",
-      "effective": "2026-12-18T07:00:00+09:00",
-      "expires": "2026-12-18T09:00:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "f41e7a2245097b4e": {
       "key": "f41e7a2245097b4e",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-18T04:50:00+07:00",
@@ -88465,10 +88429,20 @@
       "region": "Kepulauan Bangka Belitung",
       "expires": "2026-12-18T07:10:00+07:00",
       "reason": "withdrawn"
+    },
+    "2ccf8421649956fa": {
+      "region": "Riau",
+      "expires": "2026-12-18T07:00:00+07:00",
+      "reason": "expired"
+    },
+    "1918d3d4473dc086": {
+      "region": "Papua Tengah",
+      "expires": "2026-12-18T09:00:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-17T23:51:01.850081+00:00",
+  "last_checked_at": "2026-12-18T00:01:00.143581+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199790,13 +199764,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-17T23:50:45.681765+00:00",
-  "website_active_count": 12,
+  "website_checked_at": "2026-12-18T00:00:48.721360+00:00",
+  "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-17T23:51:01.850081+00:00",
-  "last_collection_at": "2026-12-17T23:51:01.850081+00:00",
+  "last_collection_attempt_at": "2026-12-18T00:01:00.143581+00:00",
+  "last_collection_at": "2026-12-18T00:01:00.143581+00:00",
   "runner_id": "50176929069",
-  "active_province_count": 12,
+  "active_province_count": 10,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
