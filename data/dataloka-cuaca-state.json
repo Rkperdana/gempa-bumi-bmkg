@@ -72517,24 +72517,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "83441d72d9e44467": {
-      "key": "83441d72d9e44467",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-18T06:00:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maros: Mandai, Tanralili, Kabupaten Wajo: Pitumpanua, Kabupaten Luwu: Larompong Selatan. Potensi perluasan wilayah: Kabupaten Bone: Sibulue, Barebbo, Awangpone, Tellu Siattinge, Cenrana, Tanete Riattang, Tanete Riattang Timur, Kabupaten Maros: Marusu, Tompobulu, Turikale, Kabupaten Wajo: Takkalalla, Sajoanging, Bola, Penrang, Keera, Kabupaten Luwu: Larompong, Suli, Bajo, Belopa, Kamanre, Belopa Utara, Ponrang Selatan, Kota Makassar: Biringkanaya.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-18T06:00:00+08:00",
-      "effective": "2026-12-18T06:30:00+08:00",
-      "expires": "2026-12-18T08:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "9f4a46b52e649679": {
       "key": "9f4a46b52e649679",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T05:35:00+07:00",
@@ -72659,23 +72641,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
-    "2c3c6fe5a643fd8b": {
-      "key": "2c3c6fe5a643fd8b",
-      "identifier": "2.49.0.1.360.0.2026.12.18.00.73.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CSL20261217006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Sulawesi Selatan",
-      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 06:30 WITA di sebagian wilayah Sulawesi Selatan, khususnya di LAROMPONG SELATAN, MANDAI, PITUMPANUA, TANRALILI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 08:30 WITA.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-18T06:00:00+08:00",
-      "effective": "2026-12-18T06:30:00+08:00",
-      "expires": "2026-12-18T08:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-18"
     },
     "1c9c8209fa3d98b5": {
@@ -88474,12 +88439,20 @@
       "region": "Papua Tengah",
       "expires": "2026-12-18T09:00:00+09:00",
       "reason": "expired"
+    },
+    "83441d72d9e44467": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-18T08:30:00+08:00",
+      "reason": "withdrawn"
+    },
+    "2c3c6fe5a643fd8b": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-18T08:30:00+08:00",
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
-  ],
-  "last_checked_at": "2026-12-18T00:01:00.143581+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-18T00:20:52.388545+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199801,13 +199774,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T00:10:39.793270+00:00",
-  "website_active_count": 11,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
-  ],
-  "last_collection_attempt_at": "2026-12-18T00:10:53.705457+00:00",
-  "last_collection_at": "2026-12-18T00:10:53.705457+00:00",
+  "website_checked_at": "2026-12-18T00:20:40.057677+00:00",
+  "website_active_count": 10,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-18T00:20:52.388545+00:00",
+  "last_collection_at": "2026-12-18T00:20:52.388545+00:00",
   "runner_id": "50176929069",
   "active_province_count": 11,
   "status_updates": {
