@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "942fd2eb407e2570": {
-      "key": "942fd2eb407e2570",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-18T04:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Selatan: Kluet Utara, Trumon, Kabupaten Aceh Tengah: Rusip Antara, Kabupaten Aceh Barat: Sungai Mas, Kabupaten Aceh Besar: Mesjid Raya, Kabupaten Pidie: Geumpang, Tangse, Mane, Kabupaten Simeulue: Simeulue Tengah, Salang, Teupah Barat, Simeulue Timur, Teluk Dalam, Simeulue Barat, Teupah Selatan, Alapan, Teupah Tengah, Simeulue Cut, Kabupaten Aceh Singkil: Singkil, Singkil Utara, Kuala Baru, Pulau Banyak Barat, Kabupaten Pidie Jaya: Bandar Baru. Potensi perluasan wilayah: Kabupaten Aceh Tenggara: Lawe Alas, Lawe Sigala-Gala, Bambel, Badar, Babul Makmur, Lawe Bulan, Bukit Tusam, Semadam, Ketambe, Deleng Pokhkisen, Lawe Sumur, Leuser, Kabupaten Bireuen: Peusangan, Gandapura, Jangka, Kota Juang, Kuala, Kuta Blang, Kabupaten Gayo Lues: Pining, Kabupaten Aceh Tamiang: Manyak Payed, Bendahara, Karang Baru, Seruway, Kejuruan Muda, Tamiang Hulu, Rantau, Banda Mulia, Tenggulun, Kota Langsa: Langsa Timur, Langsa Barat, Langsa Kota, Langsa Lama.",
-      "region": "Aceh",
-      "issued": "2026-12-18T04:00:00+07:00",
-      "effective": "2026-12-18T04:10:00+07:00",
-      "expires": "2026-12-18T07:30:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "f41e7a2245097b4e": {
       "key": "f41e7a2245097b4e",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/12:2026-12-18T04:50:00+07:00",
@@ -72655,6 +72637,24 @@
       "issued": "2026-12-18T06:50:00+07:00",
       "effective": "2026-12-18T07:00:00+07:00",
       "expires": "2026-12-18T10:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-18"
+    },
+    "09e4f8ebc49cb3a9": {
+      "key": "09e4f8ebc49cb3a9",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-18T08:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bone: Mare, Sibulue, Awangpone, Tellu Siattinge, Cenrana, Tanete Riattang Timur. Potensi perluasan wilayah: Kabupaten Bone: Salomekko, Tonra, Barebbo, Cina, Ponre, Ulaweng, Palakka, Ajangale, Dua Boccoe, Tanete Riattang, Tanete Riattang Barat, Amali, Bengo, Patimpeng, Kabupaten Wajo: Takkalalla, Bola, Penrang.",
+      "region": "Sulawesi Selatan",
+      "issued": "2026-12-18T08:00:00+08:00",
+      "effective": "2026-12-18T08:30:00+08:00",
+      "expires": "2026-12-18T10:00:00+08:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -88449,10 +88449,15 @@
       "region": "Sulawesi Selatan",
       "expires": "2026-12-18T08:30:00+08:00",
       "reason": "withdrawn"
+    },
+    "942fd2eb407e2570": {
+      "region": "Aceh",
+      "expires": "2026-12-18T07:30:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T00:20:52.388545+00:00",
+  "last_checked_at": "2026-12-18T00:30:53.571896+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199774,13 +199779,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T00:20:40.057677+00:00",
+  "website_checked_at": "2026-12-18T00:30:42.120143+00:00",
   "website_active_count": 10,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T00:20:52.388545+00:00",
-  "last_collection_at": "2026-12-18T00:20:52.388545+00:00",
+  "last_collection_attempt_at": "2026-12-18T00:30:53.571896+00:00",
+  "last_collection_at": "2026-12-18T00:30:53.571896+00:00",
   "runner_id": "50176929069",
-  "active_province_count": 11,
+  "active_province_count": 10,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
