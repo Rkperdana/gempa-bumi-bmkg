@@ -72713,6 +72713,41 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
+    },
+    "b35aa8d7ab34477f": {
+      "key": "b35aa8d7ab34477f",
+      "identifier": "2.49.0.1.360.0.2026.12.18.04.52.004",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNB20261218004_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Barat",
+      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 12:00 WITA di sebagian wilayah Nusa Tenggara Barat, khususnya di AIKMEL, ALAS, BATU LANTEH, BATU LAYAR, BATUKLIANG UTARA, BELO, DONGGO, EMPANG, GUNUNGSARI, HU'U, KOPANG, LANGGUDU, LANTUNG, LEMBAR, MONTONG GADING, PARADO, PEKAT, PLAMPANG, POTO TANO, PRAYA BARAT, PRAYA BARAT DAYA, PRINGGABAYA, PRINGGASELA, PUJUT, RASANAE TIMUR, ROPANG, SAMBELIA, SEKONGKANG, SEKOTONG, SIKUR, SUWELA, TAMBORA, TANJUNG, WANASABA, WAWO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 15:00 WITA.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-18T11:52:00+08:00",
+      "effective": "2026-12-18T12:00:00+08:00",
+      "expires": "2026-12-18T15:00:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-18"
+    },
+    "2d2fdae6f016f999": {
+      "key": "2d2fdae6f016f999",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-18T13:42:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua",
+      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kepulauan Yapen: Yapen Selatan, Yapen Barat, Angkaisera, Poom, Kosiwo, Yapen Utara, Wonawa, Anotaurei, Kabupaten Biak Numfor: Biak Kota, Biak Utara, Biak Timur, Biak Barat, Padaido, Yendidori, Samofa, Andey, Oridek. Potensi perluasan wilayah: Kabupaten Kepulauan Yapen: Kepulauan Ambai, Windesi, Pulau Yerui, Yawakukat.",
+      "region": "Papua",
+      "issued": "2026-12-18T13:42:00+09:00",
+      "effective": "2026-12-18T13:50:00+09:00",
+      "expires": "2026-12-18T16:00:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-18"
     }
   },
   "skipped": {
@@ -88649,7 +88684,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
+  ],
   "last_checked_at": "2026-12-18T04:41:55.302780+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -199972,13 +200009,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T04:41:40.677591+00:00",
-  "website_active_count": 12,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T04:41:55.302780+00:00",
-  "last_collection_at": "2026-12-18T04:41:55.302780+00:00",
+  "website_checked_at": "2026-12-18T04:51:42.104167+00:00",
+  "website_active_count": 13,
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52"
+  ],
+  "last_collection_attempt_at": "2026-12-18T04:51:57.707030+00:00",
+  "last_collection_at": "2026-12-18T04:51:57.707030+00:00",
   "runner_id": "50219002028",
-  "active_province_count": 12,
+  "active_province_count": 13,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
