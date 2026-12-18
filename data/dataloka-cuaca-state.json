@@ -72679,21 +72679,22 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
     },
-    "d597256df07a229a": {
-      "key": "d597256df07a229a",
-      "identifier": "2.49.0.1.360.0.2026.12.18.21.65.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261218005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 03:34 WITA di sebagian wilayah Kalimantan Utara, khususnya di TANJUNG PALAS TENGAH, TANJUNG PALAS UTARA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 07:22 WITA.",
+    "43dddbb07864c145": {
+      "key": "43dddbb07864c145",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-19T05:57:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Barat, Peso Hilir. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Timur, Tanjung Selor, Tanjung Palas Tengah, Peso, Kabupaten Malinau: Malinau Selatan, Malinau Selatan Hulu.",
       "region": "Kalimantan Utara",
-      "issued": "2026-12-19T03:22:00+08:00",
-      "effective": "2026-12-19T03:34:00+08:00",
-      "expires": "2026-12-19T07:22:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "issued": "2026-12-19T05:57:00+08:00",
+      "effective": "2026-12-19T06:09:00+08:00",
+      "expires": "2026-12-19T08:30:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
       "daily_wib": "2026-12-19"
     }
   },
@@ -89839,10 +89840,15 @@
       "region": "Kalimantan Utara",
       "expires": "2026-12-19T07:22:00+08:00",
       "reason": "withdrawn"
+    },
+    "d597256df07a229a": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-19T07:22:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T22:05:28.366711+00:00",
+  "last_checked_at": "2026-12-18T22:15:28.816769+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -201164,11 +201170,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T22:05:14.646973+00:00",
-  "website_active_count": 11,
+  "website_checked_at": "2026-12-18T22:15:15.282041+00:00",
+  "website_active_count": 12,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T22:05:28.366711+00:00",
-  "last_collection_at": "2026-12-18T22:05:28.366711+00:00",
+  "last_collection_attempt_at": "2026-12-18T22:15:28.816769+00:00",
+  "last_collection_at": "2026-12-18T22:15:28.816769+00:00",
   "runner_id": "50358256922",
   "active_province_count": 12,
   "status_updates": {
