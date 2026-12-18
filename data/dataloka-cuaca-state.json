@@ -72589,24 +72589,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "e331ed18fc64024d": {
-      "key": "e331ed18fc64024d",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T18:33:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Tengah",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kapuas: Selat, Kapuas Hilir, Kapuas Timur, Kapuas Kuala, Kapuas Barat, Basarang, Tamban Catur, Bataguh, Kabupaten Katingan: Mendawai, Kabupaten Seruyan: Hanau, Seruyan Raya, Kabupaten Pulang Pisau: Pandih Batu, Kahayan Hilir, Maliku. Potensi perluasan wilayah: Kabupaten Kotawaringin Barat: Kumai, Arut Selatan, Kotawaringin Lama, Arut Utara, Pangkalan Lada, Pangkalan Banteng, Kabupaten Kotawaringin Timur: Cempaga, Baamang, Mentawa Baru Ketapang, Mentaya Hilir Utara, Mentaya Hilir Selatan, Pulau Hanaut, Teluk Sampit, Seranau, Cempaga Hulu, Telawang, Kabupaten Kapuas: Pulau Petak, Kapuas Murung, Mantangai, Timpah, Dadahup, Kabupaten Barito Selatan: Jenamas, Dusun Hilir, Gn. Bintang Awai, Dusun Selatan, Kabupaten Katingan: Kamipang, Marikit, Katingan Kuala, Petak Malai, Kabupaten Seruyan: Seruyan Hilir, Seruyan Tengah, Danau Sembuluh, Seruyan Hilir Timur, Danau Seluluk, Batu Ampar, Kabupaten Sukamara: Sukamara, Kabupaten Lamandau: Lamandau, Menthobi Raya, Sematu Jaya, Kabupaten Gunung Mas: Sepang Simin, Kurun, Tewah, Rungan, Manuhing, Mihing Raya, Rungan Hulu, Mahuning Raya, Rungan Barat, Kabupaten Pulang Pisau: Kahayan Kuala, Kahayan Tengah, Banama Tingang, Jabiren, Sebangau Kuala, Kabupaten Barito Timur: Patangkep Tutui, Awang, Dusun Tengah, Pematang Karau, Raren Batuah, Paku, Kota Palangkaraya: Pahandut, Bukit Batu, Jekan Raya, Sabangau, Rakumpit.",
-      "region": "Kalimantan Tengah",
-      "issued": "2026-12-18T18:33:00+07:00",
-      "effective": "2026-12-18T18:45:00+07:00",
-      "expires": "2026-12-18T20:00:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "238b0dba44b8baf7": {
       "key": "238b0dba44b8baf7",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-18T20:40:00+09:00",
@@ -89470,10 +89452,15 @@
       "region": "Kalimantan Timur",
       "expires": "2026-12-18T20:45:00+08:00",
       "reason": "expired"
+    },
+    "e331ed18fc64024d": {
+      "region": "Kalimantan Tengah",
+      "expires": "2026-12-18T20:00:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T12:53:41.004123+00:00",
+  "last_checked_at": "2026-12-18T13:03:32.492682+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200795,13 +200782,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T12:53:20.822219+00:00",
-  "website_active_count": 17,
+  "website_checked_at": "2026-12-18T13:03:13.474992+00:00",
+  "website_active_count": 16,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T12:53:41.004123+00:00",
-  "last_collection_at": "2026-12-18T12:53:41.004123+00:00",
+  "last_collection_attempt_at": "2026-12-18T13:03:32.492682+00:00",
+  "last_collection_at": "2026-12-18T13:03:32.492682+00:00",
   "runner_id": "50257740696",
-  "active_province_count": 17,
+  "active_province_count": 16,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
