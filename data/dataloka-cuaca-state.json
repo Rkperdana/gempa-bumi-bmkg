@@ -72767,6 +72767,23 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-19"
+    },
+    "c44823f7e523da71": {
+      "key": "c44823f7e523da71",
+      "identifier": "2.49.0.1.360.0.2026.12.18.18.74.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CST20261218002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Sulawesi Tenggara",
+      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 23:30 WITA di sebagian wilayah Sulawesi Tenggara, khususnya di ABUKI, ANDOWIA, ASERA, ASINUA, BARANGKA, BATU PUTIH, BATUKARA, BAULA, BONE, BONEGUNU, IWOIMENDAA, KABANGKA, KABAWO, KAMBOWA, KAPONTORI, KATOI, KEP. MASALOKA RAYA, KODEOHA, KOLAKA, KONTU KOWUNA, KONTUNAGA, LADONGI, LALOLAE, LAMBAI, LANTARI JAYA, LASALIMU, LASALIMU SELATAN, LASOLO, LASUSUA, LATAMBAGA, LATOMA, LAWA, LOEA, LOHIA, MAGINTI, MALIGANO, MAROBO, MATA OLEO, MATA USU, MAWASANGKA, MAWASANGKA TENGAH, MAWASANGKA TIMUR, MOLAWE, MOWEWE, NGAPA, PADANGGUNI, PAKUE, PAKUE TENGAH, PAKUE UTARA, PARIGI, PASI KOLAGA, PASIR PUTIH, POLEANG, POLEANG BARAT, POLEANG SELATAN, POLEANG TENGAH, POLEANG TENGGARA, POLEANG UTARA, POLINGGONA, POMALAA, RANTE ANGIN, RAROWATU, RAROWATU UTARA, RUMBIA, RUMBIA TENGAH, SAMATURU, SAWERIGADI, SIOTAPINA, TANGGETADA, TINANGGEA, TINONDO, TIRAWUTA, TIWORO KEPULAUAN, TIWORO SELATAN, TIWORO TENGAH, TIWORO UTARA, TIWU, TOARI, TOLALA, TONGAUNA UTARA, TONGKUNO, TONGKUNO SELATAN, TONTONUNU, UEESI, UEPAI, ULUIWOI, WADAGA, WAKORUMBA SELATAN, WATUBANGGA, WATUNOHU, WAWO, WOLO, WUNDULAKO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 02:30 WITA.",
+      "region": "Sulawesi Tenggara",
+      "issued": "2026-12-18T23:00:00+08:00",
+      "effective": "2026-12-18T23:30:00+08:00",
+      "expires": "2026-12-19T02:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-19"
     }
   },
   "skipped": {
@@ -89768,7 +89785,9 @@
       "reason": "withdrawn"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+  ],
   "last_checked_at": "2026-12-18T18:14:34.866051+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -201091,12 +201110,14 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T18:14:16.958438+00:00",
+  "website_checked_at": "2026-12-18T18:15:18.046907+00:00",
   "website_active_count": 15,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T18:14:34.866051+00:00",
-  "last_collection_at": "2026-12-18T18:14:34.866051+00:00",
-  "runner_id": "50304326083",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
+  ],
+  "last_collection_attempt_at": "2026-12-18T18:15:35.856421+00:00",
+  "last_collection_at": "2026-12-18T18:15:35.856421+00:00",
+  "runner_id": "50358256922",
   "active_province_count": 16,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
