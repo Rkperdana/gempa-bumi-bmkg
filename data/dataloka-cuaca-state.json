@@ -72679,24 +72679,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "4d82b2e9bc893d69": {
-      "key": "4d82b2e9bc893d69",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63:2026-12-18T15:25:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/63",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Tanah Laut: Bati Bati, Kintap, Kabupaten Banjar: Pengaron, Sungai Pinang, Aranio, Paramasan, Telaga Bauntung, Kabupaten Tapin: Piani, Bungur, Kabupaten Hulu Sungai Selatan: Sungai Raya, Padang Batung, Telaga Langsat, Angkinang, Kandangan, Simpur, Daha Selatan, Daha Utara, Kalumpang, Loksado, Daha Barat, Kabupaten Hulu Sungai Tengah: Haruyan, Labuan Amas Selatan, Labuan Amas Utara, Kabupaten Hulu Sungai Utara: Babirik, Sungai Pandan, Kabupaten Tanah Bumbu: Satui, Kusan Hulu, Mantewe, Kota Banjarbaru: Banjarbaru Utara. Potensi perluasan wilayah: Kabupaten Tanah Laut: Jorong, Kurau, Batu Ampar, Bajuin, Bumi Makmur, Kabupaten Banjar: Aluh Aluh, Sungai Tabuk, Martapura, Karang Intan, Astambul, Simpang Empat, Mataraman, Beruntung Baru, Martapura Barat, Martapura Timur, Sambung Makmur, Kabupaten Barito Kuala: Cerbon, Bakumpai, Kuripan, Tabukan, Marabahan, Jejangkit, Kabupaten Tapin: Binuang, Tapin Selatan, Tapin Tengah, Tapin Utara, Candi Laras Selatan, Candi Laras Utara, Bakarangan, Lokpaikat, Salam Babaris, Hatungun, Kabupaten Hulu Sungai Utara: Danau Panggang, Paminggir, Kota Banjarbaru: Landasan Ulin, Cempaka, Banjarbaru Selatan, Liang Anggang.",
-      "region": "Kalimantan Selatan",
-      "issued": "2026-12-18T15:25:00+08:00",
-      "effective": "2026-12-18T15:35:00+08:00",
-      "expires": "2026-12-18T17:35:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "681a27ddf2d7846f": {
       "key": "681a27ddf2d7846f",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/53:2026-12-18T15:30:00+08:00",
@@ -72982,6 +72964,23 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
+      "daily_wib": "2026-12-18"
+    },
+    "a4e746ae92d7d8ec": {
+      "key": "a4e746ae92d7d8ec",
+      "identifier": "2.49.0.1.360.0.2026.12.18.08.63.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKS20261218002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Selatan",
+      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 15:35 WITA di sebagian wilayah Kalimantan Selatan, khususnya di ANGKINANG, ARANIO, BABIRIK, BANJARBARU UTARA, BATI BATI, BUNGUR, DAHA BARAT, DAHA SELATAN, DAHA UTARA, HARUYAN, KALUMPANG, KANDANGAN, KINTAP, KUSAN HULU, LABUAN AMAS SELATAN, LABUAN AMAS UTARA, LOKSADO, MANTEWE, PADANG BATUNG, PARAMASAN, PENGARON, PIANI, SATUI, SIMPUR, SUNGAI PANDAN, SUNGAI PINANG, SUNGAI RAYA, TELAGA BAUNTUNG, TELAGA LANGSAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 17:35 WITA.",
+      "region": "Kalimantan Selatan",
+      "issued": "2026-12-18T15:25:00+08:00",
+      "effective": "2026-12-18T15:35:00+08:00",
+      "expires": "2026-12-18T17:35:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-18"
     }
   },
@@ -89272,10 +89271,15 @@
       "region": "Kalimantan Tengah",
       "expires": "2026-12-18T16:10:00+07:00",
       "reason": "withdrawn"
+    },
+    "4d82b2e9bc893d69": {
+      "region": "Kalimantan Selatan",
+      "expires": "2026-12-18T17:35:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T08:33:53.505425+00:00",
+  "last_checked_at": "2026-12-18T08:43:56.230023+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200597,11 +200601,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T08:33:22.331053+00:00",
-  "website_active_count": 27,
+  "website_checked_at": "2026-12-18T08:43:25.495985+00:00",
+  "website_active_count": 26,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T08:33:53.505425+00:00",
-  "last_collection_at": "2026-12-18T08:33:53.505425+00:00",
+  "last_collection_attempt_at": "2026-12-18T08:43:56.230023+00:00",
+  "last_collection_at": "2026-12-18T08:43:56.230023+00:00",
   "runner_id": "50257740696",
   "active_province_count": 27,
   "status_updates": {
