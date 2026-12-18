@@ -72553,24 +72553,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "df5715f78271fb24": {
-      "key": "df5715f78271fb24",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64:2026-12-18T21:05:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/64",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Timur",
-      "description": "BMKG memperingatkan potensi hujan sedang hingga lebat, Kilat/Petir. Wilayah yang berpotensi terdampak: Kabupaten Kutai Kartanegara: Kembang Janggut, Kabupaten Berau: Tabalar, Kabupaten Kutai Barat: Muara Pahu, Jempang, Bongan, Siluq Ngurai, Kabupaten Kutai Timur: Muara Ancalong, Kabupaten Mahakam Ulu: Long Apari, Long Pahangai. Potensi perluasan wilayah: Kabupaten Paser: Long Kali, Kabupaten Berau: Maratua.",
-      "region": "Kalimantan Timur",
-      "issued": "2026-12-18T21:05:00+08:00",
-      "effective": "2026-12-18T21:15:00+08:00",
-      "expires": "2026-12-18T23:20:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "9eb81ff1aaef51a5": {
       "key": "9eb81ff1aaef51a5",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T20:00:00+07:00",
@@ -72781,6 +72763,41 @@
       "issued": "2026-12-18T21:12:00+07:00",
       "effective": "2026-12-18T21:22:00+07:00",
       "expires": "2026-12-19T00:42:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-18"
+    },
+    "0429a39d53d54040": {
+      "key": "0429a39d53d54040",
+      "identifier": "2.49.0.1.360.0.2026.12.18.14.64.003",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKT20261218003_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Kalimantan Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 21:15 WITA di sebagian wilayah Kalimantan Timur, khususnya di BONGAN, JEMPANG, KEMBANG JANGGUT, LONG APARI, LONG PAHANGAI, MUARA ANCALONG, MUARA PAHU, SILUQ NGURAI, TABALAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 23:20 WITA.",
+      "region": "Kalimantan Timur",
+      "issued": "2026-12-18T21:05:00+08:00",
+      "effective": "2026-12-18T21:15:00+08:00",
+      "expires": "2026-12-18T23:20:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-18"
+    },
+    "79c411302e1232f4": {
+      "key": "79c411302e1232f4",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92:2026-12-18T23:32:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/92",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Papua Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Fakfak: Kramongmongga, Teluk Patipi, Kayauni, Furwagi. Potensi perluasan wilayah: Kabupaten Fakfak: Fak-Fak, Fak-Fak Barat, Fak-Fak Timur, Kokas, Fak-Fak Tengah, Pariwari, Wartutin, Fakfak Timur Tengah, Arguni, Mbahamdandara, Kabupaten Teluk Wondama: Naikere, Rasiei, Kabupaten Kaimana: Teluk Etna, Yamor.",
+      "region": "Papua Barat",
+      "issued": "2026-12-18T23:32:00+09:00",
+      "effective": "2026-12-18T23:40:00+09:00",
+      "expires": "2026-12-19T02:00:00+09:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -89555,10 +89572,15 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-18T22:30:00+08:00",
       "reason": "expired"
+    },
+    "df5715f78271fb24": {
+      "region": "Kalimantan Timur",
+      "expires": "2026-12-18T23:20:00+08:00",
+      "reason": "withdrawn"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T14:34:44.346457+00:00",
+  "last_checked_at": "2026-12-18T14:44:47.371417+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200880,13 +200902,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T14:34:23.024973+00:00",
+  "website_checked_at": "2026-12-18T14:44:28.227878+00:00",
   "website_active_count": 17,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T14:34:44.346457+00:00",
-  "last_collection_at": "2026-12-18T14:34:44.346457+00:00",
+  "last_collection_attempt_at": "2026-12-18T14:44:47.371417+00:00",
+  "last_collection_at": "2026-12-18T14:44:47.371417+00:00",
   "runner_id": "50304326083",
-  "active_province_count": 17,
+  "active_province_count": 18,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
