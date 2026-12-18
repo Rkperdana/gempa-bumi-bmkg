@@ -72751,23 +72751,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
     },
-    "ede40e92cfa1c940": {
-      "key": "ede40e92cfa1c940",
-      "identifier": "2.49.0.1.360.0.2026.12.18.18.14.007",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CRU20261218007_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Riau",
-      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 00:15 WIB di sebagian wilayah Riau, khususnya di BUKIT BATU, BUKIT BATU, MEDANG KAMPAI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 03:30 WIB.",
-      "region": "Riau",
-      "issued": "2026-12-19T00:05:00+07:00",
-      "effective": "2026-12-19T00:15:00+07:00",
-      "expires": "2026-12-19T03:30:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-19"
-    },
     "c44823f7e523da71": {
       "key": "c44823f7e523da71",
       "identifier": "2.49.0.1.360.0.2026.12.18.18.74.002",
@@ -72783,6 +72766,24 @@
       "urgency": "Immediate",
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-19"
+    },
+    "f8ceea50ab97741b": {
+      "key": "f8ceea50ab97741b",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14:2026-12-19T01:10:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/14",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Riau",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kampar: Xiii Koto Kampar, Kampar Kiri, Kampar Kiri Hulu, Koto Kampar Hulu, Kabupaten Bengkalis: Bukit Batu, Rupat, Rupat Utara, Kabupaten Rokan Hulu: Rokan Iv Koto, Pendalian Iv Koto, Kabupaten Kuantan Singingi: Singingi, Singingi Hilir, Kota Dumai: Medang Kampai. Potensi perluasan wilayah: Kabupaten Kampar: Bangkinang Kota, Kampar, Tambang, Kuok, Siak Hulu, Kampar Kiri Hilir, Tapung, Tapung Hilir, Tapung Hulu, Salo, Rumbio Jaya, Bangkinang, Perhentian Raja, Kampar Timur, Kampar Utara, Kampar Kiri Tengah, Gunung Sahilan, Kabupaten Bengkalis: Mandau, Siak Kecil, Pinggir, Kabupaten Rokan Hulu: Ujung Batu, Kunto Darussalam, Tandun, Kabun, Bonai Darussalam, Pagaran Tapah Darussalam, Kabupaten Rokan Hilir: Bangko, Tanah Putih, Rimba Melintang, Sinaboi, Tanah Putih Tanjung Melawan, Batu Hampar, Rantau Kopar, Kabupaten Siak: Sungai Mandau, Kandis, Kota Pekanbaru: Bukit Raya, Tampan, Marpoyan Damai, Payung Sekaki, Kota Dumai: Dumai Barat, Dumai Timur, Bukit Kapur, Sungai Sembilan, Dumai Kota, Dumai Selatan.",
+      "region": "Riau",
+      "issued": "2026-12-19T01:10:00+07:00",
+      "effective": "2026-12-19T01:20:00+07:00",
+      "expires": "2026-12-19T04:00:00+07:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
       "daily_wib": "2026-12-19"
     }
   },
@@ -89780,6 +89781,11 @@
       "reason": "expired"
     },
     "dd654722476f50e9": {
+      "region": "Riau",
+      "expires": "2026-12-19T03:30:00+07:00",
+      "reason": "withdrawn"
+    },
+    "ede40e92cfa1c940": {
       "region": "Riau",
       "expires": "2026-12-19T03:30:00+07:00",
       "reason": "withdrawn"
@@ -201110,13 +201116,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T18:15:18.046907+00:00",
-  "website_active_count": 15,
+  "website_checked_at": "2026-12-18T18:25:20.712218+00:00",
+  "website_active_count": 16,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
   ],
-  "last_collection_attempt_at": "2026-12-18T18:15:35.856421+00:00",
-  "last_collection_at": "2026-12-18T18:15:35.856421+00:00",
+  "last_collection_attempt_at": "2026-12-18T18:25:38.631669+00:00",
+  "last_collection_at": "2026-12-18T18:25:38.631669+00:00",
   "runner_id": "50358256922",
   "active_province_count": 16,
   "status_updates": {
