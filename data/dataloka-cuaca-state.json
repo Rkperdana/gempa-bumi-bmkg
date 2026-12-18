@@ -72571,24 +72571,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "37523a7bae5b2f5c": {
-      "key": "37523a7bae5b2f5c",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31:2026-12-18T17:00:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/31",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Jabodetabek",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bogor: Leuwiliang, Pamijahan, Nanggung, Ciawi, Cisarua, Megamendung, Klapanunggal, Sukajaya, Tanjungsari, Tenjolaya. Potensi perluasan wilayah: Kota Jakarta Pusat: Tanah Abang, Kota Jakarta Barat: Kebon Jeruk, Pal Merah, Kembangan, Kota Jakarta Selatan: Tebet, Setiabudi, Mampang Prapatan, Pasar Minggu, Kebayoran Lama, Cilandak, Kebayoran Baru, Pancoran, Jagakarsa, Pesanggrahan, Kota Jakarta Timur: Kramatjati, Pasar Rebo, Makasar, Ciracas, Cipayung, Kabupaten Bogor: Cibinong, Gunung Putri, Citeureup, Sukaraja, Babakan Madang, Jonggol, Cileungsi, Cariu, Sukamakmur, Parung, Gunung Sindur, Kemang, Bojong Gede, Ciampea, Cibungbulang, Rumpin, Jasinga, Cigudeg, Caringin, Cijeruk, Ciomas, Dramaga, Tamansari, Ciseeng, Ranca Bungur, Tajurhalang, Cigombong, Leuwisadeng, Kabupaten Bekasi: Setu, Serang Baru, Cibarusah, Bojongmangu, Kota Bogor: Bogor Selatan, Bogor Timur, Bogor Tengah, Bogor Barat, Bogor Utara, Tanah Sareal, Kota Bekasi: Bekasi Selatan, Bantar Gebang, Pondok Gede, Jatiasih, Jati Sempurna, Pondok Melati, Kota Depok: Pancoran Mas, Cimanggis, Sawangan, Limo, Sukmajaya, Beji, Cipayung, Cilodong, Cinere, Tapos, Bojongsari, Kota Tangerang: Ciledug, Karang Tengah, Larangan, Kota Tangerang Selatan: Pondok Aren, Ciputat, Ciputat Timur, Pamulang, Setu.",
-      "region": "Jabodetabek",
-      "issued": "2026-12-18T17:00:00+07:00",
-      "effective": "2026-12-18T17:10:00+07:00",
-      "expires": "2026-12-18T19:10:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "cdf77b5f2a00f83d": {
       "key": "cdf77b5f2a00f83d",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/36:2026-12-18T16:50:00+07:00",
@@ -72803,23 +72785,6 @@
       "urgency": null,
       "certainty": null,
       "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
-    "f23b1c03c6edb0f6": {
-      "key": "f23b1c03c6edb0f6",
-      "identifier": "2.49.0.1.360.0.2026.12.18.12.31.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJK20261218006_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Jakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 17:10 WIB di sebagian wilayah Jakarta, khususnya di CIAWI, CISARUA, KLAPANUNGGAL, LEUWILIANG, MEGAMENDUNG, NANGGUNG, PAMIJAHAN, SUKAJAYA, TANJUNGSARI, TENJOLAYA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 19:10 WIB.",
-      "region": "Jakarta",
-      "issued": "2026-12-18T17:00:00+07:00",
-      "effective": "2026-12-18T17:10:00+07:00",
-      "expires": "2026-12-18T19:10:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-18"
     },
     "238b0dba44b8baf7": {
@@ -89484,10 +89449,20 @@
       "region": "Jakarta",
       "expires": "2026-12-18T19:10:00+07:00",
       "reason": "withdrawn"
+    },
+    "37523a7bae5b2f5c": {
+      "region": "Jabodetabek",
+      "expires": "2026-12-18T19:10:00+07:00",
+      "reason": "expired"
+    },
+    "f23b1c03c6edb0f6": {
+      "region": "Jakarta",
+      "expires": "2026-12-18T19:10:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T12:03:49.601711+00:00",
+  "last_checked_at": "2026-12-18T12:13:36.879295+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200809,13 +200784,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T12:03:25.008686+00:00",
-  "website_active_count": 21,
+  "website_checked_at": "2026-12-18T12:13:12.765691+00:00",
+  "website_active_count": 20,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T12:03:49.601711+00:00",
-  "last_collection_at": "2026-12-18T12:03:49.601711+00:00",
+  "last_collection_attempt_at": "2026-12-18T12:13:36.879295+00:00",
+  "last_collection_at": "2026-12-18T12:13:36.879295+00:00",
   "runner_id": "50257740696",
-  "active_province_count": 21,
+  "active_province_count": 20,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
