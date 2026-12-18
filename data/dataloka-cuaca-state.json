@@ -72499,24 +72499,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "50a479d29c779a49": {
-      "key": "50a479d29c779a49",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91:2026-12-18T09:30:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/91",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Papua",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Jayapura: Sentani, Sentani Timur, Depapre, Sentani Barat, Kemtuk, Kemtuk Gresi, Demta, Ebungfao, Waibu, Raveni Rara, Yokari, Kabupaten Biak Numfor: Biak Timur, Padaido, Kabupaten Keerom: Arso, Skanto, Arso Timur, Arso Barat, Kota Jayapura: Jayapura Utara, Jayapura Selatan, Abepura, Muara Tami, Heram. Potensi perluasan wilayah: Kabupaten Jayapura: Nimboran, Nimbokrang, Unurum Guay, Kaureh, Nambluong, Yapsi, Gresi Selatan, Kabupaten Biak Numfor: Biak Kota, Aimando Padaido, Oridek, Kabupaten Sarmi: Bonggo Timur, Kabupaten Keerom: Mannem.",
-      "region": "Papua",
-      "issued": "2026-12-18T09:30:00+09:00",
-      "effective": "2026-12-18T09:40:00+09:00",
-      "expires": "2026-12-18T11:40:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "0451f86509a5d51a": {
       "key": "0451f86509a5d51a",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/62:2026-12-18T07:50:00+07:00",
@@ -72619,6 +72601,24 @@
       "issued": "2026-12-18T10:14:00+08:00",
       "effective": "2026-12-18T10:15:00+08:00",
       "expires": "2026-12-18T12:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-18"
+    },
+    "dda771c3f0fa999f": {
+      "key": "dda771c3f0fa999f",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61:2026-12-18T09:25:00+07:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/61",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Kalimantan Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Kubu Raya: Sungai Kakap. Potensi perluasan wilayah: Kabupaten Mempawah: Mempawah Hilir, Sungai Pinyuh, Mempawah Timur, Kabupaten Ketapang: Matan Hilir Utara, Manis Mata, Sandai, Sungai Laur, Nanga Tayap, Tumbang Titi, Jelai Hulu, Hulu Sungai, Simpang Dua, Pemahan, Kabupaten Sintang: Ambalau, Kabupaten Bengkayang: Sungai Raya, Ledo, Suti Semarang, Lumar, Tujuh Belas, Kabupaten Landak: Ngabang, Kabupaten Sekadau: Nanga Taman, Kabupaten Melawi: Sokan, Kabupaten Kayong Utara: Sukadana, Simpang Hilir, Pulau Maya, Kepulauan Karimata, Kabupaten Kubu Raya: Sungai Raya, Batu Ampar, Kubu, Rasau Jaya, Teluk Pakedai, Kota Pontianak: Pontianak Selatan, Pontianak Timur, Pontianak Barat, Pontianak Utara, Pontianak Kota, Pontianak Tenggara.",
+      "region": "Kalimantan Barat",
+      "issued": "2026-12-18T09:25:00+07:00",
+      "effective": "2026-12-18T09:35:00+07:00",
+      "expires": "2026-12-18T11:35:00+07:00",
       "severity": null,
       "urgency": null,
       "certainty": null,
@@ -88468,10 +88468,15 @@
       "region": "Nusa Tenggara Barat",
       "expires": "2026-12-18T12:00:00+08:00",
       "reason": "withdrawn"
+    },
+    "50a479d29c779a49": {
+      "region": "Papua",
+      "expires": "2026-12-18T11:40:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T02:30:47.027481+00:00",
+  "last_checked_at": "2026-12-18T02:40:48.288672+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -199793,11 +199798,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T02:30:36.758669+00:00",
+  "website_checked_at": "2026-12-18T02:40:39.061649+00:00",
   "website_active_count": 8,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T02:30:47.027481+00:00",
-  "last_collection_at": "2026-12-18T02:30:47.027481+00:00",
+  "last_collection_attempt_at": "2026-12-18T02:40:48.288672+00:00",
+  "last_collection_at": "2026-12-18T02:40:48.288672+00:00",
   "runner_id": "50176929069",
   "active_province_count": 8,
   "status_updates": {
