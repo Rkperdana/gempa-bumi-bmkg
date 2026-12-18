@@ -72517,24 +72517,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
     },
-    "0f08003d7ecfc3d9": {
-      "key": "0f08003d7ecfc3d9",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-18T20:20:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Sekotong, Gunungsari, Batu Layar, Kabupaten Lombok Tengah: Praya Barat, Praya Barat Daya, Kota Mataram: Mataram. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Kediri, Narmada, Labuapi, Lingsar, Lembar, Kuripan, Kabupaten Lombok Tengah: Praya, Jonggat, Batukliang, Pujut, Praya Timur, Janapria, Pringgarata, Kopang, Praya Tengah, Batukliang Utara, Kabupaten Lombok Timur: Terara, Montong Gading, Kabupaten Sumbawa: Alas, Utan, Batu Lanteh, Sumbawa, Moyo Hilir, Moyo Hulu, Lape, Alas Barat, Labuhan Badas, Buer, Rhee, Unter Iwes, Moyo Utara, Lopok, Kabupaten Dompu: Kempo, Pekat, Manggalewa, Kabupaten Bima: Sanggar, Tambora, Kabupaten Lombok Utara: Tanjung, Pemenang, Kota Mataram: Ampenan, Cakranegara, Sekarbela, Selaparang, Sandubaya.",
-      "region": "Nusa Tenggara Barat",
-      "issued": "2026-12-18T20:20:00+08:00",
-      "effective": "2026-12-18T20:30:00+08:00",
-      "expires": "2026-12-18T22:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-18"
-    },
     "07aca52ae7a42969": {
       "key": "07aca52ae7a42969",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33:2026-12-18T19:20:00+07:00",
@@ -89568,10 +89550,15 @@
       "region": "Aceh",
       "expires": "2026-12-18T22:42:00+07:00",
       "reason": "withdrawn"
+    },
+    "0f08003d7ecfc3d9": {
+      "region": "Nusa Tenggara Barat",
+      "expires": "2026-12-18T22:30:00+08:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [],
-  "last_checked_at": "2026-12-18T14:24:44.750832+00:00",
+  "last_checked_at": "2026-12-18T14:34:44.346457+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -200893,13 +200880,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T14:24:22.429144+00:00",
-  "website_active_count": 18,
+  "website_checked_at": "2026-12-18T14:34:23.024973+00:00",
+  "website_active_count": 17,
   "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T14:24:44.750832+00:00",
-  "last_collection_at": "2026-12-18T14:24:44.750832+00:00",
+  "last_collection_attempt_at": "2026-12-18T14:34:44.346457+00:00",
+  "last_collection_at": "2026-12-18T14:34:44.346457+00:00",
   "runner_id": "50304326083",
-  "active_province_count": 18,
+  "active_province_count": 17,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
