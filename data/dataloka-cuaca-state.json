@@ -72499,24 +72499,6 @@
       "sender": "BMKG",
       "daily_wib": "2026-12-19"
     },
-    "a94c467fc2fe3557": {
-      "key": "a94c467fc2fe3557",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11:2026-12-18T23:23:00+07:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/11",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Aceh",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Aceh Timur: Peudawa, Peureulak Barat, Darul Ihsan, Idi Timur, Kabupaten Aceh Barat: Woyla, Woyla Barat, Woyla Timur, Kabupaten Aceh Besar: Indrapuri, Seulimeum, Montasik, Mesjid Raya, Kuta Baro, Darussalam, Lembah Seulawah, Kota Jantho, Kota Cot Glie, Baitussalam, Krueng Barona Jaya, Blang Bintang, Kabupaten Pidie: Batee, Delima, Indra Jaya, Kota Sigli, Mila, Muara Tiga, Mutiara, Padang Tiji, Peukan Baro, Pidie, Sakti, Simpang Tiga, Tangse, Tiro/Truseb, Keumala, Mutiara Timur, Grong-Grong, Titeue, Kabupaten Aceh Singkil: Pulau Banyak, Pulau Banyak Barat, Kabupaten Gayo Lues: Puteri Betung, Kabupaten Aceh Jaya: Teunom, Krueng Sabee, Setia Bhakti, Sampoiniet, Jaya, Panga, Indra Jaya, Darul Hikmah, Pasie Raya, Kota Banda Aceh: Kuta Alam, Syiah Kuala, Kuta Raja, Ulee Kareng. Potensi perluasan wilayah: Kabupaten Aceh Selatan: Meukek, Trumon, Kluet Tengah, Bakongan Timur, Kota Bahagia, Trumon Tengah, Kabupaten Aceh Tenggara: Badar, Darul Hasanah, Ketambe, Kabupaten Aceh Timur: Darul Aman, Julok, Idi Rayeuk, Birem Bayeun, Nurussalam, Peureulak, Rantau Selamat, Rantau Peureulak, Indra Makmu, Idi Tunong, Banda Alam, Peureulak Timur, Sungai Raya, Peunaron, Kabupaten Aceh Tengah: Ketol, Rusip Antara, Kabupaten Aceh Barat: Johan Pahwalan, Kaway Xvi, Sungai Mas, Samatiga, Bubon, Arongan Lambalek, Pante Ceureumen, Meureubo, Panton Reu, Kabupaten Aceh Besar: Lhoong, Lhoknga, Sukamakmur, Darul Imarah, Peukan Bada, Ingin Jaya, Pulo Aceh, Kuta Malaka, Simpang Tiga, Darul Kamal, Leupung, Kabupaten Pidie: Geumpang, Geulumpang Tiga, Kembang Tanjong, Mane, Glumpang Baro, Kabupaten Simeulue: Teupah Barat, Simeulue Timur, Teluk Dalam, Teupah Selatan, Teupah Tengah, Kabupaten Aceh Singkil: Simpang Kanan, Singkil, Gunung Meriah, Kota Baharu, Singkil Utara, Danau Paris, Suro Makmur, Singkohor, Kuala Baru, Kabupaten Bireuen: Samalanga, Jeunieb, Peudada, Jeumpa, Pandrah, Juli, Simpang Mamplam, Peulimbang, Peusangan Selatan, Kabupaten Gayo Lues: Blangkejeren, Kutapanjang, Pining, Blangpegayon, Dabun Gelang, Teripe Jaya, Kabupaten Nagan Raya: Kuala, Seunagan, Seunagan Timur, Beutong, Darul Makmur, Suka Makmue, Kuala Pesisir, Tadu Raya, Tripa Makmur, Beutong Ateuh Banggalang, Kabupaten Bener Meriah: Pintu Rime Gayo, Kabupaten Pidie Jaya: Meureudu, Ulim, Jangka Buaya, Bandar Dua, Meurah Dua, Bandar Baru, Panteraja, Trienggadeng, Kota Banda Aceh: Baiturrahman, Meuraxa, Lueng Bata, Banda Raya, Jaya Baru, Kota Sabang: Sukakarya, Sukajaya, Kota Langsa: Langsa Barat, Langsa Baro, Kota Subulussalam: Rundeng, Longkib.",
-      "region": "Aceh",
-      "issued": "2026-12-18T23:23:00+07:00",
-      "effective": "2026-12-18T23:33:00+07:00",
-      "expires": "2026-12-19T02:53:00+07:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "3435412fac1d47f3": {
       "key": "3435412fac1d47f3",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/17:2026-12-18T22:55:00+07:00",
@@ -89784,6 +89766,11 @@
     "b7c625411439aaa8": {
       "region": "Kalimantan Timur",
       "expires": "2026-12-19T03:30:00+08:00",
+      "reason": "expired"
+    },
+    "a94c467fc2fe3557": {
+      "region": "Aceh",
+      "expires": "2026-12-19T02:53:00+07:00",
       "reason": "expired"
     }
   },
@@ -201112,15 +201099,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T19:45:21.146871+00:00",
-  "website_active_count": 14,
+  "website_checked_at": "2026-12-18T19:55:19.328485+00:00",
+  "website_active_count": 13,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
   ],
-  "last_collection_attempt_at": "2026-12-18T19:45:37.395786+00:00",
-  "last_collection_at": "2026-12-18T19:45:37.395786+00:00",
+  "last_collection_attempt_at": "2026-12-18T19:55:33.994984+00:00",
+  "last_collection_at": "2026-12-18T19:55:33.994984+00:00",
   "runner_id": "50358256922",
-  "active_province_count": 14,
+  "active_province_count": 13,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
