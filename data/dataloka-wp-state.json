@@ -706,8 +706,8 @@
         "depth_km": 10.0,
         "lat": -8.89,
         "lon": 111.44,
-        "region": "87 km Tenggara PACITAN-JATIM",
-        "potential": "Tidak berpotensi tsunami",
+        "region": "Pusat gempa berada di laut 87 km tenggara Pacitan",
+        "potential": "",
         "felt_info": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung",
         "felt": true,
         "sources": [
@@ -786,7 +786,27 @@
           "gempaterkini.json"
         ]
       }
+    },
+    {
+      "key": "8c1844954cbba5",
+      "data": {
+        "key": "8c1844954cbba5",
+        "datetime": "2026-12-18T07:06:49Z",
+        "magnitude": 6.8,
+        "depth_km": 98.0,
+        "lat": -9.74,
+        "lon": 121.39,
+        "region": "102 km BaratLaut SABURAIJUA-NTT",
+        "potential": "Tidak berpotensi tsunami",
+        "felt_info": "",
+        "felt": false,
+        "sources": [
+          "autogempa.json",
+          "gempaterkini.json"
+        ]
+      },
+      "published_versions": {}
     }
   ],
-  "last_checked_at": "2026-12-18T07:03:42.185423Z"
+  "last_checked_at": "2026-12-18T07:13:42.589063Z"
 }
