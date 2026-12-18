@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "1e23a879d450e4cb": {
-      "key": "1e23a879d450e4cb",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73:2026-12-19T00:30:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Sulawesi Selatan",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Luwu: Lamasi, Walenrang Utara, Lamasi Timur, Kabupaten Luwu Utara: Malangke, Bone Bone, Masamba, Sabbang, Sukamaju, Malangke Barat, Mappedeceng, Baebunta. Potensi perluasan wilayah: Kabupaten Luwu: Basse Sangtempe, Walenrang, Bua, Ponrang, Walenrang Barat, Walenrang Timur, Ponrang Selatan, Basse Sangtempe Utara, Kabupaten Tana Toraja: Saluputi, Makale, Rantetayo, Mengkendek, Sangalla, Gandangbatu Sillanan, Rembon, Makale Utara, Makale Selatan, Sangalla Selatan, Sangalla Utara, Malimbong Balepe, Kurra, Kabupaten Luwu Utara: Rongkong, Tana Lili, Kabupaten Luwu Timur: Wotu, Burau, Tomoni, Kabupaten Toraja Utara: Rantepao, Sesean, Nanggala, Rindingallo, Buntao, Sa'Dan, Sanggalangi, Sopai, Tikala, Balusu, Tallunglipu, Dende' Piongan Napo, Buntu Pepasan, Baruppu, Kesu, Tondon, Bangkelekila, Rantebua, Sesean Suloara, Kapala Pitu, Awan Rante Karua, Kota Palopo: Wara, Wara Utara, Wara Selatan, Telluwanua, Wara Timur, Wara Barat, Sendana, Mungkajang, Bara.",
-      "region": "Sulawesi Selatan",
-      "issued": "2026-12-19T00:30:00+08:00",
-      "effective": "2026-12-19T01:00:00+08:00",
-      "expires": "2026-12-19T03:00:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "5b518d501cd4ea8e": {
       "key": "5b518d501cd4ea8e",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/21:2026-12-18T23:40:00+07:00",
@@ -89742,12 +89724,15 @@
       "region": "Sulawesi Tenggara",
       "expires": "2026-12-19T02:30:00+08:00",
       "reason": "expired"
+    },
+    "1e23a879d450e4cb": {
+      "region": "Sulawesi Selatan",
+      "expires": "2026-12-19T03:00:00+08:00",
+      "reason": "withdrawn"
     }
   },
-  "unread_urls": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
-  ],
-  "last_checked_at": "2026-12-18T18:35:33.716282+00:00",
+  "unread_urls": [],
+  "last_checked_at": "2026-12-18T18:55:34.934926+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
     "Sumatera Utara": "2026-12-16T10:06:04.315845+00:00",
@@ -201069,13 +201054,11 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T18:45:20.459614+00:00",
-  "website_active_count": 12,
-  "source_errors": [
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/73"
-  ],
-  "last_collection_attempt_at": "2026-12-18T18:45:33.999077+00:00",
-  "last_collection_at": "2026-12-18T18:45:33.999077+00:00",
+  "website_checked_at": "2026-12-18T18:55:22.393968+00:00",
+  "website_active_count": 11,
+  "source_errors": [],
+  "last_collection_attempt_at": "2026-12-18T18:55:34.934926+00:00",
+  "last_collection_at": "2026-12-18T18:55:34.934926+00:00",
   "runner_id": "50358256922",
   "active_province_count": 12,
   "status_updates": {
