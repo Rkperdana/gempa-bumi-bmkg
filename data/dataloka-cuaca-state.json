@@ -72732,6 +72732,23 @@
       "certainty": null,
       "sender": "BMKG",
       "daily_wib": "2026-12-18"
+    },
+    "df1a49dac1a23d49": {
+      "key": "df1a49dac1a23d49",
+      "identifier": "2.49.0.1.360.0.2026.12.18.15.33.005",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJH20261218005_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Tengah",
+      "description": "Hujan lebat disertai petir akan terjadi pada 18 December 2026, 19:30 WIB di sebagian wilayah Jawa Tengah, khususnya di AJIBARANG, AMBARAWA, AMPEL, AMPELGADING, ANDONG, ARGOMULYO, BAKI, BALAPULANG, BANDUNGAN, BANJARHARJO, BANJARSARI, BANTARBOLANG, BANTARKAWUNG, BANTARSARI, BANYUBIRU, BANYUDONO, BANYUMAS, BATURRADEN, BAWEN, BAYAT, BELIK, BENDOSARI, BERGAS, BINANGUN, BLORA, BOBOTSARI, BODEH, BOGOREJO, BOJONG, BOJONGSARI, BOYOLALI, BUAYAN, BUKATEJA, BULU, BUMIAYU, BUMIJAWA, CAWAS, CEPER, CEPOGO, CILONGOK, CIMANGGU, CIPARI, COLOMADU, DAYEUHLUHUR, DELANGGU, GABUS, GANDRUNGMANGU, GATAK, GEMOLONG, GESI, GETASAN, GEYER, GOMBONG, GONDANG, GONDANGREJO, GRABAG, GROBOGAN, GROGOL, GUMELAR, JATEN, JATINEGARA, JEBRES, JENAR, JENAWI, JEPON, JUMANTONO, JUMAPOLO, JUWANGI, JUWIRING, KAJEN, KALIBAGOR, KALIGONDANG, KALIJAMBE, KALIMANAH, KALIWUNGU, KARANGANOM, KARANGANYAR, KARANGANYAR, KARANGDOWO, KARANGGEDE, KARANGJAMBU, KARANGLEWAS, KARANGMALANG, KARANGMONCOL, KARANGPANDAN, KARANGPUCUNG, KARANGRAYUNG, KARANGREJA, KARTASURA, KEBAKKRAMAT, KEBASEN, KEDAWUNG, KEDUNGBANTENG, KEDUNGBANTENG, KEDUNGJATI, KEJOBONG, KEMANGKON, KEMBARAN, KEMRANJEN, KEMUSU, KERJO, KERTANEGARA, KESESI, KETANGGUNGAN, KLEGO, KRADENAN, KUNDURAN, KUTASARI, LARANGAN, LAWEYAN, LEBAKSIU, LIMBANGAN, LUMBIR, MAJENANG, MANDIRAJA, MARGASARI, MASARAN, MATESIH, MIRI, MOGA, MOJOGEDANG, MOJOLABAN, MOJOSONGO, MONDOKAN, MREBET, MUSUK, NGABLAK, NGADIROJO, NGARGOYOSO, NGARINGAN, NGAWEN, NGEMPLAK, NGRAMPAL, NGUTER, NOGOSARI, NUSAWUNGU, PAGUYANGAN, PANGKAH, PASAR KLIWON, PATIKRAJA, PEDAN, PEKUNCEN, PENAWANGAN, PENGADEGAN, PETARUKAN, PLUPUH, POLANHARJO, POLOKARTO, PRINGAPUS, PULOKULON, PULOSARI, PUNGGELAN, PURBALINGGA, PURWODADI, PURWOJATI, PURWOKERTO BARAT, PURWOKERTO TIMUR, PURWOKERTO UTARA, PURWOREJA KLAMPOK, RAKIT, RANDUDONGKAL, RAWALO, REMBANG, ROWOKELE, SALEM, SAMBI, SAMBIREJO, SAMBUNGMACAN, SAWIT, SELOGIRI, SEMPOR, SERENGAN, SIDAREJA, SIDOHARJO, SIMO, SIRAMPOG, SOKARAJA, SOMAGEDE, SRAGEN, SUKODONO, SUKOHARJO, SUMBANG, SUMBERLAWANG, SUMPIUH, SURUH, SUSUKAN, SUSUKAN, TAMBAK, TANGEN, TANON, TASIKMADU, TAWANGHARJO, TAWANGSARI, TENGARAN, TERAS, TODANAN, TONJONG, TOROH, TRUCUK, TULUNG, TUNJUNGAN, ULUJAMI, WADUK GADJAH MUNGKUR, WADUK KEDUNGOMBO, WANAREJA, WANGON, WARUNGPRING, WATUKUMPUL, WERU, WIROSARI, WONOGIRI, WONOSARI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 18 December 2026, 22:30 WIB.",
+      "region": "Jawa Tengah",
+      "issued": "2026-12-18T19:20:00+07:00",
+      "effective": "2026-12-18T19:30:00+07:00",
+      "expires": "2026-12-18T22:30:00+07:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-18"
     }
   },
   "skipped": {
@@ -89553,7 +89570,9 @@
       "reason": "expired"
     }
   },
-  "unread_urls": [],
+  "unread_urls": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+  ],
   "last_checked_at": "2026-12-18T15:14:36.480263+00:00",
   "last_served": {
     "Bali": "2026-12-16T09:11:38.598210+00:00",
@@ -200876,11 +200895,13 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T15:14:19.099915+00:00",
+  "website_checked_at": "2026-12-18T15:24:18.677682+00:00",
   "website_active_count": 14,
-  "source_errors": [],
-  "last_collection_attempt_at": "2026-12-18T15:14:36.480263+00:00",
-  "last_collection_at": "2026-12-18T15:14:36.480263+00:00",
+  "source_errors": [
+    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/33"
+  ],
+  "last_collection_attempt_at": "2026-12-18T15:24:36.206108+00:00",
+  "last_collection_at": "2026-12-18T15:24:36.206108+00:00",
   "runner_id": "50304326083",
   "active_province_count": 15,
   "status_updates": {
