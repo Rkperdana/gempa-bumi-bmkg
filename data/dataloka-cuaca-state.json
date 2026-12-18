@@ -72623,6 +72623,42 @@
       "certainty": "Observed",
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-19"
+    },
+    "6b31545b73555591": {
+      "key": "6b31545b73555591",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-19T06:00:00+09:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Maluku",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tenggara: Kei Kecil, Kei Besar, Kei Besar Selatan, Kei Besar Utara Timur, Kei Kecil Timur, Kei Kecil Barat, Manyeuw, Hoat Sorbay, Kei Besar Utara Barat, Kei Besar Selatan Barat, Kabupaten Kepulauan Tanimbar: Tanimbar Selatan, Selaru, Wer Tamrian, Wer Maktian, Tanimbar Utara, Fordata, Wuar Labobar, Kormomolin, Nirunmas, Molu Maru, Kabupaten Kepulauan Aru: Aru Tengah, Aru Selatan Utara, Kabupaten Maluku Barat Daya: Pulau-Pulau Babar, Pulau-Pulau Babar Timur, Pulau Masela, Dawelor Dawera, Pulau Wetang, Kota Tual: Pulau Dullah Utara, Pulau Dullah Selatan, Tayando Tam, Pulau-Pulau Kur, Kur Selatan. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Banda, Kabupaten Seram Bagian Timur: Seram Timur, Pulau Gorom, Wakate, Tutuk Tolu, Kilmury, Pulau Panjang, Teor, Gorom Timur, Kian Darat, Siritaun Wida Timur, Teluk Waru, Kabupaten Kepulauan Aru: Pulau-Pulau Aru, Aru Selatan, Aru Utara, Aru Utara Timur Batuley, Sir-Sir, Aru Tengah Timur, Aru Tengah Selatan, Aru Selatan Timur, Kabupaten Maluku Barat Daya: Moa Lakor, Damer, Mndona Hiera, Pulau Leti, Pulau Lakor.",
+      "region": "Maluku",
+      "issued": "2026-12-19T06:00:00+09:00",
+      "effective": "2026-12-19T06:15:00+09:00",
+      "expires": "2026-12-19T09:15:00+09:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-19"
+    },
+    "f556b214567348e5": {
+      "key": "f556b214567348e5",
+      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52:2026-12-19T05:00:00+08:00",
+      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/52",
+      "source": "bmkg-website",
+      "event": "Hujan Sedang hingga Lebat",
+      "headline": "Peringatan Dini Cuaca Nusa Tenggara Barat",
+      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Lombok Barat: Sekotong. Potensi perluasan wilayah: Kabupaten Lombok Barat: Gerung, Lembar, Kabupaten Lombok Tengah: Pujut, Praya Barat, Praya Timur, Janapria, Praya Tengah, Praya Barat Daya, Kabupaten Lombok Timur: Keruak, Sakra Timur, Sakra Barat, Jerowaru.",
+      "region": "Nusa Tenggara Barat",
+      "issued": "2026-12-19T05:00:00+08:00",
+      "effective": "2026-12-19T05:10:00+08:00",
+      "expires": "2026-12-19T07:00:00+08:00",
+      "severity": null,
+      "urgency": null,
+      "certainty": null,
+      "sender": "BMKG",
+      "daily_wib": "2026-12-19"
     }
   },
   "skipped": {
@@ -201079,15 +201115,15 @@
       }
     ]
   },
-  "website_checked_at": "2026-12-18T21:05:10.809238+00:00",
-  "website_active_count": 8,
+  "website_checked_at": "2026-12-18T21:15:12.421756+00:00",
+  "website_active_count": 10,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/74"
   ],
-  "last_collection_attempt_at": "2026-12-18T21:05:19.979116+00:00",
-  "last_collection_at": "2026-12-18T21:05:19.979116+00:00",
+  "last_collection_attempt_at": "2026-12-18T21:15:24.898518+00:00",
+  "last_collection_at": "2026-12-18T21:15:24.898518+00:00",
   "runner_id": "50358256922",
-  "active_province_count": 8,
+  "active_province_count": 10,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
