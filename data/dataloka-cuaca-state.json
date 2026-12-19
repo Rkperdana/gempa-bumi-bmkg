@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "43dddbb07864c145": {
-      "key": "43dddbb07864c145",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-19T05:57:00+08:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Kalimantan Utara",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Bulungan: Tanjung Palas, Tanjung Palas Barat, Peso Hilir. Potensi perluasan wilayah: Kabupaten Bulungan: Tanjung Palas Utara, Tanjung Palas Timur, Tanjung Selor, Tanjung Palas Tengah, Peso, Kabupaten Malinau: Malinau Selatan, Malinau Selatan Hulu.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-19T05:57:00+08:00",
-      "effective": "2026-12-19T06:09:00+08:00",
-      "expires": "2026-12-19T08:30:00+08:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "36f4a2d702547de1": {
       "key": "36f4a2d702547de1",
       "identifier": "2.49.0.1.360.0.2026.12.19.00.76.006",
@@ -72601,17 +72583,17 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-19"
     },
-    "1f4fdbefe8969f59": {
-      "key": "1f4fdbefe8969f59",
-      "identifier": "2.49.0.1.360.0.2026.12.19.00.65.006",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CKU20261218006_alert.xml",
+    "b0368162f46145eb": {
+      "key": "b0368162f46145eb",
+      "identifier": "2.49.0.1.360.0.2026.12.19.00.35.001",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261219001_alert.xml",
       "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Kalimantan Utara",
-      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 06:09 WITA di sebagian wilayah Kalimantan Utara, khususnya di PESO HILIR, TANJUNG PALAS, TANJUNG PALAS BARAT. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 08:30 WITA.",
-      "region": "Kalimantan Utara",
-      "issued": "2026-12-19T05:57:00+08:00",
-      "effective": "2026-12-19T06:09:00+08:00",
-      "expires": "2026-12-19T08:30:00+08:00",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 07:30 WIB di sebagian wilayah Jawa Timur, khususnya di WATULIMO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 10:30 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-19T07:00:00+07:00",
+      "effective": "2026-12-19T07:30:00+07:00",
+      "expires": "2026-12-19T10:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -89895,6 +89877,16 @@
     "355529f9baff1318": {
       "region": "Maluku",
       "expires": "2026-12-19T09:15:00+09:00",
+      "reason": "expired"
+    },
+    "43dddbb07864c145": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-19T08:30:00+08:00",
+      "reason": "expired"
+    },
+    "1f4fdbefe8969f59": {
+      "region": "Kalimantan Utara",
+      "expires": "2026-12-19T08:30:00+08:00",
       "reason": "expired"
     }
   },
@@ -201230,10 +201222,10 @@
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
   ],
-  "last_collection_attempt_at": "2026-12-19T00:26:16.598300+00:00",
-  "last_collection_at": "2026-12-19T00:26:16.598300+00:00",
+  "last_collection_attempt_at": "2026-12-19T00:36:14.327917+00:00",
+  "last_collection_at": "2026-12-19T00:36:14.327917+00:00",
   "runner_id": "50407264567",
-  "active_province_count": 8,
+  "active_province_count": 7,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
