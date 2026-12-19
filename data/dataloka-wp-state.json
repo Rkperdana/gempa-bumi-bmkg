@@ -817,10 +817,10 @@
         "depth_km": 15.0,
         "lat": -4.92,
         "lon": 130.44,
-        "region": "201 km BaratDaya SERAMBAGIANTIMUR-MALUKU",
-        "potential": "Tidak berpotensi tsunami",
-        "felt_info": "",
-        "felt": false,
+        "region": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
+        "potential": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+        "felt_info": "II-III Banda",
+        "felt": true,
         "sources": [
           "autogempa.json",
           "gempaterkini.json"
@@ -829,5 +829,5 @@
       "published_versions": {}
     }
   ],
-  "last_checked_at": "2026-12-19T06:15:16.804752Z"
+  "last_checked_at": "2026-12-19T06:25:16.121522Z"
 }
