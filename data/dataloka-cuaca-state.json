@@ -72550,23 +72550,6 @@
       "sender": "Badan Meteorologi Klimatologi dan Geofisika",
       "daily_wib": "2026-12-19"
     },
-    "cb7facae4d426a60": {
-      "key": "cb7facae4d426a60",
-      "identifier": "2.49.0.1.360.0.2026.12.19.03.34.001",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CYG20261219001_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di DI Yogyakarta",
-      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 09:35 WIB di sebagian wilayah DI Yogyakarta, khususnya di GIRISUBO, TEPUS. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 10:45 WIB.",
-      "region": "DI Yogyakarta",
-      "issued": "2026-12-19T09:25:00+07:00",
-      "effective": "2026-12-19T09:35:00+07:00",
-      "expires": "2026-12-19T10:45:00+07:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-19"
-    },
     "28630f9f9e0ed239": {
       "key": "28630f9f9e0ed239",
       "identifier": "2.49.0.1.360.0.2026.12.19.03.62.001",
@@ -72697,6 +72680,40 @@
       "issued": "2026-12-19T11:00:00+08:00",
       "effective": "2026-12-19T11:20:00+08:00",
       "expires": "2026-12-19T13:30:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-19"
+    },
+    "ed20033bf8d2b552": {
+      "key": "ed20033bf8d2b552",
+      "identifier": "2.49.0.1.360.0.2026.12.19.03.53.009",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CNT20261219009_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Nusa Tenggara Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 11:30 WITA di sebagian wilayah Nusa Tenggara Timur, khususnya di ALOK, ALOK BARAT, DETUKELI, DORENG, ENDE, ENDE TIMUR, ENDE UTARA, KOTA BARU, KOTING, LELA, LEPEMBUSU KELISOKE, MAGEPANDA, MAPITARA, MAUROLE, MEGO, NANGAPANDA, NITA. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 13:50 WITA.",
+      "region": "Nusa Tenggara Timur",
+      "issued": "2026-12-19T11:20:00+08:00",
+      "effective": "2026-12-19T11:30:00+08:00",
+      "expires": "2026-12-19T13:50:00+08:00",
+      "severity": "Moderate",
+      "urgency": "Immediate",
+      "certainty": "Observed",
+      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
+      "daily_wib": "2026-12-19"
+    },
+    "79db87bc45f16eb2": {
+      "key": "79db87bc45f16eb2",
+      "identifier": "2.49.0.1.360.0.2026.12.19.03.35.002",
+      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CJT20261219002_alert.xml",
+      "event": "Hujan Lebat dan Petir",
+      "headline": "Hujan Lebat disertai Petir di Jawa Timur",
+      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 10:30 WIB di sebagian wilayah Jawa Timur, khususnya di BANYAKAN, BANYUPUTIH, KEBONAGUNG, PULE, WATULIMO. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 13:30 WIB.",
+      "region": "Jawa Timur",
+      "issued": "2026-12-19T10:00:00+07:00",
+      "effective": "2026-12-19T10:30:00+07:00",
+      "expires": "2026-12-19T13:30:00+07:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -90186,11 +90203,15 @@
       "region": "Jawa Timur",
       "expires": "2026-12-19T10:30:00+07:00",
       "reason": "expired"
+    },
+    "cb7facae4d426a60": {
+      "region": "DI Yogyakarta",
+      "expires": "2026-12-19T10:45:00+07:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
   ],
   "last_checked_at": "2026-12-18T23:06:24.227819+00:00",
@@ -201519,13 +201540,12 @@
   "website_active_count": 8,
   "source_errors": [
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting",
-    "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
   ],
-  "last_collection_attempt_at": "2026-12-19T03:36:21.591519+00:00",
-  "last_collection_at": "2026-12-19T03:36:21.591519+00:00",
+  "last_collection_attempt_at": "2026-12-19T03:46:23.311154+00:00",
+  "last_collection_at": "2026-12-19T03:46:23.311154+00:00",
   "runner_id": "50407264567",
-  "active_province_count": 8,
+  "active_province_count": 9,
   "status_updates": {
     "0b2a8cafb68ab23f7896": "berakhir",
     "f8429f0eceb682273be3": "berakhir",
