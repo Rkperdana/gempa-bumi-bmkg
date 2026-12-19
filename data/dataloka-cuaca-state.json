@@ -72481,24 +72481,6 @@
     }
   },
   "pending": {
-    "6b31545b73555591": {
-      "key": "6b31545b73555591",
-      "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81:2026-12-19T06:00:00+09:00",
-      "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
-      "source": "bmkg-website",
-      "event": "Hujan Sedang hingga Lebat",
-      "headline": "Peringatan Dini Cuaca Maluku",
-      "description": "BMKG memperingatkan potensi hujan dengan intensitas sedang hingga lebat yang dapat disertai kilat/petir dan angin kencang. Wilayah yang berpotensi terdampak: Kabupaten Maluku Tenggara: Kei Kecil, Kei Besar, Kei Besar Selatan, Kei Besar Utara Timur, Kei Kecil Timur, Kei Kecil Barat, Manyeuw, Hoat Sorbay, Kei Besar Utara Barat, Kei Besar Selatan Barat, Kabupaten Kepulauan Tanimbar: Tanimbar Selatan, Selaru, Wer Tamrian, Wer Maktian, Tanimbar Utara, Fordata, Wuar Labobar, Kormomolin, Nirunmas, Molu Maru, Kabupaten Kepulauan Aru: Aru Tengah, Aru Selatan Utara, Kabupaten Maluku Barat Daya: Pulau-Pulau Babar, Pulau-Pulau Babar Timur, Pulau Masela, Dawelor Dawera, Pulau Wetang, Kota Tual: Pulau Dullah Utara, Pulau Dullah Selatan, Tayando Tam, Pulau-Pulau Kur, Kur Selatan. Potensi perluasan wilayah: Kabupaten Maluku Tengah: Banda, Kabupaten Seram Bagian Timur: Seram Timur, Pulau Gorom, Wakate, Tutuk Tolu, Kilmury, Pulau Panjang, Teor, Gorom Timur, Kian Darat, Siritaun Wida Timur, Teluk Waru, Kabupaten Kepulauan Aru: Pulau-Pulau Aru, Aru Selatan, Aru Utara, Aru Utara Timur Batuley, Sir-Sir, Aru Tengah Timur, Aru Tengah Selatan, Aru Selatan Timur, Kabupaten Maluku Barat Daya: Moa Lakor, Damer, Mndona Hiera, Pulau Leti, Pulau Lakor.",
-      "region": "Maluku",
-      "issued": "2026-12-19T06:00:00+09:00",
-      "effective": "2026-12-19T06:15:00+09:00",
-      "expires": "2026-12-19T09:15:00+09:00",
-      "severity": null,
-      "urgency": null,
-      "certainty": null,
-      "sender": "BMKG",
-      "daily_wib": "2026-12-19"
-    },
     "43dddbb07864c145": {
       "key": "43dddbb07864c145",
       "identifier": "website:https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65:2026-12-19T05:57:00+08:00",
@@ -72630,23 +72612,6 @@
       "issued": "2026-12-19T05:57:00+08:00",
       "effective": "2026-12-19T06:09:00+08:00",
       "expires": "2026-12-19T08:30:00+08:00",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Observed",
-      "sender": "Badan Meteorologi Klimatologi dan Geofisika",
-      "daily_wib": "2026-12-19"
-    },
-    "355529f9baff1318": {
-      "key": "355529f9baff1318",
-      "identifier": "2.49.0.1.360.0.2026.12.19.00.81.005",
-      "url": "https://www.bmkg.go.id/alerts/nowcast/id/CML20261218005_alert.xml",
-      "event": "Hujan Lebat dan Petir",
-      "headline": "Hujan Lebat disertai Petir di Maluku",
-      "description": "Hujan lebat disertai petir akan terjadi pada 19 December 2026, 06:15 WIT di sebagian wilayah Maluku, khususnya di ARU SELATAN UTARA, ARU TENGAH, DAWELOR DAWERA, FORDATA, HOAT SORBAY, KEI BESAR, KEI BESAR SELATAN, KEI BESAR SELATAN BARAT, KEI BESAR UTARA BARAT, KEI BESAR UTARA TIMUR, KEI KECIL, KEI KECIL BARAT, KEI KECIL TIMUR, KORMOMOLIN, KUR SELATAN, MANYEUW, MOLU MARU, NIRUNMAS, PULAU DULLAH SELATAN, PULAU DULLAH UTARA, PULAU MASELA, PULAU WETANG, PULAU-PULAU BABAR, PULAU-PULAU BABAR TIMUR, PULAU-PULAU KUR, SELARU, TANIMBAR SELATAN, TANIMBAR UTARA, TAYANDO TAM, WER MAKTIAN, WER TAMRIAN, WUAR LABOBAR. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan. Kondisi diperkirakan dapat berlangsung hingga 19 December 2026, 09:15 WIT.",
-      "region": "Maluku",
-      "issued": "2026-12-19T06:00:00+09:00",
-      "effective": "2026-12-19T06:15:00+09:00",
-      "expires": "2026-12-19T09:15:00+09:00",
       "severity": "Moderate",
       "urgency": "Immediate",
       "certainty": "Observed",
@@ -89921,6 +89886,16 @@
       "region": "Kep. Bangka Belitung",
       "expires": "2026-12-19T08:30:00+07:00",
       "reason": "withdrawn"
+    },
+    "6b31545b73555591": {
+      "region": "Maluku",
+      "expires": "2026-12-19T09:15:00+09:00",
+      "reason": "expired"
+    },
+    "355529f9baff1318": {
+      "region": "Maluku",
+      "expires": "2026-12-19T09:15:00+09:00",
+      "reason": "expired"
     }
   },
   "unread_urls": [
@@ -201257,8 +201232,8 @@
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/81",
     "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/65"
   ],
-  "last_collection_attempt_at": "2026-12-19T00:06:15.775242+00:00",
-  "last_collection_at": "2026-12-19T00:06:15.775242+00:00",
+  "last_collection_attempt_at": "2026-12-19T00:16:16.709215+00:00",
+  "last_collection_at": "2026-12-19T00:16:16.709215+00:00",
   "runner_id": "50407264567",
   "active_province_count": 8,
   "status_updates": {
